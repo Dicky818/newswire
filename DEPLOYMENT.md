@@ -43,3 +43,22 @@ NEWS_DATABASE_URL=sqlite:// DATABASE_URL=sqlite:// PYTHONDONTWRITEBYTECODE=1 pyt
 ```
 
 Database contract tests use isolated SQLite, compiled MySQL DDL and mocked connection/lock outcomes. They cover engine/URL normalization, production protection, TLS verification and cleanup on exceptions. A separate, explicitly authorized migration and runtime smoke test are still required against the actual managed database. Back up the project database using the hosting platform's supported backup/export mechanism before future schema or data changes.
+
+## Published project and news updates
+
+The hosted address is https://newswire-qbwe2ady.manus.space. The first successful deployment was confirmed on 13 November 2026. Hosting is observed as on-demand: the address and MySQL data persist, but the first request after idle sleep may experience a cold start. No paid always-on hosting or custom domain was purchased. The first publication is owner-only by platform default; select **Public** in the publication card for access by other visitors. This access setting is separate from publication and database persistence.
+
+The production image uses the confirmed hosted origin for canonical, Open Graph and Twitter metadata. If a custom domain is configured later, update `PUBLIC_SITE_URL` to that actual canonical HTTPS origin.
+
+The registered RSS job is `rss-fetch`, task UID `FZgJcAcmPnSHG3kmEF4VgM`, cron `0 */30 * * * *` (UTC), with callback `/api/scheduled/rss`. The returned task UID is stored in MySQL and verified through the platform identity lookup. The first scheduled execution is due at 2026-11-13T03:00:00Z; configuration is complete, but that future execution is not yet evidence of a successful callback. View run results in the project's Schedules panel. New news remains pending; ingestion does not silently run Manus or a paid LLM. Local processing remains opt-in.
+
+For future updates, open this website project so its saved `PIPELINE_TOKEN` is injected server-side. Once the site is public, run these commands from the project workspace. Never put the token into chat, source control, a browser query string or a shell command literal:
+
+```sh
+python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space fetch --max-per-feed 5
+python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space pending --output /tmp/pending.json
+# Manus reads that queue and produces validated JSON; it does not call an external LLM API.
+python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space apply --file /tmp/manus_analysis.json
+```
+
+Alternatively explicitly run `newsctl.py --base-url <site-url> local --limit 100` for deterministic local analysis. While the site is owner-only, direct external CLI calls encounter the platform access gate before the application's pipeline-token check; use the project's local server endpoint or choose Public in the publication card rather than bypassing the access gate.
