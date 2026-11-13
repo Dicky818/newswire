@@ -1,0 +1,94 @@
+"""Pipeline operations share process/connection locks and commit atomically."""
+from sqlalchemy import select
+from .database import SessionLocal, write_lock
+from .deduplicator import WRITE_LOCK, ingest_articles
+from .models import News, utcnow
+from .schemas import AnalysisUpdate
+from .scraper import Scraper
+from .processor import analyze_locally, InsufficientTextError
+
+
+class BatchError(Exception):
+    def __init__(self, status_code, detail):
+        self.status_code, self.detail = status_code, detail
+
+
+def batch_update(session, analyses: list[AnalysisUpdate], processed_by='manus'):
+    ids = [item.news_id for item in analyses]
+    with WRITE_LOCK:
+        try:
+            if len(ids) != len(set(ids)):
+                raise BatchError(422, 'Duplicate news_id in batch; no rows changed')
+            with write_lock(session):
+                rows = {n.id: n for n in session.scalars(
+                    select(News).where(News.id.in_(ids)).execution_options(populate_existing=True)
+                )}
+                missing = sorted(set(ids) - set(rows))
+                if missing:
+                    raise BatchError(404, {'missing_news_ids': missing, 'message': 'No rows changed'})
+                for analysis in analyses:
+                    news = rows[analysis.news_id]
+                    payload = analysis.model_dump(mode='json', exclude={'news_id'})
+                    if news.status == 'processed':
+                        current = {key: getattr(news, key) for key in payload}
+                        if current != payload:
+                            raise BatchError(409, {
+                                'news_id': news.id,
+                                'message': 'Already processed with different values; no rows changed',
+                            })
+                for analysis in analyses:
+                    news = rows[analysis.news_id]
+                    if news.status == 'processed':
+                        continue  # Identical retry is idempotent.
+                    for key, value in analysis.model_dump(mode='json', exclude={'news_id'}).items():
+                        setattr(news, key, value)
+                    news.status = 'processed'
+                    news.processed_by = processed_by
+                    news.updated_at = utcnow()
+                session.commit()
+        except Exception:
+            session.rollback()
+            raise
+    return {'updated': len(ids), 'news_ids': ids}
+
+
+def process_locally(limit=100):
+    # Re-open the session per article so each valid item is committed independently.
+    with SessionLocal() as session:
+        items = [(n.id, n.title, n.content) for n in session.scalars(
+            select(News).where(News.status == 'pending').order_by(News.id).limit(limit)
+        )]
+    updated, skipped = [], []
+    for news_id, title, content in items:
+        try:
+            analysis = AnalysisUpdate.model_validate(analyze_locally(news_id, title, content))
+            with SessionLocal() as session:
+                batch_update(session, [analysis], processed_by='local_rules')
+            updated.append(news_id)
+        except (InsufficientTextError, ValueError, BatchError) as exc:
+            skipped.append({'news_id': news_id, 'reason': str(exc)})
+    return {'updated': len(updated), 'news_ids': updated, 'skipped': skipped}
+
+
+async def fetch_once(settings, max_per_feed, feed_names=None):
+    import asyncio
+    feeds = settings.feeds()
+    if feed_names:
+        feeds = [f for f in feeds if f.name in feed_names]
+    result = await Scraper(settings).collect(feeds, max_per_feed)
+
+    def persist():
+        with SessionLocal() as session:
+            return ingest_articles(session, result.articles, settings.dedup_threshold)
+
+    items = await asyncio.to_thread(persist)
+    response = {
+        'fetched': len(result.articles),
+        'created': sum(r['action'] == 'created' for r in items),
+        'merged': sum(r['action'] == 'merged' for r in items),
+        'existing_urls': sum(r['action'] == 'existing_url' for r in items),
+        'feeds': result.feeds, 'errors': result.errors, 'items': items,
+    }
+    if settings.local_auto_process:
+        response['local_processing'] = await asyncio.to_thread(process_locally, 100)
+    return response

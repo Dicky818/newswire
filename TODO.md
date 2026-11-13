@@ -1,0 +1,13 @@
+# NewsWire delivery outcomes
+
+- [ ] Public reader: permanent published URL, responsive news list, five categories, combined category/importance/tag/entity/include/exclude filters and pagination. No personal profiles, recommendation scores or behavioral ranking; retain fetched_at/id descending order.
+- [x] Article pages: exactly three objective summary bullets; one primary category; 2–3 sub-tags; entities; P0–P3 priority; all sources; sentiment only Finance/Stock Market; tickers only Stock Market ([] when unknown). Preserve source attribution and distinguish RSS excerpts from full text.
+- [x] Backend compatibility: retain Python 3.10+/FastAPI/SQLAlchemy, feedparser/trafilatura and the five configured feeds; TF-IDF title+lead comparison over 24 hours; strictly >0.80 merges sources; existing CLI and all public/internal endpoints, pending/processed state, Pydantic validation and atomic batches. No external paid LLM calls or automatic Manus analysis.
+- [x] Direct durable storage: do not use Supabase PostgreSQL. Connect the Python deployment directly to project-scoped managed MySQL with SQLAlchemy and a server-only environment DSN. Migrate the nine existing demonstration articles without resetting their timestamps, retain SQLite compatibility locally, and use database-level locks for concurrent fetch/write correctness. No database proxy.
+- [x] Secure operations: keep database passwords and pipeline token entirely server-side; authenticate fetch, pending export, batch_update and local processing; respect robots/paywalls; retain Manus update-news SOP and 141-test baseline.
+- [ ] Publication and scheduled operations: Dockerfile for the actual Python server; meaningful server-rendered HTML, route metadata and real 404s; durable published callback for RSS ingestion with retries. Default analysis remains pending until Manus or explicit local processing. Do not enable paid always-on hosting or buy a domain without approval. The project supplies its own managed MySQL connection; no Supabase password is required.
+- [x] Read-only integration review: inspect connected frontend/backend/persistence/production contracts and resolve material defects before final delivery.
+
+## Current evidence
+
+The original 141-test baseline is preserved within 232 passing offline tests. The nine demo articles and nine source records were migrated into MySQL with unchanged IDs and timestamps; a retry was a no-op. The real MySQL-backed feed/detail/category/API/route-manifest endpoints returned 200 and missing public pages returned HTML 404. The private pipeline token is configured for development and production. Complete upstream RSS outages now return 503 for scheduler retry, while successful zero-new-article runs and RSS excerpt fallbacks remain successful.

@@ -1,0 +1,11 @@
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 ENVIRONMENT=production SCHEDULER_ENABLED=false LOCAL_AUTO_PROCESS=false PUBLIC_FULL_TEXT=false
+WORKDIR /app
+COPY pyproject.toml requirements.lock ./
+COPY app ./app
+COPY feeds.json ./feeds.json
+COPY scripts ./scripts
+RUN pip install --no-cache-dir -r requirements.lock && pip install --no-cache-dir --no-deps . && useradd --uid 10001 --create-home news && mkdir -p /app/data && chown -R news:news /app
+USER news
+EXPOSE 3000
+CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-3000} --workers 1 --proxy-headers"]

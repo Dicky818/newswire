@@ -1,0 +1,7 @@
+[
+  {"name":"bbc-politics","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/politics/rss.xml","category_hint":"Politics"},
+  {"name":"bbc-business","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/business/rss.xml","category_hint":"Finance"},
+  {"name":"ft-markets","media_name":"Financial Times","url":"https://www.ft.com/markets?format=rss","category_hint":"Stock Market"},
+  {"name":"sciencedaily-construction","media_name":"ScienceDaily","url":"https://www.sciencedaily.com/rss/matter_energy/construction.xml","category_hint":"Engineering"},
+  {"name":"bbc-world","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/world/rss.xml","category_hint":"Current Affairs"}
+]

@@ -1,0 +1,4 @@
+Newsreader by Production Type. SIL Open Font License 1.1.
+Source: https://github.com/productiontype/Newsreader
+Variable font: https://raw.githubusercontent.com/google/fonts/main/ofl/newsreader/Newsreader%5Bopsz%2Cwght%5D.ttf
+Locally converted to WOFF2 using fontTools; full Latin glyph set.

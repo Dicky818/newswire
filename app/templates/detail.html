@@ -1,0 +1,27 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="detail-topline"><a class="back-link" href="/category/{{ item.category_slug }}"><span aria-hidden="true">←</span> Back to {{ item.primary_category }}</a><span class="utility">Dispatch {{ '%04d'|format(item.id) }}</span></div>
+<div class="detail-layout">
+  <article class="detail-article">
+    <header class="article-header">
+      <div class="article-meta utility"><a class="desk-label" href="/category/{{ item.category_slug }}">{{ item.primary_category }}</a><span class="meta-rule" aria-hidden="true"></span><span class="priority priority-{{ item.importance_level|lower }}">{{ item.importance_level }} · {{ item.priority_label }}</span></div>
+      <h1>{{ item.title }}</h1>
+      <div class="detail-byline"><span>{{ item.media_name }}</span><span>Fetched <time datetime="{{ item.fetched_at|utc_iso }}">{{ item.fetched_at|utc_date }}</time></span></div>
+    </header>
+    <section class="objective-summary" aria-labelledby="summary-title">
+      <div class="section-topline"><h2 class="eyebrow" id="summary-title">The objective summary</h2><span class="utility">{{ item.summary_bullets|length }} points · source-based</span></div>
+      <ul class="summary-bullets" lang="zh-Hant">{% for bullet in item.summary_bullets %}<li><span class="bullet-number" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span><p>{{ bullet }}</p></li>{% endfor %}</ul>
+    </section>
+    <section class="detail-tags" aria-labelledby="topics-title"><h2 class="eyebrow" id="topics-title">Topics</h2><div class="tags">{% for tag in item.sub_tags %}<a href="{{ feed_url({}, '/', tag=tag) }}">{{ tag }}</a>{% endfor %}</div></section>
+    <section class="sources-section" aria-labelledby="sources-title"><div class="section-topline"><h2 id="sources-title">Follow the sources</h2><span class="utility">{{ item.sources|length }} {% if item.sources|length == 1 %}source{% else %}sources{% endif %}</span></div><p class="section-deck">The original reporting behind this briefing. Links open in a new tab.</p><ul class="source-list">{% for source in item.sources %}<li>{% if source.safe_url %}<a href="{{ source.safe_url }}" target="_blank" rel="noopener noreferrer"><span><strong>{{ source.media_name }}</strong><span class="source-url">{{ source.url }}</span></span><span class="source-open" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a>{% else %}<span class="unavailable-source"><strong>{{ source.media_name }}</strong> · Source link unavailable</span>{% endif %}</li>{% endfor %}</ul></section>
+    <p class="article-disclaimer">A briefing, not a replacement for the original reporting. Analysis reflects the available source material and may not include later developments.</p>
+    <div class="share-tools"><a class="text-link" href="/news/{{ item.id }}">Permalink <span aria-hidden="true">↗</span></a><button class="button secondary" id="copy-link" type="button" hidden>Copy link</button><span id="share-status" class="share-status" role="status" aria-live="polite"></span><div id="share-fallback" hidden><label for="share-url">Copy this link manually</label><input id="share-url" type="url" readonly></div></div>
+  </article>
+  <aside class="detail-sidebar" aria-label="Briefing context">
+    <section class="context-block"><h2 class="eyebrow">Briefing record</h2><dl><dt>Published by source</dt><dd>{% if item.published_at %}<time datetime="{{ item.published_at|utc_iso }}">{{ item.published_at|utc_date }}</time>{% else %}Not supplied by source{% endif %}</dd><dt>Fetched by NewsWire</dt><dd><time datetime="{{ item.fetched_at|utc_iso }}">{{ item.fetched_at|utc_date }}</time></dd><dt>Last updated</dt><dd><time datetime="{{ item.updated_at|utc_iso }}">{{ item.updated_at|utc_date }}</time></dd><dt>Source material</dt><dd>{% if item.content_origin == 'rss' %}RSS excerpt <span class="context-note">Analysis is based on available RSS material, not the full article.</span>{% else %}Article text <span class="context-note">Full source text is not reproduced here.</span>{% endif %}</dd></dl></section>
+    <section class="context-block" aria-labelledby="entities-title"><h2 class="eyebrow" id="entities-title">People &amp; organizations</h2>{% if item.entities %}<ul class="entity-list">{% for entity in item.entities %}<li><a href="{{ feed_url({}, '/', tag=entity) }}">{{ entity }} <span aria-hidden="true">↗</span></a></li>{% endfor %}</ul>{% else %}<p class="muted">No entities identified.</p>{% endif %}</section>
+    {% if item.primary_category in ['Finance', 'Stock Market'] and item.market_sentiment %}<section class="context-block market-context" aria-labelledby="market-title"><h2 class="eyebrow" id="market-title">Market context</h2><dl><dt>Source-based sentiment</dt><dd><span class="sentiment" lang="zh-Hant">{{ item.market_sentiment }}</span></dd>{% if item.primary_category == 'Stock Market' %}<dt>Related tickers</dt><dd>{% if item.related_tickers %}<div class="ticker-list">{% for ticker in item.related_tickers %}<span>{{ ticker }}</span>{% endfor %}</div>{% else %}No tickers identified{% endif %}</dd>{% endif %}</dl><p class="sidebar-footnote">A descriptive label, not investment advice or a price forecast.</p></section>{% endif %}
+    <div class="detail-method"><span class="tiny-dot" aria-hidden="true"></span><p>The news.<br><em>Not the algorithm.</em></p><a href="/about">How NewsWire works <span aria-hidden="true">↗</span></a></div>
+  </aside>
+</div>
+{% endblock %}

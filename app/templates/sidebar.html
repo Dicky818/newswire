@@ -1,0 +1,19 @@
+<aside class="wire-sidebar" aria-label="On the wire">
+  <section class="trending-section">
+    <div class="sidebar-heading"><h2>On the wire</h2><span class="tiny-dot" aria-hidden="true"></span></div>
+    <p class="sidebar-deck">The names and topics surfacing now.</p>
+    <div class="window-label utility">Last {{ trending.window_hours }} hours <span>Stories</span></div>
+    <ol class="trending-list">
+      {% for topic in trending['items'][:10] %}<li><a href="{{ feed_url(filters, feed_path, tag=topic.tag, page=1) }}"><span class="trend-rank">{{ '%02d'|format(loop.index) }}</span><span class="trend-name">{{ topic.tag }}</span><span class="trend-count">{{ topic.count }}<span class="sr-only"> {% if topic.count == 1 %}story{% else %}stories{% endif %}</span></span></a></li>{% else %}<li class="trending-empty">No trending tags in this window yet.</li>{% endfor %}
+    </ol>
+    <p class="sidebar-footnote">Counted once per processed story.<br>Window based on fetch time, not publication.</p>
+  </section>
+  <section class="method-note">
+    <span class="eyebrow">A note from the wire</span>
+    <h2>Less noise.<br>More context.</h2>
+    <p>The same news for every reader. You choose the filters; we don’t choose for you.</p>
+    <details class="method-details"><summary>How this feed works <span aria-hidden="true">+</span></summary><div><p>Stories appear newest fetched first, with ID as the tie-breaker. Importance labels describe priority; they do not reorder the feed.</p><p>Analysis is grounded in linked sources, not a personalized recommendation. No external LLM API is called.</p><p>Read the sources for context. Summaries can be incomplete, and RSS-based reports are labeled.</p></div></details>
+    <a class="text-link" href="/about">Our editorial approach <span aria-hidden="true">↗</span></a>
+  </section>
+  <p class="sidebar-signoff utility">No infinite scroll.<br>No attention tricks.<br>Just the wire.</p>
+</aside>

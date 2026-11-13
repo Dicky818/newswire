@@ -1,0 +1,22 @@
+# Copy only after replacing paths, user and permissions on your own always-on host.
+[Unit]
+Description=Manus News Backend
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=news
+WorkingDirectory=/opt/news_backend
+EnvironmentFile=/opt/news_backend/.env
+ExecStart=/opt/news_backend/.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/news_backend/data
+
+[Install]
+WantedBy=multi-user.target
