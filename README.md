@@ -143,7 +143,13 @@ curl http://127.0.0.1:8000/api/tags/trending
 
 本地處理用中英文詞庫加權、規則路由、保守實體與代號抽取，以及原文句子抽取。它不是生成式 LLM，不會自動翻譯或對每篇英文正文提供中文摘要；摘要保留原文語言。正文不夠三個有效不同句子時保持 pending。未知情緒通常為中性，無法取代高品質語意判斷；需要深度整理時採 Manus SOP。
 
-設定 `LOCAL_AUTO_PROCESS=true` 才會在每次 fetch 後嘗試本地處理前 100 篇 pending。預設 false，確保新抓取文章等待 Manus；請勿誤認 APScheduler 會自动啟動 Manus Agent。
+正式網站依 2026-11-16 的需求已設定 `LOCAL_AUTO_PROCESS=true`：每小時抓取後嘗試本地處理有效 pending，優先處理新文章，再公開顯示。處理上限由 `LOCAL_PROCESS_LIMIT` 控制，預設 200；來源不足者保持 pending 並記錄原因，已由 Manus 處理的文章不覆寫。本地開發設定仍預設 false，需手動開啟；任何模式都不會自動啟動 Manus Agent 或外部 LLM。
+
+## 網站語言與每小時更新
+
+網站介面提供 `繁中 / EN` 切換，繁中使用 `zh-Hant`，英文使用 `en`。切換時保留目前頁面與篩選條件；API 的分類代碼及實體搜尋值保持原有格式，不因介面語言改變。介面翻譯與新聞內容翻譯是不同功能；目前標題與摘要保留來源文字，不宣稱已翻譯全文。
+
+既有 `rss-fetch` 排程已改為 `0 0 * * * *`（UTC），即每小時整點，台灣時間也為每小時整點。每次更新依序抓取、去重、本地驗證與處理，只有有效文章才轉為 processed 並顯示。頁面顯示實際成功更新時間，不把開啟頁面的時間冒充新聞更新時間。所有來源失敗時回傳可重試的失敗狀態；單一來源或文章失敗隔離處理。
 
 ## 去重與效能邊界
 
@@ -155,16 +161,16 @@ curl http://127.0.0.1:8000/api/tags/trending
 
 ## 排程、測試、資料庫遷移
 
-在 `.env` 設定 `SCHEDULER_ENABLED=true`、`FETCH_INTERVAL_MINUTES=30` 後重啟。APScheduler 每個 interval 執行一次，錯誤寫入日誌，下一次繼續；不是啟動時立即抓取。API 的手動 fetch 與排程共用非重疊鎖。
+本地可在 `.env` 設定 `SCHEDULER_ENABLED=true`、`FETCH_INTERVAL_MINUTES=60` 後重啟。APScheduler 每個 interval 執行一次，錯誤寫入日誌，下一次繼續；不是啟動時立即抓取。正式網站使用平台 HTTP 排程，維持 `SCHEDULER_ENABLED=false`，不依賴容器是否持續在線。API 的手動 fetch 與排程共用非重疊鎖。
 
-本版必須使用 `--workers 1`：程序內鎖不涵蓋多 worker／多主機。正式擴展時把排程與抓取抽成單一 worker／外部排程，並使用資料庫／分散式鎖；不要在每個 ASGI worker 啟動排程。
+目前映像使用 `--workers 1`。MySQL 寫入另有跨程序的連線鎖與完整交易，避免重複寫入；不要在每個 ASGI worker 啟動 APScheduler，正式排程保持單一既有任務。
 
 ```bash
-.venv/bin/pytest -q
+NEWS_DATABASE_URL=sqlite:// DATABASE_URL=sqlite:// .venv/bin/pytest -q
 ```
 
-測試不抓真實 RSS、不呼叫外部 API，使用隔離 SQLite。現場驗收另見 `demo/ACCEPTANCE.md`。
+測試不抓真實 RSS、不呼叫外部 API，使用隔離 SQLite；不在正式 MySQL 上建立測試文章。永久網站的遷移與排程資訊見 `DEPLOYMENT.md`。
 
-SQLAlchemy 模型採可移植欄位，換 PostgreSQL 時需安裝 psycopg 並設定 `DATABASE_URL=postgresql+psycopg://...`。這不是自動搬資料：正式遷移仍需 Alembic schema migrations、資料搬移、UTC 校正、JSONB／GIN 索引与壓力測試。目前非 SQLite 的精確 tag 過濾有正確性優先的 Python 候選掃描，遷移時應改 PostgreSQL JSONB membership 索引。`create_all()` 不會修改已存在表結構。
+正式網站直接使用 SQLAlchemy／PyMySQL 連線到網站專屬 MySQL；不使用 Supabase PostgreSQL 或資料庫 HTTP 代理。SQLite 保留作本地模式。MySQL 的版本化遷移需明確執行，不會在容器啟動時覆寫現有資料；`create_all()` 不會修改已存在表結構。
 
 備份 SQLite 時，先停機複製或用 SQLite backup API；不能只在寫入中複製 `news.db` 而忽略 WAL。本交付另提供一致性的演示備份，不包含 `.env` Token。

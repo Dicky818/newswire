@@ -1,50 +1,53 @@
 {% extends 'base.html' %}
 {% block content %}
 <div class="briefing-heading">
-  <div><p class="eyebrow">{% if active_category %}The {{ active_category }} desk{% else %}Your view of the world{% endif %}</p><h1>Latest briefing<span class="heading-stop">.</span></h1></div>
-  <p class="briefing-caption">A clear view. A common feed.<br><span>Newest fetched first · all times UTC</span></p>
+  <div><p class="eyebrow">{% if active_category %}{{ t('desk', category=category_label(active_category)) }}{% else %}{{ t('world_view') }}{% endif %}</p><h1>{{ t('latest') }}<span class="heading-stop">.</span></h1></div>
+  <p class="briefing-caption">{{ t('briefing_caption') }}<br><span>{{ t('chronology') }}</span></p>
 </div>
-<form class="filter-form" method="get" action="{{ feed_path }}" aria-label="Filter news">
+<form class="filter-form" method="get" action="{{ feed_path }}" aria-label="{{ t('filter_news') }}">
+  <input type="hidden" name="lang" value="{{ lang }}">
+  {% if page > 1 %}<input type="hidden" name="page" value="{{ page }}">{% endif %}
   <div class="filter-primary">
     <div class="search-field">
-      <label for="include-keywords">Find in the wire</label>
-      <div class="search-input-wrap"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m12 12 5 5" stroke="currentColor" stroke-width="1.5"/></svg><input id="include-keywords" type="search" name="include_keywords" value="{{ filters.include_keywords }}" placeholder="Topics, people, or keywords…" aria-describedby="keyword-help"><kbd class="search-hint" hidden>/</kbd></div>
+      <label for="include-keywords">{{ t('find') }}</label>
+      <div class="search-input-wrap"><svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m12 12 5 5" stroke="currentColor" stroke-width="1.5"/></svg><input id="include-keywords" type="search" name="include_keywords" value="{{ filters.include_keywords }}" placeholder="{{ t('search_placeholder') }}" aria-describedby="keyword-help"><kbd class="search-hint" hidden>/</kbd></div>
     </div>
-    <button class="button primary" type="submit">Apply filters <span aria-hidden="true">→</span></button>
-    <a class="reset-link" href="{{ reset_url }}">Reset</a>
+    <button class="button primary" type="submit">{{ t('apply') }} <span aria-hidden="true">→</span></button>
+    <a class="reset-link" href="{{ reset_url }}">{{ t('reset') }}</a>
   </div>
   <details class="filter-details" {% if filters.importance or filters.tag or filters.exclude_keywords or filters.limit != 20 %}open{% endif %}>
-    <summary>Refine the briefing <span class="details-sign" aria-hidden="true">+</span>{% if filtered %}<span class="filter-active">Filters active</span>{% endif %}</summary>
+    <summary>{{ t('refine') }} <span class="details-sign" aria-hidden="true">+</span>{% if filtered %}<span class="filter-active">{{ t('filters_active') }}</span>{% endif %}</summary>
     <div class="filter-grid">
-      {% if feed_path == '/' %}<div class="field"><label for="category">Category</label><select id="category" name="category"><option value="">All categories</option>{% for slug, name in categories %}<option value="{{ name }}" {% if filters.category == name %}selected{% endif %}>{{ name }}</option>{% endfor %}</select></div>{% endif %}
-      <div class="field"><label for="importance">Importance</label><input id="importance" name="importance" value="{{ filters.importance }}" placeholder="e.g. P0,P1" list="importance-levels" aria-describedby="importance-help"><datalist id="importance-levels"><option value="P0"><option value="P1"><option value="P2"><option value="P3"><option value="P0,P1"></datalist><small id="importance-help">P0 critical → P3 low. Comma-separated.</small></div>
-      <div class="field"><label for="tag">Exact tag or entity</label><input id="tag" name="tag" maxlength="100" value="{{ filters.tag }}" placeholder="e.g. NVIDIA"><small>Matches a whole tag, not part of a word.</small></div>
-      <div class="field"><label for="exclude-keywords">Exclude keywords</label><input id="exclude-keywords" name="exclude_keywords" value="{{ filters.exclude_keywords }}" placeholder="e.g. rumor,cancelled"><small>Exclude any matching keyword.</small></div>
-      <div class="field"><label for="limit">Stories per page</label><input id="limit" type="number" name="limit" min="1" max="100" value="{{ filters.limit }}"><small>Choose 1–100.</small></div>
+      {% if feed_path == '/' %}<div class="field"><label for="category">{{ t('category') }}</label><select id="category" name="category"><option value="">{{ t('all_categories') }}</option>{% for slug, name in categories %}<option value="{{ name }}" {% if filters.category == name %}selected{% endif %}>{{ category_label(name) }}</option>{% endfor %}</select></div>{% endif %}
+      <div class="field"><label for="importance">{{ t('importance') }}</label><input id="importance" name="importance" value="{{ filters.importance }}" placeholder="{{ t('importance_placeholder') }}" list="importance-levels" aria-describedby="importance-help"><datalist id="importance-levels"><option value="P0"><option value="P1"><option value="P2"><option value="P3"><option value="P0,P1"></datalist><small id="importance-help">{{ t('importance_help') }}</small></div>
+      <div class="field"><label for="tag">{{ t('tag_label') }}</label><input id="tag" name="tag" maxlength="100" value="{{ filters.tag }}" placeholder="{{ t('tag_placeholder') }}"><small>{{ t('tag_help') }}</small></div>
+      <div class="field"><label for="exclude-keywords">{{ t('exclude') }}</label><input id="exclude-keywords" name="exclude_keywords" value="{{ filters.exclude_keywords }}" placeholder="{{ t('exclude_placeholder') }}"><small>{{ t('exclude_help') }}</small></div>
+      <div class="field"><label for="limit">{{ t('page_size') }}</label><input id="limit" type="number" name="limit" min="1" max="100" value="{{ filters.limit }}"><small>{{ t('page_size_help') }}</small></div>
     </div>
-    <p class="filter-help" id="keyword-help">Separate keywords with commas. Include matches any term; exclude removes any term. All filters combine. Search covers headlines, summaries, tags, entities and source text.</p>
+    <p class="filter-help" id="keyword-help">{{ t('keyword_help') }}</p>
   </details>
 </form>
 <div class="editorial-layout">
-  <section class="news-stream" aria-label="Latest news">
-    <div class="stream-label utility"><span>{% if filtered %}Filtered wire{% else %}The latest dispatches{% endif %}</span><span>{{ total }} {% if total == 1 %}story{% else %}stories{% endif %}{% if items %} · {{ start }}–{{ end }}{% endif %}</span></div>
+  <section class="news-stream" aria-label="{{ t('latest_news') }}">
+    <div class="stream-label utility"><span>{{ t('filtered_wire' if filtered else 'dispatches') }}</span><span>{{ total }} {{ t('story' if total == 1 else 'stories') }}{% if items %} · {{ start }}–{{ end }}{% endif %}</span></div>
     {% for item in items %}
     <article class="news-row {% if loop.first %}lead-row{% endif %}" data-news-id="{{ item.id }}">
       <span class="row-number" aria-hidden="true">{{ '%02d'|format(start + loop.index0) }}</span>
       <div class="row-body">
-        <div class="article-meta utility"><a class="desk-label" href="{{ feed_url(filters, '/category/' ~ item.category_slug, page=1) }}">{{ item.primary_category }}</a><span class="meta-rule" aria-hidden="true"></span><span class="priority priority-{{ item.importance_level|lower }}" title="{{ item.priority_label }} importance">{{ item.importance_level }} <span>{{ item.priority_label }}</span></span><time datetime="{{ item.fetched_at|utc_iso }}">{{ item.fetched_at|utc_date('%d %b · %H:%M UTC') }}</time></div>
-        <h2><a class="story-link" href="/news/{{ item.id }}">{{ item.title }}<span class="story-arrow" aria-hidden="true">↗</span></a></h2>
-        {% if item.summary_bullets %}<p class="summary-preview" lang="zh-Hant">{{ item.summary_bullets[0] }}</p>{% endif %}
-        <div class="row-bottom"><span class="source-caption">{{ item.media_name }}{% if item.sources|length > 1 %} <span>+ {{ item.sources|length - 1 }} more {% if item.sources|length == 2 %}source{% else %}sources{% endif %}</span>{% endif %}</span><div class="tags" aria-label="Story tags">{% for tag in item.sub_tags %}<a href="{{ feed_url(filters, feed_path, tag=tag, page=1) }}">{{ tag }}</a>{% endfor %}</div></div>
+        <div class="article-meta utility"><a class="desk-label" href="{{ feed_url(filters, '/category/' ~ item.category_slug) }}">{{ category_label(item.primary_category) }}</a><span class="meta-rule" aria-hidden="true"></span><span class="priority priority-{{ item.importance_level|lower }}" title="{{ t('priority_title', priority=item.priority_label) }}">{{ item.importance_level }} <span>{{ item.priority_label }}</span></span><time datetime="{{ item.fetched_at|utc_iso }}">{{ date(item.fetched_at, 'short') }}</time></div>
+        <h2><a class="story-link" href="{{ feed_url(filters, '/news/' ~ item.id) }}" aria-describedby="summary-caption-{{ item.id }}"><span{% if item.title_lang %} lang="{{ item.title_lang }}"{% endif %}>{{ item.title }}</span><span class="story-arrow" aria-hidden="true">↗</span></a></h2>
+        {% if item.summary_bullets %}<p class="summary-preview"{% if item.summary_lang %} lang="{{ item.summary_lang }}"{% endif %}>{{ item.summary_bullets[0] }}</p>{% endif %}
+        <div class="row-bottom"><span class="source-caption">{{ item.media_name }}{% if item.sources|length > 1 %} <span>{{ t('more_sources', count=item.sources|length - 1, noun=t('source' if item.sources|length == 2 else 'sources')) }}</span>{% endif %}</span><div class="tags" aria-label="{{ t('story_tags') }}">{% for tag in item.sub_tags %}<a href="{{ feed_url(filters, feed_path, tag=tag) }}">{{ tag }}</a>{% endfor %}</div></div>
+        <span class="read-summary-caption" id="summary-caption-{{ item.id }}">{{ t('read_summary') }} <span aria-hidden="true">↗</span></span>
       </div>
     </article>
     {% else %}
-    <div class="empty-state"><span class="eyebrow">Nothing on this wire{% if page > 1 %} page{% endif %}</span><h2>{% if page > 1 %}You’ve reached beyond the briefing.{% elif filtered %}No stories match these filters.{% else %}The next briefing is still taking shape.{% endif %}</h2><p>{% if page > 1 %}Return to the first page to see the available stories.{% elif filtered %}Try a broader keyword or remove a filter. Only processed stories appear here.{% else %}Only processed, source-linked stories appear here. Check back after the next feed update.{% endif %}</p><a class="text-link" href="{% if page > 1 %}{{ first_url }}{% else %}{{ reset_url }}{% endif %}">{% if page > 1 %}Back to page 1{% else %}Clear filters{% endif %} <span aria-hidden="true">→</span></a></div>
+    <div class="empty-state"><span class="eyebrow">{{ t('empty_page_eyebrow' if page > 1 else 'empty_eyebrow') }}</span><h2>{{ t('empty_page_title' if page > 1 else 'empty_filtered_title' if filtered else 'empty_title') }}</h2><p>{{ t('empty_page_help' if page > 1 else 'empty_filtered_help' if filtered else 'empty_help') }}</p><a class="text-link" href="{% if page > 1 %}{{ first_url }}{% else %}{{ reset_url }}{% endif %}">{{ t('first_page' if page > 1 else 'clear_filters') }} <span aria-hidden="true">→</span></a></div>
     {% endfor %}
-    <nav class="pagination" aria-label="News pagination">
-      {% if previous_url %}<a class="page-link" rel="prev" href="{{ previous_url }}"><span aria-hidden="true">←</span> Previous</a>{% else %}<span class="page-link disabled" aria-disabled="true"><span aria-hidden="true">←</span> Previous</span>{% endif %}
-      <span class="page-count">Page <strong>{{ page }}</strong> of {{ pages }}{% if page > pages %} <span>(out of range)</span>{% endif %}</span>
-      {% if next_url %}<a class="page-link" rel="next" href="{{ next_url }}">Next <span aria-hidden="true">→</span></a>{% else %}<span class="page-link disabled" aria-disabled="true">Next <span aria-hidden="true">→</span></span>{% endif %}
+    <nav class="pagination" aria-label="{{ t('pagination') }}">
+      {% if previous_url %}<a class="page-link" rel="prev" href="{{ previous_url }}"><span aria-hidden="true">←</span> {{ t('previous') }}</a>{% else %}<span class="page-link disabled" aria-disabled="true"><span aria-hidden="true">←</span> {{ t('previous') }}</span>{% endif %}
+      <span class="page-count">{{ t('page_label') }} <strong>{{ page }}</strong> {{ t('page_of', pages=pages) }}{% if page > pages %} <span>{{ t('out_of_range') }}</span>{% endif %}</span>
+      {% if next_url %}<a class="page-link" rel="next" href="{{ next_url }}">{{ t('next') }} <span aria-hidden="true">→</span></a>{% else %}<span class="page-link disabled" aria-disabled="true">{{ t('next') }} <span aria-hidden="true">→</span></span>{% endif %}
     </nav>
   </section>
   {% include 'sidebar.html' %}

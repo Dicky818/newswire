@@ -46,7 +46,7 @@ class Settings(BaseSettings):
     pipeline_token: str = Field(default='', repr=False)
     feeds_file: str = str(ROOT / 'feeds.json')
     scheduler_enabled: bool = False
-    fetch_interval_minutes: int = 30
+    fetch_interval_minutes: int = 60
     fetch_max_per_feed: int = 5
     http_timeout_seconds: float = 15
     http_concurrency: int = 4
@@ -56,6 +56,7 @@ class Settings(BaseSettings):
     cors_origins: str = ''
     dedup_threshold: float = 0.80
     local_auto_process: bool = False
+    local_process_limit: int = Field(default=200, ge=1, le=500)
 
     @field_validator('database_url')
     @classmethod

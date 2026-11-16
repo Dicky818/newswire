@@ -4,7 +4,7 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta
 from html.parser import HTMLParser
-from urllib.parse import parse_qs, urlsplit
+from urllib.parse import parse_qs, parse_qsl, urlsplit
 
 import pytest
 from fastapi.testclient import TestClient
@@ -152,7 +152,18 @@ def client(session_factory, monkeypatch):
     previous = main.app.dependency_overrides.copy()
     main.app.dependency_overrides[main.get_db] = isolated_get_db
     # Deliberately do not enter TestClient as a context manager: no lifespan.
-    test_client = TestClient(main.app)
+    class EnglishClient(TestClient):
+        default_language = "en"
+
+        def get(self, url, **kwargs):
+            params = dict(parse_qsl(urlsplit(str(url)).query))
+            params.update(kwargs.pop("params", None) or {})
+            if self.default_language:
+                params.setdefault("lang", self.default_language)
+            return super().get(url, params=params, **kwargs)
+
+    # Default httpx params replace URL queries, so merge explicitly for paging.
+    test_client = EnglishClient(main.app)
     try:
         yield test_client
     finally:
@@ -188,7 +199,7 @@ def test_homepage_is_content_bearing_server_html(client, news_factory):
     assert doc.one("form").attrs["action"] == "/"
     assert "The news. Not the algorithm." in doc.root.text
     assert doc.one("a", **{"class": "skip-link"}).attrs["href"] == "#main"
-    assert doc.find("a", href=f"/news/{newest.id}")
+    assert doc.find("a", href=f"/news/{newest.id}?limit=20&lang=en")
     assert "Newest fetched first" in doc.root.text
     assert "UTC" in doc.root.text
 
@@ -212,8 +223,8 @@ def test_configured_absolute_metadata_in_initial_html(client, news_factory, monk
     monkeypatch.setenv("PUBLIC_SITE_URL", "https://news.example.test/")
     article = news_factory(title="Objective bridge report")
     doc = html_response(client.get(f"/news/{article.id}"))
-    assert doc.one("link", rel="canonical").attrs["href"] == f"https://news.example.test/news/{article.id}"
-    assert doc.one("meta", property="og:url").attrs["content"] == f"https://news.example.test/news/{article.id}"
+    assert doc.one("link", rel="canonical").attrs["href"] == f"https://news.example.test/news/{article.id}?lang=en"
+    assert doc.one("meta", property="og:url").attrs["content"] == f"https://news.example.test/news/{article.id}?lang=en"
     assert doc.one("meta", property="og:type").attrs["content"] == "article"
     assert doc.one("meta", property="og:image").attrs["content"] == "https://news.example.test/assets/share.png"
     assert doc.one("meta", name="twitter:image").attrs["content"] == "https://news.example.test/assets/share.png"
@@ -246,7 +257,7 @@ def test_detail_three_objective_bullets_sources_and_entities(client, news_factor
     for link in sources:
         assert set(link.attrs["rel"].split()) >= {"noopener", "noreferrer"}
     assert "Acme Institute" in doc.root.text
-    assert doc.find("a", href="/?tag=Acme+Institute")
+    assert doc.find("a", href="/?tag=Acme+Institute&lang=en")
     assert not doc.find("section", **{"class": "context-block market-context"})
     assert "Full source text is not reproduced here." in doc.root.text
     assert doc.one("button", id="copy-link").attrs["type"] == "button"
@@ -257,7 +268,8 @@ def test_detail_three_objective_bullets_sources_and_entities(client, news_factor
 def test_financial_context_is_category_conditional(client, news_factory, category, sentiment, tickers):
     article = news_factory(primary_category=category, market_sentiment=sentiment, related_tickers=tickers)
     doc = html_response(client.get(f"/news/{article.id}"))
-    assert sentiment in doc.root.text
+    assert doc.one("span", **{"class": "sentiment"}).attrs["data-sentiment"] == sentiment
+    assert {"利好": "Positive", "利空": "Negative", "中性": "Neutral"}[sentiment] in doc.root.text
     assert doc.one("section", **{"class": "context-block market-context"})
     if category == "Stock Market":
         for ticker in tickers:
@@ -285,7 +297,7 @@ def test_combined_filters_are_real_and_preserved_across_navigation_and_pages(cli
     news_factory(title="Bridge project", importance_level="P3")
     news_factory(title="Bridge project", sub_tags=["Infrastructure planning", "Research"])
     news_factory(status="pending", title="Bridge pending")
-    params = {"category": "Engineering", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "bridge,battery", "exclude_keywords": "rumor,cancelled", "limit": "2"}
+    params = {"category": "Engineering", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "bridge,battery", "exclude_keywords": "rumor,cancelled", "limit": "2", "lang": "en"}
     doc = html_response(client.get("/", params=params))
     assert doc.news_ids == [third.id, second.id]
     next_href = doc.one("a", rel="next").attrs["href"]
@@ -358,7 +370,7 @@ def test_empty_filtered_and_out_of_range_pages_are_clear(client, news_factory):
     assert "No stories match these filters" in html_response(client.get("/", params={"tag": "NoMatch"})).root.text
     doc = html_response(client.get("/", params={"page": 9, "limit": 1, "tag": "Infrastructure"}))
     assert "beyond the briefing" in doc.root.text
-    assert doc.find("a", href="/?tag=Infrastructure&limit=1")
+    assert doc.find("a", href="/?tag=Infrastructure&limit=1&lang=en")
 
 
 def test_missing_pending_and_unknown_routes_are_real_404(client, news_factory, monkeypatch):

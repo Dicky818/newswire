@@ -61,11 +61,25 @@ async def scheduled_rss(request:Request,db:Annotated[Session,Depends(get_db)]):
     # End the read transaction before bounded network work. The ingest acquires a DB write lock.
     db.commit()
     from .main import run_fetch, settings
-    result = await run_fetch(settings.fetch_max_per_feed)
+    try:
+        # run_fetch owns ingestion AND optional local processing. Do not process
+        # again here or publish a refresh timestamp before both phases finish.
+        result = await run_fetch(settings.fetch_max_per_feed)
+    except HTTPException:
+        raise
+    except Exception:
+        logger.error('Scheduled RSS update did not complete')
+        raise HTTPException(503, 'News update could not complete; retry later') from None
     if not result.get('feeds') and any(error.get('stage') == 'feed' for error in result.get('errors',[])):
         raise HTTPException(503,'All RSS feeds failed; retry later')
     safe_result = {key:result[key] for key in ('fetched','created','merged','existing_urls')}
     safe_result['error_count'] = len(result.get('errors',[]))
+    safe_result['feed_success_count'] = len(result.get('feeds',[]))
+    safe_result['feed_failure_count'] = sum(error.get('stage') == 'feed' for error in result.get('errors',[]))
+    processing = result.get('local_processing') or {}
+    safe_result['processed_updated'] = processing.get('updated',0)
+    safe_result['processing_skipped_count'] = len(processing.get('skipped',[]))
+    safe_result['fetch_interval_minutes'] = settings.fetch_interval_minutes
     task.last_run_at = utcnow()
     task.last_result = safe_result
     db.commit()

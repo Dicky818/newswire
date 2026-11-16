@@ -10,16 +10,18 @@ import os
 from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
-from urllib.parse import urlencode, urlsplit
+from urllib.parse import quote, urlencode, urlsplit
 
 from fastapi import APIRouter, Depends, HTTPException, Request
 from fastapi.routing import APIRoute
 from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from fastapi.templating import Jinja2Templates
+from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from .database import get_db
 from .schemas import Category, NewsOut
+from . import i18n
 
 ROOT = Path(__file__).resolve().parent
 STATIC_DIR = ROOT / "static"
@@ -27,9 +29,9 @@ CATEGORIES = tuple((category.value.lower().replace(" ", "-"), category.value) fo
 CATEGORY_BY_SLUG = dict(CATEGORIES)
 SLUG_BY_CATEGORY = {name: slug for slug, name in CATEGORIES}
 IMPORTANCE = ("P0", "P1", "P2", "P3")
-PRIORITY_LABELS = {"P0": "Critical", "P1": "High", "P2": "Standard", "P3": "Low"}
-FILTER_KEYS = ("category", "importance", "tag", "include_keywords", "exclude_keywords", "page", "limit")
-DESCRIPTION = "A source-based news briefing across politics, finance, markets, engineering and current affairs. No personalized ranking. No external LLM API."
+PRIORITY_LABELS = {level: i18n.t("priority." + level, "en") for level in IMPORTANCE}
+FILTER_KEYS = ("category", "importance", "tag", "include_keywords", "exclude_keywords", "page", "limit", "lang")
+DESCRIPTION = i18n.t("description", "en")
 router = APIRouter(tags=["Website"])
 templates = Jinja2Templates(directory=str(ROOT / "templates"))
 
@@ -76,21 +78,35 @@ def public_origin() -> str | None:
     return value
 
 
+def relative_path(path: str) -> str:
+    # Exactly one leading slash; no scheme-relative URLs or query injection.
+    return "/" + quote(path.lstrip("/"), safe="/")
+
+
 def feed_url(filters: dict | None = None, path: str = "/", **changes) -> str:
     values = dict(filters or {})
     values.update(changes)
-    # A category path is authoritative; avoid a conflicting hidden query value.
+    if "lang" in values and values["lang"] not in i18n.LANGUAGES:
+        values["lang"] = i18n.DEFAULT_LANG
     if path.startswith("/category/"):
         values.pop("category", None)
     query = [(key, values[key]) for key in FILTER_KEYS if values.get(key) not in (None, "", 1) or (key == "limit" and values.get(key) == 1)]
-    return path + ("?" + urlencode(query) if query else "")
+    return relative_path(path) + ("?" + urlencode(query) if query else "")
 
 
-def view_article(article) -> dict:
+def language_url(request: Request, lang: str) -> str:
+    lang = lang if lang in i18n.LANGUAGES else i18n.DEFAULT_LANG
+    query = [(key, value) for key, value in request.query_params.multi_items() if key != "lang"]
+    query.append(("lang", lang))
+    return relative_path(request.url.path) + "?" + urlencode(query)
+
+
+def view_article(article, lang: str = i18n.DEFAULT_LANG) -> dict:
     # NewsOut excludes content even when PUBLIC_FULL_TEXT is enabled upstream.
     item = NewsOut.model_validate(article).model_dump(mode="json")
+    item = i18n.localize_article_content(item, lang)
     item["category_slug"] = SLUG_BY_CATEGORY.get(item["primary_category"], "")
-    item["priority_label"] = PRIORITY_LABELS.get(item["importance_level"], "")
+    item["priority_label"] = i18n.t("priority." + item["importance_level"], lang)
     sources = list(item["related_sources"])
     if not any(source["url"] == item["url"] for source in sources):
         sources.insert(0, {"url": item["url"], "media_name": item["media_name"]})
@@ -104,52 +120,98 @@ def view_article(article) -> dict:
     return item
 
 
+def get_update_status(db: Session) -> dict:
+    """Read-only adapter; prefer the backend's integration hook when available.
+
+    Only ScheduledTask.last_run_at, written after a successful callback, is used.
+    Older result records need no invented processing counts. No DB is consulted
+    by about/error pages, which honestly show no supplied successful refresh.
+    """
+    from . import scheduled
+    hook = getattr(scheduled, "get_update_status", None)
+    if hook:
+        return hook(db)
+    last_update = db.scalar(select(scheduled.ScheduledTask.last_run_at).where(
+        scheduled.ScheduledTask.name == "rss-fetch",
+        scheduled.ScheduledTask.last_run_at.is_not(None),
+        scheduled.ScheduledTask.last_result.is_not(None),
+    ).order_by(scheduled.ScheduledTask.last_run_at.desc()).limit(1))
+    return {"last_update": last_update}
+
+
 templates.env.filters["utc_date"] = utc_date
 templates.env.filters["utc_iso"] = utc_iso
-templates.env.globals.update(feed_url=feed_url, priority_labels=PRIORITY_LABELS)
 
 
-def render(request: Request, template: str, *, title: str, description: str = DESCRIPTION,
+def render(request: Request, template: str, *, title: str, description: str | None = None,
            status_code: int = 200, canonical_path: str | None = None, **context):
     origin = public_origin()
+    lang = i18n.resolve_language(request)
+    translate = i18n.translator(lang)
+    navigation = {key: request.query_params.get(key, "") for key in FILTER_KEYS}
+    navigation.update(context.get("filters", {}))
+    navigation["lang"] = lang
+    def localized_url(filters=None, path="/", **changes):
+        values = dict(navigation if filters is None else filters)
+        values["lang"] = lang
+        return feed_url(values, path, **changes)
+    seo_path = relative_path(canonical_path or request.url.path)
+    canonical = origin + feed_url({"lang": lang}, seo_path) if origin and status_code == 200 else None
     context.update(
-        request=request, title=title, description=description,
+        request=request, title=title, description=description or translate("description"),
+        lang=lang, t=translate, category_label=lambda name: translate("category." + name),
+        date=lambda value, style="full": i18n.localized_date(value, lang, style),
+        feed_url=localized_url, nav_filters=navigation,
+        language_urls={code: language_url(request, code) for code in i18n.LANGUAGES},
+        og_locale=i18n.OG_LOCALES[lang],
+        og_alternate=i18n.OG_LOCALES["en" if lang == "zh-Hant" else "zh-Hant"],
+        alternates={code: origin + feed_url({"lang": code}, seo_path) for code in i18n.LANGUAGES} if origin and status_code == 200 else {},
         categories=CATEGORIES, active_category=context.get("active_category"),
-        edition=datetime.now(timezone.utc),
-        canonical=origin + (canonical_path or request.url.path) if origin and status_code == 200 else None,
+        edition=datetime.now(timezone.utc), last_update=context.get("last_update"),
+        canonical=canonical,
         share_image=origin + "/assets/share.png" if origin and status_code == 200 else None,
         noindex=status_code != 200, og_type="article" if template == "detail.html" else "website",
     )
-    return templates.TemplateResponse(request=request, name=template, context=context, status_code=status_code)
+    response = templates.TemplateResponse(request=request, name=template, context=context, status_code=status_code)
+    response.headers["Content-Language"] = lang
+    response.headers["Vary"] = "Accept-Language, Cookie"
+    # No GET sets a preference cookie; language links work without JavaScript.
+    return response
 
 
 def error_page(request: Request, code: int, message: str, *, reset_path="/"):
+    lang = i18n.resolve_language(request)
+    error_keys = {i18n.t(key, "en"): key for key in i18n.MESSAGES if key.startswith("error_")}
+    key = error_keys.get(message)
+    localized_message = i18n.t(key, lang) if key else message if lang == "en" else i18n.t("error_generic", lang)
     return render(request, "error.html", title=f"{code} — NewsWire", status_code=code,
-                  error_code=code, error_message=message, reset_path=reset_path)
+                  error_code=code, error_message=localized_message,
+                  reset_path=feed_url({"lang": lang}, reset_path))
 
 
 def parse_filters(request: Request, category_name: str | None = None) -> dict:
-    # Parse here instead of FastAPI Query defaults so invalid forms get a useful HTML response.
+    # The display locale is not forwarded to the main API's filter arguments.
     from . import main
     query = request.query_params
     values: dict[str, Any] = {key: query.get(key, "").strip() for key in FILTER_KEYS}
+    values["lang"] = i18n.resolve_language(request)
     category_value = category_name or values["category"]
     if category_value and category_value not in SLUG_BY_CATEGORY:
-        raise HTTPException(422, "Choose one of the five listed categories.")
+        raise HTTPException(422, i18n.t("error_category", "en"))
     values["category"] = category_value or None
     for key in ("page", "limit"):
         try:
             values[key] = int(values[key] or (1 if key == "page" else 20))
         except ValueError as exc:
-            raise HTTPException(422, f"{key.capitalize()} must be a whole number.") from exc
+            raise HTTPException(422, i18n.t(f"error_{key}_number", "en")) from exc
     if values["page"] < 1 or not 1 <= values["limit"] <= 100:
-        raise HTTPException(422, "Page must be at least 1 and page size must be between 1 and 100.")
+        raise HTTPException(422, i18n.t("error_page_range", "en"))
     if len(values["tag"]) > 100:
-        raise HTTPException(422, "An exact tag must be at most 100 characters.")
+        raise HTTPException(422, i18n.t("error_tag", "en"))
     if values["importance"]:
         levels = main.keywords(values["importance"])
         if not levels or set(levels) - set(IMPORTANCE):
-            raise HTTPException(422, "Importance must be comma-separated P0, P1, P2 or P3.")
+            raise HTTPException(422, i18n.t("error_importance", "en"))
         values["importance"] = ",".join(level for level in IMPORTANCE if level in levels)
     for key in ("include_keywords", "exclude_keywords"):
         values[key] = ",".join(main.keywords(values[key]))
@@ -159,6 +221,8 @@ def parse_filters(request: Request, category_name: str | None = None) -> dict:
 def briefing(request: Request, db: Session, *, category_name: str | None = None):
     from . import main
     path = request.url.path
+    lang = i18n.resolve_language(request)
+    translate = i18n.translator(lang)
     try:
         filters = parse_filters(request, category_name)
         result = main.list_news(
@@ -173,18 +237,20 @@ def briefing(request: Request, db: Session, *, category_name: str | None = None)
     total, page, limit = result["total"], result["page"], result["limit"]
     pages = max(1, (total + limit - 1) // limit)
     filtered = any(filters[key] for key in ("category", "importance", "tag", "include_keywords", "exclude_keywords"))
+    category_title = translate("category." + filters["category"]) if filters["category"] else None
     return render(
-        request, "feed.html", title=f"{filters['category'] or 'Latest briefing'} — NewsWire",
-        description=f"{filters['category']} news, source-linked summaries and a chronological briefing. No personalized ranking." if filters["category"] else DESCRIPTION,
-        items=[view_article(item) for item in result["items"]], filters=filters,
+        request, "feed.html", title=f"{category_title or translate('latest')} — NewsWire",
+        description=translate("category_description", category=category_title) if category_title else translate("description"),
+        items=[view_article(item, lang) for item in result["items"]], filters=filters,
         trending=main.trending(db=db), active_category=filters["category"],
+        last_update=get_update_status(db).get("last_update"),
         page=page, limit=limit, total=total, pages=pages, filtered=filtered,
         start=(page - 1) * limit + 1 if result["items"] else 0,
         end=(page - 1) * limit + len(result["items"]),
         previous_url=feed_url(filters, path, page=page - 1) if page > 1 else None,
         next_url=feed_url(filters, path, page=page + 1) if page < pages else None,
         first_url=feed_url(filters, path, page=1), feed_path=path,
-        reset_url=path if category_name else "/",
+        reset_url=feed_url({"lang": lang}, path if category_name else "/"),
     )
 
 
@@ -196,27 +262,30 @@ def home(request: Request, db: Session = Depends(get_db)):
 @router.get("/category/{slug}", response_class=HTMLResponse, name="website_category")
 def category(request: Request, slug: str, db: Session = Depends(get_db)):
     if slug not in CATEGORY_BY_SLUG:
-        return error_page(request, 404, "This desk does not exist. Choose a category from the navigation.")
+        return error_page(request, 404, i18n.t("error_desk", "en"))
     return briefing(request, db, category_name=CATEGORY_BY_SLUG[slug])
 
 
 @router.get("/news/{news_id:int}", response_class=HTMLResponse, name="website_detail")
 def detail(request: Request, news_id: int, db: Session = Depends(get_db)):
     from . import main
+    lang = i18n.resolve_language(request)
     try:
-        item = view_article(main.news_detail(news_id=news_id, db=db))
+        item = view_article(main.news_detail(news_id=news_id, db=db), lang)
     except HTTPException as exc:
-        return error_page(request, exc.status_code, "This briefing is not available. It may not have been processed yet.")
+        return error_page(request, exc.status_code, i18n.t("error_article", "en"))
     description = " ".join(item["summary_bullets"])
     if len(description) > 160:
         description = description[:157].rstrip() + "…"
     return render(request, "detail.html", title=f"{item['title']} — NewsWire",
-                  description=description or DESCRIPTION, item=item, active_category=item["primary_category"])
+                  description=description or i18n.t("description", lang), item=item,
+                  active_category=item["primary_category"], last_update=get_update_status(db).get("last_update"))
 
 
 @router.get("/about", response_class=HTMLResponse, name="website_about")
 def about(request: Request):
-    return render(request, "about.html", title="Our approach — NewsWire", description="How NewsWire works: source-linked analysis, deterministic filters and chronological news. No personalized feed and no external LLM API.")
+    lang = i18n.resolve_language(request)
+    return render(request, "about.html", title=i18n.t("approach", lang) + " — NewsWire", description=i18n.t("about_description", lang))
 
 
 def route_manifest() -> dict:

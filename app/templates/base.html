@@ -1,14 +1,17 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#216c53">
+  <meta http-equiv="content-language" content="{{ lang }}">
   <title>{{ title }}</title>
   <meta name="description" content="{{ description }}">
   {% if noindex %}<meta name="robots" content="noindex, follow">{% endif %}
   <meta property="og:type" content="{{ og_type }}">
   <meta property="og:site_name" content="NewsWire">
+  <meta property="og:locale" content="{{ og_locale }}">
+  <meta property="og:locale:alternate" content="{{ og_alternate }}">
   <meta property="og:title" content="{{ title }}">
   <meta property="og:description" content="{{ description }}">
   <meta name="twitter:card" content="summary_large_image">
@@ -16,43 +19,56 @@
   <meta name="twitter:description" content="{{ description }}">
   {% if canonical %}<link rel="canonical" href="{{ canonical }}">
   <meta property="og:url" content="{{ canonical }}">{% endif %}
+  {% for code, href in alternates.items() %}<link rel="alternate" hreflang="{{ code }}" href="{{ href }}">{% endfor %}
+  {% if alternates %}<link rel="alternate" hreflang="x-default" href="{{ alternates['zh-Hant'] }}">{% endif %}
   {% if share_image %}<meta property="og:image" content="{{ share_image }}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="NewsWire — The news. Not the algorithm.">
-  <meta name="twitter:image" content="{{ share_image }}">{% endif %}
+  <meta property="og:image:alt" content="NewsWire — {{ t('tagline') }}">
+  <meta name="twitter:image" content="{{ share_image }}">
+  <meta name="twitter:image:alt" content="NewsWire — {{ t('tagline') }}">{% endif %}
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
   <link rel="preload" href="/assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/assets/style.css">
   <script src="/assets/app.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+  <a class="skip-link" href="#main">{{ t('skip') }}</a>
   <div class="paper">
     <header class="site-header">
       <div class="edition-strip utility">
-        <span><span class="live-dot" aria-hidden="true"></span> The public wire</span>
-        <time datetime="{{ edition|utc_iso }}">{{ edition|utc_date('%a, %d %b %Y · %H:%M UTC') }}</time>
-        <span class="edition-note">Ordered by time. Open to everyone.</span>
+        <span><span class="live-dot" aria-hidden="true"></span> {{ t('public_wire') }}</span>
+        <time datetime="{{ edition|utc_iso }}">{{ date(edition, 'edition') }}</time>
+        <span class="edition-note">{{ t('edition_note') }}</span>
       </div>
       <div class="masthead">
-        <a class="brand" href="/" aria-label="NewsWire home">
+        <a class="brand" href="{{ feed_url(nav_filters, '/', category=None) }}" aria-label="{{ t('home_label') }}">
           <svg class="wire-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="3" fill="currentColor"/><path d="M8 29V11h5l14 18h5V11h-5v18L13 11H8" fill="none" stroke="#f7f5ef" stroke-width="2.7"/><path d="M5 20h30" stroke="#f7f5ef" stroke-width="1" opacity=".45"/></svg>
           <span>News<span class="brand-wire">Wire</span><span class="brand-stop">.</span></span>
         </a>
-        <p class="tagline">The news. Not the algorithm.</p>
-        <a class="approach-link utility" href="/about" {% if request.url.path == '/about' %}aria-current="page"{% endif %}>Our approach <span aria-hidden="true">↗</span></a>
+        <p class="tagline">{{ t('tagline') }}</p>
+        <div class="masthead-tools">
+          <nav class="language-switch" aria-label="{{ t('language_label') }}">
+            <a href="{{ language_urls['zh-Hant'] }}" lang="zh-Hant" hreflang="zh-Hant" data-language="zh-Hant" {% if lang == 'zh-Hant' %}aria-current="true"{% endif %}>繁中</a><span aria-hidden="true">|</span><a href="{{ language_urls['en'] }}" lang="en" hreflang="en" data-language="en" {% if lang == 'en' %}aria-current="true"{% endif %}>EN</a>
+          </nav>
+          <a class="approach-link utility" href="{{ feed_url(nav_filters, '/about') }}" {% if request.url.path == '/about' %}aria-current="page"{% endif %}>{{ t('approach') }} <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
-      <nav class="category-nav" aria-label="News categories">
-        <a href="{{ feed_url(filters|default({}), '/', category=None, page=1) }}" {% if not active_category and request.url.path == '/' %}aria-current="page"{% endif %}>All news</a>
-        {% for slug, name in categories %}<a href="{{ feed_url(filters|default({}), '/category/' ~ slug, page=1) }}" {% if active_category == name %}aria-current="page"{% endif %}>{{ name }}</a>{% endfor %}
+      <nav class="category-nav" aria-label="{{ t('categories_label') }}">
+        <a href="{{ feed_url(nav_filters, '/', category=None) }}" {% if not active_category and request.url.path == '/' %}aria-current="page"{% endif %}>{{ t('all_news') }}</a>
+        {% for slug, name in categories %}<a href="{{ feed_url(nav_filters, '/category/' ~ slug) }}" {% if active_category == name %}aria-current="page"{% endif %}>{{ category_label(name) }}</a>{% endfor %}
       </nav>
     </header>
     <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+    <section class="refresh-note" aria-label="{{ t('updated_hourly') }}">
+      <span class="eyebrow">{{ t('updated_hourly') }}</span>
+      <span>{% if last_update %}{{ t('last_success') }} <time datetime="{{ last_update|utc_iso }}">{{ date(last_update) }}</time>{% else %}{{ t('no_refresh') }}{% endif %}</span>
+      <p>{{ t('content_original') }}</p>
+    </section>
     <footer class="site-footer">
-      <a class="footer-brand" href="/">NewsWire.</a>
-      <p>Source-linked. Non-personalized. Always in UTC.</p>
-      <a href="/about">Read our approach <span aria-hidden="true">↗</span></a>
+      <a class="footer-brand" href="{{ feed_url(nav_filters, '/', category=None) }}">NewsWire.</a>
+      <p>{{ t('footer_note') }}</p>
+      <a href="{{ feed_url(nav_filters, '/about') }}">{{ t('read_approach') }} <span aria-hidden="true">↗</span></a>
     </footer>
   </div>
 </body>

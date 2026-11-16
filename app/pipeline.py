@@ -52,21 +52,52 @@ def batch_update(session, analyses: list[AnalysisUpdate], processed_by='manus'):
     return {'updated': len(ids), 'news_ids': ids}
 
 
-def process_locally(limit=100):
-    # Re-open the session per article so each valid item is committed independently.
+def process_locally(limit=100, *, newest_first=False):
+    # Explicit/manual callers retain oldest-ID order; hourly updates prioritize
+    # freshly ingested articles over an older, possibly insufficient-text backlog.
+    order = (News.fetched_at.desc(), News.id.desc()) if newest_first else (News.id.asc(),)
     with SessionLocal() as session:
-        items = [(n.id, n.title, n.content) for n in session.scalars(
-            select(News).where(News.status == 'pending').order_by(News.id).limit(limit)
-        )]
-    updated, skipped = [], []
+        items = session.execute(
+            select(News.id, News.title, News.content)
+            .where(News.status == 'pending').order_by(*order).limit(limit)
+        ).all()
+    analyses, updated, skipped = [], [], []
     for news_id, title, content in items:
         try:
             analysis = AnalysisUpdate.model_validate(analyze_locally(news_id, title, content))
+            if analysis.news_id != news_id:
+                raise ValueError('Local analysis news_id does not match the pending article')
+            analyses.append(analysis)
+        except (InsufficientTextError, ValueError) as exc:
+            skipped.append({'news_id': news_id, 'reason': str(exc)})
+
+    if newest_first and analyses:
+        # One bounded atomic batch avoids a MySQL lock/connection round trip per
+        # article on the hourly callback. Invalid text was isolated before writing.
+        try:
+            with SessionLocal() as session:
+                batch_update(session, analyses, processed_by='local_rules')
+        except BatchError as exc:
+            if exc.status_code not in {404, 409, 422}:
+                raise
+            # The batch rolled back. Isolate a concurrently edited/deleted item
+            # with the original per-article path so it cannot block valid peers.
+        else:
+            ids = [analysis.news_id for analysis in analyses]
+            return {'updated': len(ids), 'news_ids': ids, 'skipped': skipped}
+
+    # Manual mode and conflicted automatic batches retain independent commits.
+    for analysis in analyses:
+        try:
             with SessionLocal() as session:
                 batch_update(session, [analysis], processed_by='local_rules')
-            updated.append(news_id)
-        except (InsufficientTextError, ValueError, BatchError) as exc:
-            skipped.append({'news_id': news_id, 'reason': str(exc)})
+            updated.append(analysis.news_id)
+        except BatchError as exc:
+            # A concurrent manual update/deletion or invalid item may be skipped;
+            # operational/authentication failures must not become a successful run.
+            if exc.status_code not in {404, 409, 422}:
+                raise
+            skipped.append({'news_id': analysis.news_id, 'reason': str(exc.detail)})
     return {'updated': len(updated), 'news_ids': updated, 'skipped': skipped}
 
 
@@ -90,5 +121,7 @@ async def fetch_once(settings, max_per_feed, feed_names=None):
         'feeds': result.feeds, 'errors': result.errors, 'items': items,
     }
     if settings.local_auto_process:
-        response['local_processing'] = await asyncio.to_thread(process_locally, 100)
+        response['local_processing'] = await asyncio.to_thread(
+            process_locally, settings.local_process_limit, newest_first=True,
+        )
     return response
