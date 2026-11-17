@@ -124,4 +124,15 @@ async def fetch_once(settings, max_per_feed, feed_names=None):
         response['local_processing'] = await asyncio.to_thread(
             process_locally, settings.local_process_limit, newest_first=True,
         )
+    if settings.translation_enabled:
+        from .translation_cache import populate_translations
+        try:
+            response['translations'] = await asyncio.to_thread(
+                populate_translations, settings.translation_limit,
+                budget_seconds=settings.translation_budget_seconds,
+            )
+        except Exception:
+            # Publishing the source remains useful. Do not mislabel an incomplete
+            # translation; a later hourly callback retries missing cache entries.
+            response['translations'] = {'updated': 0, 'failed': [{'reason': 'Translation preparation unavailable'}], 'deferred': 0}
     return response

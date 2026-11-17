@@ -57,6 +57,9 @@ class Settings(BaseSettings):
     dedup_threshold: float = 0.80
     local_auto_process: bool = False
     local_process_limit: int = Field(default=200, ge=1, le=500)
+    translation_enabled: bool = False
+    translation_limit: int = Field(default=40, ge=1, le=500)
+    translation_budget_seconds: float = Field(default=35, ge=1, le=120)
 
     @field_validator('database_url')
     @classmethod

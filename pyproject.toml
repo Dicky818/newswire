@@ -13,7 +13,8 @@ dependencies = [
   "feedparser>=6.0,<7", "trafilatura>=2.0,<3", "scikit-learn>=1.5,<2",
   "APScheduler>=3.10,<4", "python-dotenv>=1.0,<2",
   "typing-extensions>=4.12,<5", "Jinja2>=3.1,<4",
-  "PyMySQL>=1.1,<2", "PyJWT>=2.9,<3", "cryptography>=44,<47"
+  "PyMySQL>=1.1,<2", "PyJWT>=2.9,<3", "cryptography>=44,<47",
+  "ctranslate2>=4.6,<5", "sentencepiece>=0.2,<0.3", "opencc-python-reimplemented>=0.1.7,<0.2"
 ]
 [project.optional-dependencies]
 test = ["pytest>=8,<9", "pytest-asyncio>=0.24,<1"]

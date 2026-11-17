@@ -101,10 +101,17 @@ def language_url(request: Request, lang: str) -> str:
     return relative_path(request.url.path) + "?" + urlencode(query)
 
 
-def view_article(article, lang: str = i18n.DEFAULT_LANG) -> dict:
+def load_translations(db: Session, articles, lang: str) -> dict[int, dict]:
+    """Read fresh cached translations only; never prepare them during a GET."""
+    from .translation_cache import load_translations as read_cache
+    return read_cache(db, articles, lang)
+
+
+def view_article(article, lang: str = i18n.DEFAULT_LANG, translation: dict | None = None) -> dict:
     # NewsOut excludes content even when PUBLIC_FULL_TEXT is enabled upstream.
     item = NewsOut.model_validate(article).model_dump(mode="json")
-    item = i18n.localize_article_content(item, lang)
+    # Keep the two-argument extension point compatible when no cache is ready.
+    item = i18n.localize_article_content(item, lang, translation) if translation is not None else i18n.localize_article_content(item, lang)
     item["category_slug"] = SLUG_BY_CATEGORY.get(item["primary_category"], "")
     item["priority_label"] = i18n.t("priority." + item["importance_level"], lang)
     sources = list(item["related_sources"])
@@ -238,10 +245,12 @@ def briefing(request: Request, db: Session, *, category_name: str | None = None)
     pages = max(1, (total + limit - 1) // limit)
     filtered = any(filters[key] for key in ("category", "importance", "tag", "include_keywords", "exclude_keywords"))
     category_title = translate("category." + filters["category"]) if filters["category"] else None
+    articles = list(result["items"])
+    translations = load_translations(db, articles, lang)
     return render(
         request, "feed.html", title=f"{category_title or translate('latest')} — NewsWire",
         description=translate("category_description", category=category_title) if category_title else translate("description"),
-        items=[view_article(item, lang) for item in result["items"]], filters=filters,
+        items=[view_article(item, lang, translations.get(item.id)) for item in articles], filters=filters,
         trending=main.trending(db=db), active_category=filters["category"],
         last_update=get_update_status(db).get("last_update"),
         page=page, limit=limit, total=total, pages=pages, filtered=filtered,
@@ -271,9 +280,11 @@ def detail(request: Request, news_id: int, db: Session = Depends(get_db)):
     from . import main
     lang = i18n.resolve_language(request)
     try:
-        item = view_article(main.news_detail(news_id=news_id, db=db), lang)
+        article = main.news_detail(news_id=news_id, db=db)
     except HTTPException as exc:
         return error_page(request, exc.status_code, i18n.t("error_article", "en"))
+    translations = load_translations(db, [article], lang)
+    item = view_article(article, lang, translations.get(article.id))
     description = " ".join(item["summary_bullets"])
     if len(description) > 160:
         description = description[:157].rstrip() + "…"

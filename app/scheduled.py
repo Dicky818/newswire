@@ -80,6 +80,11 @@ async def scheduled_rss(request:Request,db:Annotated[Session,Depends(get_db)]):
     safe_result['processed_updated'] = processing.get('updated',0)
     safe_result['processing_skipped_count'] = len(processing.get('skipped',[]))
     safe_result['fetch_interval_minutes'] = settings.fetch_interval_minutes
+    if 'translations' in result:
+        translations = result.get('translations') or {}
+        safe_result['translations_updated'] = translations.get('updated',0)
+        safe_result['translations_failed_count'] = len(translations.get('failed',[]))
+        safe_result['translations_deferred_count'] = translations.get('deferred',0)
     task.last_run_at = utcnow()
     task.last_result = safe_result
     db.commit()

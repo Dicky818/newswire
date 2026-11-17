@@ -1,7 +1,6 @@
-"""Local UI translations. No network, model calls, eval, or database writes.
+"""Local UI copy and read-only application of fresh article translations.
 
-Article content stays verbatim until an explicitly authorized content translator
-is supplied through ``localize_article_content``. Translation values are plain
+No network, model calls, eval, or database writes. Cached values are plain
 strings: Jinja's normal autoescaping must remain enabled at the render boundary.
 """
 from __future__ import annotations
@@ -29,7 +28,7 @@ MESSAGES = {
     "tagline": ("看新聞，不看演算法。", "The news. Not the algorithm."),
     "news_line": ("看新聞。", "The news."),
     "algorithm_line": ("不看演算法。", "Not the algorithm."),
-    "language_label": ("介面語言", "Interface language"),
+    "language_label": ("閱讀語言", "Reading language"),
     "categories_label": ("新聞分類", "News categories"),
     "all_news": ("全部新聞", "All news"),
     "category.Politics": ("政治", "Politics"),
@@ -170,6 +169,11 @@ MESSAGES = {
     "about_4_title": ("一份看得懂的新聞專線。", "A wire you can understand."),
     "about_4_a": ("所有時間均使用 UTC。新聞順序由抓取時間決定；來源提供的原始發布時間會另行顯示。熱門標籤與實體依過去 24 小時的抓取時間統計，每則已處理新聞只計算一次，不受您的篩選條件影響。", "All timestamps are UTC. Fetch time determines the feed order; the original publication time is shown separately when supplied. Trending tags and entities count each processed story once within the last 24 hours of fetch time, regardless of your filters."),
     "about_4_b": ("包含關鍵字會比對以逗號分隔的任一字詞。排除關鍵字會移除符合任一排除字詞的新聞。分類、重要程度、標籤與關鍵字篩選會合併套用。精確標籤會完整比對標籤或實體，不區分大小寫。", "Keyword inclusion matches any comma-separated term. Exclusion removes stories matching any excluded term. Category, importance, tag and keyword filters combine. Exact tags match a whole tag or entity, case-insensitively."),
+    "about_translation_label": ("05 / 雙語閱讀", "05 / Bilingual reading"),
+    "about_translation_title": ("閱讀語言可切換，原始內容仍保留。", "Choose a reading language. Keep the original."),
+    "about_translation_a": ("介面、新聞標題與三點摘要可切換繁體中文／英文。翻譯由離線中英模型預先準備，中文結果轉為繁體，不呼叫外部付費大型語言模型 API。網站請求只讀取翻譯快取，不會啟動模型、下載或寫入資料；尚未就緒或來源已變更時會標示並暫顯示原文。", "The interface, headlines and three-point summaries can switch between Traditional Chinese and English. An offline Chinese–English model prepares translations in advance, with Chinese results converted to Traditional Chinese. No external paid LLM API is called. Page requests only read cached translations; they do not run models, download assets or write data. Unavailable or outdated translations are labeled, with original text shown temporarily."),
+    "about_translation_b": ("機器翻譯可能有誤，請以原始報導為準。詳頁可展開查看原始標題與三點摘要；原始新聞紀錄與來源連結不覆寫，也不重刊完整來源文章。", "Machine translation can be inaccurate; consult the original reporting. Article pages let you expand the original headline and three summary points. Original records and source links are preserved, and full source articles are not republished."),
+    "about_translation_attribution": ("翻譯採離線 OPUS-MT／Argos；OPUS-MT 模型作者為 Jörg Tiedemann 與 Santhosh Thottingal，模型依 CC BY 4.0 授權。", "Translation uses offline OPUS-MT/Argos. The OPUS-MT models by Jörg Tiedemann and Santhosh Thottingal are licensed under CC BY 4.0."),
     "return_latest": ("返回最新簡報", "Return to the latest briefing"),
     "error_404_label": ("不在新聞專線上", "Not on the wire"),
     "error_filter_label": ("檢查篩選條件", "Check your filters"),
@@ -191,7 +195,12 @@ MESSAGES = {
     "updated_hourly": ("每小時更新", "Updated hourly"),
     "last_success": ("上次成功更新", "Last successful refresh"),
     "no_refresh": ("尚無成功更新紀錄", "No successful refresh recorded yet"),
-    "content_original": ("介面可切換繁中／英文；新聞標題與摘要保留來源文字。", "Interface language can be changed; headlines and summaries retain their source text."),
+    "content_switching": ("介面、標題與三點摘要可切換繁中／英文；原文及來源連結保留。", "Switch the interface, headlines and three-point summaries between Traditional Chinese and English; original text and source links are preserved."),
+    "translation_disclaimer": ("機器翻譯可能有誤，請以原始報導為準。", "Machine translation can be inaccurate; consult the original reporting."),
+    "machine_translation": ("機器翻譯，請以原始報導為準。", "Machine translation; consult original reporting."),
+    "original_language_content": ("原始語言內容", "Original-language content"),
+    "translation_pending": ("翻譯準備中，暫顯示原文", "Translation pending; showing original text for now"),
+    "view_original": ("查看原始標題與摘要", "View original headline and summary"),
 }
 
 
@@ -251,22 +260,47 @@ def localized_date(value, lang: str = DEFAULT_LANG, style: str = "full") -> str:
 
 
 def content_language(text: str) -> str | None:
-    """Conservative script hint, not translation or a claim of source locale."""
+    """Conservative script hint; Han characters alone do not imply zh-Hant.
+
+    A small set of unambiguous script markers helps with source text. Ambiguous
+    or mixed Chinese scripts use generic zh rather than claiming a conversion.
+    Fresh cache entries already have their target script normalized upstream.
+    """
     if re.search(r"[\u3400-\u9fff]", text):
-        return "zh-Hant"
+        simplified = bool(set(text) & set("这们说为与来时对会发国过现产业经实关报据术机龙队桥测试载阶预华简体译财闻"))
+        traditional = bool(set(text) & set("這們說為與來時對會發國過現後產業經實關報據術機龍隊橋樑測試載階預華簡體譯財聞團"))
+        return "zh-Hans" if simplified and not traditional else "zh-Hant" if traditional and not simplified else "zh"
     if re.search(r"[A-Za-z]", text):
         return "en"
     return None
 
 
-def localize_article_content(item: dict, lang: str) -> dict:
-    """Authorized translation extension point; default never alters content.
+def localize_article_content(item: dict, lang: str, translation: dict | None = None) -> dict:
+    """Apply one complete, fresh cache payload or honestly show the source.
 
-    An integration may replace this hook with a read-only lookup of approved
-    translations. Return title/summary_bullets plus title_lang/summary_lang;
-    retain exactly three summary bullets and do not change IDs or API enums.
+    The cache reader validates source-hash freshness before supplying a payload.
+    This boundary validates headline and exactly three nonempty summary strings
+    together; incomplete translations must never produce mixed-language fields.
+    No translation is generated here and source text is never overwritten.
     """
     result = dict(item)
-    result["title_lang"] = content_language(item["title"])
-    result["summary_lang"] = content_language(" ".join(item["summary_bullets"]))
+    result["original_title"] = item["title"]
+    result["original_summary_bullets"] = list(item["summary_bullets"])
+    result["original_title_lang"] = content_language(item["title"])
+    result["original_summary_lang"] = content_language(" ".join(item["summary_bullets"]))
+    result["title_lang"] = result["original_title_lang"]
+    result["summary_lang"] = result["original_summary_lang"]
+    result["translation_pending"] = True
+    result["translation_is_machine"] = False
+    if isinstance(translation, dict) and lang in LANGUAGES:
+        title = translation.get("title")
+        bullets = translation.get("summary_bullets")
+        machine = translation.get("translation_is_machine")
+        if (isinstance(title, str) and title.strip()
+                and isinstance(bullets, list) and len(bullets) == 3
+                and all(isinstance(bullet, str) and bullet.strip() for bullet in bullets)
+                and isinstance(machine, bool)):
+            result.update(title=title, summary_bullets=list(bullets),
+                          title_lang=lang, summary_lang=lang,
+                          translation_pending=False, translation_is_machine=machine)
     return result

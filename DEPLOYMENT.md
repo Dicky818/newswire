@@ -64,3 +64,28 @@ python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space apply
 ```
 
 Alternatively explicitly run `newsctl.py --base-url <site-url> local --limit 100` for deterministic local analysis. While the site is owner-only, direct external CLI calls encounter the platform access gate before the application's pipeline-token check; use the project's local server endpoint or choose Public in the publication card rather than bypassing the access gate.
+
+## Bilingual article content (17 November 2026)
+
+The reader has authorized language switching for the interface, article headlines and all three summary bullets. Original `news` records are preserved. A separate `article_translations` table stores `en` and `zh-Hant` versions, source-content SHA-256, engine version and translation timestamp. Cached content is used only when its hash matches the current original title and summary array. Read-only page requests load the selected language in one query; they do not run translation, download models or write to the database. The original headline and three original points remain available on detail pages. Machine-translated versions carry a warning; an unavailable or stale version shows clearly labeled original text.
+
+Apply the additive table migration once before deploying the new code:
+
+```sh
+python scripts/migrate_translations.py
+```
+
+This creates only the translation table and adds migration marker 2. It does not re-import demo data, alter existing news, or drop tables. The old application may continue serving during preparation. Original migration marker 1 remains intact. Local SQLite tests create isolated metadata; they must not run against shared production MySQL.
+
+The image build installs locked CTranslate2, SentencePiece and OpenCC dependencies, then runs `scripts/prepare_translation_models.py`. Exact upstream Argos 1.9 archive checksums and sizes are committed in `scripts/translation_models.json`; model weights are excluded from Git. The builder must have access to the pinned public archive URLs. Installed model README attribution is retained. See `TRANSLATION_MODELS.md` for model sources and CC-BY 4.0 attribution.
+
+Production sets `TRANSLATION_ENABLED=true`, `TRANSLATION_LIMIT=40`, `TRANSLATION_BUDGET_SECONDS=35` and `TRANSLATION_MODELS_DIR=/app/translation_models`. The same hourly RSS callback prepares missing bilingual versions after source ingestion and deterministic summary processing. Translation uses one CPU worker and one model direction resident at a time; the budget is checked between articles, so an in-progress article may finish after the budget. Deferred or failed translations remain eligible for later hourly retries. News fetching is not failed merely because a translation failed, and page warnings distinguish this from fully ready content. Scheduled run results include `translations_updated`, `translations_failed_count` and `translations_deferred_count`.
+
+To backfill current processed articles without exposing tokens or paying an external LLM service:
+
+```sh
+python scripts/prepare_translation_models.py
+python scripts/translate_news.py --limit 500
+```
+
+The CLI writes translation cache only, not original news analysis or timestamps. Repeating it is a cache hit/no-op for unchanged originals. Native English stays verbatim for the English view; Chinese text is converted to traditional script for `zh-Hant`, and cross-language text is translated offline. Translation quality is not a substitute for checking the original reporting.

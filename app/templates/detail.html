@@ -11,7 +11,15 @@
     <section class="objective-summary" aria-labelledby="summary-title">
       <div class="section-topline"><h2 class="eyebrow" id="summary-title">{{ t('summary_title') }}</h2><span class="utility">{{ t('summary_count', count=item.summary_bullets|length) }}</span></div>
       <ul class="summary-bullets"{% if item.summary_lang %} lang="{{ item.summary_lang }}"{% endif %}>{% for bullet in item.summary_bullets %}<li><span class="bullet-number" aria-hidden="true">{{ '%02d'|format(loop.index) }}</span><p>{{ bullet }}</p></li>{% endfor %}</ul>
+      <p class="translation-notice{% if item.translation_pending %} translation-pending{% endif %}">{{ t('translation_pending' if item.translation_pending else 'machine_translation' if item.translation_is_machine else 'original_language_content') }}</p>
     </section>
+    <details class="original-content">
+      <summary>{{ t('view_original') }} <span class="details-sign" aria-hidden="true">+</span></summary>
+      <div class="original-content-body">
+        <h2{% if item.original_title_lang %} lang="{{ item.original_title_lang }}"{% endif %}>{{ item.original_title }}</h2>
+        <ul class="original-summary-bullets"{% if item.original_summary_lang %} lang="{{ item.original_summary_lang }}"{% endif %}>{% for bullet in item.original_summary_bullets %}<li>{{ bullet }}</li>{% endfor %}</ul>
+      </div>
+    </details>
     <section class="detail-tags" aria-labelledby="topics-title"><h2 class="eyebrow" id="topics-title">{{ t('topics') }}</h2><div class="tags">{% for tag in item.sub_tags %}<a href="{{ feed_url(nav_filters, '/', tag=tag) }}">{{ tag }}</a>{% endfor %}</div></section>
     <section class="sources-section" aria-labelledby="sources-title"><div class="section-topline"><h2 id="sources-title">{{ t('follow_sources') }}</h2><span class="utility">{{ item.sources|length }} {{ t('source' if item.sources|length == 1 else 'sources') }}</span></div><p class="section-deck">{{ t('sources_deck') }}</p><ul class="source-list">{% for source in item.sources %}<li>{% if source.safe_url %}<a href="{{ source.safe_url }}" target="_blank" rel="noopener noreferrer"><span><strong>{{ source.media_name }}</strong><span class="source-url">{{ source.url }}</span></span><span class="source-open" aria-hidden="true">↗</span><span class="sr-only">{{ t('new_tab') }}</span></a>{% else %}<span class="unavailable-source"><strong>{{ source.media_name }}</strong> · {{ t('source_unavailable') }}</span>{% endif %}</li>{% endfor %}</ul></section>
     <p class="article-disclaimer">{{ t('disclaimer') }}</p>

@@ -73,7 +73,7 @@ def test_feed_ui_and_api_values(locale_client, news_factory, lang):
     assert i18n.t("read_summary", lang) in doc.root.text
     assert i18n.t("updated_hourly", lang) in doc.root.text
     assert i18n.t("no_refresh", lang) in doc.root.text
-    assert i18n.t("content_original", lang) in doc.root.text
+    assert i18n.t("content_switching", lang) in doc.root.text
     assert article.title in doc.root.text and BULLETS[0] in doc.root.text
     # Source names, topics, entities and backend enums remain verbatim.
     assert "Infrastructure" in doc.root.text

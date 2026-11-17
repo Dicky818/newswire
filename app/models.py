@@ -8,9 +8,9 @@ from __future__ import annotations
 
 from datetime import datetime, timezone
 
-from sqlalchemy import CheckConstraint, DateTime, ForeignKey, Index, JSON, String, Text, event
+from sqlalchemy import Boolean, CheckConstraint, DateTime, ForeignKey, Index, JSON, String, Text, event
 from sqlalchemy.dialects import mysql
-from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship
+from sqlalchemy.orm import DeclarativeBase, Mapped, Session, mapped_column, relationship, validates
 
 UTC_DATETIME = DateTime(timezone=False).with_variant(mysql.DATETIME(fsp=6), 'mysql')
 
@@ -108,6 +108,46 @@ class RelatedSource(Base):
     )
 
     news: Mapped[News] = relationship(back_populates="related_sources")
+
+
+class ArticleTranslation(Base):
+    """Versioned display-only cache; original news/source records stay untouched."""
+
+    __tablename__ = "article_translations"
+    __table_args__ = (
+        CheckConstraint("lang IN ('en', 'zh-Hant')", name="ck_article_translation_lang"),
+        {"mysql_engine": "InnoDB", "mysql_charset": "utf8mb4", "mysql_collate": "utf8mb4_bin"},
+    )
+
+    news_id: Mapped[int] = mapped_column(
+        ForeignKey("news.id", ondelete="CASCADE"), primary_key=True
+    )
+    lang: Mapped[str] = mapped_column(String(16), primary_key=True)
+    source_hash: Mapped[str] = mapped_column(String(64), nullable=False)
+    engine_version: Mapped[str] = mapped_column(String(64), nullable=False)
+    title: Mapped[str] = mapped_column(
+        Text().with_variant(mysql.LONGTEXT(), 'mysql'), nullable=False
+    )
+    summary_bullets: Mapped[list[str]] = mapped_column(JSON, nullable=False)
+    translated_at: Mapped[datetime] = mapped_column(
+        UTC_DATETIME, nullable=False, default=utcnow
+    )
+    is_machine: Mapped[bool] = mapped_column(
+        Boolean, nullable=False, default=True, server_default="1"
+    )
+
+    @validates("title")
+    def _validate_title(self, key: str, value: str) -> str:
+        if not isinstance(value, str) or not value.strip():
+            raise ValueError("Translation title must be a nonempty string")
+        return value
+
+    @validates("summary_bullets")
+    def _validate_bullets(self, key: str, value: list[str]) -> list[str]:
+        if (not isinstance(value, list) or len(value) != 3
+                or any(not isinstance(item, str) or not item.strip() for item in value)):
+            raise ValueError("Translation summaries must contain exactly three nonempty strings")
+        return list(value)
 
 
 @event.listens_for(Session, "before_flush")

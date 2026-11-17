@@ -4,6 +4,7 @@
   <header class="about-header"><p class="eyebrow">{{ t('approach') }}</p><h1>{{ t('news_line') }}<br><em>{{ t('algorithm_line') }}</em></h1><p class="about-lede">{{ t('about_lede') }}</p></header>
   <div class="about-body">
     {% for number in range(1, 5) %}<section><span class="about-number">{{ t('about_' ~ number ~ '_label') }}</span><h2>{{ t('about_' ~ number ~ '_title') }}</h2><p>{{ t('about_' ~ number ~ '_a') }}</p><p>{{ t('about_' ~ number ~ '_b') }}</p></section>{% endfor %}
+    <section class="about-translation"><span class="about-number">{{ t('about_translation_label') }}</span><h2>{{ t('about_translation_title') }}</h2><p>{{ t('about_translation_a') }}</p><p>{{ t('about_translation_b') }}</p><p>{{ t('about_translation_attribution') }} <a class="model-attribution-link" href="https://github.com/argosopentech/argos-translate">Argos Translate</a> · <a class="model-attribution-link" href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></section>
     <a class="text-link" href="{{ feed_url(nav_filters, '/', category=None) }}">{{ t('return_latest') }} <span aria-hidden="true">→</span></a>
   </div>
 </div>

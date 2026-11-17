@@ -49,6 +49,7 @@
         <p class="tagline">{{ t('tagline') }}</p>
         <div class="masthead-tools">
           <nav class="language-switch" aria-label="{{ t('language_label') }}">
+            <span class="language-label">{{ t('language_label') }}</span>
             <a href="{{ language_urls['zh-Hant'] }}" lang="zh-Hant" hreflang="zh-Hant" data-language="zh-Hant" {% if lang == 'zh-Hant' %}aria-current="true"{% endif %}>繁中</a><span aria-hidden="true">|</span><a href="{{ language_urls['en'] }}" lang="en" hreflang="en" data-language="en" {% if lang == 'en' %}aria-current="true"{% endif %}>EN</a>
           </nav>
           <a class="approach-link utility" href="{{ feed_url(nav_filters, '/about') }}" {% if request.url.path == '/about' %}aria-current="page"{% endif %}>{{ t('approach') }} <span aria-hidden="true">↗</span></a>
@@ -63,7 +64,7 @@
     <section class="refresh-note" aria-label="{{ t('updated_hourly') }}">
       <span class="eyebrow">{{ t('updated_hourly') }}</span>
       <span>{% if last_update %}{{ t('last_success') }} <time datetime="{{ last_update|utc_iso }}">{{ date(last_update) }}</time>{% else %}{{ t('no_refresh') }}{% endif %}</span>
-      <p>{{ t('content_original') }}</p>
+      <p>{{ t('content_switching') }} {{ t('translation_disclaimer') }}</p>
     </section>
     <footer class="site-footer">
       <a class="footer-brand" href="{{ feed_url(nav_filters, '/', category=None) }}">NewsWire.</a>

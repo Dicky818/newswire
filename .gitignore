@@ -8,3 +8,5 @@ data/*.db*
 demo/*.log
 *.sqlite-wal
 *.sqlite-shm
+translation_models/
+*.argosmodel
