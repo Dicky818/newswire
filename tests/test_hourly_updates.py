@@ -154,7 +154,7 @@ def test_hourly_configuration_contract(monkeypatch):
     for name in ('FETCH_INTERVAL_MINUTES', 'LOCAL_AUTO_PROCESS', 'LOCAL_PROCESS_LIMIT'):
         monkeypatch.delenv(name, raising=False)
     settings = Settings(_env_file=None, database_url='sqlite://', environment='development')
-    assert settings.fetch_interval_minutes == 60
+    assert settings.fetch_interval_minutes == 5
     assert settings.local_auto_process is False
     assert settings.local_process_limit == 200
     assert settings.scheduler_enabled is False

@@ -46,7 +46,7 @@ class Settings(BaseSettings):
     pipeline_token: str = Field(default='', repr=False)
     feeds_file: str = str(ROOT / 'feeds.json')
     scheduler_enabled: bool = False
-    fetch_interval_minutes: int = 60
+    fetch_interval_minutes: int = 5
     fetch_max_per_feed: int = 5
     http_timeout_seconds: float = 15
     http_concurrency: int = 4

@@ -192,7 +192,7 @@ MESSAGES = {
     "error_not_found": ("找不到此頁面。", "Not Found"),
     "error_method": ("不支援此請求方法。", "Method Not Allowed"),
     "error_generic": ("目前無法完成此請求，請稍後再試。", "This request could not be completed. Please try again later."),
-    "updated_hourly": ("每小時更新", "Updated hourly"),
+    "updated_hourly": ("每 5 分鐘更新", "Updated every 5 minutes"),
     "last_success": ("上次成功更新", "Last successful refresh"),
     "no_refresh": ("尚無成功更新紀錄", "No successful refresh recorded yet"),
     "content_switching": ("介面、標題與三點摘要可切換繁中／英文；原文及來源連結保留。", "Switch the interface, headlines and three-point summaries between Traditional Chinese and English; original text and source links are preserved."),

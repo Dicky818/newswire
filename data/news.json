@@ -1,0 +1,418 @@
+{
+  "generated_at": "2026-12-06T05:20:25.153948Z",
+  "last_crawl_at": "2026-11-13T01:40:50.867076Z",
+  "crawl_interval_minutes": 5,
+  "source_repo": "https://github.com/Dicky818/newswire",
+  "feeds": [
+    {
+      "name": "bbc-politics",
+      "media_name": "BBC News",
+      "category_hint": "Politics",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-business",
+      "media_name": "BBC News",
+      "category_hint": "Finance",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "ft-markets",
+      "media_name": "Financial Times",
+      "category_hint": "Stock Market",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "sciencedaily-construction",
+      "media_name": "ScienceDaily",
+      "category_hint": "Engineering",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-world",
+      "media_name": "BBC News",
+      "category_hint": "Current Affairs",
+      "status": "scheduled",
+      "fetched": 0
+    }
+  ],
+  "stats": {
+    "fetched": 0,
+    "created": 0,
+    "merged": 0,
+    "existing_urls": 0,
+    "processed_updated": 0,
+    "skipped": 0,
+    "feeds_ok": 0,
+    "feeds_failed": 0
+  },
+  "trending": {
+    "window_hours": 24,
+    "time_basis": "fetched_at",
+    "items": []
+  },
+  "total": 9,
+  "items": [
+    {
+      "id": 9,
+      "title": "Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep",
+      "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3?syn-25a6b1a6=1",
+      "media_name": "Financial Times",
+      "content_origin": "rss",
+      "published_at": "2026-11-12T22:45:07Z",
+      "fetched_at": "2026-11-13T01:40:50.867076Z",
+      "updated_at": "2026-11-13T01:41:38.432618Z",
+      "status": "processed",
+      "primary_category": "Politics",
+      "sub_tags": [
+        "政治關係",
+        "美國選舉",
+        "政治審視"
+      ],
+      "entities": [
+        "Kalshi",
+        "Donald Trump Jr",
+        "美國民主黨"
+      ],
+      "summary_bullets": [
+        "Financial Times 的標題與 RSS 摘要指出，預測市場平台 Kalshi 結束與 Donald Trump Jr 的顧問合作。",
+        "報導標題將此消息置於民主黨期中選舉勝利之後，僅憑標題不能確定終止合作的直接原因。",
+        "摘要提及平台面臨日益加強的政治審視，但未提供已遭監管處分或違法的結論。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3?syn-25a6b1a6=1",
+          "media_name": "Financial Times",
+          "discovered_at": "2026-11-13T01:40:50.866632Z"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "AI boom will lift Nvidia even after Huang’s exit, investors say",
+      "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff?syn-25a6b1a6=1",
+      "media_name": "Financial Times",
+      "content_origin": "rss",
+      "published_at": "2026-11-12T23:26:26Z",
+      "fetched_at": "2026-11-13T01:40:50.857130Z",
+      "updated_at": "2026-11-13T01:41:38.432590Z",
+      "status": "processed",
+      "primary_category": "Stock Market",
+      "sub_tags": [
+        "半導體",
+        "股價波動",
+        "市場預期"
+      ],
+      "entities": [
+        "NVIDIA",
+        "黃仁勳"
+      ],
+      "summary_bullets": [
+        "Financial Times 的 RSS 摘要稱，NVIDIA 股價截至週四收盤已收復大部分跌幅，未提供確切價格或漲跌百分比。",
+        "摘要指出部分股東在股價下跌時買入，並關注公司在執行長離任後的發展。",
+        "標題引述投資者認為 AI 熱潮仍可能支持 NVIDIA 的發展，這是市場預期而非已實現的營運結果。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff?syn-25a6b1a6=1",
+          "media_name": "Financial Times",
+          "discovered_at": "2026-11-13T01:40:50.855582Z"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "US envoys meet Zelensky in Dublin after talks with Putin in Moscow",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T21:00:42Z",
+      "fetched_at": "2026-11-13T01:35:44.957380Z",
+      "updated_at": "2026-11-13T01:39:06.368831Z",
+      "status": "processed",
+      "primary_category": "Politics",
+      "sub_tags": [
+        "外交談判",
+        "俄烏關係",
+        "歐洲安全"
+      ],
+      "entities": [
+        "美國",
+        "烏克蘭",
+        "俄羅斯",
+        "Jared Kushner",
+        "Steve Witkoff",
+        "Volodymyr Zelensky",
+        "Vladimir Putin"
+      ],
+      "summary_bullets": [
+        "BBC 報導，美國特使 Kushner 與 Witkoff 在莫斯科與 Putin 會談後前往都柏林，準備與烏克蘭總統 Zelensky 討論結束戰爭的安排。",
+        "Witkoff 表示已同意舉行下一輪三方會談並讓歐洲參與，但報導稱俄方尚未確認後續會談完整組成。",
+        "報導指出領土及歐洲安全安排仍存在分歧，不能將會談進展描述為已達成和平協議或全面停火。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.957037Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "MIT scientists break a 20-year rule and unlock never-before-seen crystal structures",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261104012248.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-11-04T12:23:36Z",
+      "fetched_at": "2026-11-13T01:35:44.950177Z",
+      "updated_at": "2026-11-13T01:39:06.368817Z",
+      "status": "processed",
+      "primary_category": "Engineering",
+      "sub_tags": [
+        "材料工程",
+        "奈米製造",
+        "研發進展"
+      ],
+      "entities": [
+        "MIT",
+        "Rob Macfarlane",
+        "Nicholas Sbalbi",
+        "University of Delaware"
+      ],
+      "summary_bullets": [
+        "ScienceDaily 報導，MIT 團隊利用帶電且高度柔性的分子連接鏈控制奈米粒子組裝，製作出先前未觀察到的晶體排列。",
+        "研究透過改變粒子尺寸與連接鏈長度，調整每個粒子可形成的鄰接連結數，與傳統強調剛性連接的方式不同。",
+        "研究提出電子、能源及其他材料應用的潛力，但報導明確指出仍需進一步開發，不能視為已完成商業化。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261104012248.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-11-13T01:35:44.949820Z"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Global fossil fuel emissions set to fall in 2026, but total CO2 keeps rising",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-11-10T06:05:25Z",
+      "fetched_at": "2026-11-13T01:35:44.943879Z",
+      "updated_at": "2026-11-13T01:39:06.368801Z",
+      "status": "processed",
+      "primary_category": "Current Affairs",
+      "sub_tags": [
+        "碳排放",
+        "氣候研究",
+        "能源轉型"
+      ],
+      "entities": [
+        "Global Carbon Project",
+        "University of Exeter",
+        "中國",
+        "美國",
+        "印度",
+        "歐盟"
+      ],
+      "summary_bullets": [
+        "ScienceDaily 引述 2026 年 Global Carbon Budget 預估，全球化石燃料二氧化碳排放將下降 0.4%，至約 382 億公噸。",
+        "研究估計，計入土地利用變化後的全球二氧化碳排放仍將由 2025 年的 428 億公噸增至 2026 年的 433 億公噸。",
+        "研究指出太陽能、風能與電動車擴張有助減排，但森林損失與其他因素仍抵銷部分進展，單年下降不代表已形成持續排放峰值。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-11-13T01:35:44.943495Z"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Microsoft struggling to restore service as global outage affects Outlook and Teams",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T20:25:29Z",
+      "fetched_at": "2026-11-13T01:35:44.938074Z",
+      "updated_at": "2026-11-13T01:39:06.368785Z",
+      "status": "processed",
+      "primary_category": "Current Affairs",
+      "sub_tags": [
+        "服務中斷",
+        "數位服務",
+        "公共影響"
+      ],
+      "entities": [
+        "Microsoft",
+        "Outlook",
+        "Teams",
+        "Copilot",
+        "Downdetector"
+      ],
+      "summary_bullets": [
+        "BBC 報導 Microsoft 全球服務連線異常，受影響產品包括 Teams、Outlook 及 Copilot，公司表示各地使用者均可能受影響。",
+        "報導引述 Downdetector 指出，週四約 18 時 GMT 的 Outlook 問題通報高峰接近 14 萬筆，通報數不等於已核實的獨立受影響人數。",
+        "Microsoft 表示部分服務曾恢復，但伺服器重新承接流量後可能再次失去回應，並稱多地基礎設施負載升高可能與連線錯誤有關。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.937685Z"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T23:34:05Z",
+      "fetched_at": "2026-11-13T01:35:44.932446Z",
+      "updated_at": "2026-11-13T01:39:06.368768Z",
+      "status": "processed",
+      "primary_category": "Stock Market",
+      "sub_tags": [
+        "半導體",
+        "公司治理",
+        "股價波動"
+      ],
+      "entities": [
+        "NVIDIA",
+        "黃仁勳",
+        "Colette Kress",
+        "美國國會"
+      ],
+      "summary_bullets": [
+        "BBC 報導，黃仁勳辭去 NVIDIA 執行長職務，財務長 Colette Kress 獲任命為臨時執行長，公司正尋找永久接任者。",
+        "報導稱 NVIDIA 在五日內損失約 5,500 億美元市值，新聞重點涉及上市公司的治理與股價影響。",
+        "報導指出美國議員要求黃仁勳說明相關指控，NVIDIA 表示尚無理由相信國家安全或公司機密受損，相關指控不能視為已證實事實。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利空",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.932092Z"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Can Burnham avoid another Labour welfare rebellion?",
+      "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&at_campaign=rss",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T18:21:38Z",
+      "fetched_at": "2026-11-13T01:35:44.927703Z",
+      "updated_at": "2026-11-13T01:39:06.368750Z",
+      "status": "processed",
+      "primary_category": "Politics",
+      "sub_tags": [
+        "福利改革",
+        "議會動態",
+        "青年就業"
+      ],
+      "entities": [
+        "英國",
+        "英國工黨",
+        "Alan Milburn",
+        "Meg Hillier"
+      ],
+      "summary_bullets": [
+        "BBC 的政治分析指出，Milburn 預計提出的青年福利調整可能再次引發英國工黨內部爭議。",
+        "報導引述部分議員表示，是否支持給付調整取決於就業支援、保障無法工作者及整體改革方案的細節。",
+        "報導亦引述部分工黨議員反對削減現有申領者福利，相關建議尚未成為已通過的政策。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&at_campaign=rss",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.927232Z"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "title": "Some under-25s should get fewer benefits, Milburn review to say",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o?at_medium=RSS&at_campaign=rss",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T22:51:18Z",
+      "fetched_at": "2026-11-13T01:35:44.916490Z",
+      "updated_at": "2026-11-13T01:39:06.368723Z",
+      "status": "processed",
+      "primary_category": "Politics",
+      "sub_tags": [
+        "福利改革",
+        "青年就業",
+        "公共政策"
+      ],
+      "entities": [
+        "英國",
+        "Alan Milburn",
+        "Andy Burnham"
+      ],
+      "summary_bullets": [
+        "BBC 報導，政府委託的 Milburn 審查預計建議調整英國 25 歲以下人士的疾病及身心障礙福利，報告尚待公布。",
+        "據報導，方案可能以基本津貼及部分額外成本補助替代現有部分給付，部分申領者可能領取較少，確切金額尚未明朗。",
+        "審查亦預計建議投入資金加強青年就業支援，嚴重障礙且無法工作者可能獲較高給付，相關建議仍需後續立法。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o?at_medium=RSS&at_campaign=rss",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.915164Z"
+        }
+      ]
+    }
+  ]
+}

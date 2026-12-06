@@ -4,11 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#216c53">
-  <title>NewsWire — GitHub 專案入口</title>
-  <meta name="description" content="NewsWire 以來源為本的非個人化新聞簡報與結構化後端，透過 GitHub Pages 導覽至 GitHub 專案、文件與本機部署方式。">
+  <title>NewsWire — 最新新聞簡報</title>
+  <meta name="description" content="NewsWire 以來源為本的非個人化新聞簡報，涵蓋政治、財經、股市、工程與時事，每 5 分鐘自動爬蟲更新。">
   <link rel="canonical" href="https://dicky818.github.io/newswire/">
   <link rel="icon" type="image/svg+xml" href="./app/static/favicon.svg">
+  <link rel="preload" href="./app/static/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <style>
+    @font-face {
+      font-family: Newsreader;
+      src: url('./app/static/fonts/newsreader-latin.woff2') format('woff2');
+      font-style: normal;
+      font-weight: 400 700;
+      font-display: swap;
+    }
     :root {
       color-scheme: light;
       --paper: #f7f5ef;
@@ -19,402 +27,2145 @@
       --rule: #d8d7ca;
       --soft: #eeede4;
       --pale: #e8eee5;
-      --serif: Georgia, 'Times New Roman', 'Noto Serif CJK TC', 'Songti TC', serif;
-      --sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+      --warn: #8a5a18;
+      --serif: Newsreader, Georgia, 'Times New Roman', 'Noto Serif CJK TC', 'Songti TC', serif;
+      --sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
       --mono: ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace;
     }
     * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
     body {
       margin: 0;
       background: var(--paper);
       color: var(--ink);
       font-family: var(--sans);
-      font-size: 15px;
-      line-height: 1.7;
+      font-size: 14px;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
     a { color: inherit; text-decoration: none; }
-    a:focus-visible { outline: 2px solid var(--jade); outline-offset: 4px; }
-    .paper {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 32px 56px;
+    button, input, select { font: inherit; }
+    button { cursor: pointer; }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible {
+      outline: 2px solid var(--jade);
+      outline-offset: 4px;
     }
+    ::selection { background: #c9dece; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: var(--serif); font-weight: 500; line-height: 1.15; letter-spacing: -0.025em; }
+    html[lang="zh-Hant"] h1, html[lang="zh-Hant"] h2 { letter-spacing: 0; line-height: 1.25; }
+    [hidden] { display: none !important; }
+    .skip-link {
+      position: fixed;
+      top: 8px;
+      left: 8px;
+      transform: translateY(-150%);
+      z-index: 20;
+      background: var(--ink);
+      color: var(--paper);
+      padding: 12px 18px;
+    }
+    .skip-link:focus { transform: translateY(0); }
+    .paper {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 0 56px;
+    }
+    .utility, .eyebrow {
+      font-family: var(--mono);
+      font-size: 10px;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      line-height: 1.5;
+    }
+    html[lang="zh-Hant"] .utility, html[lang="zh-Hant"] .eyebrow { letter-spacing: 0.03em; }
+    .eyebrow { color: var(--jade); font-weight: 600; }
+
+    /* Header */
     .edition-strip {
-      min-height: 44px;
+      min-height: 43px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 16px;
       flex-wrap: wrap;
       border-bottom: 1px solid var(--rule);
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
       color: var(--muted);
-      padding: 10px 0;
+      font-size: 10px;
+      padding: 8px 0;
     }
-    .edition-strip .lead {
+    .edition-left {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .edition-live {
       color: var(--jade);
+      font-weight: 600;
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-weight: 600;
     }
     .live-dot {
-      width: 6px;
-      height: 6px;
+      display: inline-block;
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
       background: var(--jade);
-      display: inline-block;
     }
+    .edition-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .edition-repo {
+      color: var(--jade);
+      font-weight: 600;
+    }
+    .edition-repo:hover { text-decoration: underline; text-underline-offset: 4px; }
+
     .masthead {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 24px;
+      min-height: 118px;
+      gap: 28px;
       flex-wrap: wrap;
-      padding: 28px 0 24px;
-      border-bottom: 2px solid var(--ink);
+      padding: 18px 0;
     }
     .brand {
       display: inline-flex;
       align-items: center;
       gap: 14px;
-      font-family: var(--serif);
-      font-size: 46px;
-      font-weight: 600;
+      letter-spacing: -0.05em;
       line-height: 1;
-      letter-spacing: -0.04em;
+      font-family: var(--serif);
+      font-size: 56px;
+      font-weight: 600;
     }
-    .wire-mark {
-      width: 38px;
-      height: 38px;
-      color: var(--jade);
-      flex-shrink: 0;
-    }
+    .wire-mark { width: 40px; height: 40px; color: var(--jade); margin-top: -4px; flex-shrink: 0; }
     .brand-wire { font-weight: 400; }
     .brand-stop { color: var(--jade); }
     .tagline {
-      margin: 0;
       font-family: var(--serif);
       font-size: 18px;
+      font-style: italic;
       color: var(--muted);
+      margin-top: 6px;
     }
-    .hero {
-      padding: 40px 0 32px;
-      border-bottom: 1px solid var(--rule);
-      display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
-      gap: 40px;
-      align-items: start;
+    html[lang="zh-Hant"] .tagline { font-style: normal; letter-spacing: 0.04em; }
+    .masthead-tools {
+      margin-left: auto;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
     }
-    .eyebrow {
-      margin: 0 0 12px;
-      font-family: var(--mono);
-      font-size: 11px;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
+    .language-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .language-switch button {
+      min-height: 40px;
+      min-width: 44px;
+      padding: 6px 11px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background: transparent;
+      color: var(--ink);
+    }
+    .language-switch button:hover {
+      border-color: var(--jade);
       color: var(--jade);
+      background: var(--pale);
+    }
+    .language-switch button[aria-pressed="true"] {
+      border-color: var(--jade);
+      background: var(--jade);
+      color: var(--paper);
       font-weight: 600;
     }
-    h1 {
-      margin: 0 0 18px;
-      font-family: var(--serif);
-      font-size: clamp(30px, 4vw, 42px);
-      font-weight: 500;
-      line-height: 1.25;
-    }
-    .lede {
-      margin: 0 0 24px;
-      color: var(--muted);
-      font-size: 16px;
-      line-height: 1.85;
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
+    .tool-link {
+      color: var(--jade);
+      display: inline-flex;
       align-items: center;
+      gap: 8px;
+      padding: 10px 0;
+      font-family: var(--mono);
+      font-size: 11px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: none;
+      border: none;
+    }
+    .tool-link:hover { color: var(--jade-dark); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Category Nav */
+    .category-nav {
+      display: flex;
+      gap: 28px;
+      border-top: 2px solid var(--ink);
+      border-bottom: 1px solid var(--rule);
+      min-height: 54px;
+      align-items: stretch;
+      overflow-x: auto;
+      scrollbar-width: thin;
+    }
+    .category-nav button {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      position: relative;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 500;
+      min-height: 53px;
+      padding: 0 2px;
+      background: none;
+      border: none;
+      color: var(--ink);
+    }
+    .category-nav button:hover { color: var(--jade); }
+    .category-nav button[aria-current="page"] { color: var(--jade); font-weight: 650; }
+    .category-nav button[aria-current="page"]::after {
+      content: '';
+      position: absolute;
+      bottom: -1px;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: var(--jade);
+    }
+    .cat-count {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+    }
+    .category-nav button[aria-current="page"] .cat-count { color: var(--jade); }
+
+    /* Briefing Heading */
+    .briefing-heading {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      padding: 36px 0 24px;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+    .briefing-heading h1 { font-size: 44px; margin-top: 8px; }
+    .heading-stop { color: var(--jade); }
+    .briefing-caption {
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.5;
+      text-align: right;
+    }
+    .briefing-caption span {
+      display: block;
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Filter Form */
+    .filter-form {
+      border-top: 1px solid var(--rule);
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 30px;
+    }
+    .filter-primary {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      padding: 14px 0;
+      flex-wrap: wrap;
+    }
+    .search-field {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex: 1;
+      min-width: 220px;
+    }
+    .search-field > label {
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+      color: var(--muted);
+    }
+    .search-input-wrap {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex: 1;
+      min-width: 0;
+      color: var(--jade);
+      position: relative;
+    }
+    .search-input-wrap input {
+      border: none;
+      background: transparent;
+      min-width: 0;
+      width: 100%;
+      padding: 9px 34px 9px 0;
+      color: var(--ink);
+      font-size: 13px;
+    }
+    .search-input-wrap input::placeholder { color: #7b837b; }
+    .search-hint {
+      position: absolute;
+      right: 4px;
+      border: 1px solid var(--rule);
+      border-radius: 3px;
+      min-width: 21px;
+      height: 22px;
+      text-align: center;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      line-height: 20px;
     }
     .button {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 12px;
-      min-height: 44px;
-      padding: 11px 20px;
       border: 1px solid var(--jade);
-      border-radius: 2px;
-      font-size: 13px;
+      padding: 10px 16px;
+      min-height: 42px;
+      font-size: 12px;
       font-weight: 600;
+      white-space: nowrap;
+      border-radius: 2px;
       transition: background-color 0.16s, border-color 0.16s, color 0.16s;
     }
-    .button.primary {
-      background: var(--jade);
-      color: var(--paper);
+    .button.primary { background: var(--jade); color: var(--paper); }
+    .button.primary:hover { background: var(--jade-dark); border-color: var(--jade-dark); }
+    .button.secondary { background: transparent; color: var(--jade); }
+    .button.secondary:hover { background: var(--pale); }
+    .button:disabled { opacity: 0.55; cursor: default; }
+    .reset-link {
+      font-size: 12px;
+      color: var(--muted);
+      padding: 10px 4px;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      background: none;
+      border: none;
     }
-    .button.primary:hover {
-      background: var(--jade-dark);
-      border-color: var(--jade-dark);
-    }
-    .button.secondary {
-      background: transparent;
-      color: var(--jade);
-    }
-    .button.secondary:hover {
-      background: var(--pale);
-    }
-    .summary-card {
-      border-top: 3px solid var(--jade);
-      padding-top: 18px;
-    }
-    .summary-card h2 {
-      margin: 0 0 12px;
-      font-family: var(--serif);
-      font-size: 22px;
-      font-weight: 500;
-    }
-    .principles {
+    .reset-link:hover { color: var(--jade); }
+    .filter-details { border-top: 1px solid var(--rule); }
+    .filter-details summary {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: fit-content;
+      min-height: 42px;
+      cursor: pointer;
       list-style: none;
-      margin: 0;
-      padding: 0;
-      border-top: 1px solid var(--rule);
-    }
-    .principles li {
-      padding: 11px 0;
-      border-bottom: 1px solid var(--rule);
-      font-size: 13px;
+      font-size: 12px;
       color: var(--muted);
     }
-    .principles strong {
-      color: var(--ink);
-      display: block;
-      margin-bottom: 2px;
+    .filter-details summary::-webkit-details-marker { display: none; }
+    .details-sign { color: var(--jade); font-size: 17px; transition: transform 0.18s; }
+    .filter-details[open] .details-sign { transform: rotate(45deg); }
+    .filter-active {
+      font-family: var(--mono);
+      font-size: 10px;
+      color: var(--jade);
+      margin-left: 6px;
+      border-left: 1px solid var(--rule);
+      padding-left: 12px;
     }
-    .section {
-      padding: 32px 0;
-      border-bottom: 1px solid var(--rule);
-    }
-    .section h2 {
-      margin: 0 0 18px;
-      font-family: var(--serif);
-      font-size: 26px;
-      font-weight: 500;
-    }
-    .nav-grid {
+    .filter-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
       gap: 16px;
+      padding: 8px 0 14px;
     }
-    .nav-card {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      padding: 18px;
+    .field label { display: block; font-size: 11px; font-weight: 600; margin-bottom: 6px; }
+    .field input, .field select {
+      width: 100%;
+      padding: 9px 11px;
+      min-height: 42px;
       border: 1px solid var(--rule);
       border-radius: 2px;
       background: var(--paper);
-      transition: border-color 0.16s, background-color 0.16s;
-    }
-    .nav-card:hover {
-      border-color: var(--jade);
-      background: var(--pale);
-    }
-    .nav-card .card-kicker {
-      font-family: var(--mono);
-      font-size: 10px;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--jade);
-      font-weight: 600;
-    }
-    .nav-card h3 {
-      margin: 6px 0 6px;
-      font-family: var(--serif);
-      font-size: 20px;
-      font-weight: 500;
       color: var(--ink);
+      font-size: 12px;
     }
-    .nav-card p {
-      margin: 0;
-      font-size: 13px;
-      color: var(--muted);
-    }
-    .nav-card .card-link {
-      font-family: var(--mono);
-      font-size: 11px;
-      color: var(--jade);
-      font-weight: 600;
-    }
-    .quickstart {
+    .field small { display: block; font-size: 10px; color: var(--muted); margin-top: 5px; line-height: 1.5; }
+    .filter-help { color: var(--muted); font-size: 11px; max-width: 860px; padding-bottom: 16px; line-height: 1.7; }
+
+    /* Main Editorial Layout */
+    .editorial-layout {
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
-      gap: 32px;
-      align-items: start;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 44px;
     }
-    .quickstart p {
-      margin: 0 0 12px;
+    .stream-label {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--ink);
       color: var(--muted);
-      font-size: 14px;
+      font-size: 10px;
     }
-    pre {
-      margin: 0;
-      padding: 18px 20px;
-      background: var(--soft);
-      border: 1px solid var(--rule);
-      border-radius: 2px;
-      overflow-x: auto;
+    .stream-label > span:first-child { color: var(--jade); font-weight: 600; }
+
+    .news-row {
+      display: grid;
+      grid-template-columns: 38px minmax(0, 1fr);
+      gap: 12px;
+      padding: 25px 0 24px;
+      border-bottom: 1px solid var(--rule);
+      transition: border-color 0.2s;
+    }
+    .news-row:hover { border-bottom-color: var(--jade); }
+    .row-number {
       font-family: var(--mono);
       font-size: 12px;
-      line-height: 1.75;
-      color: var(--ink);
+      color: #7a887e;
+      padding-top: 4px;
     }
-    .site-footer {
+    .article-meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 10px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+    .desk-label {
+      color: var(--jade);
+      font-weight: 600;
+      background: none;
+      border: none;
+      padding: 0;
+      font-family: var(--mono);
+      font-size: 10px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .desk-label:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .meta-rule { height: 10px; width: 1px; background: var(--rule); }
+    .priority { font-family: var(--mono); font-size: 10px; white-space: nowrap; }
+    .priority-p0, .priority-p1 { color: var(--jade); font-weight: 650; }
+    .article-meta time { margin-left: auto; font-family: var(--mono); font-size: 10px; }
+    .news-row h2 { font-size: 27px; line-height: 1.2; max-width: 760px; }
+    .news-row.lead-row h2 { font-size: 33px; line-height: 1.18; }
+    .story-link {
+      display: block;
+      padding-right: 26px;
+      position: relative;
+      overflow-wrap: anywhere;
+    }
+    .story-arrow {
+      position: absolute;
+      right: 0;
+      top: 4px;
+      font-family: var(--sans);
+      font-size: 20px;
+      color: var(--jade);
+      opacity: 0.35;
+      transition: opacity 0.18s, transform 0.18s;
+    }
+    .story-link:hover, .story-link:focus-visible { color: var(--jade); }
+    .story-link:hover .story-arrow, .story-link:focus-visible .story-arrow { opacity: 1; transform: translate(2px, -2px); }
+
+    .feed-summary-bullets {
+      padding-left: 18px;
+      margin: 13px 0 12px;
+      color: #4b5750;
+      font-size: 13px;
+      line-height: 1.85;
+      max-width: 740px;
+    }
+    .feed-summary-bullets li { margin: 5px 0; overflow-wrap: anywhere; }
+    .row-bottom {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 20px;
+      gap: 12px;
       flex-wrap: wrap;
-      border-top: 2px solid var(--ink);
-      padding-top: 24px;
-      margin-top: 32px;
+      margin-top: 12px;
+    }
+    .source-caption { font-size: 11px; font-weight: 600; color: var(--ink); }
+    .source-caption span { font-weight: 400; color: var(--muted); }
+    .source-origin-badge {
+      display: inline-block;
+      margin-left: 8px;
+      padding: 1px 6px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      font-family: var(--mono);
+      font-size: 9px;
       color: var(--muted);
-      font-size: 13px;
+      font-weight: 500;
     }
-    .footer-brand {
-      font-family: var(--serif);
-      font-size: 22px;
-      color: var(--ink);
-      font-weight: 600;
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tags button {
+      display: inline-flex;
+      padding: 3px 9px;
+      background: var(--soft);
+      border: 1px solid transparent;
+      border-radius: 2px;
+      color: #5e7063;
+      font-size: 11px;
+      line-height: 1.7;
+      max-width: 100%;
+      overflow-wrap: anywhere;
     }
-    .footer-link {
+    .tags button:hover {
+      border-color: #aabca9;
+      background: var(--pale);
+      color: var(--jade);
+    }
+    .row-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 11px;
+      font-size: 11px;
+    }
+    .action-link {
       color: var(--jade);
       font-weight: 600;
     }
-    .footer-link:hover {
-      text-decoration: underline;
-      text-underline-offset: 4px;
+    .action-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .action-muted { color: var(--muted); }
+    .action-muted:hover { color: var(--jade); text-decoration: underline; text-underline-offset: 4px; }
+
+    /* Pagination & Empty */
+    .pagination {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 24px 0;
     }
-    @media (max-width: 780px) {
-      .paper { padding: 0 20px 40px; }
-      .hero, .quickstart { grid-template-columns: 1fr; gap: 28px; }
-      .brand { font-size: 38px; }
+    .page-link {
+      font-size: 12px;
+      color: var(--jade);
+      display: inline-flex;
+      gap: 10px;
+      align-items: center;
+      min-height: 40px;
+      padding: 0 4px;
+      background: none;
+      border: none;
+    }
+    .page-link:hover:not(:disabled) { text-decoration: underline; text-underline-offset: 4px; }
+    .page-link:disabled { color: #93998e; cursor: default; }
+    .page-count { font-family: var(--mono); font-size: 11px; color: var(--muted); text-align: center; }
+    .page-count strong { color: var(--ink); }
+    .empty-state { padding: 48px 4px 52px; border-bottom: 1px solid var(--rule); }
+    .empty-state h2 { font-size: 30px; max-width: 560px; margin: 14px 0; }
+    .empty-state p { max-width: 520px; color: var(--muted); font-size: 13px; line-height: 1.8; margin-bottom: 20px; }
+
+    /* Sidebar */
+    .wire-sidebar { border-left: 1px solid var(--rule); padding-left: 28px; }
+    .sidebar-panel {
+      border-top: 1px solid var(--ink);
+      padding: 18px 0 26px;
+    }
+    .sidebar-panel.crawler-panel {
+      border-top: 3px solid var(--jade);
+      padding-top: 18px;
+    }
+    .sidebar-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .sidebar-heading h2 { font-size: 23px; }
+    .crawler-meta {
+      margin: 12px 0 14px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.75;
+    }
+    .crawler-meta strong { color: var(--ink); font-family: var(--mono); font-size: 11px; }
+    .crawler-countdown {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 9px 11px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      font-family: var(--mono);
+      font-size: 11px;
+      margin-bottom: 12px;
+    }
+    .feed-status-list {
+      list-style: none;
+      margin: 12px 0 0;
+      padding: 0;
+      border-top: 1px solid var(--rule);
+    }
+    .feed-status-list li {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--rule);
+      font-size: 11px;
+    }
+    .feed-status-name { display: inline-flex; align-items: center; gap: 7px; color: var(--ink); min-width: 0; }
+    .status-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; }
+    .status-ok { background: var(--jade); }
+    .status-scheduled { background: #5a8c76; }
+    .status-error { background: var(--warn); }
+    .feed-status-count { font-family: var(--mono); font-size: 10px; color: var(--muted); white-space: nowrap; }
+
+    .sidebar-deck { font-size: 12px; line-height: 1.7; color: var(--muted); margin: 8px 0 16px; }
+    .window-label {
+      display: flex;
+      justify-content: space-between;
+      font-size: 9px;
+      color: var(--muted);
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--rule);
+    }
+    .trending-list { list-style: none; margin: 0; padding: 0; }
+    .trending-list li { border-bottom: 1px solid var(--rule); }
+    .trending-list button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 42px;
+      padding: 8px 0;
+      background: none;
+      border: none;
+      text-align: left;
+      color: var(--ink);
+    }
+    .trending-list button:hover .trend-name { color: var(--jade); }
+    .trend-rank { font-family: var(--mono); font-size: 10px; color: #8a9588; }
+    .trend-name { font-size: 12px; overflow-wrap: anywhere; }
+    .trend-count { font-family: var(--mono); font-size: 11px; color: var(--jade); margin-left: auto; }
+    .trending-empty { padding: 16px 0; font-size: 12px; color: var(--muted); }
+    .sidebar-footnote { font-size: 10px; line-height: 1.75; color: var(--muted); margin-top: 12px; }
+    .method-note { margin-top: 10px; border-top: 3px solid var(--jade); padding-top: 18px; }
+    .method-note h2 { font-size: 24px; line-height: 1.2; margin: 10px 0 12px; }
+    .method-note p { font-size: 12px; line-height: 1.8; color: var(--muted); margin-bottom: 12px; }
+
+    /* Detail View */
+    .detail-topline {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      align-items: center;
+      margin: 24px 0 28px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--jade);
+      font-size: 12px;
+      font-weight: 600;
+      min-height: 40px;
+      background: none;
+      border: none;
+      padding: 0;
+    }
+    .back-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    .detail-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 54px;
+      padding-bottom: 38px;
+    }
+    .article-header h1 {
+      font-size: clamp(32px, 4vw, 46px);
+      line-height: 1.15;
+      margin: 16px 0 20px;
+      overflow-wrap: anywhere;
+    }
+    .detail-byline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      border-bottom: 1px solid var(--rule);
+      padding-bottom: 20px;
+      font-size: 12px;
+      color: var(--muted);
+      flex-wrap: wrap;
+    }
+    .detail-byline > span:first-child { color: var(--ink); font-weight: 600; }
+    .objective-summary { padding: 28px 0 20px; }
+    .section-topline {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .summary-bullets { list-style: none; padding: 0; margin: 0; }
+    .summary-bullets li {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 16px 0;
+      border-top: 1px solid var(--rule);
+    }
+    .bullet-number { font-family: var(--mono); font-size: 11px; color: var(--jade); padding-top: 4px; }
+    .summary-bullets p { font-size: 16px; line-height: 1.9; color: #39453e; }
+    .detail-tags {
+      display: flex;
+      align-items: flex-start;
+      gap: 20px;
+      padding: 16px 0 24px;
+      border-bottom: 1px solid var(--rule);
+      flex-wrap: wrap;
+    }
+    .detail-tags h2 { font-family: var(--mono); font-size: 10px; line-height: 2.4; text-transform: uppercase; color: var(--muted); }
+    .sources-section { padding: 28px 0 0; }
+    .sources-section h2 { font-size: 26px; margin-bottom: 8px; }
+    .section-deck { color: var(--muted); font-size: 12px; margin-bottom: 16px; }
+    .source-list { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--rule); }
+    .source-list li { border-bottom: 1px solid var(--rule); }
+    .source-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 16px 0;
+      color: var(--jade);
+    }
+    .source-list strong { font-size: 13px; }
+    .source-url {
+      display: block;
+      font-family: var(--mono);
+      color: var(--muted);
+      font-size: 10px;
+      margin-top: 4px;
+      overflow-wrap: anywhere;
+    }
+    .source-list a:hover strong { text-decoration: underline; text-underline-offset: 4px; }
+    .article-disclaimer { font-size: 12px; color: var(--muted); line-height: 1.85; margin: 20px 0; }
+    .share-tools {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      padding: 18px 0;
+      border-top: 1px solid var(--rule);
+    }
+    .share-status { font-size: 12px; color: var(--jade); }
+    .detail-sidebar { border-left: 1px solid var(--rule); padding-left: 28px; }
+    .context-block { border-top: 1px solid var(--ink); padding: 18px 0 24px; }
+    .context-block h2 { font-family: var(--mono); font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; }
+    .context-block dl { margin: 16px 0 0; }
+    .context-block dt { font-size: 11px; color: var(--muted); margin-top: 14px; }
+    .context-block dd { margin: 4px 0 0; font-size: 12px; line-height: 1.65; color: var(--ink); }
+    .entity-list { list-style: none; padding: 0; margin: 12px 0 0; }
+    .entity-list button {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      min-height: 40px;
+      border: none;
+      border-bottom: 1px solid var(--rule);
+      background: none;
+      font-size: 12px;
+      color: var(--ink);
+      text-align: left;
+      padding: 6px 0;
+    }
+    .entity-list button:hover { color: var(--jade); }
+    .ticker-list { display: flex; gap: 7px; flex-wrap: wrap; margin-top: 6px; }
+    .ticker-list span { font-family: var(--mono); background: var(--pale); padding: 4px 9px; font-size: 11px; color: var(--jade); }
+    .sentiment { display: inline-block; border-bottom: 2px solid var(--jade); padding: 2px 0; font-size: 15px; font-weight: 600; }
+
+    /* About View */
+    .about-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 64px;
+      padding: 44px 0 60px;
+    }
+    .about-header h1 { font-size: 44px; margin: 14px 0 20px; }
+    .about-header h1 em { color: var(--jade); font-weight: 400; font-style: italic; }
+    .about-lede { font-family: var(--serif); font-size: 21px; line-height: 1.55; color: var(--muted); max-width: 420px; }
+    .about-body section { border-top: 1px solid var(--rule); padding: 22px 0 28px; }
+    .about-body section:first-child { border-top: 1px solid var(--ink); }
+    .about-body h2 { font-size: 26px; margin: 10px 0 14px; }
+    .about-body p { font-size: 13px; line-height: 1.9; color: var(--muted); margin-bottom: 12px; }
+    .about-links { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 14px; }
+
+    /* Footer */
+    .refresh-note {
+      border-top: 1px solid var(--rule);
+      padding: 18px 0 4px;
+      display: flex;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .refresh-note p { flex-basis: 100%; font-size: 11px; line-height: 1.8; }
+    .site-footer {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      border-top: 2px solid var(--ink);
+      min-height: 86px;
+      margin-top: 20px;
+      padding: 18px 0;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .footer-brand { font-family: var(--serif); font-size: 24px; color: var(--ink); font-weight: 600; }
+    .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .footer-links a { color: var(--jade); font-weight: 600; font-size: 12px; }
+    .footer-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+    @media (max-width: 1040px) {
+      .paper { padding: 0 28px; }
+      .editorial-layout, .detail-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
+      .wire-sidebar, .detail-sidebar { border-left: none; padding-left: 0; }
+      .about-layout { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (max-width: 600px) {
+      .paper { padding: 0 18px; }
+      .brand { font-size: 40px; }
+      .briefing-heading h1 { font-size: 34px; }
+      .briefing-caption { text-align: left; }
+      .news-row { grid-template-columns: 26px minmax(0, 1fr); }
+      .news-row h2, .news-row.lead-row h2 { font-size: 24px; }
+      .article-meta time { flex-basis: 100%; margin-left: 0; }
     }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#main" id="skip-link">跳至主要內容</a>
   <div class="paper">
-    <header>
-      <div class="edition-strip">
-        <span class="lead"><span class="live-dot" aria-hidden="true"></span> GitHub Pages 專案入口</span>
-        <span>Dicky818 / newswire · 非個人化新聞專線</span>
+    <header class="site-header">
+      <div class="edition-strip utility">
+        <div class="edition-left">
+          <span class="edition-live"><span class="live-dot" aria-hidden="true"></span> <span id="edition-wire-label">開放新聞專線</span></span>
+          <time id="edition-clock"></time>
+          <span id="edition-schedule-label">每 5 分鐘自動爬蟲更新 · 時間均為 UTC</span>
+        </div>
+        <div class="edition-right">
+          <a class="edition-repo" href="https://github.com/Dicky818/newswire" target="_blank" rel="noopener noreferrer">GitHub: Dicky818/newswire ↗</a>
+        </div>
       </div>
+
       <div class="masthead">
-        <a class="brand" href="https://github.com/Dicky818/newswire" aria-label="前往 NewsWire GitHub 專案">
+        <a class="brand" href="#/" id="brand-link" aria-label="NewsWire 首頁">
           <svg class="wire-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="3" fill="currentColor"/><path d="M8 29V11h5l14 18h5V11h-5v18L13 11H8" fill="none" stroke="#f7f5ef" stroke-width="2.7"/><path d="M5 20h30" stroke="#f7f5ef" stroke-width="1" opacity=".45"/></svg>
           <span>News<span class="brand-wire">Wire</span><span class="brand-stop">.</span></span>
         </a>
-        <p class="tagline">看新聞，不看演算法。</p>
+        <p class="tagline" id="tagline-text">看新聞，不看演算法。</p>
+        <div class="masthead-tools">
+          <div class="language-switch" role="group" aria-label="閱讀語言">
+            <span id="lang-label">閱讀語言</span>
+            <button type="button" data-lang="zh-Hant" aria-pressed="true">繁中</button>
+            <button type="button" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+          <button type="button" class="tool-link" id="nav-about-btn">編輯理念 ↗</button>
+          <a class="tool-link" href="https://github.com/Dicky818/newswire" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
       </div>
+
+      <nav class="category-nav" id="category-nav" aria-label="新聞分類"></nav>
     </header>
 
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <p class="eyebrow">GitHub Entry · Source-Linked News Briefing</p>
-          <h1 id="hero-title">從 GitHub 開始探索與部署 NewsWire。</h1>
-          <p class="lede">
-            NewsWire 是以來源為本、依時間排序的新聞簡報網站與 FastAPI 後端，涵蓋政治、財經、股市、工程與時事五大分類，提供繁體中文／英文離線雙語切換，且不呼叫外部付費 LLM API。本頁為 GitHub Pages 專案入口，所有原始碼、文件、資料結構與部署說明皆以 GitHub 專案為準。
-          </p>
-          <div class="actions">
-            <a class="button primary" href="https://github.com/Dicky818/newswire">前往 GitHub 專案主頁 <span aria-hidden="true">↗</span></a>
-            <a class="button secondary" href="https://github.com/Dicky818/newswire#readme">閱讀 README 文件 <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-        <aside class="summary-card" aria-label="系統特色">
-          <h2>核心設計原則</h2>
-          <ul class="principles">
-            <li>
-              <strong>非個人化・依時間排序</strong>
-              固定依抓取時間（UTC）由新到舊排列，提供明確的分類、重要程度、標籤與關鍵字篩選。
-            </li>
-            <li>
-              <strong>附來源連結與三點客觀摘要</strong>
-              保留原始媒體出處與 24 小時去重來源，不重刊付費全文。
-            </li>
-            <li>
-              <strong>離線處理與繁中／英文雙語</strong>
-              本地規則分類與離線翻譯快取，無須外部 LLM API 金鑰。
-            </li>
-          </ul>
-        </aside>
-      </section>
-
-      <section class="section" aria-labelledby="links-title">
-        <p class="eyebrow">Repository Navigation</p>
-        <h2 id="links-title">專案導覽與文件入口</h2>
-        <div class="nav-grid">
-          <a class="nav-card" href="https://github.com/Dicky818/newswire/blob/main/README.md">
-            <div>
-              <span class="card-kicker">01 / Overview</span>
-              <h3>專案說明與 API</h3>
-              <p>完整架構、公開查詢 API、內部管線介面、結構化規則與本機執行指南。</p>
-            </div>
-            <span class="card-link">README.md ↗</span>
-          </a>
-          <a class="nav-card" href="https://github.com/Dicky818/newswire/blob/main/DEPLOYMENT.md">
-            <div>
-              <span class="card-kicker">02 / Operations</span>
-              <h3>部署與資料庫遷移</h3>
-              <p>Docker 映像、MySQL 連線設定、環境變數、排程與離線測試驗證方式。</p>
-            </div>
-            <span class="card-link">DEPLOYMENT.md ↗</span>
-          </a>
-          <a class="nav-card" href="https://github.com/Dicky818/newswire/blob/main/SOURCES.md">
-            <div>
-              <span class="card-kicker">03 / Feeds</span>
-              <h3>新聞來源與授權</h3>
-              <p>預設公開 RSS 來源清單、抓取限制、robots 政策與來源授權注意事項。</p>
-            </div>
-            <span class="card-link">SOURCES.md ↗</span>
-          </a>
-          <a class="nav-card" href="https://github.com/Dicky818/newswire/blob/main/TRANSLATION_MODELS.md">
-            <div>
-              <span class="card-kicker">04 / Bilingual</span>
-              <h3>離線雙語翻譯模型</h3>
-              <p>OPUS-MT / Argos 離線中英模型來源、SHA-256 校驗與 CC BY 4.0 標示。</p>
-            </div>
-            <span class="card-link">TRANSLATION_MODELS.md ↗</span>
-          </a>
-        </div>
-      </section>
-
-      <section class="section" aria-labelledby="quickstart-title">
-        <p class="eyebrow">Self-Hosted Runtime</p>
-        <h2 id="quickstart-title">於本機或自有主機啟動動態網站</h2>
-        <div class="quickstart">
+    <main id="main" tabindex="-1">
+      <!-- FEED VIEW -->
+      <div id="feed-view">
+        <div class="briefing-heading">
           <div>
-            <p>GitHub Pages 僅提供靜態專案入口與導覽，不執行 Python 伺服器、SQLite／MySQL 資料庫或定時抓取排程。</p>
-            <p>若要執行完整動態新聞網站與 API，請從 GitHub 取得程式碼後於本機或自有 Docker 環境啟動 FastAPI 服務，並依需要設定 <code>PUBLIC_SITE_URL</code>。</p>
+            <p class="eyebrow" id="heading-eyebrow">掌握世界動態</p>
+            <h1><span id="heading-title">最新簡報</span><span class="heading-stop">.</span></h1>
           </div>
-          <pre><code>git clone https://github.com/Dicky818/newswire.git
-cd newswire
-python3 -m venv .venv
-.venv/bin/pip install -e '.[test]'
-.venv/bin/python scripts/init_env.py
-.venv/bin/uvicorn app.main:app --host 127.0.0.1 --port 8000 --workers 1</code></pre>
+          <p class="briefing-caption">
+            <span id="heading-caption-main" style="font-family:var(--serif);font-size:17px;color:var(--ink);margin:0;">清楚看新聞，共享同一份簡報。</span>
+            <span id="heading-caption-sub">最新抓取優先・時間均為 UTC</span>
+          </p>
         </div>
-      </section>
+
+        <form class="filter-form" id="filter-form" aria-label="篩選新聞">
+          <div class="filter-primary">
+            <div class="search-field">
+              <label for="include-keywords" id="label-find">搜尋新聞專線</label>
+              <div class="search-input-wrap">
+                <svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true"><circle cx="8" cy="8" r="5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="m12 12 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+                <input id="include-keywords" type="search" name="include_keywords" placeholder="主題、人物或關鍵字…">
+                <kbd class="search-hint">/</kbd>
+              </div>
+            </div>
+            <button class="button primary" type="submit" id="btn-apply">套用篩選 →</button>
+            <button class="reset-link" type="button" id="btn-reset">重設</button>
+          </div>
+          <details class="filter-details" id="filter-details">
+            <summary>
+              <span id="label-refine">細選簡報</span>
+              <span class="details-sign" aria-hidden="true">+</span>
+              <span class="filter-active" id="filter-active-badge" hidden>已套用篩選</span>
+            </summary>
+            <div class="filter-grid">
+              <div class="field">
+                <label for="filter-category" id="label-category">分類</label>
+                <select id="filter-category" name="category"></select>
+              </div>
+              <div class="field">
+                <label for="filter-importance" id="label-importance">重要程度</label>
+                <input id="filter-importance" name="importance" placeholder="例如 P0,P1" list="importance-levels">
+                <datalist id="importance-levels">
+                  <option value="P0"></option>
+                  <option value="P1"></option>
+                  <option value="P2"></option>
+                  <option value="P3"></option>
+                  <option value="P0,P1"></option>
+                </datalist>
+                <small id="help-importance">P0 極重要 → P3 低。以逗號分隔。</small>
+              </div>
+              <div class="field">
+                <label for="filter-tag" id="label-tag">精確標籤或實體</label>
+                <input id="filter-tag" name="tag" maxlength="100" placeholder="例如 NVIDIA">
+                <small id="help-tag">比對完整標籤，而非部分字詞。</small>
+              </div>
+              <div class="field">
+                <label for="filter-exclude" id="label-exclude">排除關鍵字</label>
+                <input id="filter-exclude" name="exclude_keywords" placeholder="例如 傳聞,取消">
+                <small id="help-exclude">排除符合任一關鍵字的新聞。</small>
+              </div>
+              <div class="field">
+                <label for="filter-limit" id="label-limit">每頁新聞數</label>
+                <input id="filter-limit" type="number" name="limit" min="1" max="100" value="20">
+                <small id="help-limit">可選 1–100 則。</small>
+              </div>
+            </div>
+            <p class="filter-help" id="help-keywords">以逗號分隔關鍵字。包含欄位符合任一字詞即納入；排除欄位符合任一字詞即移除。所有篩選條件會合併套用。</p>
+          </details>
+        </form>
+
+        <div class="editorial-layout">
+          <section class="news-stream" aria-label="最新新聞">
+            <div class="stream-label utility">
+              <span id="stream-mode-label">最新新聞快訊</span>
+              <span id="stream-count-label">載入中…</span>
+            </div>
+            <div id="news-list"></div>
+            <nav class="pagination" id="pagination" aria-label="新聞分頁">
+              <button type="button" class="page-link" id="btn-prev">← 上一頁</button>
+              <span class="page-count" id="page-count">第 1 頁</span>
+              <button type="button" class="page-link" id="btn-next">下一頁 →</button>
+            </nav>
+          </section>
+
+          <aside class="wire-sidebar">
+            <section class="sidebar-panel crawler-panel" aria-label="爬蟲狀態">
+              <div class="sidebar-heading">
+                <h2 id="crawler-heading">每 5 分鐘自動爬蟲</h2>
+                <span class="eyebrow">5M</span>
+              </div>
+              <div class="crawler-meta" id="crawler-meta"></div>
+              <div class="crawler-countdown">
+                <span id="countdown-label">下次自動更新</span>
+                <strong id="countdown-timer">05:00</strong>
+              </div>
+              <button type="button" class="button secondary" id="btn-refresh-now" style="width:100%;">立即重新載入新聞 ↻</button>
+              <ul class="feed-status-list" id="feed-status-list"></ul>
+            </section>
+
+            <section class="sidebar-panel" aria-label="熱門標籤">
+              <div class="sidebar-heading">
+                <h2 id="trending-heading">新聞焦點</h2>
+                <span class="eyebrow">24H</span>
+              </div>
+              <p class="sidebar-deck" id="trending-deck">近期受到關注的人物與主題。</p>
+              <div class="window-label utility">
+                <span id="trending-window">過去 24 小時</span>
+                <span id="trending-col">新聞數</span>
+              </div>
+              <ol class="trending-list" id="trending-list"></ol>
+              <p class="sidebar-footnote" id="trending-footnote">每則已處理新聞只計算一次。統計期間依抓取時間，而非發布時間。</p>
+            </section>
+
+            <section class="method-note">
+              <p class="eyebrow" id="note-eyebrow">來自新聞專線的提醒</p>
+              <h2 id="note-title">減少雜訊。看見脈絡。</h2>
+              <p id="note-body">每位讀者看見相同新聞。依抓取時間排序，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。</p>
+              <button type="button" class="action-link" id="sidebar-about-btn" style="background:none;border:none;padding:0;">閱讀編輯理念 →</button>
+            </section>
+          </aside>
+        </div>
+      </div>
+
+      <!-- DETAIL VIEW -->
+      <div id="detail-view" hidden></div>
+
+      <!-- ABOUT VIEW -->
+      <div id="about-view" hidden></div>
     </main>
 
+    <section class="refresh-note" aria-label="更新狀態">
+      <span class="eyebrow" id="footer-interval-badge">每 5 分鐘爬蟲更新</span>
+      <span id="footer-last-update">載入更新紀錄中…</span>
+      <p id="footer-crawl-note">本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘排程抓取已設定的公開 RSS 來源（BBC Politics、BBC Business、Financial Times Markets、ScienceDaily Construction、BBC World）；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。</p>
+    </section>
+
     <footer class="site-footer">
-      <span class="footer-brand">NewsWire.</span>
-      <span>GitHub Pages 專案入口 · 所有連結均指向 GitHub 版本庫</span>
-      <a class="footer-link" href="https://github.com/Dicky818/newswire">github.com/Dicky818/newswire ↗</a>
+      <a class="footer-brand" href="#/">NewsWire.</a>
+      <span id="footer-tagline">附來源連結・非個人化・時間均為 UTC・GitHub Pages 託管</span>
+      <div class="footer-links">
+        <a href="https://github.com/Dicky818/newswire" target="_blank" rel="noopener noreferrer">GitHub 專案 ↗</a>
+        <a href="https://github.com/Dicky818/newswire/blob/main/README.md" target="_blank" rel="noopener noreferrer">README</a>
+        <a href="https://github.com/Dicky818/newswire/blob/main/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">DEPLOYMENT</a>
+        <a href="https://github.com/Dicky818/newswire/blob/main/SOURCES.md" target="_blank" rel="noopener noreferrer">SOURCES</a>
+      </div>
     </footer>
   </div>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const REPO_URL = 'https://github.com/Dicky818/newswire';
+      const DATA_URL = './data/news.json';
+      const REFRESH_INTERVAL_SEC = 5 * 60;
+      const STORAGE_LANG_KEY = 'newswire_lang';
+      const CATEGORIES = [
+        { slug: 'politics', name: 'Politics' },
+        { slug: 'finance', name: 'Finance' },
+        { slug: 'stock-market', name: 'Stock Market' },
+        { slug: 'engineering', name: 'Engineering' },
+        { slug: 'current-affairs', name: 'Current Affairs' },
+      ];
+
+      const COPY = {
+        'zh-Hant': {
+          title: 'NewsWire — 最新新聞簡報',
+          skip: '跳至主要內容',
+          public_wire: '開放新聞專線',
+          schedule_strip: '每 5 分鐘自動爬蟲更新 · 時間均為 UTC',
+          tagline: '看新聞，不看演算法。',
+          lang_label: '閱讀語言',
+          approach: '編輯理念',
+          all_news: '全部新聞',
+          'category.Politics': '政治',
+          'category.Finance': '財經',
+          'category.Stock Market': '股市',
+          'category.Engineering': '工程',
+          'category.Current Affairs': '時事',
+          world_view: '掌握世界動態',
+          desk: '{category}新聞台',
+          latest: '最新簡報',
+          briefing_caption: '清楚看新聞，共享同一份簡報。',
+          chronology: '最新抓取優先・時間均為 UTC',
+          find: '搜尋新聞專線',
+          search_placeholder: '主題、人物或關鍵字…',
+          apply: '套用篩選 →',
+          reset: '重設',
+          refine: '細選簡報',
+          filters_active: '已套用篩選',
+          category: '分類',
+          all_categories: '全部分類',
+          importance: '重要程度',
+          importance_placeholder: '例如 P0,P1',
+          importance_help: 'P0 極重要 → P3 低。以逗號分隔。',
+          'priority.P0': '極重要',
+          'priority.P1': '高',
+          'priority.P2': '一般',
+          'priority.P3': '低',
+          tag_label: '精確標籤或實體',
+          tag_placeholder: '例如 NVIDIA',
+          tag_help: '比對完整標籤，而非部分字詞。',
+          exclude: '排除關鍵字',
+          exclude_placeholder: '例如 傳聞,取消',
+          exclude_help: '排除符合任一關鍵字的新聞。',
+          page_size: '每頁新聞數',
+          page_size_help: '可選 1–100 則。',
+          keyword_help: '以逗號分隔關鍵字。包含欄位符合任一字詞即納入；排除欄位符合任一字詞即移除。所有篩選條件會合併套用。',
+          dispatches: '最新新聞快訊',
+          filtered_wire: '篩選後的新聞專線',
+          stories: '則新聞',
+          read_summary: '閱讀詳情與來源 ↗',
+          open_source: '前往原始報導 ↗',
+          more_sources: '另有 {count} 個來源',
+          rss_badge: 'RSS 摘錄',
+          article_badge: '文章文字',
+          previous: '← 上一頁',
+          next: '下一頁 →',
+          page_of: '第 {page} 頁，共 {pages} 頁',
+          empty_eyebrow: '沒有符合的新聞',
+          empty_filtered_title: '沒有新聞符合這些篩選條件。',
+          empty_filtered_help: '試試較廣泛的關鍵字，或重設篩選條件。這裡只顯示已處理的新聞。',
+          empty_title: '正在等待最新新聞資料。',
+          empty_help: '系統每 5 分鐘自動抓取一次新聞來源，您也可以點選右側「立即重新載入新聞」。',
+          clear_filters: '清除篩選 →',
+          crawler_heading: '每 5 分鐘自動爬蟲',
+          last_crawl: '上次爬蟲時間：',
+          no_crawl: '尚無爬蟲紀錄',
+          stored_total: '目前收錄：',
+          next_refresh: '下次自動更新',
+          refresh_now: '立即重新載入新聞 ↻',
+          refreshing: '重新載入中…',
+          feed_ok: '正常',
+          feed_scheduled: '排程中',
+          feed_error: '失敗',
+          trending_heading: '新聞焦點',
+          trending_deck: '近期受到關注的人物與主題。',
+          trending_window: '過去 24 小時',
+          trending_col: '新聞數',
+          trending_empty: '過去 24 小時尚無熱門標籤（待下一次爬蟲抓取新文章）。',
+          trending_footnote: '每則已處理新聞只計算一次。統計期間依抓取時間，而非發布時間。',
+          note_eyebrow: '來自新聞專線的提醒',
+          note_title: '減少雜訊。看見脈絡。',
+          note_body: '每位讀者看見相同新聞。依抓取時間排序，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。',
+          read_approach: '閱讀編輯理念 →',
+          back_latest: '← 返回最新簡報',
+          dispatch: '簡報編號 #{id}',
+          fetched: '抓取於',
+          published: '來源發布時間',
+          not_supplied: '來源未提供',
+          objective_summary: '客觀摘要',
+          summary_points: '{count} 點・以來源為本',
+          topics: '主題',
+          follow_sources: '閱讀新聞來源',
+          sources_deck: '本簡報所依據的原始報導，連結將於新分頁開啟。',
+          source_unavailable: '來源連結無法使用',
+          disclaimer: '簡報不能取代原始報導。分析反映現有來源資料，未必涵蓋後續發展。',
+          copy_link: '複製永久連結',
+          copied: '已複製連結。',
+          copy_fail: '請直接複製網址列連結。',
+          briefing_record: '簡報紀錄',
+          source_material: '來源資料類型',
+          entities: '人物與組織',
+          no_entities: '未辨識出實體。',
+          market_context: '市場背景',
+          sentiment: '來源情緒傾向',
+          'sentiment.利好': '利多',
+          'sentiment.利空': '利空',
+          'sentiment.中性': '中性',
+          tickers: '相關股票代號',
+          no_tickers: '未辨識出股票代號',
+          market_note: '此為描述性標籤，不是投資建議或價格預測。',
+          footer_interval: '每 5 分鐘爬蟲更新',
+          footer_tagline: '附來源連結・非個人化・時間均為 UTC・GitHub Pages 託管',
+          footer_crawl_note: '本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘排程抓取已設定的公開 RSS 來源（BBC Politics、BBC Business、Financial Times Markets、ScienceDaily Construction、BBC World）；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。',
+          load_error: '無法載入新聞資料，請稍後重試。',
+          about_lede: 'NewsWire 是公開、附來源連結、由 GitHub Pages 託管的新聞簡報網站。每 5 分鐘自動抓取公開 RSS 來源，依時間排序呈現給所有讀者。',
+          about_sections: [
+            ['01 / 共享新聞動態', '每個人都從相同起點出發。', '這份簡報不採用個人化推薦。新聞固定依抓取時間由新至舊排序，同時間依編號排序。您可以透過分類、重要程度、精確標籤與關鍵字自由篩選。'],
+            ['02 / 每 5 分鐘自動爬蟲', '透過 GitHub Actions 定時更新，無須第三方託管。', '排程工作流程每 5 分鐘抓取 feeds.json 中的五個公開 RSS 來源，遵守 robots.txt，以 24 小時 TF-IDF 去重並合併重複報導來源，再將靜態資料部署至 GitHub Pages。瀏覽器亦會每 5 分鐘自動重載最新資料。'],
+            ['03 / 透明分析與來源優先', '不呼叫外部大型語言模型 API，保留原始出處。', '系統以本地規則式自然語言處理分類與抽取三點客觀摘要，不捏造內容、不重刊付費全文。每則新聞皆附原始媒體連結，方便讀者直接查證。'],
+          ],
+          about_repo_cta: '前往 GitHub 專案查看程式碼與文件 ↗',
+        },
+        en: {
+          title: 'NewsWire — Latest News Briefing',
+          skip: 'Skip to content',
+          public_wire: 'The public wire',
+          schedule_strip: 'Auto-crawled every 5 min · All times UTC',
+          tagline: 'The news. Not the algorithm.',
+          lang_label: 'Language',
+          approach: 'Our approach',
+          all_news: 'All news',
+          'category.Politics': 'Politics',
+          'category.Finance': 'Finance',
+          'category.Stock Market': 'Stock Market',
+          'category.Engineering': 'Engineering',
+          'category.Current Affairs': 'Current Affairs',
+          world_view: 'Your view of the world',
+          desk: 'The {category} desk',
+          latest: 'Latest briefing',
+          briefing_caption: 'A clear view. A common feed.',
+          chronology: 'Newest fetched first · all times UTC',
+          find: 'Find in the wire',
+          search_placeholder: 'Topics, people, or keywords…',
+          apply: 'Apply filters →',
+          reset: 'Reset',
+          refine: 'Refine the briefing',
+          filters_active: 'Filters active',
+          category: 'Category',
+          all_categories: 'All categories',
+          importance: 'Importance',
+          importance_placeholder: 'e.g. P0,P1',
+          importance_help: 'P0 critical → P3 low. Comma-separated.',
+          'priority.P0': 'Critical',
+          'priority.P1': 'High',
+          'priority.P2': 'Standard',
+          'priority.P3': 'Low',
+          tag_label: 'Exact tag or entity',
+          tag_placeholder: 'e.g. NVIDIA',
+          tag_help: 'Matches a whole tag, not part of a word.',
+          exclude: 'Exclude keywords',
+          exclude_placeholder: 'e.g. rumor,cancelled',
+          exclude_help: 'Exclude stories matching any keyword.',
+          page_size: 'Stories per page',
+          page_size_help: 'Choose 1–100.',
+          keyword_help: 'Separate keywords with commas. Include matches any term; exclude removes any term. All filters combine.',
+          dispatches: 'The latest dispatches',
+          filtered_wire: 'Filtered wire',
+          stories: 'stories',
+          read_summary: 'Read briefing & sources ↗',
+          open_source: 'Open original source ↗',
+          more_sources: '+ {count} more sources',
+          rss_badge: 'RSS excerpt',
+          article_badge: 'Article text',
+          previous: '← Previous',
+          next: 'Next →',
+          page_of: 'Page {page} of {pages}',
+          empty_eyebrow: 'Nothing on this wire',
+          empty_filtered_title: 'No stories match these filters.',
+          empty_filtered_help: 'Try a broader keyword or clear your filters. Only processed stories appear here.',
+          empty_title: 'Waiting for the next briefing.',
+          empty_help: 'The crawler updates every 5 minutes. You can also click "Refresh news now" in the sidebar.',
+          clear_filters: 'Clear filters →',
+          crawler_heading: '5-Min Auto Crawler',
+          last_crawl: 'Last crawl: ',
+          no_crawl: 'No crawl recorded yet',
+          stored_total: 'Stories indexed: ',
+          next_refresh: 'Next auto-refresh',
+          refresh_now: 'Refresh news now ↻',
+          refreshing: 'Refreshing…',
+          feed_ok: 'OK',
+          feed_scheduled: 'Scheduled',
+          feed_error: 'Error',
+          trending_heading: 'On the wire',
+          trending_deck: 'Names and topics surfacing now.',
+          trending_window: 'Last 24 hours',
+          trending_col: 'Stories',
+          trending_empty: 'No trending tags in the last 24 hours yet.',
+          trending_footnote: 'Counted once per processed story, based on fetch time.',
+          note_eyebrow: 'A note from the wire',
+          note_title: 'Less noise. More context.',
+          note_body: 'The same news for every reader. Ordered chronologically by fetch time, with deterministic filters and no external LLM API.',
+          read_approach: 'Read our approach →',
+          back_latest: '← Back to latest briefing',
+          dispatch: 'Dispatch #{id}',
+          fetched: 'Fetched',
+          published: 'Published by source',
+          not_supplied: 'Not supplied',
+          objective_summary: 'Objective summary',
+          summary_points: '{count} points · source-based',
+          topics: 'Topics',
+          follow_sources: 'Follow the sources',
+          sources_deck: 'Original reporting behind this briefing. Links open in a new tab.',
+          source_unavailable: 'Source link unavailable',
+          disclaimer: 'A briefing, not a replacement for the original reporting.',
+          copy_link: 'Copy permalink',
+          copied: 'Link copied.',
+          copy_fail: 'Copy the link from your browser address bar.',
+          briefing_record: 'Briefing record',
+          source_material: 'Source material',
+          entities: 'People & organizations',
+          no_entities: 'No entities identified.',
+          market_context: 'Market context',
+          sentiment: 'Source-based sentiment',
+          'sentiment.利好': 'Positive',
+          'sentiment.利空': 'Negative',
+          'sentiment.中性': 'Neutral',
+          tickers: 'Related tickers',
+          no_tickers: 'No tickers identified',
+          market_note: 'Descriptive context only, not investment advice.',
+          footer_interval: 'Crawled every 5 minutes',
+          footer_tagline: 'Source-linked · Non-personalized · Always UTC · Hosted on GitHub Pages',
+          footer_crawl_note: 'Hosted on GitHub Pages and updated every 5 minutes by GitHub Actions crawling configured public RSS feeds (BBC Politics, BBC Business, Financial Times Markets, ScienceDaily Construction, BBC World). Actual cron trigger timing may vary slightly under GitHub Actions queue load.',
+          load_error: 'Failed to load news data. Please try refreshing.',
+          about_lede: 'NewsWire is a public, source-linked news briefing hosted directly on GitHub Pages. It crawls configured public RSS feeds every 5 minutes and presents chronological news to everyone.',
+          about_sections: [
+            ['01 / A common feed', 'The same starting point for everyone.', 'This feed is non-personalized. Stories are ordered chronologically by fetch time, newest first, with ID as the tie-breaker. Explicit category, importance, tag and keyword filters are the only controls shaping your view.'],
+            ['02 / 5-minute automated crawler', 'Scheduled via GitHub Actions, hosted on GitHub Pages.', 'A GitHub Actions workflow runs every 5 minutes to crawl the five public RSS feeds in feeds.json, respects robots.txt, deduplicates coverage over a 24-hour TF-IDF window, and publishes updated data to GitHub Pages. The page also auto-refreshes every 5 minutes.'],
+            ['03 / Transparent & source-first', 'No external LLM API. Reporting stays attached to its source.', 'Articles are classified and summarized into three objective extracts using local deterministic NLP. Full paywalled text is never republished; every dispatch links back to its original sources.'],
+          ],
+          about_repo_cta: 'Explore source code & docs on GitHub ↗',
+        },
+      };
+
+      const state = {
+        lang: 'zh-Hant',
+        view: 'feed',
+        articleId: null,
+        category: '',
+        importance: '',
+        tag: '',
+        include: '',
+        exclude: '',
+        page: 1,
+        limit: 20,
+        dataset: null,
+        loading: false,
+        error: null,
+        secondsUntilRefresh: REFRESH_INTERVAL_SEC,
+      };
+
+      function t(key, vars = {}) {
+        const dict = COPY[state.lang] || COPY['zh-Hant'];
+        let text = dict[key];
+        if (typeof text !== 'string') return key;
+        for (const [k, v] of Object.entries(vars)) {
+          text = text.replaceAll(`{${k}}`, String(v));
+        }
+        return text;
+      }
+
+      function safeHttpUrl(value) {
+        if (!value || typeof value !== 'string') return null;
+        try {
+          const parsed = new URL(value);
+          if ((parsed.protocol === 'http:' || parsed.protocol === 'https:') && !parsed.username && !parsed.password) {
+            return parsed.href;
+          }
+        } catch (_) {}
+        return null;
+      }
+
+      function formatUtc(iso) {
+        if (!iso) return t('not_supplied');
+        const date = new Date(iso);
+        if (Number.isNaN(date.getTime())) return iso;
+        const yyyy = date.getUTCFullYear();
+        const mm = String(date.getUTCMonth() + 1).padStart(2, '0');
+        const dd = String(date.getUTCDate()).padStart(2, '0');
+        const hh = String(date.getUTCHours()).padStart(2, '0');
+        const mi = String(date.getUTCMinutes()).padStart(2, '0');
+        return `${yyyy}-${mm}-${dd} ${hh}:${mi} UTC`;
+      }
+
+      function el(tag, attrs = {}, children = []) {
+        const node = document.createElement(tag);
+        for (const [key, val] of Object.entries(attrs)) {
+          if (val === null || val === undefined || val === false) continue;
+          if (key === 'class') node.className = val;
+          else if (key === 'text') node.textContent = val;
+          else if (key.startsWith('on') && typeof val === 'function') node.addEventListener(key.slice(2), val);
+          else node.setAttribute(key, String(val));
+        }
+        for (const child of children) {
+          if (child === null || child === undefined) continue;
+          node.appendChild(typeof child === 'string' ? document.createTextNode(child) : child);
+        }
+        return node;
+      }
+
+      function splitTerms(value) {
+        return [...new Set((value || '').split(',').map((s) => s.trim()).filter(Boolean))].slice(0, 20);
+      }
+
+      function parseHashAndQuery() {
+        const params = new URLSearchParams(window.location.search);
+        const paramLang = params.get('lang');
+        if (paramLang === 'en' || paramLang === 'zh-Hant') {
+          state.lang = paramLang;
+        } else {
+          try {
+            const saved = window.localStorage.getItem(STORAGE_LANG_KEY);
+            if (saved === 'en' || saved === 'zh-Hant') state.lang = saved;
+          } catch (_) {}
+        }
+
+        const hash = window.location.hash || '#/';
+        if (hash === '#/about' || hash === '#about') {
+          state.view = 'about';
+          state.articleId = null;
+          return;
+        }
+        const detailMatch = hash.match(/^#\/?news\/(\d+)$/);
+        if (detailMatch) {
+          state.view = 'detail';
+          state.articleId = Number(detailMatch[1]);
+          return;
+        }
+        const catMatch = hash.match(/^#\/?category\/([a-z-]+)$/);
+        if (catMatch) {
+          const found = CATEGORIES.find((c) => c.slug === catMatch[1]);
+          state.category = found ? found.name : '';
+        }
+        state.view = 'feed';
+        state.articleId = null;
+      }
+
+      function applyFilters(items) {
+        const importanceSet = new Set(
+          splitTerms(state.importance).map((v) => v.toUpperCase()).filter((v) => ['P0', 'P1', 'P2', 'P3'].includes(v))
+        );
+        const tagLower = state.tag.trim().toLowerCase();
+        const includeTerms = splitTerms(state.include).map((s) => s.toLowerCase());
+        const excludeTerms = splitTerms(state.exclude).map((s) => s.toLowerCase());
+
+        return items.filter((item) => {
+          if (state.category && item.primary_category !== state.category) return false;
+          if (importanceSet.size && !importanceSet.has(item.importance_level)) return false;
+          if (tagLower) {
+            const exactPool = [...(item.sub_tags || []), ...(item.entities || [])].map((s) => String(s).toLowerCase());
+            if (!exactPool.includes(tagLower)) return false;
+          }
+          if (includeTerms.length || excludeTerms.length) {
+            const haystack = [
+              item.title,
+              item.media_name,
+              ...(item.summary_bullets || []),
+              ...(item.sub_tags || []),
+              ...(item.entities || []),
+            ].join(' ').toLowerCase();
+            if (includeTerms.length && !includeTerms.some((term) => haystack.includes(term))) return false;
+            if (excludeTerms.length && excludeTerms.some((term) => haystack.includes(term))) return false;
+          }
+          return true;
+        });
+      }
+
+      function updateStaticChrome() {
+        document.documentElement.lang = state.lang;
+        document.title = t('title');
+        document.getElementById('skip-link').textContent = t('skip');
+        document.getElementById('edition-wire-label').textContent = t('public_wire');
+        document.getElementById('edition-schedule-label').textContent = t('schedule_strip');
+        document.getElementById('tagline-text').textContent = t('tagline');
+        document.getElementById('lang-label').textContent = t('lang_label');
+        document.getElementById('nav-about-btn').textContent = `${t('approach')} ↗`;
+
+        document.querySelectorAll('[data-lang]').forEach((btn) => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.lang === state.lang));
+        });
+
+        document.getElementById('label-find').textContent = t('find');
+        document.getElementById('include-keywords').placeholder = t('search_placeholder');
+        document.getElementById('btn-apply').textContent = t('apply');
+        document.getElementById('btn-reset').textContent = t('reset');
+        document.getElementById('label-refine').textContent = t('refine');
+        document.getElementById('filter-active-badge').textContent = t('filters_active');
+        document.getElementById('label-category').textContent = t('category');
+        document.getElementById('label-importance').textContent = t('importance');
+        document.getElementById('filter-importance').placeholder = t('importance_placeholder');
+        document.getElementById('help-importance').textContent = t('importance_help');
+        document.getElementById('label-tag').textContent = t('tag_label');
+        document.getElementById('filter-tag').placeholder = t('tag_placeholder');
+        document.getElementById('help-tag').textContent = t('tag_help');
+        document.getElementById('label-exclude').textContent = t('exclude');
+        document.getElementById('filter-exclude').placeholder = t('exclude_placeholder');
+        document.getElementById('help-exclude').textContent = t('exclude_help');
+        document.getElementById('label-limit').textContent = t('page_size');
+        document.getElementById('help-limit').textContent = t('page_size_help');
+        document.getElementById('help-keywords').textContent = t('keyword_help');
+
+        document.getElementById('crawler-heading').textContent = t('crawler_heading');
+        document.getElementById('countdown-label').textContent = t('next_refresh');
+        document.getElementById('btn-refresh-now').textContent = state.loading ? t('refreshing') : t('refresh_now');
+        document.getElementById('trending-heading').textContent = t('trending_heading');
+        document.getElementById('trending-deck').textContent = t('trending_deck');
+        document.getElementById('trending-window').textContent = t('trending_window');
+        document.getElementById('trending-col').textContent = t('trending_col');
+        document.getElementById('trending-footnote').textContent = t('trending_footnote');
+        document.getElementById('note-eyebrow').textContent = t('note_eyebrow');
+        document.getElementById('note-title').textContent = t('note_title');
+        document.getElementById('note-body').textContent = t('note_body');
+        document.getElementById('sidebar-about-btn').textContent = t('read_approach');
+        document.getElementById('footer-interval-badge').textContent = t('footer_interval');
+        document.getElementById('footer-tagline').textContent = t('footer_tagline');
+        document.getElementById('footer-crawl-note').textContent = t('footer_crawl_note');
+
+        // Category select
+        const select = document.getElementById('filter-category');
+        select.replaceChildren(el('option', { value: '', text: t('all_categories') }));
+        for (const cat of CATEGORIES) {
+          select.appendChild(el('option', { value: cat.name, text: t(`category.${cat.name}`) }));
+        }
+        select.value = state.category;
+      }
+
+      function renderCategoryNav() {
+        const nav = document.getElementById('category-nav');
+        const allItems = state.dataset?.items || [];
+        const counts = new Map();
+        for (const item of allItems) {
+          counts.set(item.primary_category, (counts.get(item.primary_category) || 0) + 1);
+        }
+        const buttons = [];
+        buttons.push(
+          el('button', {
+            type: 'button',
+            'aria-current': state.view === 'feed' && !state.category ? 'page' : null,
+            onclick: () => {
+              state.view = 'feed';
+              state.category = '';
+              state.page = 1;
+              window.location.hash = '#/';
+              render();
+            },
+          }, [
+            t('all_news'),
+            el('span', { class: 'cat-count', text: String(allItems.length) }),
+          ])
+        );
+
+        for (const cat of CATEGORIES) {
+          buttons.push(
+            el('button', {
+              type: 'button',
+              'aria-current': state.view === 'feed' && state.category === cat.name ? 'page' : null,
+              onclick: () => {
+                state.view = 'feed';
+                state.category = cat.name;
+                state.page = 1;
+                window.location.hash = `#/category/${cat.slug}`;
+                render();
+              },
+            }, [
+              t(`category.${cat.name}`),
+              el('span', { class: 'cat-count', text: String(counts.get(cat.name) || 0) }),
+            ])
+          );
+        }
+        nav.replaceChildren(...buttons);
+      }
+
+      function renderCrawlerSidebar() {
+        const meta = document.getElementById('crawler-meta');
+        const feedList = document.getElementById('feed-status-list');
+        const footerLast = document.getElementById('footer-last-update');
+        const ds = state.dataset;
+
+        if (!ds) {
+          meta.textContent = state.error || t('refreshing');
+          feedList.replaceChildren();
+          footerLast.textContent = state.error || t('refreshing');
+          return;
+        }
+
+        const lastText = ds.last_crawl_at ? formatUtc(ds.last_crawl_at) : t('no_crawl');
+        meta.replaceChildren(
+          el('div', {}, [t('last_crawl'), el('strong', { text: lastText })]),
+          el('div', {}, [t('stored_total'), el('strong', { text: `${ds.total || 0} ${t('stories')}` })])
+        );
+        footerLast.textContent = `${t('last_crawl')}${lastText}`;
+
+        const rows = (ds.feeds || []).map((feed) => {
+          const status = feed.status === 'ok' ? 'ok' : feed.status === 'error' ? 'error' : 'scheduled';
+          const statusLabel = status === 'ok' ? `${feed.fetched} ${t('feed_ok')}` : status === 'error' ? t('feed_error') : t('feed_scheduled');
+          return el('li', {}, [
+            el('span', { class: 'feed-status-name' }, [
+              el('span', { class: `status-dot status-${status}`, 'aria-hidden': 'true' }),
+              el('span', { text: feed.name }),
+            ]),
+            el('span', { class: 'feed-status-count', text: statusLabel }),
+          ]);
+        });
+        feedList.replaceChildren(...rows);
+      }
+
+      function renderTrending() {
+        const list = document.getElementById('trending-list');
+        const items = state.dataset?.trending?.items || [];
+        if (!items.length) {
+          list.replaceChildren(el('li', { class: 'trending-empty', text: t('trending_empty') }));
+          return;
+        }
+        const nodes = items.map((entry, idx) =>
+          el('li', {}, [
+            el('button', {
+              type: 'button',
+              onclick: () => {
+                state.view = 'feed';
+                state.tag = entry.tag;
+                state.page = 1;
+                document.getElementById('filter-tag').value = entry.tag;
+                document.getElementById('filter-details').open = true;
+                window.location.hash = '#/';
+                render();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              },
+            }, [
+              el('span', { class: 'trend-rank', text: String(idx + 1).padStart(2, '0') }),
+              el('span', { class: 'trend-name', text: entry.tag }),
+              el('span', { class: 'trend-count', text: String(entry.count) }),
+            ]),
+          ])
+        );
+        list.replaceChildren(...nodes);
+      }
+
+      function renderFeedView() {
+        document.getElementById('feed-view').hidden = false;
+        document.getElementById('detail-view').hidden = true;
+        document.getElementById('about-view').hidden = true;
+
+        const headingEyebrow = document.getElementById('heading-eyebrow');
+        const headingTitle = document.getElementById('heading-title');
+        if (state.category) {
+          headingEyebrow.textContent = t('desk', { category: t(`category.${state.category}`) });
+          headingTitle.textContent = t(`category.${state.category}`);
+        } else {
+          headingEyebrow.textContent = t('world_view');
+          headingTitle.textContent = t('latest');
+        }
+        document.getElementById('heading-caption-main').textContent = t('briefing_caption');
+        document.getElementById('heading-caption-sub').textContent = t('chronology');
+
+        const isFiltered = Boolean(state.category || state.importance || state.tag || state.include || state.exclude);
+        document.getElementById('filter-active-badge').hidden = !isFiltered;
+        document.getElementById('stream-mode-label').textContent = isFiltered ? t('filtered_wire') : t('dispatches');
+
+        const container = document.getElementById('news-list');
+        if (state.error && !state.dataset) {
+          document.getElementById('stream-count-label').textContent = '0';
+          container.replaceChildren(
+            el('div', { class: 'empty-state' }, [
+              el('span', { class: 'eyebrow', text: 'ERROR' }),
+              el('h2', { text: t('load_error') }),
+              el('p', { text: state.error }),
+              el('button', { type: 'button', class: 'button primary', text: t('refresh_now'), onclick: () => loadDataset(true) }),
+            ])
+          );
+          return;
+        }
+
+        const allItems = state.dataset?.items || [];
+        const filtered = applyFilters(allItems);
+        const total = filtered.length;
+        const limit = Math.max(1, Math.min(100, Number(state.limit) || 20));
+        const pages = Math.max(1, Math.ceil(total / limit));
+        if (state.page > pages) state.page = pages;
+        const startIdx = (state.page - 1) * limit;
+        const slice = filtered.slice(startIdx, startIdx + limit);
+
+        document.getElementById('stream-count-label').textContent = slice.length
+          ? `${total} ${t('stories')} · ${startIdx + 1}–${startIdx + slice.length}`
+          : `0 ${t('stories')}`;
+
+        if (!slice.length) {
+          container.replaceChildren(
+            el('div', { class: 'empty-state' }, [
+              el('span', { class: 'eyebrow', text: t('empty_eyebrow') }),
+              el('h2', { text: isFiltered ? t('empty_filtered_title') : t('empty_title') }),
+              el('p', { text: isFiltered ? t('empty_filtered_help') : t('empty_help') }),
+              isFiltered
+                ? el('button', { type: 'button', class: 'button secondary', text: t('clear_filters'), onclick: resetFilters })
+                : null,
+            ])
+          );
+        } else {
+          const articles = slice.map((item, idx) => {
+            const num = String(startIdx + idx + 1).padStart(2, '0');
+            const safeUrl = safeHttpUrl(item.url);
+            const sourcesCount = (item.related_sources || []).length;
+            const bullets = el('ul', { class: 'feed-summary-bullets' }, (item.summary_bullets || []).map((b) => el('li', { text: b })));
+            const tags = el(
+              'div',
+              { class: 'tags' },
+              (item.sub_tags || []).map((tag) =>
+                el('button', {
+                  type: 'button',
+                  text: tag,
+                  onclick: () => {
+                    state.tag = tag;
+                    state.page = 1;
+                    document.getElementById('filter-tag').value = tag;
+                    document.getElementById('filter-details').open = true;
+                    render();
+                  },
+                })
+              )
+            );
+
+            const originBadge = el('span', {
+              class: 'source-origin-badge',
+              text: item.content_origin === 'article' ? t('article_badge') : t('rss_badge'),
+            });
+
+            return el('article', { class: `news-row${idx === 0 && state.page === 1 ? ' lead-row' : ''}` }, [
+              el('span', { class: 'row-number', 'aria-hidden': 'true', text: num }),
+              el('div', { class: 'row-body' }, [
+                el('div', { class: 'article-meta utility' }, [
+                  el('button', {
+                    type: 'button',
+                    class: 'desk-label',
+                    text: t(`category.${item.primary_category}`),
+                    onclick: () => {
+                      const found = CATEGORIES.find((c) => c.name === item.primary_category);
+                      state.category = item.primary_category;
+                      state.page = 1;
+                      if (found) window.location.hash = `#/category/${found.slug}`;
+                      render();
+                    },
+                  }),
+                  el('span', { class: 'meta-rule', 'aria-hidden': 'true' }),
+                  el('span', {
+                    class: `priority priority-${String(item.importance_level || 'P2').toLowerCase()}`,
+                    text: `${item.importance_level} ${t(`priority.${item.importance_level}`)}`,
+                  }),
+                  el('time', { datetime: item.fetched_at, text: formatUtc(item.fetched_at) }),
+                ]),
+                el('h2', {}, [
+                  el('a', {
+                    class: 'story-link',
+                    href: `#/news/${item.id}`,
+                    onclick: (ev) => {
+                      ev.preventDefault();
+                      state.view = 'detail';
+                      state.articleId = item.id;
+                      window.location.hash = `#/news/${item.id}`;
+                      render();
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    },
+                  }, [
+                    el('span', { text: item.title }),
+                    el('span', { class: 'story-arrow', 'aria-hidden': 'true', text: '↗' }),
+                  ]),
+                ]),
+                bullets,
+                el('div', { class: 'row-bottom' }, [
+                  el('span', { class: 'source-caption' }, [
+                    item.media_name,
+                    sourcesCount > 1 ? el('span', { text: ` · ${t('more_sources', { count: sourcesCount - 1 })}` }) : null,
+                    originBadge,
+                  ]),
+                  tags,
+                ]),
+                el('div', { class: 'row-actions' }, [
+                  el('a', {
+                    class: 'action-link',
+                    href: `#/news/${item.id}`,
+                    text: t('read_summary'),
+                    onclick: (ev) => {
+                      ev.preventDefault();
+                      state.view = 'detail';
+                      state.articleId = item.id;
+                      window.location.hash = `#/news/${item.id}`;
+                      render();
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    },
+                  }),
+                  safeUrl
+                    ? el('a', {
+                        class: 'action-muted',
+                        href: safeUrl,
+                        target: '_blank',
+                        rel: 'noopener noreferrer',
+                        text: t('open_source'),
+                      })
+                    : null,
+                ]),
+              ]),
+            ]);
+          });
+          container.replaceChildren(...articles);
+        }
+
+        const prevBtn = document.getElementById('btn-prev');
+        const nextBtn = document.getElementById('btn-next');
+        prevBtn.textContent = t('previous');
+        nextBtn.textContent = t('next');
+        prevBtn.disabled = state.page <= 1;
+        nextBtn.disabled = state.page >= pages;
+        document.getElementById('page-count').textContent = t('page_of', { page: state.page, pages });
+      }
+
+      function renderDetailView() {
+        document.getElementById('feed-view').hidden = true;
+        document.getElementById('detail-view').hidden = false;
+        document.getElementById('about-view').hidden = true;
+
+        const root = document.getElementById('detail-view');
+        const item = (state.dataset?.items || []).find((entry) => entry.id === state.articleId);
+        if (!item) {
+          root.replaceChildren(
+            el('div', { class: 'empty-state' }, [
+              el('span', { class: 'eyebrow', text: '404' }),
+              el('h2', { text: t('empty_title') }),
+              el('button', {
+                type: 'button',
+                class: 'button primary',
+                text: t('back_latest'),
+                onclick: () => {
+                  state.view = 'feed';
+                  window.location.hash = '#/';
+                  render();
+                },
+              }),
+            ])
+          );
+          return;
+        }
+
+        const sources = (item.related_sources && item.related_sources.length)
+          ? item.related_sources
+          : [{ url: item.url, media_name: item.media_name }];
+
+        const shareStatus = el('span', { class: 'share-status', role: 'status' });
+        const copyBtn = el('button', {
+          type: 'button',
+          class: 'button secondary',
+          text: t('copy_link'),
+          onclick: async () => {
+            try {
+              await navigator.clipboard.writeText(window.location.href);
+              shareStatus.textContent = t('copied');
+            } catch (_) {
+              shareStatus.textContent = t('copy_fail');
+            }
+          },
+        });
+
+        const sidebarBlocks = [
+          el('section', { class: 'context-block' }, [
+            el('h2', { text: t('briefing_record') }),
+            el('dl', {}, [
+              el('dt', { text: t('published') }),
+              el('dd', { text: formatUtc(item.published_at) }),
+              el('dt', { text: t('fetched') }),
+              el('dd', { text: formatUtc(item.fetched_at) }),
+              el('dt', { text: t('source_material') }),
+              el('dd', { text: item.content_origin === 'article' ? t('article_badge') : t('rss_badge') }),
+            ]),
+          ]),
+          el('section', { class: 'context-block' }, [
+            el('h2', { text: t('entities') }),
+            item.entities && item.entities.length
+              ? el('ul', { class: 'entity-list' }, item.entities.map((ent) =>
+                  el('li', {}, [
+                    el('button', {
+                      type: 'button',
+                      onclick: () => {
+                        state.view = 'feed';
+                        state.tag = ent;
+                        state.page = 1;
+                        document.getElementById('filter-tag').value = ent;
+                        document.getElementById('filter-details').open = true;
+                        window.location.hash = '#/';
+                        render();
+                      },
+                    }, [el('span', { text: ent }), el('span', { text: '→' })]),
+                  ])
+                ))
+              : el('p', { class: 'sidebar-footnote', text: t('no_entities') }),
+          ]),
+        ];
+
+        if (item.market_sentiment || item.related_tickers !== null) {
+          sidebarBlocks.push(
+            el('section', { class: 'context-block' }, [
+              el('h2', { text: t('market_context') }),
+              el('dl', {}, [
+                item.market_sentiment ? el('dt', { text: t('sentiment') }) : null,
+                item.market_sentiment
+                  ? el('dd', {}, [el('span', { class: 'sentiment', text: t(`sentiment.${item.market_sentiment}`) })])
+                  : null,
+                item.related_tickers !== null ? el('dt', { text: t('tickers') }) : null,
+                item.related_tickers !== null
+                  ? el('dd', {}, [
+                      item.related_tickers.length
+                        ? el('div', { class: 'ticker-list' }, item.related_tickers.map((tk) => el('span', { text: tk })))
+                        : el('span', { class: 'sidebar-footnote', text: t('no_tickers') }),
+                    ])
+                  : null,
+              ]),
+              el('p', { class: 'sidebar-footnote', text: t('market_note') }),
+            ])
+          );
+        }
+
+        root.replaceChildren(
+          el('div', { class: 'detail-topline' }, [
+            el('button', {
+              type: 'button',
+              class: 'back-link',
+              text: t('back_latest'),
+              onclick: () => {
+                state.view = 'feed';
+                window.location.hash = '#/';
+                render();
+              },
+            }),
+            el('span', { class: 'utility', text: t('dispatch', { id: item.id }) }),
+          ]),
+          el('div', { class: 'detail-layout' }, [
+            el('article', { class: 'detail-article' }, [
+              el('header', { class: 'article-header' }, [
+                el('div', { class: 'article-meta utility' }, [
+                  el('span', { class: 'desk-label', text: t(`category.${item.primary_category}`) }),
+                  el('span', { class: 'meta-rule', 'aria-hidden': 'true' }),
+                  el('span', {
+                    class: `priority priority-${String(item.importance_level || 'P2').toLowerCase()}`,
+                    text: `${item.importance_level} ${t(`priority.${item.importance_level}`)}`,
+                  }),
+                  el('time', { datetime: item.fetched_at, text: formatUtc(item.fetched_at) }),
+                ]),
+                el('h1', { text: item.title }),
+                el('div', { class: 'detail-byline' }, [
+                  el('span', { text: item.media_name }),
+                  el('span', { text: `${t('fetched')} ${formatUtc(item.fetched_at)}` }),
+                ]),
+              ]),
+              el('section', { class: 'objective-summary' }, [
+                el('div', { class: 'section-topline' }, [
+                  el('h2', { class: 'eyebrow', text: t('objective_summary') }),
+                  el('span', { class: 'utility', text: t('summary_points', { count: (item.summary_bullets || []).length }) }),
+                ]),
+                el('ol', { class: 'summary-bullets' }, (item.summary_bullets || []).map((bullet, idx) =>
+                  el('li', {}, [
+                    el('span', { class: 'bullet-number', text: String(idx + 1).padStart(2, '0') }),
+                    el('p', { text: bullet }),
+                  ])
+                )),
+              ]),
+              el('div', { class: 'detail-tags' }, [
+                el('h2', { text: t('topics') }),
+                el('div', { class: 'tags' }, (item.sub_tags || []).map((tag) =>
+                  el('button', {
+                    type: 'button',
+                    text: tag,
+                    onclick: () => {
+                      state.view = 'feed';
+                      state.tag = tag;
+                      state.page = 1;
+                      document.getElementById('filter-tag').value = tag;
+                      document.getElementById('filter-details').open = true;
+                      window.location.hash = '#/';
+                      render();
+                    },
+                  })
+                )),
+              ]),
+              el('section', { class: 'sources-section' }, [
+                el('h2', { text: t('follow_sources') }),
+                el('p', { class: 'section-deck', text: t('sources_deck') }),
+                el('ul', { class: 'source-list' }, sources.map((src) => {
+                  const href = safeHttpUrl(src.url);
+                  if (!href) return el('li', { text: `${src.media_name || ''} — ${t('source_unavailable')}` });
+                  return el('li', {}, [
+                    el('a', { href, target: '_blank', rel: 'noopener noreferrer' }, [
+                      el('span', {}, [
+                        el('strong', { text: src.media_name || item.media_name }),
+                        el('span', { class: 'source-url', text: href }),
+                      ]),
+                      el('span', { text: '↗', 'aria-hidden': 'true' }),
+                    ]),
+                  ]);
+                })),
+              ]),
+              el('p', { class: 'article-disclaimer', text: t('disclaimer') }),
+              el('div', { class: 'share-tools' }, [copyBtn, shareStatus]),
+            ]),
+            el('aside', { class: 'detail-sidebar' }, sidebarBlocks),
+          ])
+        );
+      }
+
+      function renderAboutView() {
+        document.getElementById('feed-view').hidden = true;
+        document.getElementById('detail-view').hidden = true;
+        document.getElementById('about-view').hidden = false;
+
+        const sections = (COPY[state.lang] || COPY['zh-Hant']).about_sections;
+        const root = document.getElementById('about-view');
+        root.replaceChildren(
+          el('div', { class: 'about-layout' }, [
+            el('header', { class: 'about-header' }, [
+              el('p', { class: 'eyebrow', text: t('approach') }),
+              el('h1', {}, [
+                state.lang === 'en' ? 'The news.' : '看新聞。',
+                el('br'),
+                el('em', { text: state.lang === 'en' ? 'Not the algorithm.' : '不看演算法。' }),
+              ]),
+              el('p', { class: 'about-lede', text: t('about_lede') }),
+            ]),
+            el('div', { class: 'about-body' }, [
+              ...sections.map(([num, title, body]) =>
+                el('section', {}, [
+                  el('span', { class: 'eyebrow', text: num }),
+                  el('h2', { text: title }),
+                  el('p', { text: body }),
+                ])
+              ),
+              el('div', { class: 'about-links' }, [
+                el('button', {
+                  type: 'button',
+                  class: 'button primary',
+                  text: t('back_latest'),
+                  onclick: () => {
+                    state.view = 'feed';
+                    window.location.hash = '#/';
+                    render();
+                  },
+                }),
+                el('a', {
+                  class: 'button secondary',
+                  href: REPO_URL,
+                  target: '_blank',
+                  rel: 'noopener noreferrer',
+                  text: t('about_repo_cta'),
+                }),
+              ]),
+            ]),
+          ])
+        );
+      }
+
+      function render() {
+        updateStaticChrome();
+        renderCategoryNav();
+        renderCrawlerSidebar();
+        renderTrending();
+        if (state.view === 'detail') renderDetailView();
+        else if (state.view === 'about') renderAboutView();
+        else renderFeedView();
+      }
+
+      function resetFilters() {
+        state.category = '';
+        state.importance = '';
+        state.tag = '';
+        state.include = '';
+        state.exclude = '';
+        state.page = 1;
+        state.limit = 20;
+        document.getElementById('include-keywords').value = '';
+        document.getElementById('filter-category').value = '';
+        document.getElementById('filter-importance').value = '';
+        document.getElementById('filter-tag').value = '';
+        document.getElementById('filter-exclude').value = '';
+        document.getElementById('filter-limit').value = '20';
+        window.location.hash = '#/';
+        render();
+      }
+
+      async function loadDataset(manual = false) {
+        if (state.loading) return;
+        state.loading = true;
+        state.error = null;
+        const btn = document.getElementById('btn-refresh-now');
+        btn.disabled = true;
+        btn.textContent = t('refreshing');
+        try {
+          const resp = await fetch(`${DATA_URL}?t=${Date.now()}`, { cache: 'no-store' });
+          if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+          const data = await resp.json();
+          if (!data || !Array.isArray(data.items)) throw new Error('Invalid news payload');
+          state.dataset = data;
+          state.secondsUntilRefresh = REFRESH_INTERVAL_SEC;
+        } catch (err) {
+          state.error = String(err && err.message ? err.message : err);
+        } finally {
+          state.loading = false;
+          btn.disabled = false;
+          render();
+        }
+      }
+
+      function updateClockAndCountdown() {
+        document.getElementById('edition-clock').textContent = formatUtc(new Date().toISOString());
+        if (state.secondsUntilRefresh > 0) {
+          state.secondsUntilRefresh -= 1;
+        } else {
+          state.secondsUntilRefresh = REFRESH_INTERVAL_SEC;
+          loadDataset(false);
+        }
+        const mm = String(Math.floor(state.secondsUntilRefresh / 60)).padStart(2, '0');
+        const ss = String(state.secondsUntilRefresh % 60).padStart(2, '0');
+        document.getElementById('countdown-timer').textContent = `${mm}:${ss}`;
+      }
+
+      // Wire up controls
+      document.querySelectorAll('[data-lang]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.lang = btn.dataset.lang;
+          try { window.localStorage.setItem(STORAGE_LANG_KEY, state.lang); } catch (_) {}
+          render();
+        });
+      });
+
+      document.getElementById('nav-about-btn').addEventListener('click', () => {
+        state.view = 'about';
+        window.location.hash = '#/about';
+        render();
+      });
+
+      document.getElementById('sidebar-about-btn').addEventListener('click', () => {
+        state.view = 'about';
+        window.location.hash = '#/about';
+        render();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.getElementById('brand-link').addEventListener('click', (ev) => {
+        ev.preventDefault();
+        state.view = 'feed';
+        state.category = '';
+        state.page = 1;
+        window.location.hash = '#/';
+        render();
+      });
+
+      document.getElementById('filter-form').addEventListener('submit', (ev) => {
+        ev.preventDefault();
+        state.include = document.getElementById('include-keywords').value.trim();
+        state.category = document.getElementById('filter-category').value;
+        state.importance = document.getElementById('filter-importance').value.trim();
+        state.tag = document.getElementById('filter-tag').value.trim();
+        state.exclude = document.getElementById('filter-exclude').value.trim();
+        state.limit = Math.max(1, Math.min(100, Number(document.getElementById('filter-limit').value) || 20));
+        state.page = 1;
+        render();
+      });
+
+      document.getElementById('btn-reset').addEventListener('click', resetFilters);
+      document.getElementById('btn-refresh-now').addEventListener('click', () => loadDataset(true));
+
+      document.getElementById('btn-prev').addEventListener('click', () => {
+        if (state.page > 1) {
+          state.page -= 1;
+          renderFeedView();
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+      });
+
+      document.getElementById('btn-next').addEventListener('click', () => {
+        state.page += 1;
+        renderFeedView();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      document.addEventListener('keydown', (event) => {
+        const target = event.target;
+        const editing = target instanceof Element && (target.matches('input, textarea, select') || target.isContentEditable);
+        if (event.key === '/' && !editing && !event.ctrlKey && !event.metaKey && !event.altKey && state.view === 'feed') {
+          event.preventDefault();
+          document.getElementById('include-keywords').focus();
+        }
+      });
+
+      window.addEventListener('hashchange', () => {
+        parseHashAndQuery();
+        render();
+      });
+
+      parseHashAndQuery();
+      render();
+      loadDataset(false);
+      updateClockAndCountdown();
+      window.setInterval(updateClockAndCountdown, 1000);
+    })();
+  </script>
 </body>
 </html>

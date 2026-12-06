@@ -49,7 +49,8 @@ MySQL-backed Preview 的繁中與英文詳頁、100 篇列表均為 HTTP 200，�
 
 兩個固定模型在乾淨目錄從 CDN 鏡像安裝並驗證相同上游 SHA-256 成功；部署模型權重不提交 Git，建置期安裝。以上屬實作、資料庫與 Preview 證據；新版正式站的發布完成狀態由已啟用的自動發布面板回報，不把 Git 保存等同發布成功。
 
-## 2026-12-06 GitHub Pages 改以 GitHub 作為專案入口
+## 2026-12-06 GitHub Pages 顯示新聞與每 5 分鐘自動爬蟲
 
-- [x] 移除 `index.html` 的 Manus 自動轉址與 `manus.space` 連結，改為以 GitHub（`https://github.com/Dicky818/newswire`）作為入口的專案導覽頁，提供 README、部署、來源與雙語模型文件連結及本機啟動指引。
-- [x] 清理網站設定、前端文案與文件中的 Manus 入口與外部連結（`app.config.ts` 改用本地 `/assets/favicon.svg`、`Dockerfile` 移除寫死的 `PUBLIC_SITE_URL=https://newswire-qbwe2ady.manus.space`、`app/i18n.py` 編輯理念頁移除 Manus 字樣、更新 `README.md` 與 `DEPLOYMENT.md`），並保留現有後端 API 與測試相容。
+- [x] `index.html` 升級為完整的 GitHub Pages NewsWire 新聞網站，直接讀取 `./data/news.json` 顯示已處理新聞、五大分類、搜尋與多條件篩選、24 小時熱門標籤、文章詳情與原始來源連結、繁中／英文切換，並每 5 分鐘自動重載最新資料，完全不含 Manus 轉址或連結。
+- [x] 新增 `scripts/crawl_static_news.py` 與 `.github/workflows/crawl-news.yml`，透過 GitHub Actions 每 5 分鐘（`*/5 * * * *`）抓取 `feeds.json` 五個公開 RSS 來源、以 24 小時 TF-IDF 去重與本地規則萃取三點摘要後部署至 GitHub Pages；同步將後端預設 `FETCH_INTERVAL_MINUTES` 調整為 `5`。
+- [x] 清理網站設定、前端文案與文件中的 Manus 入口與外部連結（`app.config.ts`、`Dockerfile`、`app/i18n.py`、`README.md`、`DEPLOYMENT.md`），並保留既有後端相容性。

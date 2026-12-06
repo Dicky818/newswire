@@ -4,11 +4,11 @@
 
 新聞可由本地規則／抽取式 NLP 處理，也可由已驗證的審閱管線讀取 pending 隊列並經過 Pydantic 驗證後批次寫回。`processed_by` 欄位為相容既有資料而分別記錄 `local_rules` 或 `manus`。公開查詢不使用使用者歷史、画像或推薦分數，固定按 `fetched_at DESC, id DESC` 排序。
 
-## GitHub Pages 網站入口
+## GitHub Pages 網站與每 5 分鐘自動爬蟲
 
-[GitHub Pages 首頁](https://dicky818.github.io/newswire/)直接以根目錄的 `index.html` 作為 [NewsWire GitHub 專案](https://github.com/Dicky818/newswire)的入口與導覽頁，不再跳轉或連結至任何 Manus 託管網址。頁面提供 GitHub 版本庫主頁、文件（`README.md`、`DEPLOYMENT.md`、`SOURCES.md`、`TRANSLATION_MODELS.md`）以及本機啟動指引。
+[GitHub Pages 網站](https://dicky818.github.io/newswire/)直接以根目錄的 `index.html` 呈現 NewsWire 新聞閱讀介面（支援五大分類、關鍵字／重要程度／精確標籤篩選、24 小時熱門標籤、文章詳情與原始來源連結、繁中／英文介面切換），不轉址或連結至任何 Manus 託管網址，並於頁首與頁尾直接連結回 [GitHub 專案](https://github.com/Dicky818/newswire)。
 
-GitHub Pages 僅託管靜態入口頁，不會執行 Python 伺服器、SQLite／MySQL 資料庫或定時抓取排程；完整動態新聞網站與 API 請於本機或自有主機部署執行。
+網站新聞資料由 `.github/workflows/crawl-news.yml` 透過 GitHub Actions 每 5 分鐘（`cron: '*/5 * * * *'`）執行 `scripts/crawl_static_news.py` 自動抓取 `feeds.json` 中的五個公開 RSS 來源，以本地規則分類、24 小時 TF-IDF 去重與三點摘要抽取後輸出 `data/news.json` 並部署至 GitHub Pages；前端瀏覽器亦每 5 分鐘自動重新載入最新資料（實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差）。後端預設抓取間隔 `FETCH_INTERVAL_MINUTES` 亦調整為 `5`。
 
 ## 專案結構
 
