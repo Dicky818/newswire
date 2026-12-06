@@ -58,6 +58,7 @@
       <nav class="category-nav" aria-label="{{ t('categories_label') }}">
         <a href="{{ feed_url(nav_filters, '/', category=None) }}" {% if not active_category and request.url.path == '/' %}aria-current="page"{% endif %}>{{ t('all_news') }}</a>
         {% for slug, name in categories %}<a href="{{ feed_url(nav_filters, '/category/' ~ slug) }}" {% if active_category == name %}aria-current="page"{% endif %}>{{ category_label(name) }}</a>{% endfor %}
+        <a href="{{ feed_url(nav_filters, '/changelog') }}" {% if request.url.path == '/changelog' %}aria-current="page"{% endif %}>{{ t('changelog') }}</a>
       </nav>
     </header>
     <main id="main" tabindex="-1">{% block content %}{% endblock %}</main>

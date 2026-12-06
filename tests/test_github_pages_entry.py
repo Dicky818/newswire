@@ -62,6 +62,22 @@ def test_website_config_and_frontend_contain_no_manus_links():
     assert "manus" not in i18n_text.lower()
 
 
+def test_version_history_tab_follows_categories():
+    html = ENTRY.read_text(encoding="utf-8")
+    nav_fn = html.split("function renderCategoryNav()", 1)[1].split("function renderCrawlerSidebar()", 1)[0]
+    cat_loop_pos = nav_fn.index("for (const cat of CATEGORIES)")
+    changelog_pos = nav_fn.index("t('changelog')")
+    assert cat_loop_pos < changelog_pos
+    assert "changelog: '版本歷程'" in html
+    assert "changelog: 'Version history'" in html
+    assert "#/changelog" in html
+
+    base_html = (ROOT / "app" / "templates" / "base.html").read_text(encoding="utf-8")
+    assert base_html.index("{% for slug, name in categories %}") < base_html.index("'/changelog'")
+    changelog_tpl = (ROOT / "app" / "templates" / "changelog.html").read_text(encoding="utf-8")
+    assert "manus" not in changelog_tpl.lower()
+
+
 def test_github_actions_workflow_crawls_every_5_minutes():
     workflow_text = WORKFLOW.read_text(encoding="utf-8")
     assert "cron: '*/5 * * * *'" in workflow_text

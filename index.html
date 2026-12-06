@@ -845,11 +845,71 @@
     .footer-links a { color: var(--jade); font-weight: 600; font-size: 12px; }
     .footer-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
 
+    /* Changelog / Version History View */
+    .changelog-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+      gap: 64px;
+      padding: 44px 0 60px;
+    }
+    .changelog-header h1 { font-size: 44px; margin: 14px 0 20px; }
+    .changelog-header h1 em { color: var(--jade); font-weight: 400; font-style: italic; }
+    .changelog-lede { font-family: var(--serif); font-size: 20px; line-height: 1.6; color: var(--muted); max-width: 420px; }
+    .changelog-list { list-style: none; margin: 0; padding: 0; }
+    .changelog-entry {
+      border-top: 1px solid var(--rule);
+      padding: 24px 0 28px;
+    }
+    .changelog-entry:first-child { border-top: 2px solid var(--ink); }
+    .changelog-meta {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .version-badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 2px 9px;
+      background: var(--jade);
+      color: var(--paper);
+      border-radius: 2px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+    .changelog-entry h2 { font-size: 24px; margin: 0 0 12px; line-height: 1.25; }
+    .changelog-points {
+      margin: 0 0 14px;
+      padding-left: 18px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.85;
+    }
+    .changelog-points li { margin: 5px 0; }
+    .commit-links { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    .commit-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 3px 9px;
+      background: var(--soft);
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--jade);
+    }
+    .commit-chip:hover { border-color: var(--jade); background: var(--pale); }
+
     @media (max-width: 1040px) {
       .paper { padding: 0 28px; }
       .editorial-layout, .detail-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
       .wire-sidebar, .detail-sidebar { border-left: none; padding-left: 0; }
-      .about-layout { grid-template-columns: 1fr; gap: 32px; }
+      .about-layout, .changelog-layout { grid-template-columns: 1fr; gap: 32px; }
     }
     @media (max-width: 600px) {
       .paper { padding: 0 18px; }
@@ -1025,6 +1085,9 @@
 
       <!-- ABOUT VIEW -->
       <div id="about-view" hidden></div>
+
+      <!-- CHANGELOG VIEW -->
+      <div id="changelog-view" hidden></div>
     </main>
 
     <section class="refresh-note" aria-label="更新狀態">
@@ -1061,6 +1124,125 @@
         { slug: 'current-affairs', name: 'Current Affairs' },
       ];
 
+      const RELEASES = [
+        {
+          version: 'v1.5.0',
+          date: '2026-12-06',
+          commits: [],
+          title: {
+            'zh-Hant': '新增「版本歷程」導覽與頁面',
+            en: 'Added Version History navigation & timeline page',
+          },
+          highlights: {
+            'zh-Hant': [
+              '於主導覽列「全部新聞、政治、財經、股市、工程、時事」之後新增「版本歷程」頁籤。',
+              '以時間軸清楚呈現 NewsWire 各版本演進、發布日期、重點更新與 GitHub Commit 連結，支援繁中／英文切換。',
+            ],
+            en: [
+              'Added the Version history tab in the main navigation right after All news, Politics, Finance, Stock Market, Engineering, and Current Affairs.',
+              'Displays chronological release milestones, dates, key changes, and GitHub commit links with bilingual Traditional Chinese / English support.',
+            ],
+          },
+        },
+        {
+          version: 'v1.4.0',
+          date: '2026-12-06',
+          commits: ['c68165b', '3a21623'],
+          title: {
+            'zh-Hant': 'GitHub Pages 即時新聞閱讀站與每 5 分鐘自動爬蟲',
+            en: 'Live GitHub Pages news site & 5-minute automated RSS crawler',
+          },
+          highlights: {
+            'zh-Hant': [
+              'index.html 升級為完整的 GitHub Pages NewsWire 新聞網站，支援五大分類、關鍵字／重要程度／精確標籤篩選、24 小時熱門標籤、文章詳情頁與繁中／英文切換。',
+              '新增 GitHub Actions 排程（cron: */5 * * * *）與 scripts/crawl_static_news.py，每 5 分鐘抓取公開 RSS 來源並部署至 GitHub Pages。',
+              '同步將後端預設抓取間隔 FETCH_INTERVAL_MINUTES 調整為 5 分鐘，瀏覽器前端亦每 5 分鐘自動重載。',
+            ],
+            en: [
+              'Upgraded index.html into the full NewsWire web app on GitHub Pages with five desks, deterministic filtering, 24h trending tags, article briefings, and bilingual switching.',
+              'Added GitHub Actions workflow (cron: */5 * * * *) and scripts/crawl_static_news.py to crawl configured RSS feeds every 5 minutes and deploy directly to GitHub Pages.',
+              'Aligned backend default FETCH_INTERVAL_MINUTES to 5 minutes and added 5-minute automatic refresh in the browser.',
+            ],
+          },
+        },
+        {
+          version: 'v1.3.0',
+          date: '2026-12-06',
+          commits: ['91006b1'],
+          title: {
+            'zh-Hant': '改以 GitHub 作為網站入口並清理外部託管連結',
+            en: 'Migrated website entry to GitHub & cleaned external hosting links',
+          },
+          highlights: {
+            'zh-Hant': [
+              '移除 index.html 的外部自動轉址，直接以 GitHub Pages 與 GitHub 版本庫作為入口。',
+              '清理 app.config.ts、Dockerfile 與編輯理念頁面中的舊有外部託管網址與標誌連結。',
+            ],
+            en: [
+              'Removed external redirect from index.html and established GitHub Pages and the GitHub repository as the primary entry.',
+              'Cleaned legacy external hosting URLs and asset references from app.config.ts, Dockerfile, and About copy.',
+            ],
+          },
+        },
+        {
+          version: 'v1.2.0',
+          date: '2026-11-17',
+          commits: ['d0f03b1'],
+          title: {
+            'zh-Hant': '離線中英雙語新聞標題與三點摘要',
+            en: 'Offline bilingual headlines & three-point summaries',
+          },
+          highlights: {
+            'zh-Hant': [
+              '新增離線 OPUS-MT／Argos 翻譯與 OpenCC 繁體轉換快取表（article_translations），不呼叫外部付費 LLM API。',
+              '文章詳頁支援展開查看原始標題與三點摘要，並標示機器翻譯說明。',
+            ],
+            en: [
+              'Added offline OPUS-MT / Argos translation with OpenCC Traditional Chinese conversion stored in article_translations without external LLM APIs.',
+              'Added expandable original headline and three-point summary disclosure on article detail pages.',
+            ],
+          },
+        },
+        {
+          version: 'v1.1.0',
+          date: '2026-11-16',
+          commits: ['cb8a6a5'],
+          title: {
+            'zh-Hant': '繁中／英文介面切換與自動本地新聞處理',
+            en: 'Bilingual UI & automated deterministic local processing',
+          },
+          highlights: {
+            'zh-Hant': [
+              '提供網站繁體中文（zh-Hant）與英文（en）切換，保留目前分類、篩選與分頁狀態。',
+              '啟用 LOCAL_AUTO_PROCESS，抓取後自動以本地規則分類並萃取恰好三點客觀摘要。',
+            ],
+            en: [
+              'Introduced Traditional Chinese (zh-Hant) and English (en) UI switching while preserving category, filter, and pagination state.',
+              'Enabled LOCAL_AUTO_PROCESS for deterministic classification and three-point extractive summaries after each crawl.',
+            ],
+          },
+        },
+        {
+          version: 'v1.0.0',
+          date: '2026-11-13',
+          commits: ['b4600a4', '1e3dd01', '2122456'],
+          title: {
+            'zh-Hant': 'NewsWire 初始架構與持久資料庫上線',
+            en: 'Initial NewsWire architecture & durable MySQL persistence',
+          },
+          highlights: {
+            'zh-Hant': [
+              '建立 FastAPI／SQLAlchemy 後端、五個公開 RSS 來源抓取、24 小時 TF-IDF 去重（> 0.80）與非個人化時間排序介面。',
+              '完成直接 MySQL 持久化、Docker 映像與完整離線隔離測試套件。',
+            ],
+            en: [
+              'Built the FastAPI / SQLAlchemy backend, five public RSS feeds, 24-hour TF-IDF deduplication (> 0.80), and non-personalized chronological web UI.',
+              'Added direct MySQL persistence, Docker runtime packaging, and the offline isolated test suite.',
+            ],
+          },
+        },
+      ];
+
       const COPY = {
         'zh-Hant': {
           title: 'NewsWire — 最新新聞簡報',
@@ -1076,6 +1258,12 @@
           'category.Stock Market': '股市',
           'category.Engineering': '工程',
           'category.Current Affairs': '時事',
+          changelog: '版本歷程',
+          changelog_eyebrow: 'Release History',
+          changelog_title_1: '版本',
+          changelog_title_2: '歷程。',
+          changelog_lede: '記錄 NewsWire 從初始 RSS 聚合架構、離線雙語處理到 GitHub Pages 每 5 分鐘自動爬蟲的完整演進。',
+          changelog_commits_cta: '查看 GitHub 完整 Commit 紀錄 ↗',
           world_view: '掌握世界動態',
           desk: '{category}新聞台',
           latest: '最新簡報',
@@ -1195,6 +1383,12 @@
           'category.Stock Market': 'Stock Market',
           'category.Engineering': 'Engineering',
           'category.Current Affairs': 'Current Affairs',
+          changelog: 'Version history',
+          changelog_eyebrow: 'Release History',
+          changelog_title_1: 'Version ',
+          changelog_title_2: 'history.',
+          changelog_lede: 'Chronological milestones from initial RSS aggregation and offline bilingual processing to GitHub Pages with 5-minute automated crawling.',
+          changelog_commits_cta: 'View full commit history on GitHub ↗',
           world_view: 'Your view of the world',
           desk: 'The {category} desk',
           latest: 'Latest briefing',
@@ -1390,6 +1584,11 @@
           state.articleId = null;
           return;
         }
+        if (hash === '#/changelog' || hash === '#changelog') {
+          state.view = 'changelog';
+          state.articleId = null;
+          return;
+        }
         const detailMatch = hash.match(/^#\/?news\/(\d+)$/);
         if (detailMatch) {
           state.view = 'detail';
@@ -1537,6 +1736,23 @@
             ])
           );
         }
+
+        buttons.push(
+          el('button', {
+            type: 'button',
+            'aria-current': state.view === 'changelog' ? 'page' : null,
+            onclick: () => {
+              state.view = 'changelog';
+              state.articleId = null;
+              window.location.hash = '#/changelog';
+              render();
+              window.scrollTo({ top: 0, behavior: 'smooth' });
+            },
+          }, [
+            t('changelog'),
+            el('span', { class: 'cat-count', text: RELEASES[0].version }),
+          ])
+        );
         nav.replaceChildren(...buttons);
       }
 
@@ -1609,6 +1825,7 @@
         document.getElementById('feed-view').hidden = false;
         document.getElementById('detail-view').hidden = true;
         document.getElementById('about-view').hidden = true;
+        document.getElementById('changelog-view').hidden = true;
 
         const headingEyebrow = document.getElementById('heading-eyebrow');
         const headingTitle = document.getElementById('heading-title');
@@ -1785,6 +2002,7 @@
         document.getElementById('feed-view').hidden = true;
         document.getElementById('detail-view').hidden = false;
         document.getElementById('about-view').hidden = true;
+        document.getElementById('changelog-view').hidden = true;
 
         const root = document.getElementById('detail-view');
         const item = (state.dataset?.items || []).find((entry) => entry.id === state.articleId);
@@ -1976,6 +2194,7 @@
         document.getElementById('feed-view').hidden = true;
         document.getElementById('detail-view').hidden = true;
         document.getElementById('about-view').hidden = false;
+        document.getElementById('changelog-view').hidden = true;
 
         const sections = (COPY[state.lang] || COPY['zh-Hant']).about_sections;
         const root = document.getElementById('about-view');
@@ -2022,6 +2241,75 @@
         );
       }
 
+      function renderChangelogView() {
+        document.getElementById('feed-view').hidden = true;
+        document.getElementById('detail-view').hidden = true;
+        document.getElementById('about-view').hidden = true;
+        document.getElementById('changelog-view').hidden = false;
+
+        const root = document.getElementById('changelog-view');
+        const entries = RELEASES.map((release) => {
+          const titleText = release.title[state.lang] || release.title['zh-Hant'];
+          const points = release.highlights[state.lang] || release.highlights['zh-Hant'];
+          const commitsNode = release.commits.length
+            ? el('div', { class: 'commit-links' }, release.commits.map((sha) =>
+                el('a', {
+                  class: 'commit-chip',
+                  href: `${REPO_URL}/commit/${sha}`,
+                  target: '_blank',
+                  rel: 'noopener noreferrer',
+                  text: `${sha} ↗`,
+                })
+              ))
+            : null;
+          return el('li', { class: 'changelog-entry' }, [
+            el('div', { class: 'changelog-meta' }, [
+              el('span', { class: 'version-badge', text: release.version }),
+              el('time', { datetime: release.date, text: release.date }),
+            ]),
+            el('h2', { text: titleText }),
+            el('ul', { class: 'changelog-points' }, points.map((pt) => el('li', { text: pt }))),
+            commitsNode,
+          ]);
+        });
+
+        root.replaceChildren(
+          el('div', { class: 'changelog-layout' }, [
+            el('header', { class: 'changelog-header' }, [
+              el('p', { class: 'eyebrow', text: t('changelog_eyebrow') }),
+              el('h1', {}, [
+                t('changelog_title_1'),
+                el('em', { text: t('changelog_title_2') }),
+              ]),
+              el('p', { class: 'changelog-lede', text: t('changelog_lede') }),
+            ]),
+            el('div', {}, [
+              el('ol', { class: 'changelog-list' }, entries),
+              el('div', { class: 'about-links' }, [
+                el('button', {
+                  type: 'button',
+                  class: 'button primary',
+                  text: t('back_latest'),
+                  onclick: () => {
+                    state.view = 'feed';
+                    window.location.hash = '#/';
+                    render();
+                    window.scrollTo({ top: 0, behavior: 'smooth' });
+                  },
+                }),
+                el('a', {
+                  class: 'button secondary',
+                  href: `${REPO_URL}/commits/main`,
+                  target: '_blank',
+                  rel: 'noopener noreferrer',
+                  text: t('changelog_commits_cta'),
+                }),
+              ]),
+            ]),
+          ])
+        );
+      }
+
       function render() {
         updateStaticChrome();
         renderCategoryNav();
@@ -2029,6 +2317,7 @@
         renderTrending();
         if (state.view === 'detail') renderDetailView();
         else if (state.view === 'about') renderAboutView();
+        else if (state.view === 'changelog') renderChangelogView();
         else renderFeedView();
       }
 

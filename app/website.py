@@ -299,6 +299,82 @@ def about(request: Request):
     return render(request, "about.html", title=i18n.t("approach", lang) + " — NewsWire", description=i18n.t("about_description", lang))
 
 
+CHANGELOG_RELEASES = (
+    {
+        "version": "v1.5.0",
+        "date": "2026-12-06",
+        "title": ("新增「版本歷程」導覽與頁面", "Added Version History navigation & timeline page"),
+        "highlights": (
+            ("於主導覽列「全部新聞、政治、財經、股市、工程、時事」之後新增「版本歷程」頁籤。", "Added the Version history tab in the main navigation right after All news and the five category desks."),
+            ("以時間軸呈現 NewsWire 各版本演進、發布日期與重點更新。", "Displays chronological release milestones, dates, and key updates."),
+        ),
+    },
+    {
+        "version": "v1.4.0",
+        "date": "2026-12-06",
+        "title": ("GitHub Pages 即時新聞閱讀站與每 5 分鐘自動爬蟲", "Live GitHub Pages news site & 5-minute automated RSS crawler"),
+        "highlights": (
+            ("GitHub Pages 升級為完整 NewsWire 新聞閱讀介面，並透過 GitHub Actions 每 5 分鐘自動抓取公開 RSS 來源並部署。", "Upgraded GitHub Pages into the full NewsWire news reader with a 5-minute GitHub Actions RSS crawler and deployment."),
+            ("後端預設抓取間隔 FETCH_INTERVAL_MINUTES 調整為 5 分鐘。", "Updated backend default FETCH_INTERVAL_MINUTES to 5 minutes."),
+        ),
+    },
+    {
+        "version": "v1.3.0",
+        "date": "2026-12-06",
+        "title": ("改以 GitHub 作為網站入口並清理外部託管連結", "Migrated website entry to GitHub & cleaned external hosting links"),
+        "highlights": (
+            ("移除外部自動轉址，直接以 GitHub Pages 與 GitHub 版本庫作為入口，並清理舊有外部連結。", "Removed external redirects, switched entry to GitHub, and cleaned legacy external hosting links."),
+        ),
+    },
+    {
+        "version": "v1.2.0",
+        "date": "2026-11-17",
+        "title": ("離線中英雙語新聞標題與三點摘要", "Offline bilingual headlines & three-point summaries"),
+        "highlights": (
+            ("新增離線 OPUS-MT／Argos 翻譯與 OpenCC 繁體轉換快取表（article_translations），不呼叫外部付費 LLM API。", "Added offline OPUS-MT/Argos translation with OpenCC Traditional Chinese conversion in article_translations without external LLM APIs."),
+        ),
+    },
+    {
+        "version": "v1.1.0",
+        "date": "2026-11-16",
+        "title": ("繁中／英文介面切換與自動本地新聞處理", "Bilingual UI & automated deterministic local processing"),
+        "highlights": (
+            ("提供繁體中文（zh-Hant）與英文（en）介面切換，並啟用 LOCAL_AUTO_PROCESS 本地規則摘要處理。", "Introduced Traditional Chinese and English UI switching and enabled LOCAL_AUTO_PROCESS deterministic processing."),
+        ),
+    },
+    {
+        "version": "v1.0.0",
+        "date": "2026-11-13",
+        "title": ("NewsWire 初始架構與持久資料庫上線", "Initial NewsWire architecture & durable MySQL persistence"),
+        "highlights": (
+            ("建立 FastAPI／SQLAlchemy 後端、五個公開 RSS 來源抓取、24 小時 TF-IDF 去重與直接 MySQL 持久化。", "Built the FastAPI/SQLAlchemy backend, five public RSS feeds, 24-hour TF-IDF deduplication, and direct MySQL persistence."),
+        ),
+    },
+)
+
+
+@router.get("/changelog", response_class=HTMLResponse, name="website_changelog")
+def changelog(request: Request):
+    lang = i18n.resolve_language(request)
+    idx = 1 if lang == "en" else 0
+    localized = [
+        {
+            "version": entry["version"],
+            "date": entry["date"],
+            "title": entry["title"][idx],
+            "highlights": [bullet[idx] for bullet in entry["highlights"]],
+        }
+        for entry in CHANGELOG_RELEASES
+    ]
+    return render(
+        request,
+        "changelog.html",
+        title=i18n.t("changelog", lang) + " — NewsWire",
+        description=i18n.t("changelog_description", lang),
+        releases=localized,
+    )
+
+
 def route_manifest() -> dict:
     """Derive page declarations from the router, expanding the five real desks."""
     titles = {"website_home": "Latest briefing — NewsWire", "website_about": "Our approach — NewsWire", "website_detail": "News briefing — NewsWire"}
