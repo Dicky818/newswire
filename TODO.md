@@ -48,3 +48,9 @@ Publication of version 56e4df396f8df2e2681366663816a6000240bcfd succeeded at htt
 MySQL-backed Preview 的繁中與英文詳頁、100 篇列表均為 HTTP 200，沒有翻譯準備中提示；選定語言的 title／OG／Twitter 一致，原文展開保留三點，route manifest 仍為 8 種頁面，原始 API 回傳 100 篇。每小時回呼已接上有界離線準備，啟用／關閉／模型失敗／worker thread 均有整合測試。唯讀 review 發現英文夾中文地名判定問題，已修正並加入回歸測試。
 
 兩個固定模型在乾淨目錄從 CDN 鏡像安裝並驗證相同上游 SHA-256 成功；部署模型權重不提交 Git，建置期安裝。以上屬實作、資料庫與 Preview 證據；新版正式站的發布完成狀態由已啟用的自動發布面板回報，不把 Git 保存等同發布成功。
+
+## 2026-12-06 GitHub Pages 網站入口
+
+- [x] 為已啟用、以 main 根目錄作為來源的 GitHub Pages 增加 index.html，使訪客不再看到 README，而能前往現有 NewsWire 動態網站；保留無自動轉址時的明確連結。GitHub Pages 不執行 Python、MySQL 或排程，網站內容、繁中／英文切換及每小時更新仍由現有動態服務提供。不得變更既有正式網站的可見性或洩露憑證。
+
+入口與既有網站的 78 項隔離測試通過。正式 GitHub Pages 是否已套用新版本，仍以 GitHub 的建置結果與線上首頁回應為準。
