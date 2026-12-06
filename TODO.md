@@ -49,8 +49,7 @@ MySQL-backed Preview 的繁中與英文詳頁、100 篇列表均為 HTTP 200，�
 
 兩個固定模型在乾淨目錄從 CDN 鏡像安裝並驗證相同上游 SHA-256 成功；部署模型權重不提交 Git，建置期安裝。以上屬實作、資料庫與 Preview 證據；新版正式站的發布完成狀態由已啟用的自動發布面板回報，不把 Git 保存等同發布成功。
 
-## 2026-12-06 GitHub Pages 網站入口
+## 2026-12-06 GitHub Pages 改以 GitHub 作為專案入口
 
-- [x] 為已啟用、以 main 根目錄作為來源的 GitHub Pages 增加 index.html，使訪客不再看到 README，而能前往現有 NewsWire 動態網站；保留無自動轉址時的明確連結。GitHub Pages 不執行 Python、MySQL 或排程，網站內容、繁中／英文切換及每小時更新仍由現有動態服務提供。不得變更既有正式網站的可見性或洩露憑證。
-
-入口與既有網站的 78 項隔離測試通過。正式 GitHub Pages 是否已套用新版本，仍以 GitHub 的建置結果與線上首頁回應為準。
+- [x] 移除 `index.html` 的 Manus 自動轉址與 `manus.space` 連結，改為以 GitHub（`https://github.com/Dicky818/newswire`）作為入口的專案導覽頁，提供 README、部署、來源與雙語模型文件連結及本機啟動指引。
+- [x] 清理網站設定、前端文案與文件中的 Manus 入口與外部連結（`app.config.ts` 改用本地 `/assets/favicon.svg`、`Dockerfile` 移除寫死的 `PUBLIC_SITE_URL=https://newswire-qbwe2ady.manus.space`、`app/i18n.py` 編輯理念頁移除 Manus 字樣、更新 `README.md` 與 `DEPLOYMENT.md`），並保留現有後端 API 與測試相容。

@@ -9,6 +9,7 @@ COPY scripts ./scripts
 RUN pip install --no-cache-dir -r requirements.lock && pip install --no-cache-dir --no-deps . && python scripts/prepare_translation_models.py --output-dir /app/translation_models && mkdir -p /app/data && chown -R 10001:10001 /app
 ENV HOME=/app/data
 USER 10001:10001
-ENV PUBLIC_SITE_URL=https://newswire-qbwe2ady.manus.space
+# Set PUBLIC_SITE_URL at runtime to the actual canonical HTTPS origin when deploying.
+ENV PUBLIC_SITE_URL=""
 EXPOSE 3000
 CMD ["sh", "-c", "exec uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-3000} --workers 1 --proxy-headers"]

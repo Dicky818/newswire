@@ -163,7 +163,7 @@ MESSAGES = {
     "about_2_b": ("摘要分析以現有文章文字或 RSS 資料為本。僅使用 RSS 的簡報會明確標示。來源可能不完整、無法存取，或日後修正；摘要並非獨立查證，也不能取代閱讀原始報導。", "Summary analysis is grounded in available article text or RSS material. RSS-only briefings are clearly labeled. A source can be incomplete, unavailable or later corrected; a summary is not independent verification, and it is not a substitute for reading the original reporting."),
     "about_3_label": ("03 / 透明分析", "03 / Transparent analysis"),
     "about_3_title": ("不呼叫外部大型語言模型 API，不提供個人化推薦。", "No external LLM API. No personalized recommendations."),
-    "about_3_a": ("後端不呼叫外部大型語言模型 API。處理可使用本機、規則式自然語言處理，或透過已驗證的 Manus 審閱流程提供結構化分析。網站只讀取已處理紀錄，不會生成分析或啟動處理流程。", "The backend does not call an external LLM API. Processing can use local, deterministic NLP or structured analyses supplied through the authenticated Manus review workflow. The website only reads processed records; it does not generate analysis or trigger the pipeline."),
+    "about_3_a": ("後端不呼叫外部大型語言模型 API。處理可使用本機、規則式自然語言處理，或透過已驗證的審閱流程寫入結構化分析。網站只讀取已處理紀錄，不會生成分析或啟動處理流程。", "The backend does not call an external LLM API. Processing can use local, deterministic NLP or structured analyses supplied through the authenticated review workflow. The website only reads processed records; it does not generate analysis or trigger the pipeline."),
     "about_3_b": ("財經與股市新聞可能包含以來源為本的情緒標籤。股市新聞也可能辨識相關股票代號。這些資訊用於描述背景，並非投資建議或預測。", "Finance and stock-market stories may include a source-based sentiment label. Stock-market stories may also identify related tickers. These are descriptive context, not investment advice or predictions."),
     "about_4_label": ("04 / 時間，而非注意力", "04 / Time, not attention"),
     "about_4_title": ("一份看得懂的新聞專線。", "A wire you can understand."),

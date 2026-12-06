@@ -46,24 +46,20 @@ Database contract tests use isolated SQLite, compiled MySQL DDL and mocked conne
 
 ## Published project and news updates
 
-The hosted address is https://newswire-qbwe2ady.manus.space. The first successful deployment was confirmed on 13 November 2026. Hosting is observed as on-demand: the address and MySQL data persist, but the first request after idle sleep may experience a cold start. No paid always-on hosting or custom domain was purchased. The first publication is owner-only by platform default; select **Public** in the publication card for access by other visitors. This access setting is separate from publication and database persistence.
+Configure `PUBLIC_SITE_URL` at runtime to the actual canonical HTTPS origin where you deploy the container (the Dockerfile leaves `PUBLIC_SITE_URL` empty by default so canonical, Open Graph and Twitter metadata never point to an unintended third-party host). GitHub Pages (`index.html`) acts strictly as the static GitHub project entry page (`https://dicky818.github.io/newswire/` -> `https://github.com/Dicky818/newswire`) and does not link or redirect to `manus.space`.
 
-The production image uses the confirmed hosted origin for canonical, Open Graph and Twitter metadata. If a custom domain is configured later, update `PUBLIC_SITE_URL` to that actual canonical HTTPS origin.
+The registered RSS job uses callback `/api/scheduled/rss` with cron `0 0 * * * *` (UTC, hourly). Production ingestion runs fetch plus deterministic local processing (`LOCAL_AUTO_PROCESS=true`). Valid pending articles are classified and receive exactly three extractive summary bullets before becoming visible as processed news. Already processed editorial records are preserved. Insufficient source text remains pending with a reason rather than fabricated analysis. New articles receive priority so old insufficient-text records do not block an hourly update. This processing calls no external paid LLM APIs. Local/development configuration retains an explicit opt-in default.
 
-The registered RSS job is `rss-fetch`, task UID `FZgJcAcmPnSHG3kmEF4VgM`, cron `0 0 * * * *` (UTC), with callback `/api/scheduled/rss`. On 16 November 2026 the existing job was updated from every 30 minutes to once per hour, without creating another schedule. The returned task UID remains stored in MySQL and verified through the platform identity lookup. Prior scheduled fetches have returned HTTP 200; the latest inspected successful run finished at 2026-11-16T05:31:57Z. View run results in the project's Schedules panel.
-
-The 16 November request also changes production ingestion from fetch-only to fetch plus deterministic local processing (`LOCAL_AUTO_PROCESS=true`). Valid pending articles are classified and receive exactly three extractive summary bullets before becoming visible as processed news. Already processed Manus articles are preserved. Insufficient source text remains pending with a reason rather than fabricated analysis. New articles receive priority so old insufficient-text records do not block an hourly update. This processing calls neither Manus agents nor external paid LLM APIs. Local/development configuration retains an explicit opt-in default.
-
-For future updates, open this website project so its saved `PIPELINE_TOKEN` is injected server-side. Once the site is public, run these commands from the project workspace. Never put the token into chat, source control, a browser query string or a shell command literal:
+For future updates, run these commands against your deployed server (or local `http://127.0.0.1:8000`) with `PIPELINE_TOKEN` configured server-side. Never put the token into chat, source control, a browser query string or a shell command literal:
 
 ```sh
-python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space fetch --max-per-feed 5
-python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space pending --output /tmp/pending.json
-# Manus reads that queue and produces validated JSON; it does not call an external LLM API.
-python scripts/newsctl.py --base-url https://newswire-qbwe2ady.manus.space apply --file /tmp/manus_analysis.json
+python scripts/newsctl.py --base-url https://news.example.com fetch --max-per-feed 5
+python scripts/newsctl.py --base-url https://news.example.com pending --output /tmp/pending.json
+# Review that queue and produce validated JSON without calling an external LLM API.
+python scripts/newsctl.py --base-url https://news.example.com apply --file /tmp/analysis.json
 ```
 
-Alternatively explicitly run `newsctl.py --base-url <site-url> local --limit 100` for deterministic local analysis. While the site is owner-only, direct external CLI calls encounter the platform access gate before the application's pipeline-token check; use the project's local server endpoint or choose Public in the publication card rather than bypassing the access gate.
+Alternatively explicitly run `newsctl.py --base-url <site-url> local --limit 100` for deterministic local analysis.
 
 ## Bilingual article content (17 November 2026)
 

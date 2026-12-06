@@ -2,13 +2,13 @@
 
 網站保留 Python 3.10+／FastAPI／SQLAlchemy 架構，正式部署直接連線至網站專屬的 MySQL 資料庫，不使用 Supabase PostgreSQL 或資料庫代理。SQLite 保留為本地相容模式。RSS 抓取使用 feedparser，正文清洗使用 trafilatura，24 小時去重使用 scikit-learn TF-IDF 與餘弦相似度。系統不包含也不呼叫 OpenAI 或其他付費 LLM API，不需要任何 LLM API Key。
 
-新聞可由本地規則／抽取式 NLP 處理，也可由 Manus 讀取 pending 隊列後直接分析，經過 Pydantic 驗證再批次寫回。`processed_by` 分別記錄 `local_rules` 或 `manus`。公開查詢不使用使用者歷史、画像或推薦分數，固定按 `fetched_at DESC, id DESC` 排序。
+新聞可由本地規則／抽取式 NLP 處理，也可由已驗證的審閱管線讀取 pending 隊列並經過 Pydantic 驗證後批次寫回。`processed_by` 欄位為相容既有資料而分別記錄 `local_rules` 或 `manus`。公開查詢不使用使用者歷史、画像或推薦分數，固定按 `fetched_at DESC, id DESC` 排序。
 
 ## GitHub Pages 網站入口
 
-[GitHub Pages 首頁](https://dicky818.github.io/newswire/)使用根目錄的 `index.html` 自動導向 [NewsWire 動態網站](https://newswire-qbwe2ady.manus.space/)，並提供手動開啟連結。網址列會變成動態網站的網址；這個入口不是獨立的 GitHub Pages 新聞服務，也不會在 GitHub Pages 執行 Python 或資料庫。分類、新聞、雙語翻譯及每小時更新仍由原有後端提供。
+[GitHub Pages 首頁](https://dicky818.github.io/newswire/)直接以根目錄的 `index.html` 作為 [NewsWire GitHub 專案](https://github.com/Dicky818/newswire)的入口與導覽頁，不再跳轉或連結至任何 Manus 託管網址。頁面提供 GitHub 版本庫主頁、文件（`README.md`、`DEPLOYMENT.md`、`SOURCES.md`、`TRANSLATION_MODELS.md`）以及本機啟動指引。
 
-動態網站維持既有存取設定，若仍為僅擁有者可見，訪客會需要適當的登入與授權。若要供大眾訪問，請由網站擁有者在 Manus 的發布結果卡片選擇 **Change visibility** 並設定為 Public。GitHub 版本庫與網站的可見性是兩個不同設定。
+GitHub Pages 僅託管靜態入口頁，不會執行 Python 伺服器、SQLite／MySQL 資料庫或定時抓取排程；完整動態新聞網站與 API 請於本機或自有主機部署執行。
 
 ## 專案結構
 
