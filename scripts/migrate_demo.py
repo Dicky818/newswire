@@ -32,6 +32,28 @@ class MigrationError(RuntimeError):
     """A safe operator-facing error that contains no DSN or article payload."""
 
 
+_LEGACY_CATEGORY_MAP = {
+    'Politics': 'Geopolitics',
+    'Current Affairs': 'Geopolitics',
+    'Finance': 'Central Banks & Macro',
+    'Engineering': 'Semiconductors & AI',
+}
+
+
+def _migrate_legacy_category(row: dict) -> None:
+    cat = row.get('primary_category')
+    if not cat:
+        return
+    if cat in _LEGACY_CATEGORY_MAP:
+        row['primary_category'] = _LEGACY_CATEGORY_MAP[cat]
+    elif cat == 'Stock Market':
+        tickers = row.get('related_tickers') or []
+        if any(str(t).upper().endswith('.HK') for t in tickers):
+            row['primary_category'] = 'HK Stocks'
+        else:
+            row['primary_category'] = 'US Stocks'
+
+
 def _decode_rows(connection, table):
     column_names = [column.name for column in table.columns]
     available = {row[1] for row in connection.execute(f'PRAGMA table_info({table.name})')}
@@ -59,6 +81,8 @@ def _decode_rows(connection, table):
             length = getattr(column.type, 'length', None)
             if length and isinstance(row[column.name], str) and len(row[column.name]) > length:
                 raise MigrationError('Source string exceeds a target column limit')
+        if table is News.__table__:
+            _migrate_legacy_category(row)
         if not isinstance(row['id'], int) or row['id'] < 1:
             raise MigrationError('Source IDs must be positive integers')
     return rows
