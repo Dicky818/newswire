@@ -1,0 +1,177 @@
+{
+  "version": 1,
+  "urls": {
+    "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm": "2026-12-24T17:45:34.892791Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm": "2026-12-24T17:45:34.892791Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm": "2026-12-24T17:45:34.892791Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1882717-20261224.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/crpddvjpyx50o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cqdrrd642v36o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cm200p74pq3eo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cxj004drvqj2o": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cmvggevxrdzno": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c65yyrjn18vno": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cr200g58l81yo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cw0779pndgngo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/crz66w6djndjo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/c61wwn10n12eo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cmgeey2y7458o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o": "2026-12-24T17:45:34.892791Z",
+    "https://www.bbc.co.uk/news/articles/crd66qdx25e7o": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/sports/2026/12/24/man-city-arsenal-footballers-top-list-of-most-matches-and-minutes-in-2026?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240364.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240358.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240357.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240354.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240348.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240341.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240340.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240325.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240306.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://www.cna.com.tw/news/aopl/202612240286.aspx": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/": "2026-12-24T17:45:34.892791Z",
+    "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261218221246.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261215225746.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261215010444.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261213035442.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261213004654.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261213004652.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261211205618.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261209235637.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/12/261202080923.htm": "2026-12-24T17:45:34.892791Z",
+    "https://www.sciencedaily.com/releases/2026/11/261129014725.htm": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html": "2026-12-24T17:45:34.892791Z",
+    "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html": "2026-12-24T17:45:34.892791Z"
+  },
+  "feeds": {
+    "ft-markets": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "W/\"2d2d-Zyl9ydXXmNrD8gBMFZY461/2lPQ\""
+    },
+    "yahoo-finance-top": {
+      "consecutive_failures": 1
+    },
+    "gnews-us-stocks": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "rthk-finance-zh": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "\"45e3-66364b4727b27\"",
+      "last_modified": "Thu, 24 Dec 2026 17:40:35 GMT"
+    },
+    "gnews-hk-stocks-zh": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "bbc-business": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "fed-press-releases": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "W/\"3647f3478e91dd1:0\"",
+      "last_modified": "Mon, 21 Dec 2026 21:00:16 GMT"
+    },
+    "ecb-press": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "\"myra-79728093\""
+    },
+    "bbc-world": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "bbc-politics": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "aljazeera-all": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "W/\"64b0f6a6c293b6b43ed63b932ed4ca90\"",
+      "last_modified": "Thu, 24 Dec 2026 17:18:29 GMT"
+    },
+    "cna-international-zh": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "last_modified": "Thu, 24 Dec 2026 15:42:13 GMT"
+    },
+    "ars-technica": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "etag": "\"099d7eb610e16e5a578fe46f68b063a3\"",
+      "last_modified": "Thu, 24 Dec 2026 15:00:23 GMT"
+    },
+    "sciencedaily-computers": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0,
+      "last_modified": "Wed, 23 Dec 2026 17:36:02 GMT"
+    },
+    "oilprice-news": {
+      "last_fetched_at": "2026-12-24T17:45:34.892791Z",
+      "consecutive_failures": 0
+    },
+    "mining-com": {
+      "consecutive_failures": 1
+    }
+  }
+}
