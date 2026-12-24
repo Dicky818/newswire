@@ -26,7 +26,7 @@ def version_one(tmp_path):
         connection.execute(insert(database.schema_versions).values(version=1, applied_at=datetime(2026,1,1)))
     with Session(engine) as session:
         session.add(News(id=7, title='原文', url='https://example.test/original', media_name='Original',
-                         content='原始全文', status='processed', primary_category='Engineering',
+                         content='原始全文', status='processed', primary_category='Semiconductors & AI',
                          importance_level='P2', summary_bullets=['一','二','三'],
                          fetched_at=datetime(2026,1,2), updated_at=datetime(2026,1,3)))
         session.commit()

@@ -1,7 +1,178 @@
 [
-  {"name":"bbc-politics","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/politics/rss.xml","category_hint":"Politics"},
-  {"name":"bbc-business","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/business/rss.xml","category_hint":"Finance"},
-  {"name":"ft-markets","media_name":"Financial Times","url":"https://www.ft.com/markets?format=rss","category_hint":"Stock Market"},
-  {"name":"sciencedaily-construction","media_name":"ScienceDaily","url":"https://www.sciencedaily.com/rss/matter_energy/construction.xml","category_hint":"Engineering"},
-  {"name":"bbc-world","media_name":"BBC News","url":"https://feeds.bbci.co.uk/news/world/rss.xml","category_hint":"Current Affairs"}
+  {
+    "name": "ft-markets",
+    "media_name": "Financial Times",
+    "url": "https://www.ft.com/markets?format=rss",
+    "category_hint": "US Stocks",
+    "lang": "en",
+    "region": "GLOBAL",
+    "tier": "fast",
+    "paywalled": true,
+    "enabled": true
+  },
+  {
+    "name": "yahoo-finance-top",
+    "media_name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/news/rssindex",
+    "category_hint": "US Stocks",
+    "lang": "en",
+    "region": "US",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "gnews-us-stocks",
+    "media_name": "Google News (US Stocks)",
+    "url": "https://news.google.com/rss/search?q=US+stocks+S%26P+500+Nasdaq+earnings&hl=en-US&gl=US&ceid=US:en",
+    "category_hint": "US Stocks",
+    "lang": "en",
+    "region": "US",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "rthk-finance-zh",
+    "media_name": "RTHK 香港電台",
+    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
+    "category_hint": "HK Stocks",
+    "lang": "zh-Hant",
+    "region": "HK",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "gnews-hk-stocks-zh",
+    "media_name": "Google News (港股)",
+    "url": "https://news.google.com/rss/search?q=%E6%B8%AF%E8%82%A1+%E6%81%92%E7%94%9F%E6%8C%87%E6%95%B8+%E6%B8%AF%E4%BA%A4%E6%89%80&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "category_hint": "HK Stocks",
+    "lang": "zh-Hant",
+    "region": "HK",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "bbc-business",
+    "media_name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+    "category_hint": "Central Banks & Macro",
+    "lang": "en",
+    "region": "UK",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "fed-press-releases",
+    "media_name": "Federal Reserve",
+    "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+    "category_hint": "Central Banks & Macro",
+    "lang": "en",
+    "region": "US",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "ecb-press",
+    "media_name": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/rss/press.html",
+    "category_hint": "Central Banks & Macro",
+    "lang": "en",
+    "region": "EU",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "bbc-world",
+    "media_name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "category_hint": "Geopolitics",
+    "lang": "en",
+    "region": "GLOBAL",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "bbc-politics",
+    "media_name": "BBC News",
+    "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+    "category_hint": "Geopolitics",
+    "lang": "en",
+    "region": "UK",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "aljazeera-all",
+    "media_name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "category_hint": "Geopolitics",
+    "lang": "en",
+    "region": "ME",
+    "tier": "fast",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "cna-international-zh",
+    "media_name": "中央社 CNA",
+    "url": "https://feeds.feedburner.com/rsscna/intworld",
+    "category_hint": "Geopolitics",
+    "lang": "zh-Hant",
+    "region": "TW",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "ars-technica",
+    "media_name": "Ars Technica",
+    "url": "https://feeds.arstechnica.com/arstechnica/index",
+    "category_hint": "Semiconductors & AI",
+    "lang": "en",
+    "region": "US",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "sciencedaily-computers",
+    "media_name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/rss/computers_math/artificial_intelligence.xml",
+    "category_hint": "Semiconductors & AI",
+    "lang": "en",
+    "region": "GLOBAL",
+    "tier": "slow",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "oilprice-news",
+    "media_name": "OilPrice.com",
+    "url": "https://oilprice.com/rss/main",
+    "category_hint": "Commodities",
+    "lang": "en",
+    "region": "GLOBAL",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  },
+  {
+    "name": "mining-com",
+    "media_name": "Mining.com",
+    "url": "https://www.mining.com/feed/",
+    "category_hint": "Commodities",
+    "lang": "en",
+    "region": "GLOBAL",
+    "tier": "std",
+    "paywalled": false,
+    "enabled": true
+  }
 ]

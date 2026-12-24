@@ -10,7 +10,7 @@ async def test_oversized_rss_url_is_isolated_without_truncation(monkeypatch):
     async def download(client,url):
         return rss
     monkeypatch.setattr(scraper,'download',download)
-    feed=FeedConfig.model_validate({'name':'test','media_name':'Source','url':'https://example.com/rss','category_hint':'Current Affairs'})
+    feed=FeedConfig.model_validate({'name':'test','media_name':'Source','url':'https://example.com/rss','category_hint':'Geopolitics'})
     result=await scraper.collect([feed],1)
     assert result.articles==[]
     assert result.errors[0]['url']==url

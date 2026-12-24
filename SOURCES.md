@@ -1,16 +1,42 @@
-# RSS 來源與使用限制
+# RSS 來源矩陣與使用限制
 
-BBC 官方 RSS 說明提供 Politics、Business 與 World 等頻道，要求清楚標示 BBC News 並遵守其使用條款。[1] ScienceDaily 官方目錄明列 Construction 與 Engineering RSS；它允許有署名與連結的 RSS 整合，但不允許因此公開轉載全文。[2] Financial Times 官方說明提供 RSS 訂閱，其 Markets 公開 RSS 在本次現場可正常解析；RSS 可讀不等於取得文章或商業轉載授權。[3] [4]
+NewsWire 自 Phase 1（`v2.0.0-alpha`）起，將資訊源重構為 **6 大垂直戰情頻道**（`US Stocks` 美股、`HK Stocks` 港股、`Central Banks & Macro` 央行宏觀、`Geopolitics` 地緣政治、`Semiconductors & AI` 半導體AI、`Commodities` 大宗商品），並擴充為 **16 個雙語公開 RSS／Atom 來源**，每個頻道皆配置至少 2 個非付費牆來源。
 
-本次候選 CNBC feed 回傳 403。Investing.com feed 雖可解析，但前兩篇沒有 RSS 摘要，且 robots 不允許正文擷取，因此系統正確跳過空內容，最後改用有摘要的 FT Markets。MarketWatch MarketPulse 候選最新條目已過時，未採用。`demo/feed_verification.json` 保存最終五個預設來源的現場可讀性檢查，`fetch_result.json` 保留第一次嘗試的真實失敗，`fetch_final_result.json` 保存最終設定的抓取結果。
+## 來源清單（對應 `feeds.json`）
 
-`feeds.json` 的 `category_hint` 只用於管理來源，不會決定文章分類。Business 與 Markets 頻道仍可能包含政治或其他內容，實際分類必須依新聞重心決定。來源廣泛、內容混雜的情況不能靠頻道名稱解決。
+| 戰情頻道 | 名稱 | 媒體 | 語系 | 區域 | 頻率分層 | 付費牆 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 美股 (`US Stocks`) | `ft-markets` | Financial Times | `en` | `GLOBAL` | `fast` (5m) | 是（僅作輔助摘錄） |
+| 美股 (`US Stocks`) | `yahoo-finance-top` | Yahoo Finance | `en` | `US` | `fast` (5m) | 否 |
+| 美股 (`US Stocks`) | `gnews-us-stocks` | Google News (US Stocks) | `en` | `US` | `fast` (5m) | 否 |
+| 港股 (`HK Stocks`) | `rthk-finance-zh` | RTHK 香港電台 | `zh-Hant` | `HK` | `fast` (5m) | 否 |
+| 港股 (`HK Stocks`) | `gnews-hk-stocks-zh` | Google News (港股) | `zh-Hant` | `HK` | `fast` (5m) | 否 |
+| 央行宏觀 (`Central Banks & Macro`) | `bbc-business` | BBC News | `en` | `UK` | `fast` (5m) | 否 |
+| 央行宏觀 (`Central Banks & Macro`) | `fed-press-releases` | Federal Reserve | `en` | `US` | `std` (15m) | 否 |
+| 央行宏觀 (`Central Banks & Macro`) | `ecb-press` | European Central Bank | `en` | `EU` | `std` (15m) | 否 |
+| 地緣政治 (`Geopolitics`) | `bbc-world` | BBC News | `en` | `GLOBAL` | `fast` (5m) | 否 |
+| 地緣政治 (`Geopolitics`) | `bbc-politics` | BBC News | `en` | `UK` | `fast` (5m) | 否 |
+| 地緣政治 (`Geopolitics`) | `aljazeera-all` | Al Jazeera | `en` | `ME` | `fast` (5m) | 否 |
+| 地緣政治 (`Geopolitics`) | `cna-international-zh` | 中央社 CNA | `zh-Hant` | `TW` | `std` (15m) | 否 |
+| 半導體AI (`Semiconductors & AI`) | `ars-technica` | Ars Technica | `en` | `US` | `std` (15m) | 否 |
+| 半導體AI (`Semiconductors & AI`) | `sciencedaily-computers` | ScienceDaily | `en` | `GLOBAL` | `slow` (60m) | 否 |
+| 大宗商品 (`Commodities`) | `oilprice-news` | OilPrice.com | `en` | `GLOBAL` | `std` (15m) | 否 |
+| 大宗商品 (`Commodities`) | `mining-com` | Mining.com | `en` | `GLOBAL` | `std` (15m) | 否 |
 
-正文抓取供本地分析使用，系統尊重 robots.txt 並在不允許或無法取得時退回 RSS，不登入或繞過付費牆。公開列表不輸出正文；詳細接口在 `PUBLIC_FULL_TEXT=false`（預設）時將正文置空，只提供摘要與原文連結。商用前應逐一確認各媒體授權、擷取頻率與資料保存政策；必要時更換為已取得授權的來源。本演示不是商用內容授權，也不应將演示資料視為已獲獨立查核的新聞事實。
+## 合規與使用原則
+
+1. `feeds.json` 的 `category_hint` 僅作為來源管理與頻率參考；實際文章分類一律由 `app/processor.py` 依新聞內文決定。
+2. 系統嚴格遵守 `robots.txt`、`ETag`／`If-Modified-Since` 條件式請求與公網 SSRF 檢查；**不登入、不繞過付費牆或防爬驗證**。
+3. 公開列表與靜態 `data/news.json` 不輸出全文 `content`（`PUBLIC_FULL_TEXT=false`）；僅提供三點客觀摘要、去重來源清單與原始報導連結。
+4. 追蹤參數（`utm_*`、`syn-*`、`at_*`、`fbclid`、`gclid`、`ref`、`ocid`）將於正規化階段自動移除，維持連結整潔與去重準確。
+5. 商用前應逐一確認各媒體授權、擷取頻率與資料保存政策；本專案展示資料不構成商用授權或投資建議。
+6. 後續新增或替換來源請使用 `.agents/skills/newswire-feed-onboarder/SKILL.md` 執行探測與評估。
 
 **References**
 
-[1]: https://www.bbc.co.uk/news/10628494 "BBC News feeds and attribution requirements"
-[2]: https://www.sciencedaily.com/newsfeeds.htm "ScienceDaily RSS feeds and syndication restrictions"
-[3]: https://help.ft.com/faq/email-alerts-and-contact-preferences/what-is-myft-rss-feed/ "Financial Times official RSS help"
-[4]: https://www.ft.com/markets?format=rss "Financial Times Markets public RSS"
+- BBC News RSS: https://www.bbc.co.uk/news/10628494
+- ScienceDaily RSS: https://www.sciencedaily.com/newsfeeds.htm
+- Financial Times RSS: https://help.ft.com/faq/email-alerts-and-contact-preferences/what-is-myft-rss-feed/
+- Federal Reserve Feeds: https://www.federalreserve.gov/feeds/feeds.htm
+- European Central Bank RSS: https://www.ecb.europa.eu/home/html/rss.en.html
+- RTHK RSS: https://rthk.hk/about/rss.htm

@@ -25,11 +25,24 @@ from pydantic import (
 class Category(str, Enum):
     """Canonical English primary categories, matching database constraints."""
 
-    POLITICS = "Politics"
-    FINANCE = "Finance"
-    STOCK_MARKET = "Stock Market"
-    ENGINEERING = "Engineering"
-    CURRENT_AFFAIRS = "Current Affairs"
+    US_STOCKS = "US Stocks"
+    HK_STOCKS = "HK Stocks"
+    MACRO_CB = "Central Banks & Macro"
+    GEOPOLITICS = "Geopolitics"
+    SEMIS_AI = "Semiconductors & AI"
+    COMMODITIES = "Commodities"
+
+
+FINANCIAL_CATEGORIES = (
+    Category.US_STOCKS,
+    Category.HK_STOCKS,
+    Category.MACRO_CB,
+    Category.COMMODITIES,
+)
+EQUITY_CATEGORIES = (
+    Category.US_STOCKS,
+    Category.HK_STOCKS,
+)
 
 
 class Importance(str, Enum):
@@ -108,20 +121,21 @@ class AnalysisUpdate(APIModel):
     @model_validator(mode="after")
     def validate_category_fields(self) -> Self:
         """Require financial sentiment and stock tickers only where applicable."""
-        financial = self.primary_category in (Category.FINANCE, Category.STOCK_MARKET)
+        financial = self.primary_category in FINANCIAL_CATEGORIES
         if financial and self.market_sentiment is None:
             raise ValueError(
-                "market_sentiment is required and nonnull for Finance and Stock Market"
+                "market_sentiment is required and nonnull for US Stocks, HK Stocks, "
+                "Central Banks & Macro, and Commodities"
             )
         if not financial and self.market_sentiment is not None:
             raise ValueError("market_sentiment must be null for nonfinancial categories")
-        if self.primary_category == Category.STOCK_MARKET:
+        if self.primary_category in EQUITY_CATEGORIES:
             if self.related_tickers is None:
                 raise ValueError(
-                    "related_tickers is required for Stock Market; use [] if unknown"
+                    "related_tickers is required for US Stocks and HK Stocks; use [] if unknown"
                 )
         elif self.related_tickers is not None:
-            raise ValueError("related_tickers must be null outside Stock Market")
+            raise ValueError("related_tickers must be null outside US Stocks and HK Stocks")
         return self
 
 

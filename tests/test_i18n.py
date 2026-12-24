@@ -93,7 +93,7 @@ def test_category_ui(locale_client, news_factory, lang, slug, name):
 
 
 @pytest.mark.parametrize("lang", i18n.LANGUAGES)
-@pytest.mark.parametrize("path", ["/", "/about", "/category/engineering"])
+@pytest.mark.parametrize("path", ["/", "/about", "/category/semiconductors-ai"])
 def test_language_specific_seo(locale_client, monkeypatch, lang, path):
     monkeypatch.setenv("PUBLIC_SITE_URL", "https://news.example.test")
     response = locale_client.get(path, params={"lang": lang}, headers={"Host": "secret.internal", "X-Forwarded-Host": "evil.test"})
@@ -105,14 +105,14 @@ def test_language_specific_seo(locale_client, monkeypatch, lang, path):
     for code in i18n.LANGUAGES:
         assert doc.one("link", rel="alternate", hreflang=code).attrs["href"] == f"https://news.example.test{path}?lang={code}"
     assert doc.one("link", rel="alternate", hreflang="x-default").attrs["href"].endswith("lang=zh-Hant")
-    assert doc.one("meta", name="description").attrs["content"] == i18n.t("about_description" if path == "/about" else "category_description" if path.startswith("/category") else "description", lang, category=i18n.t("category.Engineering", lang))
+    assert doc.one("meta", name="description").attrs["content"] == i18n.t("about_description" if path == "/about" else "category_description" if path.startswith("/category") else "description", lang, category=i18n.t("category.Semiconductors & AI", lang))
     assert "secret.internal" not in response.text and "evil.test" not in response.text
 
 
 @pytest.mark.parametrize("lang", i18n.LANGUAGES)
 def test_filters_pages_detail_and_toggle_preserved(locale_client, news_factory, lang):
     articles = [news_factory(importance_level="P1", title=f"Bridge report {n}") for n in range(4)]
-    params = {"lang": lang, "category": "Engineering", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "Bridge", "exclude_keywords": "rumor", "page": "2", "limit": "1"}
+    params = {"lang": lang, "category": "Semiconductors & AI", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "Bridge", "exclude_keywords": "rumor", "page": "2", "limit": "1"}
     doc = html_response(locale_client.get("/", params=params))
     assert doc.news_ids == [articles[2].id]
     assert doc.one("input", name="page").attrs["value"] == "2"
@@ -166,7 +166,7 @@ def test_missing_pages_bilingual(locale_client, lang, path, key):
 
 @pytest.mark.parametrize("lang", i18n.LANGUAGES)
 def test_detail_ui_sentiment_and_original_content(locale_client, news_factory, lang):
-    item = news_factory(primary_category="Stock Market", market_sentiment="利好", content_origin="rss", published_at=None, entities=[], related_tickers=[])
+    item = news_factory(primary_category="US Stocks", market_sentiment="利好", content_origin="rss", published_at=None, entities=[], related_tickers=[])
     doc = html_response(locale_client.get(f"/news/{item.id}", params={"lang": lang}))
     assert doc.one("h1").text == item.title
     summary = doc.one("ul", **{"class": "summary-bullets"})

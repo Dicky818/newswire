@@ -19,7 +19,7 @@ import trafilatura
 from .config import Settings, FeedConfig
 
 logger = logging.getLogger(__name__)
-USER_AGENT = 'ManusNewsBackend/1.0 (+RSS aggregation; local research)'
+USER_AGENT = 'NewsWireCrawler/1.0 (+https://github.com/Dicky818/newswire; RSS aggregation)'
 
 @dataclass
 class ScrapedArticle:
@@ -45,10 +45,12 @@ def clean_rss_text(raw: str) -> str:
     # html2txt expects a document, not an isolated inline fragment.
     return trafilatura.html2txt('<html><body>' + raw + '</body></html>').strip()
 
+TRACKING_EXACT = {'fbclid', 'gclid', 'ref', 'ocid'}
+
 def canonical_url(url: str) -> str:
     parts = urlsplit(url.strip())
     params = [(k,v) for k,v in parse_qsl(parts.query, keep_blank_values=True)
-              if not k.lower().startswith('utm_') and k.lower() not in {'fbclid','gclid'}]
+              if not k.lower().startswith(('utm_', 'syn-', 'at_')) and k.lower() not in TRACKING_EXACT]
     return urlunsplit((parts.scheme.lower(),parts.netloc.lower(),parts.path or '/',urlencode(params),''))
 
 async def check_public_url(url: str):

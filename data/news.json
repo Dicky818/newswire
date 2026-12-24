@@ -1,41 +1,168 @@
 {
-  "generated_at": "2026-12-06T05:20:25.153948Z",
+  "schema_version": 2,
+  "generated_at": "2026-12-24T17:37:35.792554Z",
   "last_crawl_at": "2026-11-13T01:40:50.867076Z",
   "crawl_interval_minutes": 5,
   "source_repo": "https://github.com/Dicky818/newswire",
+  "sort_default": "composite_heat",
   "feeds": [
     {
-      "name": "bbc-politics",
-      "media_name": "BBC News",
-      "category_hint": "Politics",
+      "name": "ft-markets",
+      "media_name": "Financial Times",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "yahoo-finance-top",
+      "media_name": "Yahoo Finance",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "US",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "gnews-us-stocks",
+      "media_name": "Google News (US Stocks)",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "US",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "rthk-finance-zh",
+      "media_name": "RTHK 香港電台",
+      "category_hint": "HK Stocks",
+      "lang": "zh-Hant",
+      "region": "HK",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "gnews-hk-stocks-zh",
+      "media_name": "Google News (港股)",
+      "category_hint": "HK Stocks",
+      "lang": "zh-Hant",
+      "region": "HK",
+      "tier": "fast",
       "status": "scheduled",
       "fetched": 0
     },
     {
       "name": "bbc-business",
       "media_name": "BBC News",
-      "category_hint": "Finance",
+      "category_hint": "Central Banks & Macro",
+      "lang": "en",
+      "region": "UK",
+      "tier": "fast",
       "status": "scheduled",
       "fetched": 0
     },
     {
-      "name": "ft-markets",
-      "media_name": "Financial Times",
-      "category_hint": "Stock Market",
+      "name": "fed-press-releases",
+      "media_name": "Federal Reserve",
+      "category_hint": "Central Banks & Macro",
+      "lang": "en",
+      "region": "US",
+      "tier": "std",
       "status": "scheduled",
       "fetched": 0
     },
     {
-      "name": "sciencedaily-construction",
-      "media_name": "ScienceDaily",
-      "category_hint": "Engineering",
+      "name": "ecb-press",
+      "media_name": "European Central Bank",
+      "category_hint": "Central Banks & Macro",
+      "lang": "en",
+      "region": "EU",
+      "tier": "std",
       "status": "scheduled",
       "fetched": 0
     },
     {
       "name": "bbc-world",
       "media_name": "BBC News",
-      "category_hint": "Current Affairs",
+      "category_hint": "Geopolitics",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-politics",
+      "media_name": "BBC News",
+      "category_hint": "Geopolitics",
+      "lang": "en",
+      "region": "UK",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "aljazeera-all",
+      "media_name": "Al Jazeera",
+      "category_hint": "Geopolitics",
+      "lang": "en",
+      "region": "ME",
+      "tier": "fast",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "cna-international-zh",
+      "media_name": "中央社 CNA",
+      "category_hint": "Geopolitics",
+      "lang": "zh-Hant",
+      "region": "TW",
+      "tier": "std",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "ars-technica",
+      "media_name": "Ars Technica",
+      "category_hint": "Semiconductors & AI",
+      "lang": "en",
+      "region": "US",
+      "tier": "std",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "sciencedaily-computers",
+      "media_name": "ScienceDaily",
+      "category_hint": "Semiconductors & AI",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "slow",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "oilprice-news",
+      "media_name": "OilPrice.com",
+      "category_hint": "Commodities",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "std",
+      "status": "scheduled",
+      "fetched": 0
+    },
+    {
+      "name": "mining-com",
+      "media_name": "Mining.com",
+      "category_hint": "Commodities",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "std",
       "status": "scheduled",
       "fetched": 0
     }
@@ -47,9 +174,13 @@
     "existing_urls": 0,
     "processed_updated": 0,
     "skipped": 0,
+    "archived": 0,
     "feeds_ok": 0,
-    "feeds_failed": 0
+    "feeds_failed": 0,
+    "feeds_skipped_tier": 0,
+    "error_count": 0
   },
+  "errors": [],
   "trending": {
     "window_hours": 24,
     "time_basis": "fetched_at",
@@ -60,14 +191,14 @@
     {
       "id": 9,
       "title": "Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep",
-      "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3",
       "media_name": "Financial Times",
       "content_origin": "rss",
       "published_at": "2026-11-12T22:45:07Z",
       "fetched_at": "2026-11-13T01:40:50.867076Z",
       "updated_at": "2026-11-13T01:41:38.432618Z",
       "status": "processed",
-      "primary_category": "Politics",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "政治關係",
         "美國選舉",
@@ -89,23 +220,49 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3",
           "media_name": "Financial Times",
           "discovered_at": "2026-11-13T01:40:50.866632Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Kalshi cuts ties to Donald Trump Jr after Democrats’ midterm sweep",
+          "url": "https://www.ft.com/content/1352ac24-bdd6-4093-9ebd-7b27b6fd29d3",
+          "media_name": "Financial Times",
+          "discovered_at": "2026-11-13T01:40:50.866632Z"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7533b48c68f2955e6bc55240434c48d596a3e89cda86d8355a3d641e918d466b",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 8,
       "title": "AI boom will lift Nvidia even after Huang’s exit, investors say",
-      "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff?syn-25a6b1a6=1",
+      "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff",
       "media_name": "Financial Times",
       "content_origin": "rss",
       "published_at": "2026-11-12T23:26:26Z",
       "fetched_at": "2026-11-13T01:40:50.857130Z",
       "updated_at": "2026-11-13T01:41:38.432590Z",
       "status": "processed",
-      "primary_category": "Stock Market",
+      "primary_category": "US Stocks",
       "sub_tags": [
         "半導體",
         "股價波動",
@@ -128,23 +285,49 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff?syn-25a6b1a6=1",
+          "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff",
           "media_name": "Financial Times",
           "discovered_at": "2026-11-13T01:40:50.855582Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI boom will lift Nvidia even after Huang’s exit, investors say",
+          "url": "https://www.ft.com/content/ecb2b4ed-1b61-4c8a-a2e7-a6f9c85a59ff",
+          "media_name": "Financial Times",
+          "discovered_at": "2026-11-13T01:40:50.855582Z"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b4cd571b33cdcc2651b119512c7f021cc585869184bcfb39d2e077b651cc4862",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 7,
       "title": "US envoys meet Zelensky in Dublin after talks with Putin in Moscow",
-      "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo",
       "media_name": "BBC News",
       "content_origin": "article",
       "published_at": "2026-11-12T21:00:42Z",
       "fetched_at": "2026-11-13T01:35:44.957380Z",
       "updated_at": "2026-11-13T01:39:06.368831Z",
       "status": "processed",
-      "primary_category": "Politics",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "外交談判",
         "俄烏關係",
@@ -170,11 +353,39 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo",
           "media_name": "BBC News",
           "discovered_at": "2026-11-13T01:35:44.957037Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "US envoys meet Zelensky in Dublin after talks with Putin in Moscow",
+          "url": "https://www.bbc.co.uk/news/articles/cwrkgmymk55zo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.957037Z"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2bdae0e6a450fa74f03e07f09f7d81e5a28a78e10d38460c803eed1c3f94eb4f",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 6,
@@ -186,7 +397,7 @@
       "fetched_at": "2026-11-13T01:35:44.950177Z",
       "updated_at": "2026-11-13T01:39:06.368817Z",
       "status": "processed",
-      "primary_category": "Engineering",
+      "primary_category": "Semiconductors & AI",
       "sub_tags": [
         "材料工程",
         "奈米製造",
@@ -213,7 +424,33 @@
           "media_name": "ScienceDaily",
           "discovered_at": "2026-11-13T01:35:44.949820Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "MIT scientists break a 20-year rule and unlock never-before-seen crystal structures",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261104012248.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-11-13T01:35:44.949820Z"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d153ab91b2fe238b76f565b0f86b5994c882e35d8654aca34d4e92e1053995ac",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 5,
@@ -225,7 +462,7 @@
       "fetched_at": "2026-11-13T01:35:44.943879Z",
       "updated_at": "2026-11-13T01:39:06.368801Z",
       "status": "processed",
-      "primary_category": "Current Affairs",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "碳排放",
         "氣候研究",
@@ -254,19 +491,47 @@
           "media_name": "ScienceDaily",
           "discovered_at": "2026-11-13T01:35:44.943495Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Global fossil fuel emissions set to fall in 2026, but total CO2 keeps rising",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261109205358.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-11-13T01:35:44.943495Z"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9b7131ed0dd6602df707a5f57d74ea3c65c6c0985f50947b2726cc112a5a13b0",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 4,
       "title": "Microsoft struggling to restore service as global outage affects Outlook and Teams",
-      "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo",
       "media_name": "BBC News",
       "content_origin": "article",
       "published_at": "2026-11-12T20:25:29Z",
       "fetched_at": "2026-11-13T01:35:44.938074Z",
       "updated_at": "2026-11-13T01:39:06.368785Z",
       "status": "processed",
-      "primary_category": "Current Affairs",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "服務中斷",
         "數位服務",
@@ -290,23 +555,49 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo",
           "media_name": "BBC News",
           "discovered_at": "2026-11-13T01:35:44.937685Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Microsoft struggling to restore service as global outage affects Outlook and Teams",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3g9ldz8xo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.937685Z"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c8b82dfbe0d58b289d85e68c229480103283338254e4eb2feb0ed712b0cd4367",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 3,
       "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
-      "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
       "media_name": "BBC News",
       "content_origin": "article",
       "published_at": "2026-11-12T23:34:05Z",
       "fetched_at": "2026-11-13T01:35:44.932446Z",
       "updated_at": "2026-11-13T01:39:06.368768Z",
       "status": "processed",
-      "primary_category": "Stock Market",
+      "primary_category": "US Stocks",
       "sub_tags": [
         "半導體",
         "公司治理",
@@ -331,23 +622,49 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
           "media_name": "BBC News",
           "discovered_at": "2026-11-13T01:35:44.932092Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil",
+          "url": "https://www.bbc.co.uk/news/articles/cmq5vd1wdgz6o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.932092Z"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3844f8922fec04946b31b8af9f2c7b152bbf4310a58a221baf27b7a3f214fb43",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 2,
       "title": "Can Burnham avoid another Labour welfare rebellion?",
-      "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
       "media_name": "BBC News",
       "content_origin": "article",
       "published_at": "2026-11-12T18:21:38Z",
       "fetched_at": "2026-11-13T01:35:44.927703Z",
       "updated_at": "2026-11-13T01:39:06.368750Z",
       "status": "processed",
-      "primary_category": "Politics",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "福利改革",
         "議會動態",
@@ -370,23 +687,49 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
           "media_name": "BBC News",
           "discovered_at": "2026-11-13T01:35:44.927232Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Can Burnham avoid another Labour welfare rebellion?",
+          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.927232Z"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3c0f6529c71b67173fcdc7d433c51b39e01e9a02055084c2f09a4b45bf87e1c4",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     },
     {
       "id": 1,
       "title": "Some under-25s should get fewer benefits, Milburn review to say",
-      "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o?at_medium=RSS&at_campaign=rss",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
       "media_name": "BBC News",
       "content_origin": "article",
       "published_at": "2026-11-12T22:51:18Z",
       "fetched_at": "2026-11-13T01:35:44.916490Z",
       "updated_at": "2026-11-13T01:39:06.368723Z",
       "status": "processed",
-      "primary_category": "Politics",
+      "primary_category": "Geopolitics",
       "sub_tags": [
         "福利改革",
         "青年就業",
@@ -408,11 +751,37 @@
       "processed_by": "manus",
       "related_sources": [
         {
-          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o?at_medium=RSS&at_campaign=rss",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
           "media_name": "BBC News",
           "discovered_at": "2026-11-13T01:35:44.915164Z"
         }
-      ]
+      ],
+      "cluster_sources": [
+        {
+          "title": "Some under-25s should get fewer benefits, Milburn review to say",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.915164Z"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5d3d497ce51339853a6411b0b286eddbcca1b39255250f673fafa5283a9690a7",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.0
+      }
     }
   ]
 }

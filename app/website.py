@@ -25,7 +25,15 @@ from . import i18n
 
 ROOT = Path(__file__).resolve().parent
 STATIC_DIR = ROOT / "static"
-CATEGORIES = tuple((category.value.lower().replace(" ", "-"), category.value) for category in Category)
+CATEGORY_SLUGS = {
+    Category.US_STOCKS.value: "us-stocks",
+    Category.HK_STOCKS.value: "hk-stocks",
+    Category.MACRO_CB.value: "central-banks-macro",
+    Category.GEOPOLITICS.value: "geopolitics",
+    Category.SEMIS_AI.value: "semiconductors-ai",
+    Category.COMMODITIES.value: "commodities",
+}
+CATEGORIES = tuple((CATEGORY_SLUGS[category.value], category.value) for category in Category)
 CATEGORY_BY_SLUG = dict(CATEGORIES)
 SLUG_BY_CATEGORY = {name: slug for slug, name in CATEGORIES}
 IMPORTANCE = ("P0", "P1", "P2", "P3")
@@ -301,6 +309,16 @@ def about(request: Request):
 
 CHANGELOG_RELEASES = (
     {
+        "version": "v2.0.0-alpha",
+        "date": "2026-12-24",
+        "title": ("Phase 1：管線加固與 6 大垂直戰情頻道重構", "Phase 1: Pipeline Hardening & 6-Desk Vertical Refactor"),
+        "highlights": (
+            ("重構為美股、港股、央行宏觀、地緣政治、半導體AI、大宗商品 6 大戰情頻道，並支援可解釋綜合熱度評分與純時間序切換。", "Refactored into 6 vertical war-room desks (US Stocks, HK Stocks, Central Banks & Macro, Geopolitics, Semiconductors & AI, Commodities) with explainable composite scoring."),
+            ("改用獨立 data 分支持久化、seen_urls.json 與 ETag 條件式預過濾、滾動月封存與 fail-closed 防護，並啟用官方 argos-net.com 增量離線雙語翻譯。", "Adopted orphan data branch persistence, seen_urls.json + ETag pre-filtering, rolling monthly archives, fail-closed checks, and incremental offline translation via canonical argos-net.com."),
+            ("擴充雙語垂直情報源至 16 個來源，並同步升級規則 NLP（繁中標籤、40+ 美港股企業與區域 extract_regions()）。", "Expanded feeds.json to 16 bilingual vertical feeds and upgraded deterministic NLP with Traditional Chinese tags, 40+ US/HK companies, and extract_regions()."),
+        ),
+    },
+    {
         "version": "v1.5.0",
         "date": "2026-12-06",
         "title": ("新增「版本歷程」導覽與頁面", "Added Version History navigation & timeline page"),
@@ -376,7 +394,7 @@ def changelog(request: Request):
 
 
 def route_manifest() -> dict:
-    """Derive page declarations from the router, expanding the five real desks."""
+    """Derive page declarations from the router, expanding the six real desks."""
     titles = {"website_home": "Latest briefing — NewsWire", "website_about": "Our approach — NewsWire", "website_detail": "News briefing — NewsWire"}
     routes = []
     for route in router.routes:

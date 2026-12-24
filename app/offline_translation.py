@@ -88,7 +88,7 @@ class OfflineTranslator:
             pending = []
             for index, text in enumerate(texts):
                 if target_lang == 'en':
-                    if _CJK.search(text):
+                    if _CJK.search(text) and not _english_dominant(text):
                         text = text.replace('聯準會', '美聯儲').replace('通膨', '通貨膨脹')
                         pending.append((index, self.to_simplified.convert(text)))
                     else:

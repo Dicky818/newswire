@@ -86,7 +86,7 @@ def news_factory(db):
         if status == "processed":
             analysis = AnalysisUpdate.model_validate({
                 "news_id": 0,
-                "primary_category": "Engineering",
+                "primary_category": "Semiconductors & AI",
                 "sub_tags": ["Infrastructure", "Research"],
                 "entities": ["Acme Institute"],
                 "summary_bullets": [

@@ -80,7 +80,7 @@ def client(session_factory, monkeypatch):
 @pytest.fixture
 def analysis_factory():
     def make(news_id, **changes):
-        category = changes.get("primary_category", "Engineering")
+        category = changes.get("primary_category", "Semiconductors & AI")
         payload = {
             "news_id": news_id,
             "primary_category": category,
@@ -92,8 +92,8 @@ def analysis_factory():
                 "Officials announced that the next trial will begin in December.",
             ],
             "importance_level": "P2",
-            "market_sentiment": "中性" if category in {"Finance", "Stock Market"} else None,
-            "related_tickers": [] if category == "Stock Market" else None,
+            "market_sentiment": "中性" if category in {"US Stocks", "HK Stocks", "Central Banks & Macro", "Commodities"} else None,
+            "related_tickers": [] if category in {"US Stocks", "HK Stocks"} else None,
         }
         payload.update(changes)
         return payload
@@ -191,12 +191,12 @@ def test_combined_filters_and_stable_pagination(client, news_factory):
     third = news_factory(**common, title="Bridge and battery project", importance_level="P2")
     news_factory(**common, title="Bridge rumor")
     news_factory(**common, title="Battery cancelled")
-    news_factory(**common, title="Bridge project", primary_category="Finance")
+    news_factory(**common, title="Bridge project", primary_category="Central Banks & Macro")
     news_factory(**common, title="Bridge project", importance_level="P3")
     news_factory(status="processed", title="Bridge project", sub_tags=["Infrastructure planning", "Research"])
     news_factory(title="Bridge project")
     params = {
-        "category": "Engineering", "importance": "P1,P2", "tag": "Infrastructure",
+        "category": "Semiconductors & AI", "importance": "P1,P2", "tag": "Infrastructure",
         "include_keywords": "bridge,battery", "exclude_keywords": "rumor,cancelled", "limit": 2,
     }
     page_one = client.get("/api/news", params={**params, "page": 1})
@@ -293,7 +293,7 @@ def test_pending_rejects_invalid_pagination(client, params):
 
 def test_valid_batch_processes_all_items(client, news_factory, analysis_factory, session_factory):
     first, second = news_factory(), news_factory()
-    response = submit(client, [analysis_factory(first.id), analysis_factory(second.id, primary_category="Finance")])
+    response = submit(client, [analysis_factory(first.id), analysis_factory(second.id, primary_category="Central Banks & Macro")])
     assert response.status_code == 200, response.text
     assert response.json() == {"updated": 2, "news_ids": [first.id, second.id]}
     with session_factory() as session:
@@ -309,7 +309,7 @@ def test_valid_batch_processes_all_items(client, news_factory, analysis_factory,
     {"sub_tags": ["One", "Two", "Three", "Four"]},
     {"sub_tags": ["Research", " Research "]},
     {"sub_tags": ["Research", " "]},
-    {"primary_category": "Finance", "market_sentiment": "positive"},
+    {"primary_category": "Central Banks & Macro", "market_sentiment": "positive"},
 ])
 def test_entire_batch_is_validated_before_any_write(client, news_factory, analysis_factory, snapshot, invalid):
     first, second = news_factory(), news_factory()
@@ -370,12 +370,13 @@ def test_identical_processed_retry_can_share_a_batch_with_new_analysis(client, n
 
 
 @pytest.mark.parametrize("changes", [
-    {"primary_category": "Politics"},
-    {"primary_category": "Engineering"},
-    {"primary_category": "Current Affairs"},
-    {"primary_category": "Finance", "market_sentiment": "利好"},
-    {"primary_category": "Stock Market", "market_sentiment": "利空", "related_tickers": []},
-    {"primary_category": "Stock Market", "related_tickers": ["NVDA", "0700.HK"]},
+    {"primary_category": "Geopolitics"},
+    {"primary_category": "Semiconductors & AI"},
+    {"primary_category": "Central Banks & Macro", "market_sentiment": "利好"},
+    {"primary_category": "Commodities", "market_sentiment": "利空"},
+    {"primary_category": "US Stocks", "market_sentiment": "利空", "related_tickers": []},
+    {"primary_category": "HK Stocks", "market_sentiment": "利好", "related_tickers": ["0700.HK", "9988.HK"]},
+    {"primary_category": "US Stocks", "related_tickers": ["NVDA", "0700.HK"]},
 ])
 def test_valid_category_conditional_null_rules(client, news_factory, analysis_factory, changes):
     article = news_factory()
@@ -383,23 +384,29 @@ def test_valid_category_conditional_null_rules(client, news_factory, analysis_fa
     assert response.status_code == 200, response.text
     detail = client.get(f"/api/news/{article.id}").json()
     assert detail["primary_category"] == changes["primary_category"]
-    if changes["primary_category"] not in {"Finance", "Stock Market"}:
+    if changes["primary_category"] not in {"US Stocks", "HK Stocks", "Central Banks & Macro", "Commodities"}:
         assert detail["market_sentiment"] is None
-    if changes["primary_category"] != "Stock Market":
+    if changes["primary_category"] not in {"US Stocks", "HK Stocks"}:
         assert detail["related_tickers"] is None
 
 
 @pytest.mark.parametrize("changes,omitted", [
-    ({"primary_category": "Finance", "market_sentiment": None}, None),
-    ({"primary_category": "Stock Market", "market_sentiment": None}, None),
-    ({"primary_category": "Finance"}, "market_sentiment"),
-    ({"primary_category": "Stock Market"}, "market_sentiment"),
-    ({"primary_category": "Stock Market", "related_tickers": None}, None),
-    ({"primary_category": "Stock Market"}, "related_tickers"),
-    ({"primary_category": "Engineering", "market_sentiment": "中性"}, None),
-    ({"primary_category": "Politics", "related_tickers": []}, None),
-    ({"primary_category": "Finance", "related_tickers": []}, None),
-    ({"primary_category": "Stock Market", "related_tickers": ["nvda"]}, None),
+    ({"primary_category": "Central Banks & Macro", "market_sentiment": None}, None),
+    ({"primary_category": "Commodities", "market_sentiment": None}, None),
+    ({"primary_category": "US Stocks", "market_sentiment": None}, None),
+    ({"primary_category": "HK Stocks", "market_sentiment": None}, None),
+    ({"primary_category": "Central Banks & Macro"}, "market_sentiment"),
+    ({"primary_category": "Commodities"}, "market_sentiment"),
+    ({"primary_category": "US Stocks"}, "market_sentiment"),
+    ({"primary_category": "HK Stocks"}, "market_sentiment"),
+    ({"primary_category": "US Stocks", "related_tickers": None}, None),
+    ({"primary_category": "HK Stocks", "related_tickers": None}, None),
+    ({"primary_category": "US Stocks"}, "related_tickers"),
+    ({"primary_category": "Semiconductors & AI", "market_sentiment": "中性"}, None),
+    ({"primary_category": "Geopolitics", "related_tickers": []}, None),
+    ({"primary_category": "Central Banks & Macro", "related_tickers": []}, None),
+    ({"primary_category": "Commodities", "related_tickers": []}, None),
+    ({"primary_category": "US Stocks", "related_tickers": ["nvda"]}, None),
 ])
 def test_invalid_category_conditional_null_rules_are_atomic(client, news_factory, analysis_factory, snapshot, changes, omitted):
     first, second = news_factory(), news_factory()

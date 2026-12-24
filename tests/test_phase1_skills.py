@@ -91,7 +91,7 @@ def test_probe_feed_offline_rss_parsing_tracking_and_analysis(tmp_path):
     assert "utm_source" in result["tracking_params_found"]
     assert "at_medium" in result["tracking_params_found"]
     assert "syn-1234" in result["tracking_params_found"]
-    assert result["category_distribution"].get("Stock Market", 0) == 1
+    assert result["category_distribution"].get("US Stocks", 0) == 1
 
 
 def test_diagnose_pipeline_real_repo_and_synthetic_critical_findings(tmp_path):
@@ -110,7 +110,10 @@ def test_diagnose_pipeline_real_repo_and_synthetic_critical_findings(tmp_path):
     assert "summary" in real_report and "findings" in real_report
     checks = {item["check"]: item for item in real_report["findings"]}
     assert checks["full_text_leak"]["severity"] == "OK"
-    assert checks["seen_urls"]["severity"] == "INFO"
+    assert checks["seen_urls"]["severity"] == "OK"
+    assert checks["translation_model_urls"]["severity"] == "OK"
+    assert checks["state_persistence"]["severity"] == "OK"
+    assert checks["tracking_params"]["severity"] == "OK"
     assert checks["market_snapshot"]["severity"] == "INFO"
     assert checks["alert_state"]["severity"] == "INFO"
 
@@ -170,7 +173,7 @@ def test_sample_audit_detects_simplified_leaks_p2_skew_and_stray_cjk(tmp_path):
                     {
                         "id": 1,
                         "title": "Fed signals cautious stance on 中 rates",
-                        "primary_category": "Finance",
+                        "primary_category": "Central Banks & Macro",
                         "importance_level": "P2",
                         "market_sentiment": "中性",
                         "sub_tags": ["宏观经济", "利率"],
@@ -184,7 +187,7 @@ def test_sample_audit_detects_simplified_leaks_p2_skew_and_stray_cjk(tmp_path):
                     {
                         "id": 2,
                         "title": "NVIDIA shares rose after earnings announcement",
-                        "primary_category": "Stock Market",
+                        "primary_category": "US Stocks",
                         "importance_level": "P2",
                         "market_sentiment": "中性",
                         "sub_tags": ["半導體", "財報"],
@@ -199,7 +202,7 @@ def test_sample_audit_detects_simplified_leaks_p2_skew_and_stray_cjk(tmp_path):
                     {
                         "id": 3,
                         "title": "New rail bridge completes testing phase",
-                        "primary_category": "Engineering",
+                        "primary_category": "Semiconductors & AI",
                         "importance_level": "P2",
                         "sub_tags": ["基礎設施", "橋樑"],
                         "entities": [],
@@ -212,7 +215,7 @@ def test_sample_audit_detects_simplified_leaks_p2_skew_and_stray_cjk(tmp_path):
                     {
                         "id": 4,
                         "title": "Regional trade talks resume in Geneva",
-                        "primary_category": "Politics",
+                        "primary_category": "Geopolitics",
                         "importance_level": "P2",
                         "sub_tags": ["貿易", "外交"],
                         "entities": ["WTO"],

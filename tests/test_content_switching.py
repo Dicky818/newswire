@@ -57,7 +57,7 @@ def assert_summary(doc, lang, *, detail=False):
         assert [node.text for node in bullets] == payload["summary_bullets"]
 
 
-@pytest.mark.parametrize("path", ["/", "/category/engineering", "detail"])
+@pytest.mark.parametrize("path", ["/", "/category/semiconductors-ai", "detail"])
 def test_same_article_switches_complete_content_and_metadata(client, news_factory, cache_factory, path):
     article = news_factory()
     for lang in i18n.LANGUAGES:
@@ -220,7 +220,7 @@ def test_bulk_cache_once_per_page_and_get_never_writes_or_runs_inference(client,
         statements.append(statement.strip().upper())
     event.listen(engine, "before_cursor_execute", capture)
     try:
-        for path in ("/", "/category/engineering", f"/news/{articles[0].id}"):
+        for path in ("/", "/category/semiconductors-ai", f"/news/{articles[0].id}"):
             html_response(client.get(path, params={"lang": "en"}))
         html_response(client.get("/about", params={"lang": "en"}))
     finally:

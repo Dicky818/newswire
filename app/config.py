@@ -2,6 +2,7 @@
 from pathlib import Path
 from functools import lru_cache
 import json
+from typing import Literal
 from pydantic import AliasChoices, BaseModel, Field, HttpUrl, field_validator, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 from sqlalchemy.engine import make_url
@@ -30,6 +31,11 @@ class FeedConfig(BaseModel):
     media_name: str
     url: HttpUrl
     category_hint: str
+    lang: str = 'en'
+    region: str = 'GLOBAL'
+    tier: Literal['fast', 'std', 'slow'] = 'std'
+    paywalled: bool = False
+    enabled: bool = True
 
 
 class Settings(BaseSettings):

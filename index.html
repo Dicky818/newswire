@@ -905,6 +905,107 @@
     }
     .commit-chip:hover { border-color: var(--jade); background: var(--pale); }
 
+    /* Phase 1 War-Room additions: Sort toggle, Score breakdown, Translation disclosure */
+    .stream-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 16px;
+    }
+    .stream-label-right {
+      display: inline-flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .sort-toggle {
+      display: inline-flex;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      overflow: hidden;
+      background: var(--paper);
+    }
+    .sort-toggle button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 4px 9px;
+      cursor: pointer;
+      letter-spacing: 0.03em;
+    }
+    .sort-toggle button[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--paper);
+    }
+    .sort-toggle button:hover:not([aria-pressed="true"]) {
+      color: var(--jade);
+      background: var(--soft);
+    }
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background: var(--soft);
+      color: var(--jade);
+      cursor: help;
+    }
+    .machine-badge {
+      display: inline-flex;
+      align-items: center;
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 600;
+      padding: 1px 6px;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background: var(--pale);
+      color: var(--jade);
+    }
+    .original-content {
+      margin: 14px 0 0;
+      border: 1px solid var(--rule);
+      border-radius: 2px;
+      background: var(--soft);
+      padding: 10px 14px;
+    }
+    .original-content summary {
+      cursor: pointer;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--jade);
+      letter-spacing: 0.03em;
+    }
+    .original-content-body {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--rule);
+      font-size: 13px;
+      line-height: 1.7;
+      color: var(--muted);
+    }
+    .original-content-body h3 {
+      font-size: 15px;
+      color: var(--ink);
+      margin: 0 0 8px;
+      line-height: 1.45;
+    }
+    .original-content-body ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .original-content-body li { margin: 4px 0; }
+
     @media (max-width: 1040px) {
       .paper { padding: 0 28px; }
       .editorial-layout, .detail-layout { grid-template-columns: minmax(0, 1fr); gap: 32px; }
@@ -1031,7 +1132,13 @@
           <section class="news-stream" aria-label="最新新聞">
             <div class="stream-label utility">
               <span id="stream-mode-label">最新新聞快訊</span>
-              <span id="stream-count-label">載入中…</span>
+              <div class="stream-label-right">
+                <div class="sort-toggle" role="group" aria-label="排序方式">
+                  <button type="button" id="sort-heat-btn" data-sort="heat" aria-pressed="true">綜合熱度</button>
+                  <button type="button" id="sort-chrono-btn" data-sort="chrono" aria-pressed="false">時間序</button>
+                </div>
+                <span id="stream-count-label">載入中…</span>
+              </div>
             </div>
             <div id="news-list"></div>
             <nav class="pagination" id="pagination" aria-label="新聞分頁">
@@ -1073,7 +1180,7 @@
             <section class="method-note">
               <p class="eyebrow" id="note-eyebrow">來自新聞專線的提醒</p>
               <h2 id="note-title">減少雜訊。看見脈絡。</h2>
-              <p id="note-body">每位讀者看見相同新聞。依抓取時間排序，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。</p>
+              <p id="note-body">每位讀者看見相同新聞。可於綜合熱度與時間序之間自由切換，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。</p>
               <button type="button" class="action-link" id="sidebar-about-btn" style="background:none;border:none;padding:0;">閱讀編輯理念 →</button>
             </section>
           </aside>
@@ -1093,7 +1200,7 @@
     <section class="refresh-note" aria-label="更新狀態">
       <span class="eyebrow" id="footer-interval-badge">每 5 分鐘爬蟲更新</span>
       <span id="footer-last-update">載入更新紀錄中…</span>
-      <p id="footer-crawl-note">本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘排程抓取已設定的公開 RSS 來源（BBC Politics、BBC Business、Financial Times Markets、ScienceDaily Construction、BBC World）；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。</p>
+      <p id="footer-crawl-note">本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘分層排程抓取 16 個涵蓋 6 大垂直戰情頻道的公開中英文 RSS 來源（美股、港股、央行宏觀、地緣政治、半導體AI、大宗商品），並以獨立 data 分支保存去重與翻譯快取狀態；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。</p>
     </section>
 
     <footer class="site-footer">
@@ -1117,14 +1224,38 @@
       const REFRESH_INTERVAL_SEC = 5 * 60;
       const STORAGE_LANG_KEY = 'newswire_lang';
       const CATEGORIES = [
-        { slug: 'politics', name: 'Politics' },
-        { slug: 'finance', name: 'Finance' },
-        { slug: 'stock-market', name: 'Stock Market' },
-        { slug: 'engineering', name: 'Engineering' },
-        { slug: 'current-affairs', name: 'Current Affairs' },
+        { slug: 'us-stocks', name: 'US Stocks' },
+        { slug: 'hk-stocks', name: 'HK Stocks' },
+        { slug: 'central-banks-macro', name: 'Central Banks & Macro' },
+        { slug: 'geopolitics', name: 'Geopolitics' },
+        { slug: 'semiconductors-ai', name: 'Semiconductors & AI' },
+        { slug: 'commodities', name: 'Commodities' },
       ];
 
       const RELEASES = [
+        {
+          version: 'v2.0.0-alpha',
+          date: '2026-12-24',
+          commits: [],
+          title: {
+            'zh-Hant': 'Phase 1：管線加固與 6 大垂直戰情頻道重構',
+            en: 'Phase 1: Pipeline hardening & 6-desk vertical war-room refactor',
+          },
+          highlights: {
+            'zh-Hant': [
+              '全面重構為 6 大垂直戰情頻道：美股、港股、央行宏觀、地緣政治、半導體AI、大宗商品，並擴充至 16 個中英文公開 RSS 來源（含 fast / std / slow 分層排程與條件式 GET）。',
+              '改以獨立孤兒分支 data 保存去重索引 seen_urls.json、月度歸檔 archive/YYYY-MM.json 與新聞資料；新增透明複合熱度評分（score_breakdown）與「綜合熱度 / 時間序」雙模式排序。',
+              '整合 Argos 離線增量雙語翻譯（SHA-256 source_hash 快取與預算控管）、修正離線英譯誤判邏輯，並於詳頁提供機器翻譯標示與可展開原文檢視。',
+              '升級本地確定性 NLP（vertical-warroom-v2）：支援 42 檔美港股實體、地區碼（regions）、擴充 P0–P3 規則，並維持 100% 繁體中文標籤與否定／臆測防呆機制。',
+            ],
+            en: [
+              'Refactored taxonomy into 6 vertical war-room desks (US Stocks, HK Stocks, Central Banks & Macro, Geopolitics, Semiconductors & AI, Commodities) backed by 16 bilingual RSS feeds with tiered scheduling and conditional GET.',
+              'Persisted seen_urls.json, rolling monthly archives, and news.json on an orphan data branch; added explainable composite heat scoring (score_breakdown) with Heat / Chronological sort toggle.',
+              'Added incremental offline Argos translation with SHA-256 source_hash caching and time/item budgets, fixed English-dominant CJK detection, and surfaced machine-translation badges with expandable original text.',
+              'Upgraded deterministic stdlib-only NLP (vertical-warroom-v2) with 42 US/HK tickers, region extraction, calibrated P0–P3 severity rules, Traditional Chinese tags, and negation/speculation guards.',
+            ],
+          },
+        },
         {
           version: 'v1.5.0',
           date: '2026-12-06',
@@ -1253,11 +1384,21 @@
           lang_label: '閱讀語言',
           approach: '編輯理念',
           all_news: '全部新聞',
-          'category.Politics': '政治',
-          'category.Finance': '財經',
-          'category.Stock Market': '股市',
-          'category.Engineering': '工程',
-          'category.Current Affairs': '時事',
+          'category.US Stocks': '美股',
+          'category.HK Stocks': '港股',
+          'category.Central Banks & Macro': '央行宏觀',
+          'category.Geopolitics': '地緣政治',
+          'category.Semiconductors & AI': '半導體AI',
+          'category.Commodities': '大宗商品',
+          sort_label: '排序方式',
+          sort_heat: '綜合熱度',
+          sort_chrono: '時間序',
+          chronology_heat: '綜合熱度優先・時間均為 UTC',
+          score_label: '熱度 {score}',
+          score_tooltip: '複合熱度 {total}（嚴重度 {severity} · 跨源匯聚 {convergence} · 擴散速度 {velocity} · 時效 {recency}）',
+          machine_translation: '離線機器翻譯',
+          view_original: '查看原文',
+          original_content: '原始報導標題與摘要',
           changelog: '版本歷程',
           changelog_eyebrow: 'Release History',
           changelog_title_1: '版本',
@@ -1328,7 +1469,7 @@
           trending_footnote: '每則已處理新聞只計算一次。統計期間依抓取時間，而非發布時間。',
           note_eyebrow: '來自新聞專線的提醒',
           note_title: '減少雜訊。看見脈絡。',
-          note_body: '每位讀者看見相同新聞。依抓取時間排序，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。',
+          note_body: '每位讀者看見相同新聞。可於綜合熱度與時間序之間切換，由您選擇篩選條件，不呼叫外部付費大型語言模型 API。',
           read_approach: '閱讀編輯理念 →',
           back_latest: '← 返回最新簡報',
           dispatch: '簡報編號 #{id}',
@@ -1359,13 +1500,13 @@
           market_note: '此為描述性標籤，不是投資建議或價格預測。',
           footer_interval: '每 5 分鐘爬蟲更新',
           footer_tagline: '附來源連結・非個人化・時間均為 UTC・GitHub Pages 託管',
-          footer_crawl_note: '本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘排程抓取已設定的公開 RSS 來源（BBC Politics、BBC Business、Financial Times Markets、ScienceDaily Construction、BBC World）；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。',
+          footer_crawl_note: '本網站託管於 GitHub Pages，並透過 GitHub Actions 每 5 分鐘分層排程抓取 16 個涵蓋 6 大垂直戰情頻道的公開中英文 RSS 來源（美股、港股、央行宏觀、地緣政治、半導體AI、大宗商品），並以獨立 data 分支保存去重與翻譯快取狀態；實際排程時間可能受 GitHub Actions 排隊負載影響而略有誤差。',
           load_error: '無法載入新聞資料，請稍後重試。',
-          about_lede: 'NewsWire 是公開、附來源連結、由 GitHub Pages 託管的新聞簡報網站。每 5 分鐘自動抓取公開 RSS 來源，依時間排序呈現給所有讀者。',
+          about_lede: 'NewsWire 是公開、附來源連結、由 GitHub Pages 託管的新聞簡報網站。每 5 分鐘自動抓取公開 RSS 來源，呈現 6 大垂直戰情頻道給所有讀者。',
           about_sections: [
-            ['01 / 共享新聞動態', '每個人都從相同起點出發。', '這份簡報不採用個人化推薦。新聞固定依抓取時間由新至舊排序，同時間依編號排序。您可以透過分類、重要程度、精確標籤與關鍵字自由篩選。'],
-            ['02 / 每 5 分鐘自動爬蟲', '透過 GitHub Actions 定時更新，無須第三方託管。', '排程工作流程每 5 分鐘抓取 feeds.json 中的五個公開 RSS 來源，遵守 robots.txt，以 24 小時 TF-IDF 去重並合併重複報導來源，再將靜態資料部署至 GitHub Pages。瀏覽器亦會每 5 分鐘自動重載最新資料。'],
-            ['03 / 透明分析與來源優先', '不呼叫外部大型語言模型 API，保留原始出處。', '系統以本地規則式自然語言處理分類與抽取三點客觀摘要，不捏造內容、不重刊付費全文。每則新聞皆附原始媒體連結，方便讀者直接查證。'],
+            ['01 / 共享新聞動態', '每個人都從相同起點出發。', '這份簡報不採用個人化推薦。新聞提供「綜合熱度」與「時間序」兩種透明排序模式，並可透過 6 大垂直頻道、重要程度、精確標籤與關鍵字自由篩選。'],
+            ['02 / 每 5 分鐘自動爬蟲', '透過 GitHub Actions 定時更新，狀態獨立持久化。', '排程工作流程每 5 分鐘依 fast / std / slow 分層抓取 feeds.json 中的 16 個中英文公開 RSS 來源，遵守 robots.txt，以條件式 GET 與 24 小時 TF-IDF＋實體聚類去重，狀態保存於孤兒 data 分支並部署至 GitHub Pages。'],
+            ['03 / 透明分析與離線雙語', '不呼叫外部大型語言模型 API，保留原始出處。', '系統以本地規則式 NLP 分類至 6 大頻道並抽取三點客觀摘要，搭配 Argos 離線增量翻譯與可展開原文檢視。每則新聞皆附原始媒體連結，方便讀者直接查證。'],
           ],
           about_repo_cta: '前往 GitHub 專案查看程式碼與文件 ↗',
         },
@@ -1378,11 +1519,21 @@
           lang_label: 'Language',
           approach: 'Our approach',
           all_news: 'All news',
-          'category.Politics': 'Politics',
-          'category.Finance': 'Finance',
-          'category.Stock Market': 'Stock Market',
-          'category.Engineering': 'Engineering',
-          'category.Current Affairs': 'Current Affairs',
+          'category.US Stocks': 'US Stocks',
+          'category.HK Stocks': 'HK Stocks',
+          'category.Central Banks & Macro': 'Central Banks & Macro',
+          'category.Geopolitics': 'Geopolitics',
+          'category.Semiconductors & AI': 'Semiconductors & AI',
+          'category.Commodities': 'Commodities',
+          sort_label: 'Sort order',
+          sort_heat: 'Heat',
+          sort_chrono: 'Chronological',
+          chronology_heat: 'Composite heat first · all times UTC',
+          score_label: 'Heat {score}',
+          score_tooltip: 'Composite heat {total} (Severity {severity} · Convergence {convergence} · Velocity {velocity} · Recency {recency})',
+          machine_translation: 'Offline machine translation',
+          view_original: 'View original',
+          original_content: 'Original headline & summary',
           changelog: 'Version history',
           changelog_eyebrow: 'Release History',
           changelog_title_1: 'Version ',
@@ -1453,7 +1604,7 @@
           trending_footnote: 'Counted once per processed story, based on fetch time.',
           note_eyebrow: 'A note from the wire',
           note_title: 'Less noise. More context.',
-          note_body: 'The same news for every reader. Ordered chronologically by fetch time, with deterministic filters and no external LLM API.',
+          note_body: 'The same news for every reader. Toggle transparently between Composite Heat and Chronological order, with deterministic filters and no external LLM API.',
           read_approach: 'Read our approach →',
           back_latest: '← Back to latest briefing',
           dispatch: 'Dispatch #{id}',
@@ -1484,13 +1635,13 @@
           market_note: 'Descriptive context only, not investment advice.',
           footer_interval: 'Crawled every 5 minutes',
           footer_tagline: 'Source-linked · Non-personalized · Always UTC · Hosted on GitHub Pages',
-          footer_crawl_note: 'Hosted on GitHub Pages and updated every 5 minutes by GitHub Actions crawling configured public RSS feeds (BBC Politics, BBC Business, Financial Times Markets, ScienceDaily Construction, BBC World). Actual cron trigger timing may vary slightly under GitHub Actions queue load.',
+          footer_crawl_note: 'Hosted on GitHub Pages and updated every 5 minutes by GitHub Actions using tiered scheduling across 16 bilingual public RSS feeds covering 6 vertical desks (US Stocks, HK Stocks, Central Banks & Macro, Geopolitics, Semiconductors & AI, Commodities). Deduplication and translation caches persist on an orphan data branch.',
           load_error: 'Failed to load news data. Please try refreshing.',
-          about_lede: 'NewsWire is a public, source-linked news briefing hosted directly on GitHub Pages. It crawls configured public RSS feeds every 5 minutes and presents chronological news to everyone.',
+          about_lede: 'NewsWire is a public, source-linked news briefing hosted directly on GitHub Pages. It crawls 16 bilingual RSS feeds every 5 minutes across 6 vertical war-room desks.',
           about_sections: [
-            ['01 / A common feed', 'The same starting point for everyone.', 'This feed is non-personalized. Stories are ordered chronologically by fetch time, newest first, with ID as the tie-breaker. Explicit category, importance, tag and keyword filters are the only controls shaping your view.'],
-            ['02 / 5-minute automated crawler', 'Scheduled via GitHub Actions, hosted on GitHub Pages.', 'A GitHub Actions workflow runs every 5 minutes to crawl the five public RSS feeds in feeds.json, respects robots.txt, deduplicates coverage over a 24-hour TF-IDF window, and publishes updated data to GitHub Pages. The page also auto-refreshes every 5 minutes.'],
-            ['03 / Transparent & source-first', 'No external LLM API. Reporting stays attached to its source.', 'Articles are classified and summarized into three objective extracts using local deterministic NLP. Full paywalled text is never republished; every dispatch links back to its original sources.'],
+            ['01 / A common feed', 'The same starting point for everyone.', 'This feed is non-personalized. Switch freely between explainable Composite Heat and Chronological order, and refine with 6 vertical desks, importance levels, exact tags, and keyword filters.'],
+            ['02 / 5-minute automated crawler', 'Scheduled via GitHub Actions with isolated state persistence.', 'A GitHub Actions workflow runs every 5 minutes across fast/std/slow tiers in feeds.json, respects robots.txt, uses conditional GET and 24h TF-IDF + entity clustering, persists seen_urls.json and archives on an orphan data branch, and deploys to GitHub Pages.'],
+            ['03 / Transparent & offline bilingual', 'No external LLM API. Reporting stays attached to its source.', 'Articles are classified across 6 desks and summarized into three objective extracts using local deterministic NLP, paired with incremental offline Argos translation and expandable original text. Every dispatch links back to its original sources.'],
           ],
           about_repo_cta: 'Explore source code & docs on GitHub ↗',
         },
@@ -1505,6 +1656,7 @@
         tag: '',
         include: '',
         exclude: '',
+        sort: 'heat',
         page: 1,
         limit: 20,
         dataset: null,
@@ -1599,9 +1751,78 @@
         if (catMatch) {
           const found = CATEGORIES.find((c) => c.slug === catMatch[1]);
           state.category = found ? found.name : '';
+        } else {
+          state.category = '';
         }
         state.view = 'feed';
         state.articleId = null;
+      }
+
+      function localizedItem(item) {
+        const origTitle = item.title || '';
+        const origBullets = Array.isArray(item.summary_bullets) ? item.summary_bullets : [];
+        const tr = item.translations && item.translations[state.lang];
+        if (
+          tr &&
+          typeof tr === 'object' &&
+          tr.title &&
+          Array.isArray(tr.summary_bullets) &&
+          tr.summary_bullets.length === 3
+        ) {
+          const differs =
+            tr.title !== origTitle ||
+            tr.summary_bullets.some((b, i) => b !== origBullets[i]);
+          return {
+            title: tr.title,
+            bullets: tr.summary_bullets,
+            isMachine: Boolean(tr.is_machine && differs),
+            hasOriginal: differs,
+            originalTitle: origTitle,
+            originalBullets: origBullets,
+          };
+        }
+        return {
+          title: origTitle,
+          bullets: origBullets,
+          isMachine: false,
+          hasOriginal: false,
+          originalTitle: origTitle,
+          originalBullets: origBullets,
+        };
+      }
+
+      function sortItems(items) {
+        const copy = items.slice();
+        if (state.sort === 'chrono') {
+          copy.sort((a, b) => {
+            const ta = Date.parse(a.fetched_at || '') || 0;
+            const tb = Date.parse(b.fetched_at || '') || 0;
+            if (tb !== ta) return tb - ta;
+            return (Number(b.id) || 0) - (Number(a.id) || 0);
+          });
+        } else {
+          copy.sort((a, b) => {
+            const sa = Number(a.score_breakdown && a.score_breakdown.total) || 0;
+            const sb = Number(b.score_breakdown && b.score_breakdown.total) || 0;
+            if (sb !== sa) return sb - sa;
+            const ta = Date.parse(a.fetched_at || '') || 0;
+            const tb = Date.parse(b.fetched_at || '') || 0;
+            if (tb !== ta) return tb - ta;
+            return (Number(b.id) || 0) - (Number(a.id) || 0);
+          });
+        }
+        return copy;
+      }
+
+      function scoreTooltipText(sb) {
+        if (!sb || typeof sb !== 'object') return '';
+        return t('score_tooltip', {
+          total: Number(sb.total || 0).toFixed(1),
+          severity: Number(sb.severity || 0).toFixed(1),
+          convergence: Number(sb.convergence || 0).toFixed(1),
+          velocity: Number(sb.velocity || 0).toFixed(1),
+          recency: Number(sb.recency || 0).toFixed(1),
+        });
       }
 
       function applyFilters(items) {
@@ -1620,10 +1841,13 @@
             if (!exactPool.includes(tagLower)) return false;
           }
           if (includeTerms.length || excludeTerms.length) {
+            const loc = localizedItem(item);
             const haystack = [
               item.title,
+              loc.title,
               item.media_name,
               ...(item.summary_bullets || []),
+              ...(loc.bullets || []),
               ...(item.sub_tags || []),
               ...(item.entities || []),
             ].join(' ').toLowerCase();
@@ -1647,6 +1871,17 @@
         document.querySelectorAll('[data-lang]').forEach((btn) => {
           btn.setAttribute('aria-pressed', String(btn.dataset.lang === state.lang));
         });
+
+        const sortHeatBtn = document.getElementById('sort-heat-btn');
+        const sortChronoBtn = document.getElementById('sort-chrono-btn');
+        if (sortHeatBtn && sortChronoBtn) {
+          sortHeatBtn.textContent = t('sort_heat');
+          sortChronoBtn.textContent = t('sort_chrono');
+          sortHeatBtn.setAttribute('aria-pressed', String(state.sort === 'heat'));
+          sortChronoBtn.setAttribute('aria-pressed', String(state.sort === 'chrono'));
+          const sortGroup = sortHeatBtn.closest('.sort-toggle');
+          if (sortGroup) sortGroup.setAttribute('aria-label', t('sort_label'));
+        }
 
         document.getElementById('label-find').textContent = t('find');
         document.getElementById('include-keywords').placeholder = t('search_placeholder');
@@ -1837,7 +2072,7 @@
           headingTitle.textContent = t('latest');
         }
         document.getElementById('heading-caption-main').textContent = t('briefing_caption');
-        document.getElementById('heading-caption-sub').textContent = t('chronology');
+        document.getElementById('heading-caption-sub').textContent = state.sort === 'heat' ? t('chronology_heat') : t('chronology');
 
         const isFiltered = Boolean(state.category || state.importance || state.tag || state.include || state.exclude);
         document.getElementById('filter-active-badge').hidden = !isFiltered;
@@ -1858,7 +2093,7 @@
         }
 
         const allItems = state.dataset?.items || [];
-        const filtered = applyFilters(allItems);
+        const filtered = sortItems(applyFilters(allItems));
         const total = filtered.length;
         const limit = Math.max(1, Math.min(100, Number(state.limit) || 20));
         const pages = Math.max(1, Math.ceil(total / limit));
@@ -1886,7 +2121,8 @@
             const num = String(startIdx + idx + 1).padStart(2, '0');
             const safeUrl = safeHttpUrl(item.url);
             const sourcesCount = (item.related_sources || []).length;
-            const bullets = el('ul', { class: 'feed-summary-bullets' }, (item.summary_bullets || []).map((b) => el('li', { text: b })));
+            const loc = localizedItem(item);
+            const bullets = el('ul', { class: 'feed-summary-bullets' }, loc.bullets.map((b) => el('li', { text: b })));
             const tags = el(
               'div',
               { class: 'tags' },
@@ -1909,6 +2145,17 @@
               class: 'source-origin-badge',
               text: item.content_origin === 'article' ? t('article_badge') : t('rss_badge'),
             });
+            const machineBadge = loc.isMachine
+              ? el('span', { class: 'machine-badge', text: t('machine_translation') })
+              : null;
+            const sb = item.score_breakdown;
+            const scoreBadge = sb && typeof sb === 'object'
+              ? el('span', {
+                  class: 'score-pill',
+                  title: scoreTooltipText(sb),
+                  text: t('score_label', { score: Number(sb.total || 0).toFixed(1) }),
+                })
+              : null;
 
             return el('article', { class: `news-row${idx === 0 && state.page === 1 ? ' lead-row' : ''}` }, [
               el('span', { class: 'row-number', 'aria-hidden': 'true', text: num }),
@@ -1931,6 +2178,7 @@
                     class: `priority priority-${String(item.importance_level || 'P2').toLowerCase()}`,
                     text: `${item.importance_level} ${t(`priority.${item.importance_level}`)}`,
                   }),
+                  scoreBadge,
                   el('time', { datetime: item.fetched_at, text: formatUtc(item.fetched_at) }),
                 ]),
                 el('h2', {}, [
@@ -1946,7 +2194,7 @@
                       window.scrollTo({ top: 0, behavior: 'smooth' });
                     },
                   }, [
-                    el('span', { text: item.title }),
+                    el('span', { text: loc.title }),
                     el('span', { class: 'story-arrow', 'aria-hidden': 'true', text: '↗' }),
                   ]),
                 ]),
@@ -1956,6 +2204,7 @@
                     item.media_name,
                     sourcesCount > 1 ? el('span', { text: ` · ${t('more_sources', { count: sourcesCount - 1 })}` }) : null,
                     originBadge,
+                    machineBadge,
                   ]),
                   tags,
                 ]),
@@ -2103,6 +2352,28 @@
           );
         }
 
+        const loc = localizedItem(item);
+        const sb = item.score_breakdown;
+        const scoreBadge = sb && typeof sb === 'object'
+          ? el('span', {
+              class: 'score-pill',
+              title: scoreTooltipText(sb),
+              text: t('score_label', { score: Number(sb.total || 0).toFixed(1) }),
+            })
+          : null;
+        const machineBadge = loc.isMachine
+          ? el('span', { class: 'machine-badge', text: t('machine_translation') })
+          : null;
+        const originalDetails = loc.hasOriginal
+          ? el('details', { class: 'original-content' }, [
+              el('summary', { text: t('view_original') }),
+              el('div', { class: 'original-content-body' }, [
+                el('h3', { text: loc.originalTitle }),
+                el('ul', {}, loc.originalBullets.map((b) => el('li', { text: b }))),
+              ]),
+            ])
+          : null;
+
         root.replaceChildren(
           el('div', { class: 'detail-topline' }, [
             el('button', {
@@ -2127,25 +2398,28 @@
                     class: `priority priority-${String(item.importance_level || 'P2').toLowerCase()}`,
                     text: `${item.importance_level} ${t(`priority.${item.importance_level}`)}`,
                   }),
+                  scoreBadge,
                   el('time', { datetime: item.fetched_at, text: formatUtc(item.fetched_at) }),
                 ]),
-                el('h1', { text: item.title }),
+                el('h1', { text: loc.title }),
                 el('div', { class: 'detail-byline' }, [
                   el('span', { text: item.media_name }),
                   el('span', { text: `${t('fetched')} ${formatUtc(item.fetched_at)}` }),
+                  machineBadge,
                 ]),
               ]),
               el('section', { class: 'objective-summary' }, [
                 el('div', { class: 'section-topline' }, [
                   el('h2', { class: 'eyebrow', text: t('objective_summary') }),
-                  el('span', { class: 'utility', text: t('summary_points', { count: (item.summary_bullets || []).length }) }),
+                  el('span', { class: 'utility', text: t('summary_points', { count: loc.bullets.length }) }),
                 ]),
-                el('ol', { class: 'summary-bullets' }, (item.summary_bullets || []).map((bullet, idx) =>
+                el('ol', { class: 'summary-bullets' }, loc.bullets.map((bullet, idx) =>
                   el('li', {}, [
                     el('span', { class: 'bullet-number', text: String(idx + 1).padStart(2, '0') }),
                     el('p', { text: bullet }),
                   ])
                 )),
+                originalDetails,
               ]),
               el('div', { class: 'detail-tags' }, [
                 el('h2', { text: t('topics') }),
@@ -2388,6 +2662,16 @@
         state.view = 'about';
         window.location.hash = '#/about';
         render();
+      });
+
+      document.querySelectorAll('[data-sort]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const mode = btn.dataset.sort === 'chrono' ? 'chrono' : 'heat';
+          if (state.sort === mode) return;
+          state.sort = mode;
+          state.page = 1;
+          render();
+        });
       });
 
       document.getElementById('sidebar-about-btn').addEventListener('click', () => {

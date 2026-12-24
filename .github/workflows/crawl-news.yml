@@ -9,16 +9,18 @@ on:
     paths:
       - 'index.html'
       - 'feeds.json'
-      - 'data/news.json'
       - 'app/processor.py'
+      - 'app/offline_translation.py'
       - 'app/static/**'
       - 'scripts/crawl_static_news.py'
+      - 'scripts/prepare_translation_models.py'
+      - 'scripts/translation_models.json'
       - 'scripts/requirements-crawler.txt'
       - '.github/workflows/crawl-news.yml'
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -30,8 +32,26 @@ jobs:
   crawl-and-build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: Checkout main repository
         uses: actions/checkout@v4
+
+      - name: Checkout or initialize orphan data branch
+        run: |
+          if git ls-remote --exit-code --heads origin data >/dev/null 2>&1; then
+            git fetch origin data --depth=1
+            git worktree add _state origin/data
+          else
+            git worktree add --detach _state HEAD
+            (
+              cd _state
+              git checkout --orphan data
+              git rm -rf . >/dev/null 2>&1 || true
+            )
+          fi
+          mkdir -p _state/data/archive
+          if [ ! -f _state/data/news.json ] && [ -f data/news.json ]; then
+            cp data/news.json _state/data/news.json
+          fi
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -40,26 +60,54 @@ jobs:
           cache: pip
           cache-dependency-path: scripts/requirements-crawler.txt
 
-      - name: Install crawler dependencies
+      - name: Install crawler & offline translation dependencies
         run: pip install -r scripts/requirements-crawler.txt
 
-      - name: Crawl RSS feeds and build news dataset
+      - name: Cache Argos offline translation models (145 MB)
+        uses: actions/cache@v4
+        with:
+          path: /tmp/translation_models
+          key: argos-models-${{ hashFiles('scripts/translation_models.json') }}
+
+      - name: Prepare pinned offline translation models
+        run: python scripts/prepare_translation_models.py --output-dir /tmp/translation_models
+
+      - name: Crawl RSS feeds, cluster, translate & build dataset
         run: |
-          mkdir -p _site/data _site/app
           python scripts/crawl_static_news.py \
             --feeds feeds.json \
-            --existing data/news.json \
-            --existing-url https://dicky818.github.io/newswire/data/news.json \
+            --existing _state/data/news.json \
+            --seen-file _state/data/seen_urls.json \
+            --archive-dir _state/data/archive \
             --seed demo/processed_news.json \
-            --output _site/data/news.json \
+            --output _state/data/news.json \
             --max-per-feed 10 \
-            --max-items 200 \
-            --interval-minutes 5
+            --max-items 250 \
+            --interval-minutes 5 \
+            --translate \
+            --models-dir /tmp/translation_models \
+            --translation-limit 20 \
+            --translation-budget-seconds 30
+
+      - name: Commit updated state to orphan data branch
+        run: |
+          cd _state
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "data: update news, seen_urls & archives ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            git push origin HEAD:refs/heads/data
+          else
+            echo "No state changes to push to data branch."
+          fi
 
       - name: Assemble GitHub Pages site
         run: |
+          mkdir -p _site/app _site/data
           cp index.html _site/index.html
           cp -r app/static _site/app/static
+          cp -r _state/data/* _site/data/
           touch _site/.nojekyll
 
       - name: Configure Pages

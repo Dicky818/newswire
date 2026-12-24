@@ -28,7 +28,7 @@ def test_canonical_tracking():
 @pytest.mark.asyncio
 async def test_one_broken_feed_does_not_lose_good_feed(monkeypatch):
     settings=Settings(_env_file=None)
-    feeds=[FeedConfig(name=n,media_name=n,url=f'https://example.com/{n}',category_hint='Politics') for n in ['bad','good']]
+    feeds=[FeedConfig(name=n,media_name=n,url=f'https://example.com/{n}',category_hint='Geopolitics') for n in ['bad','good']]
     rss=b'<rss version="2.0"><channel><title>Test</title><item><title>A policy was announced</title><link>https://example.com/article</link><description>Government announced a policy. It applies next year. Parliament will review the changes.</description></item></channel></rss>'
     async def download(self,client,url):
         if url.endswith('/bad'):raise ValueError('source unavailable')

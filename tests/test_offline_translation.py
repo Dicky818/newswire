@@ -84,3 +84,11 @@ def test_chinese_with_brands_and_tickers_remains_native(monkeypatch):
     monkeypatch.setattr(translator, '_load', lambda *args: pytest.fail('Chinese brand names do not require retranslating Chinese'))
     texts = ['NVIDIA 與 AMD 公布新產品，台灣供應鏈關注訂單成長。']
     assert translator.translate_many(texts, 'zh-Hant') == ['NVIDIA 與 AMD 公佈新產品，臺灣供應鏈關注訂單成長。']
+
+
+def test_english_with_stray_cjk_stays_verbatim_for_en(monkeypatch):
+    translator = OfflineTranslator('/missing')
+    monkeypatch.setattr(translator, '_load', lambda *args: pytest.fail('English with stray CJK place must not invoke zh_en'))
+    texts = ['Fed meets in 台北 to discuss rates.']
+    assert translator.translate_many(texts, 'en') == texts
+

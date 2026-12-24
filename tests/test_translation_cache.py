@@ -32,7 +32,7 @@ def seed(factory, news_id=1, title='Original title', bullets=None, status='proce
     with factory() as db:
         db.add(News(id=news_id, title=title, summary_bullets=bullets or ['First point', 'Second point', 'Third point'],
                     url=f'https://example.test/{news_id}', media_name='Test', content='Original article content',
-                    status=status, primary_category='Engineering' if status == 'processed' else None,
+                    status=status, primary_category='Semiconductors & AI' if status == 'processed' else None,
                     importance_level='P2' if status == 'processed' else None,
                     fetched_at=fetched_at or datetime(2026, 1, news_id if news_id <= 28 else 1),
                     updated_at=datetime(2026, 1, 1)))
@@ -433,7 +433,7 @@ def test_scan_is_bounded_to_500_source_articles(isolated):
     with factory() as db:
         db.execute(insert(News), [dict(id=i, title='T', summary_bullets=['1','2','3'],
             url=f'https://example.test/{i}', media_name='T', content='C', status='processed',
-            primary_category='Engineering', importance_level='P2', fetched_at=datetime(2026,1,1))
+            primary_category='Semiconductors & AI', importance_level='P2', fetched_at=datetime(2026,1,1))
             for i in range(1, 506)])
         db.commit()
     assert cache.populate_translations(1, translator=Translator())['deferred'] == 499

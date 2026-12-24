@@ -17,7 +17,7 @@ MANIFEST = Path(__file__).with_name('translation_models.json')
 
 def install(spec: dict, output: Path):
     pair = spec['pair']
-    approved_download = spec['url'].startswith(('https://argos-net.com/v1/', 'https://files.manuscdn.com/user_upload_by_module/session_file/'))
+    approved_download = spec['url'].startswith('https://argos-net.com/v1/')
     if pair not in {'en_zh', 'zh_en'} or not approved_download or not spec.get('source_url', spec['url']).startswith('https://argos-net.com/v1/'):
         raise ValueError('Unsupported offline model manifest')
     target = output / pair

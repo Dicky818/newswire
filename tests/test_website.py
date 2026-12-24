@@ -99,7 +99,7 @@ def news_factory(session_factory):
     def make(*, status="processed", **changes):
         nonlocal sequence
         sequence += 1
-        category = changes.get("primary_category", "Engineering")
+        category = changes.get("primary_category", "Semiconductors & AI")
         values = {
             "title": f"Bridge dispatch {sequence}", "url": f"https://example.test/story/{sequence}",
             "media_name": "Test Wire", "content": RAW_SECRET, "content_origin": "article",
@@ -111,8 +111,8 @@ def news_factory(session_factory):
                 "news_id": 0, "primary_category": category, "importance_level": "P2",
                 "sub_tags": ["Infrastructure", "Research"], "entities": ["Acme Institute"],
                 "summary_bullets": BULLETS,
-                "market_sentiment": "中性" if category in {"Finance", "Stock Market"} else None,
-                "related_tickers": [] if category == "Stock Market" else None,
+                "market_sentiment": "中性" if category in {"US Stocks", "HK Stocks", "Central Banks & Macro", "Commodities"} else None,
+                "related_tickers": [] if category in {"US Stocks", "HK Stocks"} else None,
             }
             for key in analysis:
                 if key in changes:
@@ -264,14 +264,19 @@ def test_detail_three_objective_bullets_sources_and_entities(client, news_factor
     assert doc.one("div", id="share-fallback")
 
 
-@pytest.mark.parametrize("category,sentiment,tickers", [("Finance", "利好", None), ("Stock Market", "利空", ["NVDA", "0700.HK"])])
+@pytest.mark.parametrize("category,sentiment,tickers", [
+    ("Central Banks & Macro", "利好", None),
+    ("Commodities", "利空", None),
+    ("US Stocks", "利空", ["NVDA", "0700.HK"]),
+    ("HK Stocks", "利好", ["0700.HK", "9988.HK"]),
+])
 def test_financial_context_is_category_conditional(client, news_factory, category, sentiment, tickers):
     article = news_factory(primary_category=category, market_sentiment=sentiment, related_tickers=tickers)
     doc = html_response(client.get(f"/news/{article.id}"))
     assert doc.one("span", **{"class": "sentiment"}).attrs["data-sentiment"] == sentiment
     assert {"利好": "Positive", "利空": "Negative", "中性": "Neutral"}[sentiment] in doc.root.text
     assert doc.one("section", **{"class": "context-block market-context"})
-    if category == "Stock Market":
+    if category in {"US Stocks", "HK Stocks"}:
         for ticker in tickers:
             assert ticker in doc.root.text
         assert "Related tickers" in doc.root.text
@@ -293,11 +298,11 @@ def test_combined_filters_are_real_and_preserved_across_navigation_and_pages(cli
     third = news_factory(title="Bridge battery project", importance_level="P2")
     news_factory(title="Bridge rumor")
     news_factory(title="Battery cancelled")
-    news_factory(title="Bridge project", primary_category="Finance")
+    news_factory(title="Bridge project", primary_category="Central Banks & Macro")
     news_factory(title="Bridge project", importance_level="P3")
     news_factory(title="Bridge project", sub_tags=["Infrastructure planning", "Research"])
     news_factory(status="pending", title="Bridge pending")
-    params = {"category": "Engineering", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "bridge,battery", "exclude_keywords": "rumor,cancelled", "limit": "2", "lang": "en"}
+    params = {"category": "Semiconductors & AI", "importance": "P1,P2", "tag": "Infrastructure", "include_keywords": "bridge,battery", "exclude_keywords": "rumor,cancelled", "limit": "2", "lang": "en"}
     doc = html_response(client.get("/", params=params))
     assert doc.news_ids == [third.id, second.id]
     next_href = doc.one("a", rel="next").attrs["href"]
@@ -308,7 +313,7 @@ def test_combined_filters_are_real_and_preserved_across_navigation_and_pages(cli
     for key in ("importance", "tag", "include_keywords", "exclude_keywords", "limit"):
         assert doc.one("input", name=key).attrs["value"] == params[key]
     engineering_links = doc.find("a", **{"aria-current": "page"})
-    link = next(node for node in engineering_links if node.attrs["href"].startswith("/category/engineering"))
+    link = next(node for node in engineering_links if node.attrs["href"].startswith("/category/semiconductors-ai"))
     category_query = parse_qs(urlsplit(link.attrs["href"]).query)
     assert category_query == {key: [value] for key, value in params.items() if key != "category"}
     assert html_response(client.get(link.attrs["href"])).news_ids == [third.id, second.id]
@@ -317,7 +322,7 @@ def test_combined_filters_are_real_and_preserved_across_navigation_and_pages(cli
 @pytest.mark.parametrize("slug,name", website.CATEGORIES)
 def test_each_real_category_desk(client, news_factory, slug, name):
     matching = news_factory(primary_category=name)
-    other_name = "Finance" if name != "Finance" else "Engineering"
+    other_name = "Central Banks & Macro" if name != "Central Banks & Macro" else "Semiconductors & AI"
     news_factory(primary_category=other_name)
     doc = html_response(client.get(f"/category/{slug}"))
     assert doc.news_ids == [matching.id]
@@ -341,7 +346,7 @@ def test_trending_counts_global_processed_recent_unique_topics(client, news_fact
     news_factory(sub_tags=["Battery", "Shared"], entities=["Shared"])
     news_factory(fetched_at=NOW - timedelta(hours=25), sub_tags=["OldOnly", "Shared"], entities=[])
     news_factory(status="pending", sub_tags=["PendingOnly"], entities=["Hidden"])
-    doc = html_response(client.get("/", params={"category": "Finance"}))
+    doc = html_response(client.get("/", params={"category": "Central Banks & Macro"}))
     assert not doc.news_ids
     assert "Shared2 stories" in "".join(node.text for node in doc.find("ol", **{"class": "trending-list"}))
     assert "OldOnly" not in doc.root.text
@@ -432,7 +437,7 @@ def test_manifest_is_complete_json_and_matches_router(client):
     assert response.json() == website.route_manifest()
     paths = {entry["path"] for entry in response.json()["routes"]}
     assert paths == {"/", "/about", "/news/:id"} | {f"/category/{slug}" for slug, _ in website.CATEGORIES}
-    assert len(paths) == len(response.json()["routes"]) == 8
+    assert len(paths) == len(response.json()["routes"]) == 9
     assert all(set(entry) == {"path", "title"} for entry in response.json()["routes"])
     assert not any(path.startswith(("/api/", "/assets/")) for path in paths)
 

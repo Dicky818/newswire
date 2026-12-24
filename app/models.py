@@ -33,7 +33,7 @@ class News(Base):
         ),
         CheckConstraint(
             "primary_category IS NULL OR primary_category IN "
-            "('Politics', 'Finance', 'Stock Market', 'Engineering', 'Current Affairs')",
+            "('US Stocks', 'HK Stocks', 'Central Banks & Macro', 'Geopolitics', 'Semiconductors & AI', 'Commodities')",
             name="ck_news_primary_category",
         ),
         CheckConstraint(

@@ -23,7 +23,7 @@ def test_local_processing_commits_valid_and_keeps_short_pending(monkeypatch):
         short=db.scalar(select(News).where(News.url=='https://example.com/short'))
         assert valid.status=='processed'
         assert valid.processed_by=='local_rules'
-        assert valid.primary_category=='Stock Market'
+        assert valid.primary_category=='US Stocks'
         assert valid.related_tickers==['NVDA']
         assert len(valid.summary_bullets)==3
         assert short.status=='pending'

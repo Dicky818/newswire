@@ -213,7 +213,7 @@ def test_full_hourly_pipeline_publishes_valid_news_and_preserves_manus(isolated,
         assert new.processed_by == 'local_rules'
         assert new.content_origin == 'rss'
         assert new.content == CONTENT
-        assert new.primary_category == 'Engineering'
+        assert new.primary_category == 'Semiconductors & AI'
         assert len(new.summary_bullets) == 3
         assert all(bullet in CONTENT for bullet in new.summary_bullets)
         assert new.market_sentiment is None
