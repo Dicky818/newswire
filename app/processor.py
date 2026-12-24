@@ -44,11 +44,13 @@ _MATCH_TRANSLATION = str.maketrans({
     "閉": "闭", "維": "维", "壓": "压", "優": "优", "餘": "余", "氣": "气",
     "沒": "没", "並": "并", "認": "认", "偉": "伟", "蘋": "苹", "軟": "软",
     "計": "计", "畫": "划", "覽": "览", "續": "续", "佈": "布", "則": "则",
+    "錄": "录", "擴": "扩", "彈": "弹", "穩": "稳", "團": "团", "賣": "卖",
+    "買": "买", "額": "额", "盤": "盘", "籌": "筹", "場": "场",
 })
 
 
 def _matching_text(text: str) -> str:
-    text = text.translate(_MATCH_TRANSLATION).replace("’", "'")
+    text = text.translate(_MATCH_TRANSLATION).replace("恆", "恒").replace("滙", "汇").replace("’", "'")
     for alias in ("联准会", "联储局"):
         text = text.replace(alias, "美联储")
     return text.replace("升息", "加息").replace("通膨", "通胀")
@@ -131,14 +133,17 @@ _ADDITIONAL_VERB = re.compile(
     r"flagged|cited|noted|forecast|projected|estimated|maintained|kept|trimmed|"
     r"boosted|hiked|paused|tightened|eased|sanctioned|deployed|struck|intercepted|"
     r"negotiated|unveiled|shipped|invested|secured|exported|restricted|banned|curbed|"
+    r"ended|ends|edged|edges|inched|inches|"
     r"(?:didn|doesn|don|isn|wasn|weren|hasn|haven|won|can)['’]t)\b", re.I
 )
 _CHINESE_VERB = re.compile(
     r"宣布|表示|指出|称|发布|公布|报告|预计|计划|完成|启动|开工|投产|通车|"
     r"采用|使用|建设|设计|开发|研发|测试|实现|达到|为|是|有|将|已|正在|"
-    r"通过|批准|签署|决定|维持|削减|下调|上调|降息|加息|上涨|下跌|增长|"
+    r"通过|批准|签署|决定|维持|削减|下调|上调|降息|加息|上涨|上升|下跌|增长|"
     r"下降|增加|减少|提高|降低|收入|营收|利润|赢得|失去|发生|造成|包括|"
-    r"覆盖|持续|举行|会见|重启|暂停|关闭|开放|提供|突破|部署|制裁|关税|出口"
+    r"覆盖|持续|举行|会见|重启|暂停|关闭|开放|提供|突破|部署|制裁|关税|出口|"
+    r"高收|低收|收报|收市|录得|扩大|收窄|造好|靠稳|反弹|回落|开展|深化|推动|"
+    r"累升|累跌|升逾|跌逾|升近|跌近|增约|减约|报\d|升\d|跌\d"
 )
 
 
@@ -288,16 +293,23 @@ _TRADING = (
     "股价", "股票", "股市", "交易", "证券", "上市", "新股", "回购", "分红", "市值", "美股",
 )
 _HK_MARKET = (
-    "hang seng", "hsi", "hstech", "hkex", "sehk", "sfc", "hong kong stocks",
-    "hong kong exchange", "southbound", "stock connect", "china tech", "adr",
-    "恒生", "恒指", "科指", "港股", "港交所", "香港证监会", "南向资金", "港股通", "中概股",
-    "香港上市", "港元",
+    "hang seng", "hang seng index", "hang seng tech", "hsi", "hstech", "hkex", "sehk",
+    "sfc", "hk stocks", "hk shares", "hong kong stocks", "hong kong shares",
+    "hk market", "hk markets", "hong kong market", "hong kong markets",
+    "mainland and hong kong stocks", "hong kong exchange", "southbound", "stock connect",
+    "china tech", "adr", "h-shares", "h shares", "blue chip", "blue chips", "hkd", "hk$",
+    "恒生", "恒指", "恒生指数", "恒生科技指数", "恒科指", "科指", "港股", "港股半日市",
+    "港股收市", "国企指数", "国指", "蓝筹", "红筹", "主板", "成交额", "半日市",
+    "港交所", "香港证监会", "南向资金", "港股通", "中概股", "香港上市", "港元", "港币",
+    "汇控",
 )
 _RESULTS = (
     "earnings", "quarterly results", "financial results", "revenue", "net income",
     "net profit", "profit", "profits", "earnings per share", "eps", "guidance",
     "forecast", "outlook", "operating margin", "gross margin",
-    "财报", "业绩", "营收", "净利润", "利润", "每股收益", "盈利", "获利", "季报", "指引",
+    "same-store sales", "quarterly sales", "sales growth",
+    "财报", "业绩", "营收", "营业额", "净利润", "利润", "每股收益", "盈利", "获利",
+    "季报", "指引", "派息", "中期业绩", "末期业绩", "全年业绩", "股东应占",
 )
 _MACRO = (
     "federal reserve", "fed", "fomc", "ecb", "european central bank",
@@ -376,7 +388,7 @@ _COMPANIES_META: tuple[tuple[tuple[str, ...], str, str], ...] = (
     (("Meituan", "美团", "美團"), "3690.HK", "HK"),
     (("Xiaomi", "小米"), "1810.HK", "HK"),
     (("BYD", "比亚迪", "比亞迪"), "1211.HK", "HK"),
-    (("HSBC", "汇丰", "匯豐"), "0005.HK", "HK"),
+    (("HSBC", "汇丰", "匯豐", "汇控", "滙控"), "0005.HK", "HK"),
     (("AIA Group", "AIA", "友邦"), "1299.HK", "HK"),
     (("China Mobile", "中国移动", "中國移動"), "0941.HK", "HK"),
     (("SMIC", "中芯国际", "中芯國際"), "0981.HK", "HK"),
@@ -386,6 +398,17 @@ _COMPANIES_META: tuple[tuple[tuple[str, ...], str, str], ...] = (
     (("CNOOC", "中海油"), "0883.HK", "HK"),
     (("HKEX", "港交所", "香港交易所"), "0388.HK", "HK"),
     (("Ping An", "中国平安", "中國平安"), "2318.HK", "HK"),
+    (("Sino Land", "Sino Group", "信和置业", "信和置業", "信和集团", "信和集團"), "0083.HK", "HK"),
+    (("CK Hutchison", "长和", "長和"), "0001.HK", "HK"),
+    (("Sun Hung Kai", "新鸿基地产", "新鴻基地產"), "0016.HK", "HK"),
+    (("Hang Seng Bank", "恒生银行", "恒生銀行", "恆生銀行"), "0011.HK", "HK"),
+    (("BOC Hong Kong", "中银香港", "中銀香港"), "2388.HK", "HK"),
+    (("Kuaishou", "快手"), "1024.HK", "HK"),
+    (("Lenovo", "联想", "聯想"), "0992.HK", "HK"),
+    (("ICBC", "工商银行", "工商銀行"), "1398.HK", "HK"),
+    (("China Construction Bank", "建设银行", "建設銀行"), "0939.HK", "HK"),
+    (("Link REIT", "领展", "領展"), "0823.HK", "HK"),
+    (("Anta Sports", "安踏"), "2020.HK", "HK"),
 )
 _COMPANIES: tuple[tuple[tuple[str, ...], str], ...] = tuple(
     (aliases, ticker) for aliases, ticker, _ in _COMPANIES_META
@@ -774,13 +797,15 @@ _DOWN = r"(?:fell|falls|fall|dropped|slumped|declined|tumbled|plunged|decreased|
 _STOCK_SUBJECT = r"(?:shares?|share\s+price|stocks?|revenue|net\s+profit|net\s+income|profits?|earnings|股价|股票|营收|净利润|利润|盈利)"
 _STOCK_POSITIVE = re.compile(
     _STOCK_SUBJECT + r"[^。；;.!?]{0,35}\b" + _UP + r"\b|"
-    r"(?:股价|股票|营收|净利润|利润|盈利)[^。；;.!?]{0,20}(?:上涨|上升|飙升|攀升|大涨|增长|增加|反弹)|"
+    r"\b(?:ended|ends|end|closed|closes|close|edged|edges|edge|inched|inches|inch)\s+higher\b|"
+    r"(?:股价|股票|营收|营业额|净利润|利润|盈利|恒指|恒生指数|港股)[^。；;.!?]{0,20}(?:上涨|上升|飙升|攀升|大涨|增长|增加|反弹|高收|造好)|"
     r"\b(?:beat|beats|exceeded)\s+(?:earnings\s+|market\s+|analyst\s+)?expectations\b|"
     r"(?:业绩|营收|利润|盈利)超(?:出)?预期|利好", re.I
 )
 _STOCK_NEGATIVE = re.compile(
     _STOCK_SUBJECT + r"[^。；;.!?]{0,35}\b" + _DOWN + r"\b|"
-    r"(?:股价|股票|营收|净利润|利润|盈利)[^。；;.!?]{0,20}(?:下跌|下降|下滑|暴跌|大跌|减少|回落)|"
+    r"\b(?:ended|ends|end|closed|closes|close|edged|edges|edge|inched|inches|inch)\s+lower\b|"
+    r"(?:股价|股票|营收|营业额|净利润|利润|盈利|恒指|恒生指数|港股)[^。；;.!?]{0,20}(?:下跌|下降|下滑|暴跌|大跌|减少|回落|低收)|"
     r"\b(?:missed|misses)\s+(?:earnings\s+|market\s+|analyst\s+)?expectations\b|"
     r"(?:业绩|营收|利润|盈利)(?:不及|低于)预期|利空", re.I
 )

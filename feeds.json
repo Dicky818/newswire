@@ -11,9 +11,9 @@
     "enabled": true
   },
   {
-    "name": "yahoo-finance-top",
-    "media_name": "Yahoo Finance",
-    "url": "https://finance.yahoo.com/news/rssindex",
+    "name": "cnbc-earnings",
+    "media_name": "CNBC",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=15839135",
     "category_hint": "US Stocks",
     "lang": "en",
     "region": "US",
@@ -22,9 +22,9 @@
     "enabled": true
   },
   {
-    "name": "gnews-us-stocks",
-    "media_name": "Google News (US Stocks)",
-    "url": "https://news.google.com/rss/search?q=US+stocks+S%26P+500+Nasdaq+earnings&hl=en-US&gl=US&ceid=US:en",
+    "name": "cnbc-markets",
+    "media_name": "CNBC",
+    "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258",
     "category_hint": "US Stocks",
     "lang": "en",
     "region": "US",
@@ -35,7 +35,7 @@
   {
     "name": "rthk-finance-zh",
     "media_name": "RTHK 香港電台",
-    "url": "https://rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
+    "url": "https://rthk9.rthk.hk/rthk/news/rss/c_expressnews_cfinance.xml",
     "category_hint": "HK Stocks",
     "lang": "zh-Hant",
     "region": "HK",
@@ -44,11 +44,11 @@
     "enabled": true
   },
   {
-    "name": "gnews-hk-stocks-zh",
-    "media_name": "Google News (港股)",
-    "url": "https://news.google.com/rss/search?q=%E6%B8%AF%E8%82%A1+%E6%81%92%E7%94%9F%E6%8C%87%E6%95%B8+%E6%B8%AF%E4%BA%A4%E6%89%80&hl=zh-HK&gl=HK&ceid=HK:zh-Hant",
+    "name": "rthk-finance-en",
+    "media_name": "RTHK News",
+    "url": "https://rthk9.rthk.hk/rthk/news/rss/e_expressnews_efinance.xml",
     "category_hint": "HK Stocks",
-    "lang": "zh-Hant",
+    "lang": "en",
     "region": "HK",
     "tier": "fast",
     "paywalled": false,
@@ -165,9 +165,9 @@
     "enabled": true
   },
   {
-    "name": "mining-com",
-    "media_name": "Mining.com",
-    "url": "https://www.mining.com/feed/",
+    "name": "rigzone-news",
+    "media_name": "Rigzone",
+    "url": "https://www.rigzone.com/news/rss/rigzone_latest.aspx",
     "category_hint": "Commodities",
     "lang": "en",
     "region": "GLOBAL",

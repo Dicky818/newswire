@@ -138,6 +138,20 @@ def test_static_news_json_has_valid_processed_articles_without_full_text():
         assert {"total", "severity", "convergence", "velocity", "recency"} <= set(item["score_breakdown"])
 
 
+def test_feeds_inventory_uses_verified_working_sources():
+    feeds = json.loads((ROOT / "feeds.json").read_text(encoding="utf-8"))
+    assert len(feeds) == 16
+    assert all(f.get("enabled", True) for f in feeds)
+    by_name = {f["name"]: f for f in feeds}
+    for required in ("cnbc-earnings", "cnbc-markets", "rthk-finance-zh", "rthk-finance-en", "rigzone-news"):
+        assert required in by_name
+    all_urls = " ".join(f["url"] for f in feeds)
+    assert "finance.yahoo.com/news/rssindex" not in all_urls
+    assert "mining.com/feed/" not in all_urls
+    assert "news.google.com/rss/" not in all_urls
+    assert by_name["rthk-finance-zh"]["url"].startswith("https://rthk9.rthk.hk/")
+
+
 def test_canonical_url_strips_extended_tracking_parameters():
     cleaned = crawl_static_news.canonical_url(
         "https://example.com/story?utm_source=rss&syn-1234=1&at_medium=RSS&fbclid=abc&gclid=xyz&ref=top&ocid=ms&keep=42#frag"

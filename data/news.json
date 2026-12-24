@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-24T17:37:35.792554Z",
+  "generated_at": "2026-12-24T17:58:31.911684Z",
   "last_crawl_at": "2026-11-13T01:40:50.867076Z",
   "crawl_interval_minutes": 5,
   "source_repo": "https://github.com/Dicky818/newswire",
@@ -17,8 +17,8 @@
       "fetched": 0
     },
     {
-      "name": "yahoo-finance-top",
-      "media_name": "Yahoo Finance",
+      "name": "cnbc-earnings",
+      "media_name": "CNBC",
       "category_hint": "US Stocks",
       "lang": "en",
       "region": "US",
@@ -27,8 +27,8 @@
       "fetched": 0
     },
     {
-      "name": "gnews-us-stocks",
-      "media_name": "Google News (US Stocks)",
+      "name": "cnbc-markets",
+      "media_name": "CNBC",
       "category_hint": "US Stocks",
       "lang": "en",
       "region": "US",
@@ -47,10 +47,10 @@
       "fetched": 0
     },
     {
-      "name": "gnews-hk-stocks-zh",
-      "media_name": "Google News (港股)",
+      "name": "rthk-finance-en",
+      "media_name": "RTHK News",
       "category_hint": "HK Stocks",
-      "lang": "zh-Hant",
+      "lang": "en",
       "region": "HK",
       "tier": "fast",
       "status": "scheduled",
@@ -157,8 +157,8 @@
       "fetched": 0
     },
     {
-      "name": "mining-com",
-      "media_name": "Mining.com",
+      "name": "rigzone-news",
+      "media_name": "Rigzone",
       "category_hint": "Commodities",
       "lang": "en",
       "region": "GLOBAL",

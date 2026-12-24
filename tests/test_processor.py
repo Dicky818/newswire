@@ -557,6 +557,57 @@ class ProcessorTests(unittest.TestCase):
         self.assertEqual(extract_regions("OPEC meeting in Saudi Arabia discussed crude oil"), ["SA", "ME"])
         self.assertEqual(extract_regions("Local bakery opened early on Monday"), ["GLOBAL"])
 
+    def test_rthk_english_hk_stocks_and_sentiment(self):
+        lower = self.analyze("HK stocks inch lower amid extension of trade truce", (
+            "Hong Kong shares inched lower on Thursday morning. "
+            "The Hang Seng Index traded steadily after an opening dip. "
+            "Traders noted turnover remained moderate before the holiday break."
+        ))
+        self.assertEqual(lower["primary_category"], "HK Stocks")
+        self.assertEqual(lower["market_sentiment"], "利空")
+
+        higher = self.analyze("Cheer for HK, mainland markets after truce extension", (
+            "Mainland and Hong Kong stocks ended higher on Thursday. "
+            "Blue chips led gains across the Hang Seng Index during morning trading. "
+            "Analysts noted turnover climbed ahead of the holiday break."
+        ))
+        self.assertEqual(higher["primary_category"], "HK Stocks")
+        self.assertEqual(higher["market_sentiment"], "利好")
+
+    def test_hk_blue_chip_sino_group_and_rthk_chinese_style(self):
+        sino = self.analyze("信和集團預計旗下商場聖誕人流及營業額分別增約15%及10%", (
+            "信和集團表示旗下商場聖誕人流及營業額分別增約15%及10%。"
+            "集團公布節日期間本地消費活動保持穩健。"
+            "信和集團預計明年首季將繼續推出推廣活動。"
+        ))
+        self.assertEqual(sino["primary_category"], "HK Stocks")
+        self.assertIn("0083.HK", sino["related_tickers"])
+
+        rthk = self.analyze("港股半日市 恆指高收103點", (
+            "港股半日市交易結束，恆指高收103點。"
+            "恆生指數收報20150點，升0.5%。"
+            "主板成交額錄得650億港元。"
+        ))
+        self.assertEqual(rthk["primary_category"], "HK Stocks")
+        self.assertEqual(rthk["market_sentiment"], "利好")
+
+    def test_hk_stocks_new_sentiment_negation_and_speculation_stay_neutral(self):
+        en_neg = self.analyze("HK stocks did not close higher", (
+            "Hong Kong shares did not close higher on Thursday. "
+            "The Hang Seng Index remained unchanged during the session. "
+            "Analysts said the market might edge higher next week."
+        ))
+        self.assertEqual(en_neg["primary_category"], "HK Stocks")
+        self.assertEqual(en_neg["market_sentiment"], "中性")
+
+        zh_neg = self.analyze("恒指沒有高收", (
+            "恒指沒有在週四半日市高收。"
+            "港股主板成交額維持在上一交易日水平。"
+            "分析師表示恒指可能在下週高收。"
+        ))
+        self.assertEqual(zh_neg["primary_category"], "HK Stocks")
+        self.assertEqual(zh_neg["market_sentiment"], "中性")
+
 
 if __name__ == "__main__":
     unittest.main()
