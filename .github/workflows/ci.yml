@@ -28,9 +28,33 @@ jobs:
           pip install -r requirements.lock
           pip install "pytest>=8,<9" "pytest-asyncio>=0.24,<1"
 
+      - name: Run release preflight checks
+        run: python .agents/skills/newswire-release-ship/scripts/preflight.py --repo-root .
+
       - name: Run full offline pytest suite
         env:
           NEWS_DATABASE_URL: sqlite://
           DATABASE_URL: sqlite://
           PYTHONDONTWRITEBYTECODE: '1'
         run: pytest -q -p no:cacheprovider
+
+  web-build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies
+        run: npm --prefix web ci
+
+      - name: Typecheck & build Vite war-room UI
+        run: |
+          npm --prefix web run typecheck
+          npm --prefix web run build

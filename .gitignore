@@ -10,3 +10,5 @@ demo/*.log
 *.sqlite-shm
 translation_models/
 *.argosmodel
+web/node_modules/
+web/dist/

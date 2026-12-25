@@ -152,6 +152,27 @@ def test_feeds_inventory_uses_verified_working_sources():
     assert by_name["rthk-finance-zh"]["url"].startswith("https://rthk9.rthk.hk/")
 
 
+def test_web_warroom_structure_xss_guards_and_workflows():
+    web_dir = ROOT / "web"
+    assert (web_dir / "package.json").is_file()
+    assert (web_dir / "tsconfig.json").is_file()
+    assert (web_dir / "vite.config.ts").is_file()
+    assert (web_dir / "index.html").is_file()
+    assert "manus" not in (web_dir / "index.html").read_text(encoding="utf-8").lower()
+    for ts_file in (web_dir / "src").rglob("*.ts"):
+        content = ts_file.read_text(encoding="utf-8")
+        assert "innerHTML" not in content, f"innerHTML forbidden in {ts_file}"
+        assert "outerHTML" not in content, f"outerHTML forbidden in {ts_file}"
+        assert "manus.space" not in content.lower()
+        assert "manuscdn.com" not in content.lower()
+    releases = json.loads((ROOT / "config" / "releases.json").read_text(encoding="utf-8"))
+    assert releases and releases[0]["version"] == "v2.0.0"
+    ci_text = CI_WORKFLOW.read_text(encoding="utf-8")
+    assert "web-build:" in ci_text and "npm --prefix web run build" in ci_text
+    crawl_text = WORKFLOW.read_text(encoding="utf-8")
+    assert "npm --prefix web run build" in crawl_text and "cp -r web/dist/* _site/" in crawl_text
+
+
 def test_canonical_url_strips_extended_tracking_parameters():
     cleaned = crawl_static_news.canonical_url(
         "https://example.com/story?utm_source=rss&syn-1234=1&at_medium=RSS&fbclid=abc&gclid=xyz&ref=top&ocid=ms&keep=42#frag"

@@ -172,6 +172,31 @@ def run_preflight(repo_root: Path) -> dict[str, Any]:
         else:
             findings.append(finding("frontend_guards", "WARN", "index.html missing changelog route or chronological sort toggle"))
 
+    # 8) config/releases.json & web/ war-room checks
+    releases_path = repo_root / "config" / "releases.json"
+    if releases_path.is_file():
+        try:
+            rels = json.loads(releases_path.read_text(encoding="utf-8"))
+            if isinstance(rels, list) and rels and rels[0].get("version"):
+                findings.append(finding("releases_json", "OK", f"releases.json valid ({len(rels)} entries, latest={rels[0]['version']})"))
+            else:
+                findings.append(finding("releases_json", "WARN", "config/releases.json is empty or missing version"))
+        except Exception as exc:
+            findings.append(finding("releases_json", "CRITICAL", f"Invalid config/releases.json: {exc}"))
+
+    web_pkg = repo_root / "web" / "package.json"
+    if web_pkg.is_file():
+        unsafe_dom: list[str] = []
+        web_src = repo_root / "web" / "src"
+        if web_src.is_dir():
+            for ts_file in web_src.rglob("*.ts"):
+                if re.search(r"\b(?:innerHTML|outerHTML|document\.write)\b", ts_file.read_text(encoding="utf-8")):
+                    unsafe_dom.append(str(ts_file.relative_to(repo_root)))
+        if unsafe_dom:
+            findings.append(finding("web_xss_guard", "CRITICAL", f"Unsafe DOM sink in: {', '.join(unsafe_dom)}"))
+        else:
+            findings.append(finding("web_xss_guard", "OK", "web/src contains zero innerHTML/outerHTML/document.write calls"))
+
     summary = {
         "CRITICAL": sum(1 for f in findings if f["severity"] == "CRITICAL"),
         "WARN": sum(1 for f in findings if f["severity"] == "WARN"),

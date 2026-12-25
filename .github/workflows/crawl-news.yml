@@ -8,6 +8,7 @@ on:
     branches: [main]
     paths:
       - 'index.html'
+      - 'web/**'
       - 'feeds.json'
       - 'config/**'
       - 'app/processor.py'
@@ -128,11 +129,23 @@ jobs:
             echo "No state changes to push to data branch."
           fi
 
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+
+      - name: Build Vite + TypeScript war-room UI
+        run: |
+          npm --prefix web ci
+          npm --prefix web run typecheck
+          npm --prefix web run build
+
       - name: Assemble GitHub Pages site
         run: |
-          mkdir -p _site/app _site/data
-          cp index.html _site/index.html
-          cp -r app/static _site/app/static
+          mkdir -p _site/data
+          cp -r web/dist/* _site/
           cp _state/data/news.json _site/data/news.json
           if [ -f _state/data/market.json ]; then
             cp _state/data/market.json _site/data/market.json

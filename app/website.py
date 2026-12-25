@@ -309,6 +309,15 @@ def about(request: Request):
 
 CHANGELOG_RELEASES = (
     {
+        "version": "v2.0.0",
+        "date": "2026-12-25",
+        "title": ("Phase 2：Vite + TypeScript 深色戰情室、市場報價條與即時推播", "Phase 2: Vite + TypeScript Dark War-Room UI, Market Strip & Instant Alerts"),
+        "highlights": (
+            ("全面升級為 Vite + TypeScript 深色三欄戰情室（web/），整合頂部延遲行情條、d3-geo 2D 地緣熱點地圖、24h 熱度 sparkline、多來源聚類抽屜與雙語原文抽屜。", "Upgraded GitHub Pages UI to a dark high-density Vite + TypeScript war room (web/) with sticky market strip, d3-geo 2D geo risk map, 24h sparklines, cluster drawer, and bilingual original-text disclosure."),
+            ("新增 URL 雙向狀態同步、j/k/o/s/b///Esc/? 快捷鍵、書籤／已讀標記、27 檔美港股延遲行情快照（data/market.json）與 Telegram／Discord 防洗版推播。", "Added URL state sync, keyboard shortcuts, local bookmarks/read tracking, 27-symbol delayed market quotes (data/market.json), and Telegram/Discord anti-spam alert dispatching."),
+        ),
+    },
+    {
         "version": "v2.0.0-alpha",
         "date": "2026-12-24",
         "title": ("Phase 1：管線加固與 6 大垂直戰情頻道重構", "Phase 1: Pipeline Hardening & 6-Desk Vertical Refactor"),

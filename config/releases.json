@@ -1,0 +1,152 @@
+[
+  {
+    "version": "v2.0.0",
+    "date": "2026-12-25",
+    "commits": ["a370384", "f71fa5a", "f855a9b", "78866f4"],
+    "title": {
+      "zh-Hant": "Phase 2：Vite + TypeScript 深色高密度戰情室、市場報價條與即時推播",
+      "en": "Phase 2: Vite + TypeScript dark war-room UI, market strip & instant alerts"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "全面升級為 Vite + TypeScript 深色三欄戰情室（web/）：頂部延遲行情條（data/market.json）、d3-geo 2D 地緣熱點地圖與 24h 區域風險 Δ、24h 熱度 sparkline、多來源聚類對照抽屜與滑出式詳情頁。",
+        "支援 URL 雙向狀態同步、j/k/o/s/b///Esc/? 鍵盤快捷鍵、本地書籤與已讀標記、行動端分頁切換與 ≥44px 觸控高度，完整保留 6 大頻道、版本歷程與綜合熱度／時間序切換。",
+        "接入 27 檔美股／港股／指數／債匯／大宗商品延遲行情（真實單日漲跌幅、5 日迷你折線與 24h 新聞聯動）以及 Telegram／Discord 防洗版即時告警（60 分鐘冷卻與憑證遮蔽）。",
+        "新增專案級 Skills：newswire-warroom-ui 與 newswire-release-ship（preflight.py 安全性與 Schema 檢查）。"
+      ],
+      "en": [
+        "Upgraded GitHub Pages UI to a dark high-density Vite + TypeScript war room (web/) with sticky market strip (data/market.json), d3-geo 2D geo risk heatmap, 24h heat sparklines, cluster comparison drawer, and slide-over detail drawer.",
+        "Added two-way URL state sync, j/k/o/s/b///Esc/? keyboard shortcuts, local bookmarks/read tracking, mobile tabbed layout with ≥44px touch targets, preserving all 6 vertical desks, Version History, and Heat/Chronological toggle.",
+        "Integrated 27-symbol delayed market quotes (true 1-day delta, 5d sparkline, 24h news linkage) and Telegram/Discord anti-spam alert dispatching (60m cooldown and secret redaction).",
+        "Added repository-scoped Phase 2 skills: newswire-warroom-ui and newswire-release-ship (preflight.py)."
+      ]
+    }
+  },
+  {
+    "version": "v2.0.0-alpha",
+    "date": "2026-12-24",
+    "commits": ["a370384", "f71fa5a", "f855a9b"],
+    "title": {
+      "zh-Hant": "Phase 1：管線加固與 6 大垂直戰情頻道重構",
+      "en": "Phase 1: Pipeline hardening & 6-desk vertical war-room refactor"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "重構為美股、港股、央行宏觀、地緣政治、半導體AI、大宗商品 6 大戰情頻道，並擴充至 16 個經實測驗證的公開中英文 RSS 來源（含 CNBC、RTHK 中英文、Rigzone，0 失敗來源）。",
+        "改用獨立孤兒分支 data 保存 seen_urls.json、月度歸檔 archive/YYYY-MM.json 與新聞資料；支援可解釋綜合熱度評分（score_breakdown）與時間序切換。",
+        "整合官方 argos-net.com 增量離線雙語翻譯（SHA-256 source_hash 快取與預算控管）、修正離線英譯誤判邏輯，並升級純 stdlib NLP（vertical-warroom-v2，含 53 家美港股企業與區域碼）。"
+      ],
+      "en": [
+        "Refactored taxonomy into 6 vertical war-room desks backed by 16 verified bilingual RSS feeds (including CNBC, RTHK ZH/EN, Rigzone; 0 failing feeds).",
+        "Persisted seen_urls.json, rolling monthly archives, and news.json on an orphan data branch with explainable composite heat scoring (score_breakdown) and chronological toggle.",
+        "Enabled incremental offline Argos translation from canonical argos-net.com (SHA-256 cache & budgets), fixed CJK English-dominant check, and upgraded stdlib NLP (vertical-warroom-v2, 53 US/HK companies & region codes)."
+      ]
+    }
+  },
+  {
+    "version": "v1.5.0",
+    "date": "2026-12-06",
+    "commits": ["f8ccfa8"],
+    "title": {
+      "zh-Hant": "新增「版本歷程」導覽與頁面",
+      "en": "Added Version History navigation & timeline page"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "於主導覽列分類頁籤之後新增「版本歷程」頁籤。",
+        "以時間軸呈現 NewsWire 各版本演進、發布日期、重點更新與 GitHub Commit 連結，支援繁中／英文切換。"
+      ],
+      "en": [
+        "Added the Version history tab in the main navigation right after the category desks.",
+        "Displays chronological release milestones, dates, key changes, and GitHub commit links with bilingual Traditional Chinese / English support."
+      ]
+    }
+  },
+  {
+    "version": "v1.4.0",
+    "date": "2026-12-06",
+    "commits": ["c68165b", "3a21623"],
+    "title": {
+      "zh-Hant": "GitHub Pages 即時新聞閱讀站與每 5 分鐘自動爬蟲",
+      "en": "Live GitHub Pages news site & 5-minute automated RSS crawler"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "升級 GitHub Pages 為完整的 NewsWire 閱讀站，支援分類、關鍵字／重要程度／精確標籤篩選、24 小時熱門標籤與雙語切換。",
+        "新增 GitHub Actions 排程（cron: */5 * * * *）與 scripts/crawl_static_news.py，每 5 分鐘抓取公開 RSS 並部署至 GitHub Pages。"
+      ],
+      "en": [
+        "Upgraded GitHub Pages into the live NewsWire web app with filtering, 24h trending tags, detail pages, and bilingual switching.",
+        "Added GitHub Actions workflow (cron: */5 * * * *) and scripts/crawl_static_news.py to crawl RSS feeds every 5 minutes and deploy to GitHub Pages."
+      ]
+    }
+  },
+  {
+    "version": "v1.3.0",
+    "date": "2026-12-06",
+    "commits": ["91006b1"],
+    "title": {
+      "zh-Hant": "改以 GitHub 作為網站入口並清理外部託管連結",
+      "en": "Migrated website entry to GitHub & cleaned external hosting links"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "移除外部自動轉址，直接以 GitHub Pages 與 GitHub 版本庫作為入口，並清理舊有外部連結與標誌參照。"
+      ],
+      "en": [
+        "Removed external redirects, established GitHub Pages and the GitHub repository as the primary entry, and cleaned legacy external hosting links."
+      ]
+    }
+  },
+  {
+    "version": "v1.2.0",
+    "date": "2026-11-17",
+    "commits": ["d0f03b1"],
+    "title": {
+      "zh-Hant": "離線中英雙語新聞標題與三點摘要",
+      "en": "Offline bilingual headlines & three-point summaries"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "新增離線 OPUS-MT／Argos 翻譯與 OpenCC 繁體轉換快取表（article_translations），不呼叫外部付費 LLM API。"
+      ],
+      "en": [
+        "Added offline OPUS-MT/Argos translation with OpenCC Traditional Chinese conversion stored in article_translations without external LLM APIs."
+      ]
+    }
+  },
+  {
+    "version": "v1.1.0",
+    "date": "2026-11-16",
+    "commits": ["cb8a6a5"],
+    "title": {
+      "zh-Hant": "繁中／英文介面切換與自動本地新聞處理",
+      "en": "Bilingual UI & automated deterministic local processing"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "提供繁體中文（zh-Hant）與英文（en）介面切換，並啟用 LOCAL_AUTO_PROCESS 本地規則分類與三點摘要。"
+      ],
+      "en": [
+        "Introduced Traditional Chinese and English UI switching and enabled LOCAL_AUTO_PROCESS deterministic classification and summaries."
+      ]
+    }
+  },
+  {
+    "version": "v1.0.0",
+    "date": "2026-11-13",
+    "commits": ["b4600a4", "1e3dd01", "2122456"],
+    "title": {
+      "zh-Hant": "NewsWire 初始架構與持久資料庫上線",
+      "en": "Initial NewsWire architecture & durable MySQL persistence"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "建立 FastAPI／SQLAlchemy 後端、五個公開 RSS 來源抓取、24 小時 TF-IDF 去重與直接 MySQL 持久化。"
+      ],
+      "en": [
+        "Built the FastAPI/SQLAlchemy backend, five public RSS feeds, 24-hour TF-IDF deduplication, and direct MySQL persistence."
+      ]
+    }
+  }
+]
