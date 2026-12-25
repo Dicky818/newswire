@@ -1,0 +1,205 @@
+{
+  "month": "2026-11",
+  "total": 2,
+  "items": [
+    {
+      "id": 2,
+      "title": "Can Burnham avoid another Labour welfare rebellion?",
+      "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T18:21:38Z",
+      "fetched_at": "2026-11-13T01:35:44.927703Z",
+      "updated_at": "2026-11-13T01:39:06.368750Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "福利改革",
+        "議會動態",
+        "青年就業"
+      ],
+      "entities": [
+        "英國",
+        "英國工黨",
+        "Alan Milburn",
+        "Meg Hillier"
+      ],
+      "summary_bullets": [
+        "BBC 的政治分析指出，Milburn 預計提出的青年福利調整可能再次引發英國工黨內部爭議。",
+        "報導引述部分議員表示，是否支持給付調整取決於就業支援、保障無法工作者及整體改革方案的細節。",
+        "報導亦引述部分工黨議員反對削減現有申領者福利，相關建議尚未成為已通過的政策。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.927232Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Can Burnham avoid another Labour welfare rebellion?",
+          "url": "https://www.bbc.co.uk/news/articles/c95y100nrm41o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.927232Z"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-24T18:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3c0f6529c71b67173fcdc7d433c51b39e01e9a02055084c2f09a4b45bf87e1c4",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.0
+      }
+    },
+    {
+      "id": 1,
+      "title": "Some under-25s should get fewer benefits, Milburn review to say",
+      "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-11-12T22:51:18Z",
+      "fetched_at": "2026-11-13T01:35:44.916490Z",
+      "updated_at": "2026-11-13T01:39:06.368723Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "福利改革",
+        "青年就業",
+        "公共政策"
+      ],
+      "entities": [
+        "英國",
+        "Alan Milburn",
+        "Andy Burnham"
+      ],
+      "summary_bullets": [
+        "BBC 報導，政府委託的 Milburn 審查預計建議調整英國 25 歲以下人士的疾病及身心障礙福利，報告尚待公布。",
+        "據報導，方案可能以基本津貼及部分額外成本補助替代現有部分給付，部分申領者可能領取較少，確切金額尚未明朗。",
+        "審查亦預計建議投入資金加強青年就業支援，嚴重障礙且無法工作者可能獲較高給付，相關建議仍需後續立法。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "manus",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.915164Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Some under-25s should get fewer benefits, Milburn review to say",
+          "url": "https://www.bbc.co.uk/news/articles/cwn70l1628l0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-11-13T01:35:44.915164Z"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-24T18:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5d3d497ce51339853a6411b0b286eddbcca1b39255250f673fafa5283a9690a7",
+      "score_breakdown": {
+        "total": 0.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.0
+      }
+    }
+  ]
+}
