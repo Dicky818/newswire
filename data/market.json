@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "as_of": "2026-12-25T00:51:18.217418Z",
-  "generated_at": "2026-12-25T00:51:18.217418Z",
+  "as_of": "2026-12-25T01:13:20.236583Z",
+  "generated_at": "2026-12-25T01:13:20.236583Z",
   "source": "yahoo_chart_v8",
   "delay_note_zh": "延遲公開市場報價僅供參考，非投資建議。",
   "delay_note_en": "Delayed public market quotes for reference only; not investment advice.",
@@ -27,7 +27,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:09:14Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         22006.6406,
         22214.8008,
@@ -52,7 +52,7 @@
       "currency": "",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:09:14Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         3621.78
       ],
@@ -74,7 +74,7 @@
       "currency": "USD",
       "exchange": "SNP",
       "market_time": "2026-12-24T18:41:06Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         7301.3301,
         7349.1602,
@@ -100,7 +100,7 @@
       "currency": "USD",
       "exchange": "NIM",
       "market_time": "2026-12-24T19:15:59Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         27826.7598,
         27897.9199,
@@ -126,7 +126,7 @@
       "currency": "USD",
       "exchange": "CXI",
       "market_time": "2026-12-24T18:15:00Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         17.39,
         17.0,
@@ -152,7 +152,7 @@
       "currency": "USD",
       "exchange": "NYB",
       "market_time": "2026-12-24T23:04:34Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         106.16,
         106.11,
@@ -177,7 +177,7 @@
       "currency": "USD",
       "exchange": "CGI",
       "market_time": "2026-12-24T19:59:54Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         4.979,
         5.01,
@@ -206,7 +206,7 @@
       "currency": "USD",
       "exchange": "CMX",
       "market_time": "2026-12-24T18:44:57Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         3635.8999,
         3607.3,
@@ -231,7 +231,7 @@
       "currency": "USD",
       "exchange": "NYM",
       "market_time": "2026-12-24T18:44:59Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         81.94,
         84.34,
@@ -256,7 +256,7 @@
       "currency": "USD",
       "exchange": "NYM",
       "market_time": "2026-12-24T18:43:37Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         90.61,
         93.9,
@@ -281,7 +281,7 @@
       "currency": "USD",
       "exchange": "CMX",
       "market_time": "2026-12-24T18:44:55Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         5.416,
         5.3885,
@@ -308,13 +308,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:00Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         141.22,
         141.44,
         134.93,
-        140.81,
-        141.83
+        140.81
       ],
       "is_alert": false,
       "stale": false,
@@ -334,13 +333,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         452.15,
         458.76,
         458.91,
-        460.21,
-        466.63
+        460.21
       ],
       "is_alert": false,
       "stale": false,
@@ -360,13 +358,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         337.76,
         342.01,
         341.54,
-        342.43,
-        345.67
+        342.43
       ],
       "is_alert": false,
       "stale": false,
@@ -386,13 +383,12 @@
       "currency": "USD",
       "exchange": "NYQ",
       "market_time": "2026-12-24T18:00:02Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         355.06,
         358.04,
         347.09,
-        349.85,
-        348.11
+        349.85
       ],
       "is_alert": false,
       "stale": false,
@@ -412,13 +408,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         391.05,
         399.79,
         388.94,
-        399.65,
-        398.38
+        399.65
       ],
       "is_alert": false,
       "stale": false,
@@ -438,13 +433,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         264.38,
         269.62,
         272.83,
-        273.24,
-        274.21
+        273.24
       ],
       "is_alert": false,
       "stale": false,
@@ -464,13 +458,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         712.46,
         722.49,
         732.04,
-        730.22,
-        736.89
+        730.22
       ],
       "is_alert": false,
       "stale": false,
@@ -490,13 +483,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         282.49,
         290.16,
         289.92,
-        289.42,
-        292.91
+        289.42
       ],
       "is_alert": false,
       "stale": false,
@@ -516,13 +508,12 @@
       "currency": "USD",
       "exchange": "NMS",
       "market_time": "2026-12-24T18:00:01Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         512.84,
         504.94,
         475.64,
-        487.62,
-        481.1
+        487.62
       ],
       "is_alert": false,
       "stale": false,
@@ -542,7 +533,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         341.0,
         349.4,
@@ -568,7 +559,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:49Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         81.45,
         84.45,
@@ -594,7 +585,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         67.35,
         69.25,
@@ -620,7 +611,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         24.22,
         24.7,
@@ -646,7 +637,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         118.8,
         119.6,
@@ -672,7 +663,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         69.7,
         70.05,
@@ -698,7 +689,7 @@
       "currency": "HKD",
       "exchange": "HKG",
       "market_time": "2026-12-24T04:08:48Z",
-      "fetched_at": "2026-12-25T00:51:18.217418Z",
+      "fetched_at": "2026-12-25T01:13:20.236583Z",
       "sparkline_5d": [
         78.0,
         77.75,
