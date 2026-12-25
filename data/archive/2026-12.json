@@ -1,7 +1,1148 @@
 {
   "month": "2026-12",
-  "total": 7,
+  "total": 19,
   "items": [
+    {
+      "id": 59,
+      "title": "Can India challenge China’s manufacturing dominance?",
+      "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T17:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "India",
+        "China",
+        "United States",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "In just five days, India has redrawn its trade strategy, reaching a deal with Canada, an interim agreement with the United States and a free trade pact with the European Union.",
+        "New Delhi has concluded 10 trade agreements covering 39 countries in six years and is pursuing further deals.",
+        "But securing market access is easier than capitalising on it."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Can India challenge China’s manufacturing dominance?",
+          "url": "https://www.aljazeera.com/video/counting-the-cost/2026/12/24/can-india-challenge-chinas-manufacturing-dominance?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "EU",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6b08940a66194aeddc42e377b45893e730b40e21218c145a4f9a2bcf750882d8",
+      "translations": {
+        "zh-Hant": {
+          "title": "印度能挑戰中國製造業的主導地位嗎?",
+          "summary_bullets": [
+            "印度在短短五天內重新制定了貿易戰略,與加拿大達成了協議,與美國達成了臨時協議,與歐洲聯盟簽訂了自由貿易協定.",
+            "新德里在六年內締結了10項貿易協定,涉及39個國家,並正在進一步開展交易。",
+            "但是,獲得市場準入比獲得資本容易。"
+          ],
+          "source_hash": "6b08940a66194aeddc42e377b45893e730b40e21218c145a4f9a2bcf750882d8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Can India challenge China’s manufacturing dominance?",
+          "summary_bullets": [
+            "In just five days, India has redrawn its trade strategy, reaching a deal with Canada, an interim agreement with the United States and a free trade pact with the European Union.",
+            "New Delhi has concluded 10 trade agreements covering 39 countries in six years and is pursuing further deals.",
+            "But securing market access is easier than capitalising on it."
+          ],
+          "source_hash": "6b08940a66194aeddc42e377b45893e730b40e21218c145a4f9a2bcf750882d8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 58,
+      "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+      "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T17:00:29Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Meta",
+        "United States",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "A court in the Netherlands has ordered United States technology giant Meta to immediately stop selling its camera-equipped smart glasses in the country, citing concerns over privacy violations.",
+        "The Amsterdam District Court issued the interim ruling on Thursday following legal action by Dutch consumer and digital rights groups.",
+        "The company faces daily penalties of 100,000 euros ($107,000) from January 18, up to a maximum of 10 million euros ($10.7m), if it fails to comply."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f0305bc8d95891352e122d368c5cb28cdd26249eced67a7e1f53da3109900a1",
+      "translations": {
+        "zh-Hant": {
+          "title": "荷蘭法院命令Meta停止銷售智慧眼鏡,以克服隱私恐懼",
+          "summary_bullets": [
+            "荷蘭一家法院以隱私受到侵犯為由,命令美國科技巨頭Meta立即停止在國內出售其配備照相機的智慧眼鏡。",
+            "阿姆斯特丹地區法院在荷蘭消費者和數字權利團體採取法律行動後,於星期四釋出了臨時裁決。",
+            "該公司從1月18日起每天面臨10萬歐元(107000美元)的罰款,如果公司不遵守,最高可達1 000萬歐元(1 070萬美元)."
+          ],
+          "source_hash": "0f0305bc8d95891352e122d368c5cb28cdd26249eced67a7e1f53da3109900a1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "summary_bullets": [
+            "A court in the Netherlands has ordered United States technology giant Meta to immediately stop selling its camera-equipped smart glasses in the country, citing concerns over privacy violations.",
+            "The Amsterdam District Court issued the interim ruling on Thursday following legal action by Dutch consumer and digital rights groups.",
+            "The company faces daily penalties of 100,000 euros ($107,000) from January 18, up to a maximum of 10 million euros ($10.7m), if it fails to comply."
+          ],
+          "source_hash": "0f0305bc8d95891352e122d368c5cb28cdd26249eced67a7e1f53da3109900a1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 56,
+      "title": "Church denies backing Reform UK by allowing filming",
+      "url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T15:29:45Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A church has denied that allowing Reform UK to film its Christmas advert in its building amounted to an endorsement of the party.",
+        "Holy Trinity Church in Deanshanger, Northamptonshire, is featured in Reform's first Christmas advert, despite being given advice from the Diocese of Peterborough not to allow filming.",
+        "\"We appreciate that some will misread this permission as an act of support, but it is not,\" said the church's rector, James Pennington."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Church denies backing Reform UK by allowing filming",
+          "url": "https://www.bbc.co.uk/news/articles/cvrll8yn4pl6o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "16a364e723655e5a0c2f88047411b4d7a417ec55ae66c2e4e3d274b29c168838",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 55,
+      "title": "Government to quash approval of large solar farm",
+      "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T09:39:47Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The government will seek to quash its decision to approve one of the largest solar farms in the UK.",
+        "Green Hill Solar Farm, which would cover about 2,965 acres (1,200 hectares) of land south and west of Wellingborough, north of Northampton and northeast of Warrington, Buckinghamshire, was approved by the Department for Energy Security and Net Zero in October.",
+        "Secretary of State for Energy Security and Net Zero Miatta Fahnbulleh had identified an issue with the original decision-making process, according to the Reform UK-led council."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Government to quash approval of large solar farm",
+          "url": "https://www.bbc.co.uk/news/articles/cmgeey2y7458o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4b06237d649659e9c01959ffec53e8c2fc8a63f4af0e876b428e6ad258b4816c",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 54,
+      "title": "Farage to receive state-funded armed security after increase in threats",
+      "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T16:53:24Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Reform UK leader Nigel Farage is to receive state-funded armed security after an increase in threats, the BBC has been told.",
+        "Farage's security arrangements have been controversial, with Reform criticising the government for not ensuring he had a high level of protection.",
+        "A government spokeswoman would not comment on individual arrangements but defended its security system."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Farage to receive state-funded armed security after increase in threats",
+          "url": "https://www.bbc.co.uk/news/articles/cmlyy60kv0vyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "52d9be1b04a3064b563a032d8ecedc412473d98439ef87c5abb49d7ea256bf0e",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 53,
+      "title": "Burnham says government did not buckle in Stormont budget negotiations",
+      "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T16:34:01Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Prime Minister Andy Burnham has denied the government buckled in its deal to break the budget deadlock with the Stormont executive.",
+        "\"Obviously it has been difficult, but I do want to thank colleagues in Northern Ireland and here in the government because we have managed to find a resolution,\" the prime minister added.",
+        "But the prime minister has denied that it buckled under pressure from the executive and insisted that the government \"stuck to the £1.5bn envelope and didn't move beyond it\"."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Burnham says government did not buckle in Stormont budget negotiations",
+          "url": "https://www.bbc.co.uk/news/articles/c61wwn10n12eo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b9f119eec659d9a70709e0f8c225ff52a75fc15d6f70cb64e3e099dbfd93f038",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 52,
+      "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T06:08:43Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Former armed forces minister Al Carns has said he has had all of his medals stolen, adding that they recognise 24 years of service and are worth more to him than their monetary value.",
+        "In a post on social media, the Birmingham Selly Oak MP and Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross, OBE, and his mention in dispatches had been taken from his partner's home in Dorset on Tuesday night.",
+        "The prime minister has been in touch with Carns following the theft of his medals, the BBC understands."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "£50k reward offered in hunt for ex-minister's stolen medals",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yy3y80l40o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "51fd334ee929fc22ec4e8f0b979f1a7164a3d296be9bad3730fdc183110fc1a6",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 51,
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:32:28Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Former armed forces minister Al Carns has appealed to thieves to return his collection of military medals, \"if they have a shred of humanity in them\".",
+        "The Afghanistan veteran said his Distinguished Service Order (DSO), Military Cross and OBE were among items taken from his partner's home in Dorset on Tuesday night along with jewellery and watches.",
+        "Carns, who served in Sir Keir Starmer's government, said he had been in Scotland when he heard the news of the break in in Poole."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Medal thieves are scum of the earth, MP Carns says",
+          "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f3f01d4af4a61fd0499e25a6942dfcb9b3bb7a61c9d0397bf0ba8ba328b580b5",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 50,
+      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T01:50:32Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Palantir"
+      ],
+      "summary_bullets": [
+        "Reform UK leader Nigel Farage's taxes are not being investigated by HMRC, a party spokesman has told the BBC.",
+        "The clarification follows Farage's comments in a podcast that tax authorities were \"all over\" him, adding: \"They will literally do anything to stop me.\"",
+        "Farage's comments come after Reform confirmed he would receive state-funded armed security after an increase in threats."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Farage taxes not being investigated by HMRC, Reform UK says",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b36007578dd46def50da89472a3179d3f83e3c7f48aa22a9653327e33c0699be",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 49,
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T10:01:04Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "This chart below from the Institute for Fiscal Studies (IFS) did exactly that in 2026.",
+        "And perhaps little wonder that at the end of 2026, we are on our fifth prime minister of the 2020s.",
+        "That is the backdrop for Andy Burnham's first full calendar year as prime minister, beginning shortly."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+          "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0c4fb7d2b9c03aa5c9a09f57a50b055474ac5d3a7fba0e1a4cb3ddb56e10d829",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 47,
+      "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T04:06:39Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Singapore"
+      ],
+      "summary_bullets": [
+        "A private bus driver in Singapore has died after being shot by police during a chase that involved him ramming through traffic along the country's expressways.",
+        "The incident on Wednesday night left 45 vehicles damaged and 21 people being treated for non-life threatening injuries, police said in a statement.",
+        "A preliminary investigation showed the 40-year-old driver had \"a history of mental illness and exhibited signs of an altered state of mind\", they said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
+          "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b28cfac6670f718467138e9302ca2d1dfc21669cc893809749c679283374ceb7",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
+    {
+      "id": 45,
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T11:29:05Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A rare late-December snowfall in parts of south-eastern Australia has raised the prospect that the mainland could see its first white Christmas in 20 years.",
+        "Snow fell briefly but heavily in parts of Australia's Snowy Mountains in New South Wales on Thursday, just days after a summer heatwave.",
+        "Video showed large flakes falling, leaving a shallow blanket on the ground under white skies."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Australian mainland set for first white Christmas in 20 years",
+          "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "35fdf1e420ffd528455b9249ecac74ffcffde1d3bf41e3b1f3821d8ffa54499f",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.175
+      }
+    },
     {
       "id": 43,
       "title": "Belgium's king uses Christmas message to call for end to political crisis",
