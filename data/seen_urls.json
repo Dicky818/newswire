@@ -185,7 +185,7 @@
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0,
       "etag": "W/\"2d2d-IuNZUqxxSTjjGCAGofNhuuvZpgI\""
     },
@@ -197,17 +197,17 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0,
-      "etag": "\"40cd-6636addc3b1cb\"",
-      "last_modified": "Fri, 25 Dec 2026 01:01:38 GMT"
+      "etag": "\"40dc-6636b205e0399\"",
+      "last_modified": "Fri, 25 Dec 2026 01:20:15 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
@@ -222,18 +222,18 @@
       "etag": "\"myra-79a71cf5\""
     },
     "bbc-world": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0,
-      "etag": "W/\"6d4fb4d85f9692fe735d8e225567f907\"",
-      "last_modified": "Fri, 25 Dec 2026 00:45:17 GMT"
+      "etag": "W/\"2e84005d9ae200f0d1745e691630b337\"",
+      "last_modified": "Fri, 25 Dec 2026 01:03:31 GMT"
     },
     "cna-international-zh": {
       "last_fetched_at": "2026-12-25T01:12:54.156521Z",
@@ -259,18 +259,18 @@
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2026-12-25T01:12:54.156521Z",
+      "last_fetched_at": "2026-12-25T01:25:25.750526Z",
       "consecutive_failures": 0,
-      "etag": "\"ca9f-6636addadcc4d\"",
-      "last_modified": "Fri, 25 Dec 2026 01:01:37 GMT"
+      "etag": "\"ca9f-6636b20966d10\"",
+      "last_modified": "Fri, 25 Dec 2026 01:20:19 GMT"
     },
     "rigzone-news": {
       "last_fetched_at": "2026-12-25T01:12:54.156521Z",

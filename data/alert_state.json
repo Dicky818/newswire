@@ -1,13 +1,21 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-25T01:13:20.895487Z",
+  "last_run_at": "2026-12-25T01:25:36.792080Z",
   "channels_configured": [],
   "ops_consecutive_zero_feeds": 0,
   "last_summary": {
     "candidates": 10,
     "telegram_sent": 0,
     "discord_sent": 0,
+    "slack_sent": 0,
+    "ntfy_sent": 0,
+    "bark_sent": 0,
+    "feishu_sent": 0,
+    "dingtalk_sent": 0,
+    "wecom_sent": 0,
+    "email_digest_sent": 0,
     "error_count": 0
   },
-  "sent_events": {}
+  "sent_events": {},
+  "sent_digests": {}
 }
