@@ -17,6 +17,7 @@ on:
       - 'scripts/crawl_static_news.py'
       - 'scripts/fetch_market_snapshot.py'
       - 'scripts/dispatch_alerts.py'
+      - 'scripts/generate_static_feeds.py'
       - 'scripts/prepare_translation_models.py'
       - 'scripts/translation_models.json'
       - 'scripts/requirements-crawler.txt'
@@ -102,19 +103,34 @@ jobs:
             --output _state/data/market.json \
             --allow-stale
 
-      - name: Dispatch instant alerts (Telegram / Discord)
+      - name: Dispatch instant alerts & scheduled digest
         continue-on-error: true
         env:
           TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          NTFY_TOPIC_URL: ${{ secrets.NTFY_TOPIC_URL }}
+          BARK_KEY: ${{ secrets.BARK_KEY }}
+          BARK_SERVER_URL: ${{ secrets.BARK_SERVER_URL }}
+          FEISHU_WEBHOOK: ${{ secrets.FEISHU_WEBHOOK }}
+          DINGTALK_WEBHOOK: ${{ secrets.DINGTALK_WEBHOOK }}
+          WECOM_WEBHOOK: ${{ secrets.WECOM_WEBHOOK }}
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          ALERT_EMAIL_TO: ${{ secrets.ALERT_EMAIL_TO }}
+          ALERT_EMAIL_FROM: ${{ secrets.ALERT_EMAIL_FROM }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASS: ${{ secrets.SMTP_PASS }}
         run: |
           python scripts/dispatch_alerts.py \
             --config config/alerts.json \
             --watchlist config/watchlist.json \
             --news _state/data/news.json \
             --market _state/data/market.json \
-            --state _state/data/alert_state.json
+            --state _state/data/alert_state.json \
+            --mode auto
 
       - name: Commit updated state to orphan data branch
         run: |
@@ -153,6 +169,11 @@ jobs:
           if [ -d _state/data/archive ]; then
             cp -r _state/data/archive _site/data/archive
           fi
+          python scripts/generate_static_feeds.py \
+            --news _state/data/news.json \
+            --feeds feeds.json \
+            --output-dir _site \
+            --site-url https://dicky818.github.io/newswire
           touch _site/.nojekyll
 
       - name: Configure Pages

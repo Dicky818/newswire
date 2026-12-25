@@ -1,6 +1,6 @@
 # Copy only after replacing paths, user and permissions on your own always-on host.
 [Unit]
-Description=Manus News Backend
+Description=NewsWire Backend
 After=network-online.target
 Wants=network-online.target
 

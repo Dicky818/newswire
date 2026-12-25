@@ -461,3 +461,63 @@ def test_trending_uses_last_24_hours_processed_only_and_unique_tags_per_article(
 
 def test_empty_trending_returns_an_empty_list(client):
     assert client.get("/api/tags/trending").json()["items"] == []
+
+
+def test_list_news_supports_since_until_media_name_and_min_sources(client, news_factory, db):
+    a1 = news_factory(status="processed", media_name="CNBC", fetched_at=NOW - timedelta(hours=3))
+    a2 = news_factory(status="processed", media_name="RTHK", fetched_at=NOW - timedelta(hours=1))
+    db.add(RelatedSource(news_id=a1.id, url="https://example.test/extra-reuters", media_name="Reuters", discovered_at=NOW))
+    db.commit()
+
+    # Inverted date range rejected with 422
+    bad = client.get("/api/news", params={"since": NOW.isoformat(), "until": (NOW - timedelta(hours=2)).isoformat()})
+    assert bad.status_code == 422
+
+    since_resp = client.get("/api/news", params={"since": (NOW - timedelta(hours=2)).isoformat() + "Z"})
+    assert listed_ids(since_resp) == [a2.id]
+
+    media_resp = client.get("/api/news", params={"media_name": "reuters"})
+    assert listed_ids(media_resp) == [a1.id]
+
+    min_src_resp = client.get("/api/news", params={"min_sources": 2})
+    assert listed_ids(min_src_resp) == [a1.id]
+
+
+def test_list_news_lang_uses_cached_translation_without_writing(client, news_factory, db):
+    from app.models import ArticleTranslation
+    from app.translation_cache import source_hash_for_article
+
+    article = news_factory(status="processed", title="English headline")
+    db.add(
+        ArticleTranslation(
+            news_id=article.id,
+            lang="zh-Hant",
+            source_hash=source_hash_for_article(article),
+            engine_version="test-v1",
+            title="繁中快訊標題",
+            summary_bullets=["重點一。", "重點二。", "重點三。"],
+            translated_at=NOW,
+            is_machine=True,
+        )
+    )
+    db.commit()
+
+    resp = client.get("/api/news", params={"lang": "zh-Hant"})
+    assert resp.status_code == 200
+    item = resp.json()["items"][0]
+    assert item["title"] == "繁中快訊標題"
+    assert item["summary_bullets"] == ["重點一。", "重點二。", "重點三。"]
+
+
+def test_mysql_tag_condition_uses_json_table_without_content_load():
+    from types import SimpleNamespace
+    from sqlalchemy.dialects import mysql
+
+    fake_db = SimpleNamespace(bind=SimpleNamespace(dialect=SimpleNamespace(name="mysql")))
+    clause = main.tag_condition(fake_db, "NVIDIA")
+    compiled = str(clause.compile(dialect=mysql.dialect()))
+    assert "JSON_TABLE" in compiled
+    assert "news.sub_tags" in compiled
+    assert "news.entities" in compiled
+    assert "news.content" not in compiled
+

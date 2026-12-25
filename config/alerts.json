@@ -15,6 +15,33 @@
     "discord": {
       "max_embeds_per_post": 5,
       "username": "NewsWire Bot"
+    },
+    "slack": {
+      "max_blocks": 5
+    },
+    "ntfy": {
+      "priority_p0": "urgent",
+      "priority_default": "default"
+    },
+    "bark": {
+      "server_url": "https://api.day.app",
+      "group": "NewsWire"
+    },
+    "feishu": {
+      "max_bytes": 28000
+    },
+    "dingtalk": {
+      "max_bytes": 18000
+    },
+    "wecom": {
+      "max_bytes": 3800
+    },
+    "email_digest": {
+      "enabled": true,
+      "max_bytes": 88000,
+      "hkt_windows": ["08:30", "20:30"],
+      "window_tolerance_minutes": 20,
+      "max_items": 15
     }
   }
 }

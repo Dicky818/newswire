@@ -30,6 +30,11 @@ LEGACY_URL_RE = re.compile(r"manus\.space|manuscdn\.com", re.I)
 SECRET_PATTERNS = (
     ("telegram_bot_token", re.compile(r"\bbot\d{6,}:[A-Za-z0-9_-]{25,}\b")),
     ("discord_webhook", re.compile(r"https://(?:canary\.|ptb\.)?discord\.com/api/webhooks/\d+/[A-Za-z0-9_-]{20,}")),
+    ("slack_webhook", re.compile(r"https://hooks\.slack\.com/services/T[A-Z0-9]+/B[A-Z0-9]+/[A-Za-z0-9]{16,}")),
+    ("feishu_webhook", re.compile(r"https://open\.feishu\.cn/open-apis/bot/v2/hook/[A-Za-z0-9-]{20,}")),
+    ("dingtalk_webhook", re.compile(r"https://oapi\.dingtalk\.com/robot/send\?access_token=[A-Za-z0-9]{20,}")),
+    ("wecom_webhook", re.compile(r"https://qyapi\.weixin\.qq\.com/cgi-bin/webhook/send\?key=[A-Za-z0-9-]{20,}")),
+    ("resend_key", re.compile(r"\bre_[A-Za-z0-9_]{24,}\b")),
     ("github_pat", re.compile(r"\b(?:ghp|gho|ghs)_[A-Za-z0-9]{25,}\b")),
     ("openai_key", re.compile(r"\bsk-[A-Za-z0-9]{30,}\b")),
 )

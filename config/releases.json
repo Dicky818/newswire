@@ -1,5 +1,28 @@
 [
   {
+    "version": "v2.1.0",
+    "date": "2026-12-25",
+    "commits": [],
+    "title": {
+      "zh-Hant": "Phase 3：情報簡報 Skill、靜態訂閱源、多通道告警與後端優化",
+      "en": "Phase 3: Intel briefing skill, static feeds, multi-channel alerts & backend optimization"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "新增第 6 套專案級 Skill newswire-intel-briefing（含 build_briefing_context.py 與標準簡報模板），零額外 LLM API 成本產出盤前／盤後／地緣風險簡報。",
+        "新增 scripts/generate_static_feeds.py，每 5 分鐘隨 GitHub Pages 輸出 RSS 2.0（feed.xml）、Atom 1.0（atom.xml）、JSON Feed 1.1（feed.json）、OPML 2.0（feeds.opml）、sitemap.xml 與 robots.txt，並在戰情室加入自動探索與訂閱連結。",
+        "擴充多通道零成本告警（Slack、ntfy、Bark、飛書／釘釘／企微 UTF-8 位元組自動分批與 08:30／20:30 HKT Email 早晚報），並擴充 preflight.py 機密掃描規則。",
+        "優化 FastAPI 後端 tag_condition()（MySQL JSON_TABLE 查詢免全表載入記憶體）、/api/news 新增 lang/since/until/media_name/min_sources 參數、新增泛型 X-Scheduler-Token 排程驗證與 /routes.json（保留 /manus-routes.json 相容別名）。"
+      ],
+      "en": [
+        "Added Skill 6 newswire-intel-briefing (build_briefing_context.py + standardized templates) for zero-extra-API-cost pre-market, post-market, daily, and geopolitical briefings.",
+        "Added scripts/generate_static_feeds.py to publish RSS 2.0 (feed.xml), Atom 1.0 (atom.xml), JSON Feed 1.1 (feed.json), OPML 2.0 (feeds.opml), sitemap.xml, and robots.txt alongside web/ autodiscovery and About view links.",
+        "Expanded zero-cost alert dispatching to Slack, ntfy, Bark, Feishu/DingTalk/WeCom (UTF-8 byte chunking), and scheduled HKT Email digests, with expanded secret scanning in preflight.py.",
+        "Optimized FastAPI tag_condition() (MySQL JSON_TABLE with lean column fallback), extended /api/news with lang/since/until/media_name/min_sources, added generic X-Scheduler-Token auth, and exposed /routes.json (keeping /manus-routes.json compatibility alias)."
+      ]
+    }
+  },
+  {
     "version": "v2.0.0",
     "date": "2026-12-25",
     "commits": ["a370384", "f71fa5a", "f855a9b", "78866f4"],

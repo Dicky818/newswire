@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""HTTP client for the Manus pending-queue SOP. Never invokes an LLM API."""
+"""HTTP client for the NewsWire pending-queue pipeline. Never invokes an LLM API."""
 import argparse
 import json
 import sys

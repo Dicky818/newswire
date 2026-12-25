@@ -431,15 +431,16 @@ def test_about_explains_nonpersonalized_source_based_no_llm_api(client):
 
 
 def test_manifest_is_complete_json_and_matches_router(client):
-    response = client.get("/manus-routes.json")
-    assert response.status_code == 200
-    assert response.headers["content-type"].startswith("application/json")
-    assert response.json() == website.route_manifest()
-    paths = {entry["path"] for entry in response.json()["routes"]}
-    assert paths == {"/", "/about", "/news/:id"} | {f"/category/{slug}" for slug, _ in website.CATEGORIES}
-    assert len(paths) == len(response.json()["routes"]) == 9
-    assert all(set(entry) == {"path", "title"} for entry in response.json()["routes"])
-    assert not any(path.startswith(("/api/", "/assets/")) for path in paths)
+    for endpoint in ("/routes.json", "/manus-routes.json"):
+        response = client.get(endpoint)
+        assert response.status_code == 200
+        assert response.headers["content-type"].startswith("application/json")
+        assert response.json() == website.route_manifest()
+        paths = {entry["path"] for entry in response.json()["routes"]}
+        assert paths == {"/", "/about", "/changelog", "/news/:id"} | {f"/category/{slug}" for slug, _ in website.CATEGORIES}
+        assert len(paths) == len(response.json()["routes"]) == 10
+        assert all(set(entry) == {"path", "title"} for entry in response.json()["routes"])
+        assert not any(path.startswith(("/api/", "/assets/")) for path in paths)
 
 
 @pytest.mark.parametrize("path,content_type", [("/assets/style.css", "text/css"), ("/assets/app.js", "javascript"), ("/assets/favicon.svg", "image/svg+xml"), ("/assets/share.png", "image/png"), ("/assets/fonts/newsreader-latin.woff2", "font/woff2"), ("/favicon.ico", "image/svg+xml")])

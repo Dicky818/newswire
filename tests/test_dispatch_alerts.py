@@ -149,3 +149,106 @@ def test_telegram_escaping_chunking_discord_batching_and_secret_redaction():
     for err in summary["errors"]:
         assert "ABCDEFGHIJKLMNOPQRSTUVWXYZ12345" not in err
         assert "SECRETWEBHOOKTOKEN12345" not in err
+
+
+def test_utf8_byte_chunking_for_feishu_dingtalk_wecom():
+    blocks = ["快訊：" + ("中" * 500) for _ in range(5)]
+    chunks = da.chunk_by_utf8_bytes(blocks, max_bytes=3800)
+    assert len(chunks) >= 3
+    assert all(len(c.encode("utf-8")) <= 3800 for c in chunks)
+    # Single oversized block is cleanly truncated without splitting UTF-8 code points
+    oversized = da.chunk_by_utf8_bytes(["港" * 2000], max_bytes=1000)
+    assert len(oversized) == 1
+    assert len(oversized[0].encode("utf-8")) <= 1000
+
+
+def test_phase3_channels_and_email_digest_window_dedup():
+    news = {
+        "stats": {"feeds_ok": 10, "feeds_failed": 0},
+        "items": [
+            _item(1, importance="P0", title="Major central bank pivot"),
+            _item(2, importance="P1", title="TSMC expands capacity"),
+        ],
+    }
+    market = {
+        "as_of": "2026-12-25T00:30:00Z",
+        "stale": False,
+        "indices": [{"symbol": "^HSI", "price": 20100.0, "change_pct": 1.25}],
+        "commodities": [{"symbol": "GC=F", "price": 2650.0, "change_pct": -0.3}],
+    }
+    cfg = dict(CFG)
+    cfg["channels"] = {
+        "telegram": {"max_chars": 4000},
+        "discord": {"max_embeds_per_post": 5},
+        "slack": {"max_blocks": 5},
+        "ntfy": {"priority_p0": "urgent", "priority_default": "default"},
+        "bark": {"server_url": "https://api.day.app", "group": "NewsWire"},
+        "feishu": {"max_bytes": 28000},
+        "dingtalk": {"max_bytes": 18000},
+        "wecom": {"max_bytes": 3800},
+        "email_digest": {"enabled": True, "max_bytes": 88000, "hkt_windows": ["08:30", "20:30"], "window_tolerance_minutes": 20, "max_items": 15},
+    }
+    env = {
+        "SLACK_WEBHOOK_URL": "https://hooks.slack.com/services/T123456/B123456/abcdefghijklmnop",
+        "NTFY_TOPIC_URL": "https://ntfy.sh/newswire-test",
+        "BARK_KEY": "bark-secret-key",
+        "FEISHU_WEBHOOK": "https://open.feishu.cn/open-apis/bot/v2/hook/1234567890abcdefghij",
+        "DINGTALK_WEBHOOK": "https://oapi.dingtalk.com/robot/send?access_token=1234567890abcdefghij",
+        "WECOM_WEBHOOK": "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=1234567890abcdefghij",
+        "RESEND_API_KEY": "re_test_1234567890abcdefghijklmnop",
+        "ALERT_EMAIL_TO": "reader@example.test",
+    }
+    # 00:35 UTC == 08:35 HKT (inside 08:30 +/- 20m window)
+    morning_utc = datetime(2026, 12, 25, 0, 35, tzinfo=timezone.utc)
+    json_calls = []
+    raw_calls = []
+    state1, sum1 = da.dispatch(
+        news,
+        WL,
+        cfg,
+        {},
+        market_payload=market,
+        mode="auto",
+        env=env,
+        now=morning_utc,
+        poster=lambda u, p, **_kw: json_calls.append((u, p)),
+        raw_poster=lambda u, body, headers=None: raw_calls.append((u, body, headers)),
+    )
+    assert sum1["slack_sent"] == 2
+    assert sum1["ntfy_sent"] == 2
+    assert sum1["bark_sent"] == 2
+    assert sum1["feishu_sent"] >= 1
+    assert sum1["dingtalk_sent"] >= 1
+    assert sum1["wecom_sent"] >= 1
+    assert sum1["email_digest_sent"] == 1
+    assert sum1["errors"] == []
+    assert any(hdr.get("Priority") == "urgent" for _, _, hdr in raw_calls)
+
+    # Same HKT window 5 minutes later -> email digest deduped (0 sent)
+    _, sum2 = da.dispatch(
+        news,
+        WL,
+        cfg,
+        state1,
+        market_payload=market,
+        mode="auto",
+        env=env,
+        now=morning_utc + timedelta(minutes=5),
+        poster=lambda u, p, **_kw: json_calls.append((u, p)),
+        raw_poster=lambda u, body, headers=None: raw_calls.append((u, body, headers)),
+    )
+    assert sum2["email_digest_sent"] == 0
+
+    # Expanded secret redaction check
+    red = da.redact_secrets(
+        "fail https://hooks.slack.com/services/T1/B2/SECRET https://open.feishu.cn/open-apis/bot/v2/hook/SECRET "
+        "access_token=DINGSECRET key=WECOMSECRET re_1234567890abcdefghijklmnop",
+        [],
+    )
+    assert "SECRET" not in red and "DINGSECRET" not in red and "WECOMSECRET" not in red and "re_1234567890" not in red
+
+    # Email HTML digest stays under max_bytes even with huge news list
+    big_news = {"items": [_item(i, importance="P1", title="Headline " * 30) for i in range(50)]}
+    _, html_body = da.format_email_digest_html(big_news, market, cfg, morning_utc)
+    assert len(html_body.encode("utf-8")) <= 88000
+

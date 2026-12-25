@@ -3,9 +3,9 @@ requires = ["setuptools>=69"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "manus-news-backend"
-version = "1.0.0"
-description = "Non-personalized RSS aggregation with offline NLP and a Manus review queue"
+name = "newswire-backend"
+version = "2.1.0"
+description = "Non-personalized multi-desk RSS aggregation with offline NLP and bilingual translation"
 requires-python = ">=3.10"
 dependencies = [
   "fastapi>=0.115,<1", "uvicorn>=0.30,<1", "sqlalchemy>=2.0,<3",

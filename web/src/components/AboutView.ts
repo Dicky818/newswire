@@ -21,6 +21,17 @@ export function renderAboutView(lang: Lang, onBack: () => void): HTMLElement {
         ]),
       ),
     ),
+    el('div', { class: 'release-card' }, [
+      el('div', { class: 'release-meta' }, [el('span', { class: 'mono', style: 'color:var(--jade)', text: '05 / Syndication' })]),
+      el('h2', { text: tr(lang, 'feeds_heading') }),
+      el('p', { style: 'margin:0 0 12px;color:var(--text-soft);line-height:1.75;', text: tr(lang, 'feeds_desc') }),
+      el('div', { style: 'display:flex;gap:8px;flex-wrap:wrap;' }, [
+        el('a', { class: 'icon-btn', href: './feed.xml', target: '_blank', rel: 'noopener noreferrer', text: 'RSS 2.0 (feed.xml)' }),
+        el('a', { class: 'icon-btn', href: './atom.xml', target: '_blank', rel: 'noopener noreferrer', text: 'Atom 1.0 (atom.xml)' }),
+        el('a', { class: 'icon-btn', href: './feed.json', target: '_blank', rel: 'noopener noreferrer', text: 'JSON Feed (feed.json)' }),
+        el('a', { class: 'icon-btn', href: './feeds.opml', target: '_blank', rel: 'noopener noreferrer', text: 'OPML 2.0 (feeds.opml)' }),
+      ]),
+    ]),
     el('div', { style: 'display:flex;gap:10px;flex-wrap:wrap;' }, [
       el('button', { type: 'button', class: 'icon-btn', text: tr(lang, 'back_feed'), onclick: onBack }),
       el('a', {

@@ -309,6 +309,15 @@ def about(request: Request):
 
 CHANGELOG_RELEASES = (
     {
+        "version": "v2.1.0",
+        "date": "2026-12-25",
+        "title": ("Phase 3：情報簡報 Skill、靜態訂閱源、多通道告警與後端優化", "Phase 3: Intel Briefing Skill, Static Feeds, Multi-Channel Alerts & Backend Optimization"),
+        "highlights": (
+            ("新增 newswire-intel-briefing 情報簡報 Skill，以及 RSS 2.0、Atom 1.0、JSON Feed 1.1、OPML 2.0、sitemap.xml 與 robots.txt 靜態輸出。", "Added the newswire-intel-briefing skill plus static RSS 2.0, Atom 1.0, JSON Feed 1.1, OPML 2.0, sitemap.xml, and robots.txt generation."),
+            ("擴充 Slack、ntfy、Bark、飛書／釘釘／企微與 Email 早晚報推播通道，並優化 FastAPI 後端 MySQL JSON_TABLE 標籤查詢、/api/news 篩選參數與 /routes.json。", "Expanded alert channels (Slack, ntfy, Bark, Feishu/DingTalk/WeCom, scheduled Email digest) and optimized FastAPI tag filtering, /api/news parameters, generic scheduler auth, and /routes.json."),
+        ),
+    },
+    {
         "version": "v2.0.0",
         "date": "2026-12-25",
         "title": ("Phase 2：Vite + TypeScript 深色戰情室、市場報價條與即時推播", "Phase 2: Vite + TypeScript Dark War-Room UI, Market Strip & Instant Alerts"),
@@ -404,7 +413,12 @@ def changelog(request: Request):
 
 def route_manifest() -> dict:
     """Derive page declarations from the router, expanding the six real desks."""
-    titles = {"website_home": "Latest briefing — NewsWire", "website_about": "Our approach — NewsWire", "website_detail": "News briefing — NewsWire"}
+    titles = {
+        "website_home": "Latest briefing — NewsWire",
+        "website_about": "Our approach — NewsWire",
+        "website_changelog": "Version history — NewsWire",
+        "website_detail": "News briefing — NewsWire",
+    }
     routes = []
     for route in router.routes:
         if not isinstance(route, APIRoute):
@@ -414,6 +428,11 @@ def route_manifest() -> dict:
         elif route.name in titles:
             routes.append({"path": route.path.replace("{news_id:int}", ":id"), "title": titles[route.name]})
     return {"routes": routes}
+
+
+@router.get("/routes.json", include_in_schema=False)
+def routes_json():
+    return JSONResponse(route_manifest())
 
 
 @router.get("/manus-routes.json", include_in_schema=False)
