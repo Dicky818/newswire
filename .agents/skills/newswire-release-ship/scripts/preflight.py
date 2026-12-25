@@ -13,18 +13,29 @@ RUNTIME_FILES = (
     "index.html",
     "app.config.ts",
     "Dockerfile",
+    "README.md",
     "app/i18n.py",
     "app/website.py",
     "app/config.py",
     "app/processor.py",
+    "app/ai_provider.py",
     "app/offline_translation.py",
     "scripts/crawl_static_news.py",
     "scripts/fetch_market_snapshot.py",
     "scripts/dispatch_alerts.py",
+    "scripts/generate_static_feeds.py",
     "scripts/prepare_translation_models.py",
     "scripts/translation_models.json",
     ".github/workflows/crawl-news.yml",
     ".github/workflows/ci.yml",
+)
+REQUIRED_SKILLS = (
+    "newswire-feed-onboarder",
+    "newswire-crawler-doctor",
+    "newswire-nlp-calibrator",
+    "newswire-warroom-ui",
+    "newswire-release-ship",
+    "newswire-intel-briefing",
 )
 LEGACY_URL_RE = re.compile(r"manus\.space|manuscdn\.com", re.I)
 SECRET_PATTERNS = (
@@ -35,6 +46,7 @@ SECRET_PATTERNS = (
     ("dingtalk_webhook", re.compile(r"https://oapi\.dingtalk\.com/robot/send\?access_token=[A-Za-z0-9]{20,}")),
     ("wecom_webhook", re.compile(r"https://qyapi\.weixin\.qq\.com/cgi-bin/webhook/send\?key=[A-Za-z0-9-]{20,}")),
     ("resend_key", re.compile(r"\bre_[A-Za-z0-9_]{24,}\b")),
+    ("gemini_key", re.compile(r"\bAIza[0-9A-Za-z_-]{25,}\b")),
     ("github_pat", re.compile(r"\b(?:ghp|gho|ghs)_[A-Za-z0-9]{25,}\b")),
     ("openai_key", re.compile(r"\bsk-[A-Za-z0-9]{30,}\b")),
 )
@@ -58,7 +70,7 @@ def _scan_files(repo_root: Path) -> list[Path]:
         p = repo_root / rel
         if p.is_file():
             files.append(p)
-    for folder in ("config", ".agents/skills", "web/src"):
+    for folder in ("config", ".agents/skills", "web/src", "workers/src"):
         base = repo_root / folder
         if base.is_dir():
             for p in base.rglob("*"):
@@ -201,6 +213,37 @@ def run_preflight(repo_root: Path) -> dict[str, Any]:
             findings.append(finding("web_xss_guard", "CRITICAL", f"Unsafe DOM sink in: {', '.join(unsafe_dom)}"))
         else:
             findings.append(finding("web_xss_guard", "OK", "web/src contains zero innerHTML/outerHTML/document.write calls"))
+
+    # 9) README & all-skills version synchronization check
+    readme_path = repo_root / "README.md"
+    skills_dir = repo_root / ".agents" / "skills"
+    if readme_path.is_file() and releases_path.is_file() and skills_dir.is_dir():
+        try:
+            rels = json.loads(releases_path.read_text(encoding="utf-8"))
+            latest_ver = str(rels[0].get("version") or "").strip() if isinstance(rels, list) and rels else ""
+            readme_text = readme_path.read_text(encoding="utf-8")
+            missing_skills = [name for name in REQUIRED_SKILLS if not (skills_dir / name / "SKILL.md").is_file()]
+            if not latest_ver:
+                findings.append(finding("docs_skill_sync", "WARN", "config/releases.json missing latest version"))
+            elif latest_ver not in readme_text:
+                findings.append(finding("docs_skill_sync", "WARN", f"README.md does not reference latest release {latest_ver}"))
+            elif missing_skills:
+                findings.append(finding("docs_skill_sync", "WARN", f"Missing required skill(s): {', '.join(missing_skills)}"))
+            else:
+                findings.append(finding("docs_skill_sync", "OK", f"README.md matches {latest_ver} and all {len(REQUIRED_SKILLS)} skills present"))
+        except Exception as exc:
+            findings.append(finding("docs_skill_sync", "WARN", f"Could not verify docs/skills sync: {exc}"))
+    else:
+        findings.append(finding("docs_skill_sync", "INFO", "README/releases/skills sync skipped (minimal repo layout)"))
+
+    # 10) Cloudflare Workers edge template guard
+    workers_pkg = repo_root / "workers" / "package.json"
+    if workers_pkg.is_file():
+        wrangler_example = repo_root / "workers" / "wrangler.toml.example"
+        if not wrangler_example.is_file():
+            findings.append(finding("workers_guard", "WARN", "workers/wrangler.toml.example missing"))
+        else:
+            findings.append(finding("workers_guard", "OK", "workers/ scaffold and wrangler.toml.example present"))
 
     summary = {
         "CRITICAL": sum(1 for f in findings if f["severity"] == "CRITICAL"),

@@ -166,9 +166,14 @@ def test_web_warroom_structure_xss_guards_and_workflows():
         assert "manus.space" not in content.lower()
         assert "manuscdn.com" not in content.lower()
     releases = json.loads((ROOT / "config" / "releases.json").read_text(encoding="utf-8"))
-    assert releases and releases[0]["version"] == "v2.1.0"
+    assert releases and releases[0]["version"] == "v2.2.0"
+    readme_text = (ROOT / "README.md").read_text(encoding="utf-8")
+    assert "v2.2.0" in readme_text
+    assert "manus.space" not in readme_text.lower()
+    assert "manuscdn.com" not in readme_text.lower()
     ci_text = CI_WORKFLOW.read_text(encoding="utf-8")
     assert "web-build:" in ci_text and "npm --prefix web run build" in ci_text
+    assert "workers-check:" in ci_text and "npm --prefix workers test" in ci_text
     crawl_text = WORKFLOW.read_text(encoding="utf-8")
     assert "npm --prefix web run build" in crawl_text and "cp -r web/dist/* _site/" in crawl_text
 

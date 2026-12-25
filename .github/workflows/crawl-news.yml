@@ -12,6 +12,7 @@ on:
       - 'feeds.json'
       - 'config/**'
       - 'app/processor.py'
+      - 'app/ai_provider.py'
       - 'app/offline_translation.py'
       - 'app/static/**'
       - 'scripts/crawl_static_news.py'
@@ -78,6 +79,12 @@ jobs:
         run: python scripts/prepare_translation_models.py --output-dir /tmp/translation_models
 
       - name: Crawl RSS feeds, cluster, translate & build dataset
+        env:
+          AI_PROVIDER: ${{ vars.AI_PROVIDER }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
+          AI_BASE_URL: ${{ vars.AI_BASE_URL }}
+          OLLAMA_BASE_URL: ${{ vars.OLLAMA_BASE_URL }}
+          AI_API_KEY: ${{ secrets.AI_API_KEY }}
         run: |
           python scripts/crawl_static_news.py \
             --feeds feeds.json \
@@ -92,7 +99,8 @@ jobs:
             --translate \
             --models-dir /tmp/translation_models \
             --translation-limit 20 \
-            --translation-budget-seconds 30
+            --translation-budget-seconds 30 \
+            --ai-enrich
 
       - name: Fetch delayed market snapshot
         run: |

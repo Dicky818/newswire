@@ -1,0 +1,30 @@
+name = "newswire-edge-worker"
+main = "src/index.ts"
+compatibility_date = "2025-01-20"
+
+[triggers]
+crons = ["*/5 * * * *"]
+
+[vars]
+GITHUB_DATA_BASE = "https://raw.githubusercontent.com/Dicky818/newswire/data/data"
+CORS_ORIGIN = "https://dicky818.github.io"
+TRIGGER_BACKEND_URL = ""
+DISPATCH_GITHUB_WORKFLOW = "false"
+GITHUB_REPO = "Dicky818/newswire"
+GITHUB_WORKFLOW_FILE = "crawl-news.yml"
+GITHUB_WORKFLOW_REF = "main"
+
+# Optional KV namespace binding (fast edge reads)
+# [[kv_namespaces]]
+# binding = "NEWSWIRE_KV"
+# id = "YOUR_KV_NAMESPACE_ID"
+
+# Optional R2 bucket binding (durable JSON & monthly archives)
+# [[r2_buckets]]
+# binding = "NEWSWIRE_R2"
+# bucket_name = "newswire-data"
+
+# Set secrets via `wrangler secret put <NAME>` (never commit values):
+# - SYNC_SECRET      (protects POST /api/sync)
+# - SCHEDULER_TOKEN  (optional: sent as X-Scheduler-Token to TRIGGER_BACKEND_URL)
+# - GITHUB_TOKEN     (optional: only if DISPATCH_GITHUB_WORKFLOW = "true")

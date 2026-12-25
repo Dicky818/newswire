@@ -32,6 +32,7 @@ import ipaddress
 import json
 import logging
 import math
+import os
 from pathlib import Path
 import re
 import socket
@@ -772,6 +773,14 @@ def sanitize_item(item: dict[str, Any]) -> dict[str, Any]:
         }
         if fresh:
             cleaned["translations"] = fresh
+    existing_ai = item.get("ai_enrichment")
+    if (
+        isinstance(existing_ai, dict)
+        and existing_ai.get("source_hash") == source_hash
+        and existing_ai.get("deep_analysis_zh")
+        and existing_ai.get("deep_analysis_en")
+    ):
+        cleaned["ai_enrichment"] = existing_ai
     return cleaned
 
 
@@ -1085,6 +1094,7 @@ def build_payload(
     stats: dict[str, int],
     errors: list[dict[str, Any]],
     translation_stats: dict[str, Any] | None,
+    ai_enrichment_stats: dict[str, Any] | None = None,
     now: datetime,
     crawl_interval_minutes: int = 5,
     mode: str = "live",
@@ -1119,6 +1129,8 @@ def build_payload(
     }
     if translation_stats is not None:
         payload["translations"] = translation_stats
+    if ai_enrichment_stats is not None:
+        payload["ai_enrichment_stats"] = ai_enrichment_stats
     return payload
 
 
@@ -1138,6 +1150,10 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--models-dir", type=Path, default=None)
     parser.add_argument("--translation-limit", type=int, default=20)
     parser.add_argument("--translation-budget-seconds", type=float, default=30.0)
+    parser.add_argument("--ai-enrich", action="store_true")
+    parser.add_argument("--ai-limit", type=int, default=10)
+    parser.add_argument("--ai-budget-seconds", type=float, default=25.0)
+    parser.add_argument("--ai-min-importance", default="P0,P1")
     parser.add_argument("--seed-only", action="store_true")
     args = parser.parse_args(argv)
 
@@ -1213,12 +1229,29 @@ def main(argv: list[str] | None = None) -> int:
             budget_seconds=args.translation_budget_seconds,
         )
 
+    ai_enrichment_stats: dict[str, Any] | None = None
+    if args.ai_enrich or os.getenv("AI_PROVIDER", "none").strip().lower() not in {"", "none", "off", "false", "0"}:
+        try:
+            from app.ai_provider import enrich_items_incrementally
+
+            min_imp = tuple(s.strip().upper() for s in str(args.ai_min_importance).split(",") if s.strip())
+            ai_enrichment_stats = enrich_items_incrementally(
+                items,
+                limit=args.ai_limit,
+                budget_seconds=args.ai_budget_seconds,
+                min_importance=min_imp or ("P0", "P1"),
+            )
+        except Exception as exc:
+            logger.warning("AI enrichment layer skipped safely: %s", exc.__class__.__name__)
+            ai_enrichment_stats = {"provider": "none", "enabled": False, "updated": 0, "downgraded": True}
+
     payload = build_payload(
         items=items,
         feed_statuses=feed_statuses,
         stats=stats,
         errors=errors,
         translation_stats=translation_stats,
+        ai_enrichment_stats=ai_enrichment_stats,
         now=now,
         crawl_interval_minutes=args.interval_minutes,
         mode=mode,

@@ -1,5 +1,28 @@
 [
   {
+    "version": "v2.2.0",
+    "date": "2026-12-25",
+    "commits": [],
+    "title": {
+      "zh-Hant": "Phase 4：BYOK／Ollama AIProvider、Cloudflare Workers 邊緣層與全套文件／Skills 同步機制",
+      "en": "Phase 4: BYOK/Ollama AIProvider, Cloudflare Workers edge layer & README/Skills sync"
+    },
+    "highlights": {
+      "zh-Hant": [
+        "新增純 stdlib 選配擴充層 app/ai_provider.py（預設 AI_PROVIDER=none），支援 OpenAI-Compatible、Gemini 與本地 Ollama 深度研判；採嚴格 JSON 驗證、防提示注入、連續 3 次失敗自動熔斷降級回規則 NLP，並於 DetailDrawer.ts 以安全 DOM 渲染可選研判區塊。",
+        "新增 workers/ Cloudflare Workers Free Tier（*/5 * * * * Cron + KV/R2 邊緣快取）低延遲層，內建 fail-closed news.json 鏡像、Yahoo v8 真實單日漲跌幅市場快照、公開端點白名單與 SYNC_SECRET 保護；web/src/data/client.ts 支援選配 VITE_DATA_BASE_URL。",
+        "修正 newswire-intel-briefing 讀取真實 market.json 欄位（name_zh／is_alert／market_time）並保留可選 ai_enrichment；全面更新 README.md、TODO.md、.env.example 與全部 6 套 .agents/skills/*/SKILL.md。",
+        "擴充 preflight.py 機密掃描（新增 Gemini Key）、workers_guard 與 docs_skill_sync 版本一致性檢查，建立「每次發版同步更新 README 與適用 Skills」規範；CI 新增 workers-check job。"
+      ],
+      "en": [
+        "Added pure-stdlib optional app/ai_provider.py (default AI_PROVIDER=none) supporting OpenAI-Compatible, Gemini, and local Ollama deep enrichment with strict JSON validation, prompt-injection guards, 3-strike circuit breaker downgrade, and safe-DOM rendering in DetailDrawer.ts.",
+        "Added workers/ Cloudflare Workers Free Tier (*/5 * * * * Cron + KV/R2) low-latency edge layer with fail-closed news.json mirroring, Yahoo v8 1-day delta market snapshots, public-key allowlist, SYNC_SECRET auth, and optional VITE_DATA_BASE_URL override in web/src/data/client.ts.",
+        "Aligned newswire-intel-briefing with live market.json schema (name_zh/is_alert/market_time) and optional ai_enrichment context; comprehensively refreshed README.md, TODO.md, .env.example, and all 6 repository-scoped skills.",
+        "Extended preflight.py with Gemini key scanning, workers_guard, and docs_skill_sync version checks to enforce README & Skill updates on every release; added workers-check job to CI."
+      ]
+    }
+  },
+  {
     "version": "v2.1.0",
     "date": "2026-12-25",
     "commits": [],

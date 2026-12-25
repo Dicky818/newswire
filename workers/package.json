@@ -1,0 +1,17 @@
+{
+  "name": "newswire-edge-worker",
+  "version": "2.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/tests/worker.test.js",
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250124.0",
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  }
+}

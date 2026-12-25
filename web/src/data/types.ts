@@ -31,6 +31,18 @@ export interface TranslationPayload {
   is_machine?: boolean;
 }
 
+export interface AIEnrichment {
+  deep_analysis_zh: string;
+  deep_analysis_en: string;
+  key_implications: string[];
+  sentiment_refined: '利好' | '利空' | '中性' | null;
+  confidence: number;
+  provider: string;
+  model: string;
+  source_hash?: string;
+  generated_at?: string;
+}
+
 export interface NewsItem {
   id: number;
   title: string;
@@ -56,6 +68,7 @@ export interface NewsItem {
   source_hash?: string;
   score_breakdown?: ScoreBreakdown;
   translations?: Partial<Record<Lang, TranslationPayload>>;
+  ai_enrichment?: AIEnrichment;
 }
 
 export interface FeedStatus {

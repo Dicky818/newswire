@@ -54,3 +54,11 @@ MySQL-backed Preview 的繁中與英文詳頁、100 篇列表均為 HTTP 200，�
 - [x] `index.html` 升級為完整的 GitHub Pages NewsWire 新聞網站，直接讀取 `./data/news.json` 顯示已處理新聞、五大分類、搜尋與多條件篩選、24 小時熱門標籤、文章詳情與原始來源連結、繁中／英文切換，並每 5 分鐘自動重載最新資料，完全不含 Manus 轉址或連結。
 - [x] 新增 `scripts/crawl_static_news.py` 與 `.github/workflows/crawl-news.yml`，透過 GitHub Actions 每 5 分鐘（`*/5 * * * *`）抓取 `feeds.json` 五個公開 RSS 來源、以 24 小時 TF-IDF 去重與本地規則萃取三點摘要後部署至 GitHub Pages；同步將後端預設 `FETCH_INTERVAL_MINUTES` 調整為 `5`。
 - [x] 清理網站設定、前端文案與文件中的 Manus 入口與外部連結（`app.config.ts`、`Dockerfile`、`app/i18n.py`、`README.md`、`DEPLOYMENT.md`），並保留既有後端相容性。
+
+## 2026-12-25 Phase 1–4 升級里程碑（v2.2.0）
+
+- [x] **Phase 1（`v2.0.0-alpha`）**：獨立孤兒 `data` 分支防回滾、ETag + `seen_urls.json` 預過濾、6 大垂直頻道與 16 個驗證雙語 RSS 來源、`argos-net.com` 增量離線雙語翻譯、可解釋綜合熱度評分與 `newswire-feed-onboarder`／`newswire-crawler-doctor`／`newswire-nlp-calibrator`。
+- [x] **Phase 2（`v2.0.0`）**：`web/` Vite + TypeScript 深色高密度戰情室（頂部 27 檔延遲市場報價條 `data/market.json`、`d3-geo` 2D 地緣熱點地圖、24h 熱度 sparkline、多來源聚類與雙語原文抽屜、URL 狀態同步與鍵盤快捷鍵）、Telegram／Discord 即時推播，以及 `newswire-warroom-ui`／`newswire-release-ship`。
+- [x] **Phase 3（`v2.1.0`）**：第 6 套 Skill `newswire-intel-briefing`、靜態訂閱源與 SEO（`feed.xml`／`atom.xml`／`feed.json`／`feeds.opml`／`sitemap.xml`／`robots.txt`）、多通道推播擴充（Slack、ntfy、Bark、飛書／釘釘／企微 UTF-8 分批與 HKT 早晚報）、FastAPI `JSON_TABLE` 優化、`/api/news` 新參數、`X-Scheduler-Token` 與 `/routes.json`。
+- [x] **Phase 4（`v2.2.0`）**：純 stdlib 選配 `app/ai_provider.py`（BYOK OpenAI-Compatible／Gemini／本地 Ollama + 自動熔斷降級）、`workers/` Cloudflare Workers Cron + KV/R2 低延遲邊緣層、全面同步 `README.md` 與全部 6 套 `.agents/skills/*/SKILL.md`（納入 `preflight.py` `docs_skill_sync` 檢查）。
+

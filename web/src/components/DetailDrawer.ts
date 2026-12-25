@@ -120,6 +120,35 @@ export function renderDetailDrawer(
       { class: 'detail-bullets' },
       loc.bullets.map((b) => el('li', { text: b })),
     ),
+    item.ai_enrichment
+      ? el('section', { class: 'ai-enrichment-box', 'aria-label': tr(lang, 'ai_brief_title') }, [
+          el('div', { class: 'ai-enrichment-head' }, [
+            el('span', { class: 'ai-enrichment-title', text: tr(lang, 'ai_brief_title') }),
+            el('span', {
+              class: 'mono ai-enrichment-badge',
+              text: `${item.ai_enrichment.provider} · ${item.ai_enrichment.model}`,
+            }),
+          ]),
+          el('p', {
+            class: 'ai-enrichment-body',
+            text:
+              lang === 'en'
+                ? item.ai_enrichment.deep_analysis_en
+                : item.ai_enrichment.deep_analysis_zh,
+          }),
+          item.ai_enrichment.key_implications && item.ai_enrichment.key_implications.length
+            ? el('div', { class: 'ai-enrichment-impl' }, [
+                el('div', { class: 'stat-label', text: tr(lang, 'ai_implications') }),
+                el(
+                  'ul',
+                  {},
+                  item.ai_enrichment.key_implications.map((imp) => el('li', { text: imp })),
+                ),
+              ])
+            : null,
+          el('div', { class: 'ai-enrichment-disclaimer', text: tr(lang, 'ai_brief_disclaimer') }),
+        ])
+      : null,
     loc.hasOriginal
       ? el('details', { class: 'original-content' }, [
           el('summary', { text: tr(lang, 'view_original') }),

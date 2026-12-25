@@ -101,18 +101,24 @@ def _extract_market(market: dict[str, Any], lang: str) -> tuple[list[dict[str, A
             sym = str(q.get("symbol") or "")
             price = q.get("price")
             change_pct = q.get("change_pct")
-            is_abnormal = bool(q.get("alert", False))
+            is_abnormal = bool(q.get("is_alert", q.get("alert", False)))
             if isinstance(change_pct, (int, float)) and abs(change_pct) >= 3.0:
                 is_abnormal = True
             if sym.upper() == "^VIX" and isinstance(price, (int, float)) and price >= 25.0:
                 is_abnormal = True
+            label = (
+                (q.get("name_en") or q.get("label_en") or sym)
+                if lang == "en"
+                else (q.get("name_zh") or q.get("label_zh") or q.get("name_en") or q.get("label_en") or sym)
+            )
             row = {
                 "group": group,
                 "symbol": sym,
-                "label": q.get("label_en") if lang == "en" else (q.get("label_zh") or q.get("label_en") or sym),
+                "label": label,
                 "price": price,
                 "change_pct": change_pct,
                 "currency": q.get("currency"),
+                "market_time": q.get("market_time"),
                 "stale": bool(q.get("stale", False)),
                 "alert": is_abnormal,
                 "news_count_24h": int(q.get("news_count_24h") or 0),
@@ -211,6 +217,11 @@ def build_context(
             "tickers": [str(t) for t in (item.get("related_tickers") or [])],
             "regions": [str(r) for r in (item.get("regions") or [])],
             "sentiment": item.get("market_sentiment"),
+            **(
+                {"ai_enrichment": item["ai_enrichment"]}
+                if isinstance(item.get("ai_enrichment"), dict)
+                else {}
+            ),
         })
 
     preferred_desks = MODE_DESK_PRIORITY.get(mode, set())

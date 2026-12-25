@@ -58,3 +58,24 @@ jobs:
         run: |
           npm --prefix web run typecheck
           npm --prefix web run build
+
+  workers-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: workers/package-lock.json
+
+      - name: Install dependencies
+        run: npm --prefix workers ci
+
+      - name: Typecheck & test Cloudflare Worker
+        run: |
+          npm --prefix workers run typecheck
+          npm --prefix workers test

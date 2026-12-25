@@ -309,6 +309,15 @@ def about(request: Request):
 
 CHANGELOG_RELEASES = (
     {
+        "version": "v2.2.0",
+        "date": "2026-12-25",
+        "title": ("Phase 4：BYOK／Ollama AIProvider、Cloudflare Workers 邊緣層與全套文件／Skills 同步", "Phase 4: BYOK/Ollama AIProvider, Cloudflare Workers Edge Layer & README/Skills Sync"),
+        "highlights": (
+            ("新增選配 app/ai_provider.py（預設關閉，支援 OpenAI-Compatible、Gemini 與本地 Ollama，3 次失敗自動熔斷降級回離線規則），並於戰情室詳情抽屜安全顯示可選研判。", "Added optional app/ai_provider.py (default off; OpenAI-Compatible, Gemini, and local Ollama with 3-strike circuit breaker downgrade) plus safe-DOM detail-drawer rendering."),
+            ("新增 workers/ Cloudflare Workers Cron + R2/KV 低延遲邊緣層、全面翻新 README.md 與 6 套 Skills，並在 preflight.py 加入 docs_skill_sync 與 workers_guard 檢查。", "Added workers/ Cloudflare Workers Cron + R2/KV edge layer, refreshed README.md and all 6 skills, and added docs_skill_sync & workers_guard checks to preflight.py."),
+        ),
+    },
+    {
         "version": "v2.1.0",
         "date": "2026-12-25",
         "title": ("Phase 3：情報簡報 Skill、靜態訂閱源、多通道告警與後端優化", "Phase 3: Intel Briefing Skill, Static Feeds, Multi-Channel Alerts & Backend Optimization"),

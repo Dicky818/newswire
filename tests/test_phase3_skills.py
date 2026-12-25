@@ -102,12 +102,12 @@ def test_build_briefing_context_offline_json_and_markdown(tmp_path):
         "stale": True,
         "delay_note_zh": "延遲報價僅供參考",
         "indices": [
-            {"symbol": "^VIX", "label_zh": "恐慌指數", "price": 28.5, "change_pct": 12.4, "news_count_24h": 4},
+            {"symbol": "^VIX", "name_zh": "恐慌指數", "price": 28.5, "change_pct": 12.4, "is_alert": True, "market_time": "2026-12-24T21:00:00Z", "news_count_24h": 4},
             {"symbol": "^GSPC", "label_zh": "標普500", "price": 5900.0, "change_pct": -0.4, "news_count_24h": 10},
         ],
         "commodities": [],
         "focus_tickers": [
-            {"symbol": "0700.HK", "label_zh": "騰訊", "price": 420.0, "change_pct": 4.2, "news_count_24h": 2},
+            {"symbol": "0700.HK", "name_zh": "騰訊控股", "price": 420.0, "change_pct": 4.2, "news_count_24h": 2},
         ],
     }
     news_path = tmp_path / "news.json"
@@ -128,6 +128,9 @@ def test_build_briefing_context_offline_json_and_markdown(tmp_path):
     assert ctx["market_meta"]["stale"] is True
     assert ctx["rss_short_count"] == 1
     assert [m["symbol"] for m in ctx["abnormal_moves"]] == ["^VIX", "0700.HK"]
+    assert ctx["abnormal_moves"][0]["label"] == "恐慌指數"
+    assert ctx["abnormal_moves"][0]["market_time"] == "2026-12-24T21:00:00Z"
+    assert ctx["abnormal_moves"][1]["label"] == "騰訊控股"
     # P0 must come first, and unsafe URL must be sanitized to None
     assert ctx["top_items"][0]["id"] == 103
     assert ctx["top_items"][0]["url"] is None

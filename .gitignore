@@ -12,3 +12,7 @@ translation_models/
 *.argosmodel
 web/node_modules/
 web/dist/
+workers/node_modules/
+workers/dist/
+workers/.test-dist/
+workers/.wrangler/
