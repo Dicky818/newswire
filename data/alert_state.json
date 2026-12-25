@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "last_run_at": "2026-12-25T00:47:47.407713Z",
+  "channels_configured": [],
+  "ops_consecutive_zero_feeds": 0,
+  "last_summary": {
+    "candidates": 10,
+    "telegram_sent": 0,
+    "discord_sent": 0,
+    "error_count": 0
+  },
+  "sent_events": {}
+}
