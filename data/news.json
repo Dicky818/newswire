@@ -1,11 +1,71 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-25T00:47:17.102267Z",
-  "last_crawl_at": "2026-12-25T00:47:17.102267Z",
+  "generated_at": "2026-12-25T00:51:00.996026Z",
+  "last_crawl_at": "2026-12-25T00:51:00.996026Z",
   "crawl_interval_minutes": 5,
   "source_repo": "https://github.com/Dicky818/newswire",
   "sort_default": "composite_heat",
   "feeds": [
+    {
+      "name": "ft-markets",
+      "media_name": "Financial Times",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "GLOBAL",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "cnbc-earnings",
+      "media_name": "CNBC",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "US",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "cnbc-markets",
+      "media_name": "CNBC",
+      "category_hint": "US Stocks",
+      "lang": "en",
+      "region": "US",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "rthk-finance-zh",
+      "media_name": "RTHK 香港電台",
+      "category_hint": "HK Stocks",
+      "lang": "zh-Hant",
+      "region": "HK",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "rthk-finance-en",
+      "media_name": "RTHK News",
+      "category_hint": "HK Stocks",
+      "lang": "en",
+      "region": "HK",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-business",
+      "media_name": "BBC News",
+      "category_hint": "Central Banks & Macro",
+      "lang": "en",
+      "region": "UK",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
     {
       "name": "fed-press-releases",
       "media_name": "Federal Reserve",
@@ -13,20 +73,58 @@
       "lang": "en",
       "region": "US",
       "tier": "std",
-      "status": "ok",
-      "not_modified": true,
+      "status": "skipped_tier",
       "fetched": 0
     },
     {
-      "name": "ft-markets",
-      "media_name": "Financial Times",
-      "feed_title": "Markets",
-      "category_hint": "US Stocks",
+      "name": "ecb-press",
+      "media_name": "European Central Bank",
+      "category_hint": "Central Banks & Macro",
+      "lang": "en",
+      "region": "EU",
+      "tier": "std",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-world",
+      "media_name": "BBC News",
+      "category_hint": "Geopolitics",
       "lang": "en",
       "region": "GLOBAL",
       "tier": "fast",
-      "status": "ok",
-      "fetched": 10
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "bbc-politics",
+      "media_name": "BBC News",
+      "category_hint": "Geopolitics",
+      "lang": "en",
+      "region": "UK",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "aljazeera-all",
+      "media_name": "Al Jazeera",
+      "category_hint": "Geopolitics",
+      "lang": "en",
+      "region": "ME",
+      "tier": "fast",
+      "status": "skipped_tier",
+      "fetched": 0
+    },
+    {
+      "name": "cna-international-zh",
+      "media_name": "中央社 CNA",
+      "category_hint": "Geopolitics",
+      "lang": "zh-Hant",
+      "region": "TW",
+      "tier": "std",
+      "status": "skipped_tier",
+      "fetched": 0
     },
     {
       "name": "ars-technica",
@@ -35,8 +133,7 @@
       "lang": "en",
       "region": "US",
       "tier": "std",
-      "status": "ok",
-      "not_modified": true,
+      "status": "skipped_tier",
       "fetched": 0
     },
     {
@@ -46,154 +143,41 @@
       "lang": "en",
       "region": "GLOBAL",
       "tier": "slow",
-      "status": "ok",
-      "not_modified": true,
-      "fetched": 0
-    },
-    {
-      "name": "cnbc-earnings",
-      "media_name": "CNBC",
-      "feed_title": "Earnings",
-      "category_hint": "US Stocks",
-      "lang": "en",
-      "region": "US",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 0
-    },
-    {
-      "name": "cnbc-markets",
-      "media_name": "CNBC",
-      "feed_title": "Economy",
-      "category_hint": "US Stocks",
-      "lang": "en",
-      "region": "US",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 0
-    },
-    {
-      "name": "rigzone-news",
-      "media_name": "Rigzone",
-      "feed_title": "Rigzone.com: Latest News Headlines",
-      "category_hint": "Commodities",
-      "lang": "en",
-      "region": "GLOBAL",
-      "tier": "std",
-      "status": "ok",
-      "fetched": 0
-    },
-    {
-      "name": "bbc-politics",
-      "media_name": "BBC News",
-      "feed_title": "BBC News",
-      "category_hint": "Geopolitics",
-      "lang": "en",
-      "region": "UK",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 0
-    },
-    {
-      "name": "bbc-business",
-      "media_name": "BBC News",
-      "feed_title": "BBC News",
-      "category_hint": "Central Banks & Macro",
-      "lang": "en",
-      "region": "UK",
-      "tier": "fast",
-      "status": "ok",
+      "status": "skipped_tier",
       "fetched": 0
     },
     {
       "name": "oilprice-news",
       "media_name": "OilPrice.com",
-      "feed_title": "Oilprice.com",
       "category_hint": "Commodities",
       "lang": "en",
       "region": "GLOBAL",
       "tier": "std",
-      "status": "ok",
+      "status": "skipped_tier",
       "fetched": 0
     },
     {
-      "name": "aljazeera-all",
-      "media_name": "Al Jazeera",
-      "feed_title": "Al Jazeera – Breaking News, World News and Video from Al Jazeera",
-      "category_hint": "Geopolitics",
-      "lang": "en",
-      "region": "ME",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 9
-    },
-    {
-      "name": "cna-international-zh",
-      "media_name": "中央社 CNA",
-      "feed_title": "中央社即時新聞 國際焦點",
-      "category_hint": "Geopolitics",
-      "lang": "zh-Hant",
-      "region": "TW",
-      "tier": "std",
-      "status": "ok",
-      "fetched": 6
-    },
-    {
-      "name": "bbc-world",
-      "media_name": "BBC News",
-      "feed_title": "BBC News",
-      "category_hint": "Geopolitics",
+      "name": "rigzone-news",
+      "media_name": "Rigzone",
+      "category_hint": "Commodities",
       "lang": "en",
       "region": "GLOBAL",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 3
-    },
-    {
-      "name": "rthk-finance-zh",
-      "media_name": "RTHK 香港電台",
-      "feed_title": "rthk.hk - 即時新聞: 財經",
-      "category_hint": "HK Stocks",
-      "lang": "zh-Hant",
-      "region": "HK",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 8
-    },
-    {
-      "name": "rthk-finance-en",
-      "media_name": "RTHK News",
-      "feed_title": "rthk.hk - Express News: Finance",
-      "category_hint": "HK Stocks",
-      "lang": "en",
-      "region": "HK",
-      "tier": "fast",
-      "status": "ok",
-      "fetched": 1
-    },
-    {
-      "name": "ecb-press",
-      "media_name": "European Central Bank",
-      "feed_title": "ECB - European Central Bank",
-      "category_hint": "Central Banks & Macro",
-      "lang": "en",
-      "region": "EU",
       "tier": "std",
-      "status": "ok",
+      "status": "skipped_tier",
       "fetched": 0
     }
   ],
   "stats": {
-    "fetched": 37,
-    "created": 20,
+    "fetched": 0,
+    "created": 0,
     "merged": 0,
     "existing_urls": 0,
-    "processed_updated": 20,
-    "skipped": 17,
+    "processed_updated": 0,
+    "skipped": 0,
     "archived": 0,
-    "feeds_ok": 16,
+    "feeds_ok": 0,
     "feeds_failed": 0,
-    "feeds_skipped_tier": 0,
+    "feeds_skipped_tier": 16,
     "error_count": 0
   },
   "errors": [],
@@ -347,13 +331,6 @@
         }
       ],
       "source_hash": "cb1947e7ef16e3016df461e5726c00e15615060ad9ad33b985b075482120eda0",
-      "score_breakdown": {
-        "total": 58.0,
-        "severity": 38.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
@@ -375,6 +352,13 @@
           "source_hash": "cb1947e7ef16e3016df461e5726c00e15615060ad9ad33b985b075482120eda0",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 57.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -434,13 +418,6 @@
         }
       ],
       "source_hash": "7fd66b2955ff15af7660ca41b1c921c894485f201110e4d504299f0492748312",
-      "score_breakdown": {
-        "total": 58.0,
-        "severity": 38.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
@@ -462,6 +439,13 @@
           "source_hash": "7fd66b2955ff15af7660ca41b1c921c894485f201110e4d504299f0492748312",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 57.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -526,13 +510,6 @@
         }
       ],
       "source_hash": "c6f8d61e12daf944e4084eb9152effb87c56048b187af2ab2478abb6cd1605d5",
-      "score_breakdown": {
-        "total": 58.0,
-        "severity": 38.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
@@ -554,6 +531,13 @@
           "source_hash": "c6f8d61e12daf944e4084eb9152effb87c56048b187af2ab2478abb6cd1605d5",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 57.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -630,13 +614,6 @@
         }
       ],
       "source_hash": "0453fb67cf7c5bf4f0205793d0f3d95696bf73e38f54e74abb213532fa103833",
-      "score_breakdown": {
-        "total": 57.4,
-        "severity": 38.0,
-        "convergence": 0.0,
-        "velocity": 19.4,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "美中在輕貿易中貿易休戰的股票上升",
@@ -658,6 +635,13 @@
           "source_hash": "0453fb67cf7c5bf4f0205793d0f3d95696bf73e38f54e74abb213532fa103833",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 57.2,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 19.4,
+        "recency": 0.996
       }
     },
     {
@@ -732,13 +716,6 @@
         }
       ],
       "source_hash": "9892546ef6630a2d528d0ec6e496694fa063f405c92e151110fa5a195792f5e3",
-      "score_breakdown": {
-        "total": 40.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "道指高收432點　晶片股多數下跌",
@@ -760,6 +737,13 @@
           "source_hash": "9892546ef6630a2d528d0ec6e496694fa063f405c92e151110fa5a195792f5e3",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 39.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -826,13 +810,6 @@
         }
       ],
       "source_hash": "6e91e8ebe39faa5520ffa6a7c7b44682083a6e6c215d0a692e9cd16035ae6064",
-      "score_breakdown": {
-        "total": 40.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "港股ADR與本港收市比較個別發展",
@@ -854,6 +831,13 @@
           "source_hash": "6e91e8ebe39faa5520ffa6a7c7b44682083a6e6c215d0a692e9cd16035ae6064",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 39.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -944,11 +928,11 @@
         }
       },
       "score_breakdown": {
-        "total": 39.2,
+        "total": 39.0,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 20.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -1061,11 +1045,11 @@
         }
       },
       "score_breakdown": {
-        "total": 38.6,
+        "total": 38.5,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 20.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -1125,13 +1109,6 @@
         }
       ],
       "source_hash": "7e6d0a242a778b176e585ac1fe1283db6017db92b76f61420168b513e2d4349a",
-      "score_breakdown": {
-        "total": 38.0,
-        "severity": 38.0,
-        "convergence": 0.0,
-        "velocity": 0.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "\"我們處於不斷的戰鬥戒備狀態\":隨著停火的開始,烏克蘭前線附近的聖誕令人不快",
@@ -1153,6 +1130,13 @@
           "source_hash": "7e6d0a242a778b176e585ac1fe1283db6017db92b76f61420168b513e2d4349a",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 37.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.996
       }
     },
     {
@@ -1243,11 +1227,11 @@
         }
       },
       "score_breakdown": {
-        "total": 31.7,
+        "total": 31.6,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 20.0,
-        "recency": 0.792
+        "recency": 0.789
       }
     },
     {
@@ -1349,11 +1333,11 @@
         }
       },
       "score_breakdown": {
-        "total": 29.6,
+        "total": 29.4,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 5.7,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -1410,13 +1394,6 @@
         }
       ],
       "source_hash": "fd1831223830a73062a791dfdc4052e592fe92d969a2c989b6d22258bf9dbe2a",
-      "score_breakdown": {
-        "total": 28.0,
-        "severity": 8.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
@@ -1438,6 +1415,13 @@
           "source_hash": "fd1831223830a73062a791dfdc4052e592fe92d969a2c989b6d22258bf9dbe2a",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 27.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -1497,13 +1481,6 @@
         }
       ],
       "source_hash": "96d3b675ff048db28784677f4fd8e0a60dc6608c51f337509d698d5db0f7d64e",
-      "score_breakdown": {
-        "total": 28.0,
-        "severity": 8.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂",
@@ -1525,6 +1502,13 @@
           "source_hash": "96d3b675ff048db28784677f4fd8e0a60dc6608c51f337509d698d5db0f7d64e",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 27.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -1592,13 +1576,6 @@
         }
       ],
       "source_hash": "609d2802a4671f1420bdb0d47af0112d88824068ccec3f7531baf56b8bf44c1d",
-      "score_breakdown": {
-        "total": 28.0,
-        "severity": 8.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "伊朗總統與Macron聯絡,拒絕網路攻擊指控。",
@@ -1620,6 +1597,13 @@
           "source_hash": "609d2802a4671f1420bdb0d47af0112d88824068ccec3f7531baf56b8bf44c1d",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 27.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.996
       }
     },
     {
@@ -1721,7 +1705,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 20.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -1780,13 +1764,6 @@
         }
       ],
       "source_hash": "d35613f4ea6bc5683787b4686d11b4734d10c606e75d16b515a84a85ca4f3b9b",
-      "score_breakdown": {
-        "total": 26.3,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 6.3,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "英法股市連升6日　本週累升逾2%",
@@ -1808,6 +1785,13 @@
           "source_hash": "d35613f4ea6bc5683787b4686d11b4734d10c606e75d16b515a84a85ca4f3b9b",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 26.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.996
       }
     },
     {
@@ -1904,11 +1888,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2010,11 +1994,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2107,11 +2091,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2208,11 +2192,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2308,11 +2292,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2418,11 +2402,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2515,11 +2499,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2610,11 +2594,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2708,11 +2692,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.7,
+        "total": 25.6,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -2819,11 +2803,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.3,
+        "total": 25.2,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -2924,11 +2908,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.3,
+        "total": 25.2,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -3031,11 +3015,11 @@
         }
       },
       "score_breakdown": {
-        "total": 25.3,
+        "total": 25.2,
         "severity": 38.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -3137,11 +3121,11 @@
         }
       },
       "score_breakdown": {
-        "total": 24.7,
+        "total": 24.6,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 16.6,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -3199,13 +3183,6 @@
         }
       ],
       "source_hash": "5e56bb11bae3c403437e279fce6c2dd143b8263a56584324f2bfc34c1de29344",
-      "score_breakdown": {
-        "total": 24.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 4.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "美國1萬億美元節日購物熱潮背後有什麼?",
@@ -3227,6 +3204,13 @@
           "source_hash": "5e56bb11bae3c403437e279fce6c2dd143b8263a56584324f2bfc34c1de29344",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 23.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.996
       }
     },
     {
@@ -3283,13 +3267,6 @@
         }
       ],
       "source_hash": "8a89b3a746c568767f59bb23ef37819755ed456f1ba733171aa35d9ce541e628",
-      "score_breakdown": {
-        "total": 24.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 4.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "聖誕夜風暴給美國帶來航班混亂和洪水警報",
@@ -3311,6 +3288,13 @@
           "source_hash": "8a89b3a746c568767f59bb23ef37819755ed456f1ba733171aa35d9ce541e628",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 23.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.996
       }
     },
     {
@@ -3367,13 +3351,6 @@
         }
       ],
       "source_hash": "d17ca739b1a56ed14fbf7d8d0d470ee6ad8ae07118064046b4e6fa69ff94fb67",
-      "score_breakdown": {
-        "total": 22.9,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 2.9,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
@@ -3395,6 +3372,13 @@
           "source_hash": "d17ca739b1a56ed14fbf7d8d0d470ee6ad8ae07118064046b4e6fa69ff94fb67",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 22.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.996
       }
     },
     {
@@ -3472,13 +3456,6 @@
         }
       ],
       "source_hash": "9a6dc41d7bb5f7dc14680e44a0a9237475cc7c433aeb4a04a58272047454f39b",
-      "score_breakdown": {
-        "total": 20.9,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 11.4,
-        "recency": 0.666
-      },
       "translations": {
         "zh-Hant": {
           "title": "南韓的\"世紀離婚\"結束,因為法庭確認7億美元和解",
@@ -3500,6 +3477,13 @@
           "source_hash": "9a6dc41d7bb5f7dc14680e44a0a9237475cc7c433aeb4a04a58272047454f39b",
           "is_machine": false
         }
+      },
+      "score_breakdown": {
+        "total": 20.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.664
       }
     },
     {
@@ -3554,13 +3538,6 @@
         }
       ],
       "source_hash": "3109f5753a0f60282dc4a245b372586c1530dab327ff3b4f49d9f6173e859cb7",
-      "score_breakdown": {
-        "total": 20.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 0.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "美元指數偏軟　債息大致持平",
@@ -3582,6 +3559,13 @@
           "source_hash": "3109f5753a0f60282dc4a245b372586c1530dab327ff3b4f49d9f6173e859cb7",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 19.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.996
       }
     },
     {
@@ -3636,13 +3620,6 @@
         }
       ],
       "source_hash": "00632a46deb575deaf30fb36e9d75877aca4ff0d52ebb6f5b434d2b8415f4010",
-      "score_breakdown": {
-        "total": 20.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 0.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "美元回軟帶動金價向上",
@@ -3664,6 +3641,13 @@
           "source_hash": "00632a46deb575deaf30fb36e9d75877aca4ff0d52ebb6f5b434d2b8415f4010",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 19.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.996
       }
     },
     {
@@ -3718,13 +3702,6 @@
         }
       ],
       "source_hash": "42e9ad51f29802eabbc0f7c4d8afca5eb31151df90bf714e41a90981f214e58f",
-      "score_breakdown": {
-        "total": 20.0,
-        "severity": 20.0,
-        "convergence": 0.0,
-        "velocity": 0.0,
-        "recency": 1.0
-      },
       "translations": {
         "zh-Hant": {
           "title": "國際油價收市個別發展",
@@ -3746,6 +3723,13 @@
           "source_hash": "42e9ad51f29802eabbc0f7c4d8afca5eb31151df90bf714e41a90981f214e58f",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 19.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.996
       }
     },
     {
@@ -3838,11 +3822,11 @@
         }
       },
       "score_breakdown": {
-        "total": 19.3,
+        "total": 19.2,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 8.6,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -3920,13 +3904,6 @@
         }
       ],
       "source_hash": "a361e4edf8b78e452ead9c6070161c20500ecd2703ae0adb3259d911d4f96e29",
-      "score_breakdown": {
-        "total": 18.6,
-        "severity": 8.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 0.666
-      },
       "translations": {
         "zh-Hant": {
           "title": "韓國前11月外籍遊客2115萬人次　臺灣224萬人次排第3",
@@ -3948,6 +3925,13 @@
           "source_hash": "a361e4edf8b78e452ead9c6070161c20500ecd2703ae0adb3259d911d4f96e29",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 18.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.664
       }
     },
     {
@@ -4024,13 +4008,6 @@
         }
       ],
       "source_hash": "f63f3742fb9961f6579976582614dc6e29d36e4f6b30e1735221533ff9577926",
-      "score_breakdown": {
-        "total": 18.6,
-        "severity": 8.0,
-        "convergence": 0.0,
-        "velocity": 20.0,
-        "recency": 0.666
-      },
       "translations": {
         "zh-Hant": {
           "title": "美日菸商提高收購價碼　英帝國菸草傾向接受",
@@ -4052,6 +4029,13 @@
           "source_hash": "f63f3742fb9961f6579976582614dc6e29d36e4f6b30e1735221533ff9577926",
           "is_machine": true
         }
+      },
+      "score_breakdown": {
+        "total": 18.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.664
       }
     },
     {
@@ -4130,9 +4114,30 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 20.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "耶誕老人送祝福　平安夜飛越臺灣上空",
+          "summary_bullets": [
+            "（中央社臺北24日綜合外電報導）北美航太防衛司令部每年會在平安夜開放雷達系統，讓民眾追蹤耶誕老人全球送禮之旅，其官方網站顯示，耶誕老人已於今天晚間10時41分左右飛越臺灣上空。",
+            "這項備受珍惜的傳統可追溯至1955年，據傳當時美國有百貨公司廣告印刷錯誤，於是一名小孩致電科羅拉多州軍事指揮中心，要求跟耶誕老人說話。",
+            "那晚接聽電話的空軍上校蕭普（Harry Shoup）在話筒彼端扮演耶誕老人，並且向來電小朋友保證，他就是如假包換的耶誕老公公。"
+          ],
+          "source_hash": "c4e4a418b24a27b703010a6f704d986c6b3a103c0a4def96599adf52c397ad33",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Christmas Eve over Taiwan.",
+          "summary_bullets": [
+            "The North American Air-to-Pacific Defense Command, which has an open radar system every year on Christmas Eve, has a global gifted trip to Jesus Christ, and its official website shows that Santa Claus has flown over Taiwan at around 10.41 p.m. today.",
+            "This treasured tradition dates back to 1955, when a child called Colorado Military Command Centre to speak to the Santa Claus, when it was reported that the United States had an advertising error by the department store.",
+            "The Air Force Colonel Harry Shoup, who was on the phone that night, played Christmas on the other side of the microphone and assured the caller that he was the father-in-law."
+          ],
+          "source_hash": "c4e4a418b24a27b703010a6f704d986c6b3a103c0a4def96599adf52c397ad33",
+          "is_machine": true
+        }
+      }
     },
     {
       "id": 122,
@@ -4231,7 +4236,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 7.4,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -4335,7 +4340,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 5.7,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -4398,13 +4403,34 @@
       ],
       "source_hash": "03d03b816e9fd1487f20e68ff36e2920b7b0a5396975b8977209fb1af168a7bd",
       "score_breakdown": {
-        "total": 16.6,
+        "total": 16.5,
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 8.6,
-        "recency": 1.0
+        "recency": 0.996
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "伊朗戰爭現場:美國說伊朗`在'油輪打入霍爾木茲的地雷'",
+          "summary_bullets": [
+            "伊朗軍隊說,還有兩艘油輪在霍爾木茲海峽以東觸雷並起火,使過去兩天的事故總數達到了14起。",
+            "美國財政部長斯考特·貝森特(Scott Bessent)否認這些報道是虛假的,稱伊朗的伊朗革命衛隊正在“走近”船隻在水道上打出海雷。",
+            "- 印度外交部說,一艘載有13名印度船員的油輪在阿曼希納斯附近遭到襲擊,造成3名印度國民受傷,另有2人失蹤。"
+          ],
+          "source_hash": "03d03b816e9fd1487f20e68ff36e2920b7b0a5396975b8977209fb1af168a7bd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
+          "summary_bullets": [
+            "- Iran’s army says two more oil tankers have hit sea mines and caught fire east of the Strait of Hormuz, bringing the total to 14 incidents over the past two days.",
+            "US Treasury Secretary Scott Bessent rejects the reports as false, saying Iran’s IRGC is “lying” about vessels striking sea mines in the waterway.",
+            "- India’s Foreign Ministry says an oil tanker carrying 13 Indian crew members has come under attack near Shinas, Oman, injuring three Indian nationals and leaving two others missing."
+          ],
+          "source_hash": "03d03b816e9fd1487f20e68ff36e2920b7b0a5396975b8977209fb1af168a7bd",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 164,
@@ -4489,11 +4515,11 @@
         }
       },
       "score_breakdown": {
-        "total": 16.3,
+        "total": 16.2,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.6,
-        "recency": 0.792
+        "recency": 0.789
       }
     },
     {
@@ -4591,11 +4617,11 @@
         }
       },
       "score_breakdown": {
-        "total": 16.0,
+        "total": 15.9,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 4.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -4687,7 +4713,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       }
     },
     {
@@ -4752,9 +4778,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "只要5分鐘的人工智慧 就能改變3個人的心思",
+          "summary_bullets": [
+            "令人驚訝的是,當人們以為自己正在與一位人類專家交談時,聊天機器人最有說服力.",
+            "僅與AI聊天員對話5分鐘就足以說服29%的研究參與者放棄虛假的信仰.",
+            "在現實中,每個人都在與由GPT-4o(英語:GPT-4o)授權的聊天機進行交流,這是由OpenAI開發的AI模型."
+          ],
+          "source_hash": "e007a3011bd3e679554c6aeca10c69f7c402e696c0d550a77a67bd7bc2a09c42",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "summary_bullets": [
+            "Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+            "Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief.",
+            "In reality, everyone was communicating with a chatbot powered by GPT-4o, an AI model developed by OpenAI."
+          ],
+          "source_hash": "e007a3011bd3e679554c6aeca10c69f7c402e696c0d550a77a67bd7bc2a09c42",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 162,
@@ -4845,7 +4892,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       }
     },
     {
@@ -4910,9 +4957,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "大馬士革計程車爆炸造成3人死亡,多人受傷",
+          "summary_bullets": [
+            "大馬士革計程車爆炸造成3人死亡,多人受傷",
+            "在敘利亞首都大馬士革的大使館和聯合國辦事處所在地的一個街區,一輛計程車在安全檢查站附近爆炸,造成至少3人死亡,7人受傷。",
+            "當局已對事件展開調查。"
+          ],
+          "source_hash": "ee806fbefd36580162b92738ff548ab4efd432357fa9ae2626865aa7ae9b8d65",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Three killed, several injured in Damascus taxi explosion",
+          "summary_bullets": [
+            "Three killed, several injured in Damascus taxi explosion",
+            "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus.",
+            "Authorities have launched an investigation into the incident."
+          ],
+          "source_hash": "ee806fbefd36580162b92738ff548ab4efd432357fa9ae2626865aa7ae9b8d65",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 154,
@@ -4979,9 +5047,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "加拿大銀行試圖在網路攻擊警告後緩解現金短缺問題.",
+          "summary_bullets": [
+            "渥太華告訴人們, 持有“最便宜的”現金, 以防網路攻擊破壞網路銀行業務。",
+            "加拿大中央銀行已確認現金需求增加,而幾家銀行則向客戶提供保證,他們可以管理任何需求波動。",
+            "上週,加拿大存款保險公司(CDIC)是一家政府皇家公司,如果銀行倒閉,則保護最高限額的儲蓄,該公司警告說,其保險不涵蓋欺詐、盜竊或網路攻擊造成的損失。"
+          ],
+          "source_hash": "b128651ff13d21b0db94fb67a247002c8b6abbe793a2d0a55b8b3abcb4ea1b51",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "summary_bullets": [
+            "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.",
+            "Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
+            "Last week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack."
+          ],
+          "source_hash": "b128651ff13d21b0db94fb67a247002c8b6abbe793a2d0a55b8b3abcb4ea1b51",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 99,
@@ -5084,7 +5173,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 2.9,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -5180,11 +5269,11 @@
         }
       },
       "score_breakdown": {
-        "total": 15.1,
+        "total": 15.0,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -5286,11 +5375,11 @@
         }
       },
       "score_breakdown": {
-        "total": 15.1,
+        "total": 15.0,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -5389,7 +5478,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -5491,7 +5580,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -5566,13 +5655,34 @@
       ],
       "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
       "score_breakdown": {
-        "total": 14.5,
+        "total": 14.4,
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 1.7,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲系統立場檔案概述了與即將進行的歐盟審慎框架改革有關的具體建議。",
+          "summary_bullets": [
+            "- 擬議改革將處理不必要的複雜問題,並能夠更協調地確定資本需求",
+            "今天,歐洲系統發表了一份立場檔案,提出了簡化歐盟審慎框架、提高資本要求制定的一致性和效率,同時保持歐洲銀行部門的復原力的業務建議。",
+            "這些建議進一步落實了2025年12月歐洲央行簡化問題高階別工作隊的建議以及2026年早些時候發表的歐洲體系對歐盟委員會關於歐盟銀行部門競爭力問題磋商的回應中的建議。"
+          ],
+          "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "summary_bullets": [
+            "- Proposed reforms would address unnecessary complexities and allow more coordinated setting of capital requirements",
+            "The Eurosystem today published a position paper setting out operational proposals to simplify the EU prudential framework, increase consistency and efficiency in the setting of capital requirements while preserving the resilience of the European banking sector.",
+            "The proposals further operationalise the recommendations of the ECB High-Level Task Force on Simplification (HLTF) of December 2025 and the proposals in the Eurosystem’s response to the European Commission’s consultation on the competitiveness of the EU banking sector, published earlier in 2026."
+          ],
+          "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 38,
@@ -5673,7 +5783,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.6,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -5774,7 +5884,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -5873,7 +5983,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -5971,7 +6081,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6072,7 +6182,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6169,7 +6279,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6271,7 +6381,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6372,7 +6482,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6473,7 +6583,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6571,7 +6681,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6641,9 +6751,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "內地股市靠穩收市　滬股升逾0.1%",
+          "summary_bullets": [
+            "內地股市上升，人形機器人、醫療服務、工程機械等股份造好，乳業、旅遊及酒店、豬肉及白酒等股份下跌。",
+            "上證指數收市報3583點，升5點，升幅0.14%。",
+            "深證成份指數報10478點，升40點，升幅0.39%。"
+          ],
+          "source_hash": "44720b00a606782aa5850339a651a7b5228c93101585aa932ad5bdb7b5935dda",
+          "is_machine": false
+        },
+        "en": {
+          "title": "In the interior, the market has been sturdy, and the stock has risen by more than 0.1%.",
+          "summary_bullets": [
+            "The interior stock market has risen, shares in human robots, medical services, engineering machinery have been made, and shares in dairy, tourism and hotels, pork and white wine have fallen.",
+            "The index was reported at 3583 points, up 5 points, or 0.14 per cent.",
+            "The SDI reported 10478 points, 40 points, or 0.39 per cent."
+          ],
+          "source_hash": "44720b00a606782aa5850339a651a7b5228c93101585aa932ad5bdb7b5935dda",
+          "is_machine": true
+        }
+      }
     },
     {
       "id": 126,
@@ -6712,9 +6843,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "美股三大指數初段升近1%",
+          "summary_bullets": [
+            "紐約股市初段上升。",
+            "道瓊斯指數較早時報50412點，升306點，升幅0.61%。",
+            "納斯達克指數報25197點，升168點，升幅0.67%。"
+          ],
+          "source_hash": "97af05d8b09b35f36313d40885046d8efdbc0d6bc64a9d2dd581ef21eb7af5e3",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The U.S. shares rose by almost 1% at the beginning of the three major indices.",
+          "summary_bullets": [
+            "The stock market in New York rose at the beginning.",
+            "The Dow Jones Index was reported at 50412 points earlier, 306 points higher and 0.61 per cent higher.",
+            "The NASDAQ index reported 25197 points, up 168 points, or 0.67 per cent."
+          ],
+          "source_hash": "97af05d8b09b35f36313d40885046d8efdbc0d6bc64a9d2dd581ef21eb7af5e3",
+          "is_machine": true
+        }
+      }
     },
     {
       "id": 124,
@@ -6819,7 +6971,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -6916,7 +7068,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7018,7 +7170,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7118,7 +7270,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7228,7 +7380,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7323,7 +7475,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7394,9 +7546,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合衛生組織重組PBM作為獨立單位,2027年前景參差不齊",
+          "summary_bullets": [
+            "聯合健康小組星期三說,它正在將藥房福利經理劃出,作為Optum Rx公司的一個獨立業務,並將專業藥房轉移到Optum健康公司。",
+            "訊息是在週二聯合衛生髮布年度最後一個季度的積極指導後傳出,但也為2027年提供了好壞參半的展望.",
+            "醫療巨頭將2026年的調整後利潤前景提高到了每股20.75美元."
+          ],
+          "source_hash": "c45d443dfe518c305edcc1eb4d5ce37274f75ab79e1bc0042dc694034fc76109",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+          "summary_bullets": [
+            "UnitedHealth Group on Wednesday said it is carving out its pharmacy benefit manager as a standalone business under Optum Rx and shifting specialty pharmacy into Optum Health.",
+            "The news came after UnitedHealth on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027.",
+            "The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share."
+          ],
+          "source_hash": "c45d443dfe518c305edcc1eb4d5ce37274f75ab79e1bc0042dc694034fc76109",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 111,
@@ -7494,7 +7667,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7595,7 +7768,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7693,7 +7866,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       }
     },
     {
@@ -7766,9 +7939,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "達登餐廳的股票在Uber Eats 合夥企業上上升,橄欖園反彈",
+          "summary_bullets": [
+            "達登餐廳星期五宣佈與Uber獨家合作,並報道其最大的餐廳連鎖店\"橄欖花園\"的同店季度銷售增長比預期的要好.",
+            "公司股票在晨間交易中上升了約5%.",
+            "就2027財政年度而言,達登將每筆份額淨收益的前景從持續業務改為11.20至11.35,將先前的估計範圍縮小為11.10至11.35。"
+          ],
+          "source_hash": "834780e04ba46b14da38203e79fa32672a5628bb8ee05a09bba017aaf4b8d862",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "summary_bullets": [
+            "Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.",
+            "Shares of the company rose about 5% in morning trading.",
+            "For fiscal 2027, Darden changed its outlook for net earnings per share from continuing operations to a range of $11.20 to $11.35, narrowing its prior estimated range of $11.10 to $11.35."
+          ],
+          "source_hash": "834780e04ba46b14da38203e79fa32672a5628bb8ee05a09bba017aaf4b8d862",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 105,
@@ -7866,7 +8060,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -7965,7 +8159,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -8064,7 +8258,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -8175,7 +8369,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -8281,7 +8475,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -8397,7 +8591,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -8473,9 +8667,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "一個像大腦一樣的微小電子裝置 可以改變AI",
+          "summary_bullets": [
+            "一個像大腦一樣的微小電子裝置 可以改變AI",
+            "該技術使用特殊的氧化物材料來模仿神經元和突觸的基本行為.",
+            "位於維爾茨堡和德累斯頓大學的卓越ctd.qmat – 量子物質的複雜性、地貌學和動力學組的研究團隊已經證明,複雜的氧化物材料特別適合這一目的。"
+          ],
+          "source_hash": "aa69550873fbb3b317c6811d747c2a6fb4772b85213392c7e397c8703c58c51e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "summary_bullets": [
+            "A tiny electronic device that learns like the brain could transform AI",
+            "The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses.",
+            "A Würzburg-based research team from the Cluster of Excellence ctd.qmat – Complexity, Topology, and Dynamics in Quantum Matter – at the Universities of Würzburg and Dresden has now demonstrated that complex oxide materials are particularly well suited to this purpose."
+          ],
+          "source_hash": "aa69550873fbb3b317c6811d747c2a6fb4772b85213392c7e397c8703c58c51e",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 94,
@@ -8552,9 +8767,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "AI揭示出腦癌最致命形式的隱性弱點",
+          "summary_bullets": [
+            "科學家們破解了一些隱藏規則,允許膠原細胞改變其身份並逃避治療.",
+            "“透過將單細胞資料與空間轉錄資料結合起來, 我們發現癌症細胞狀態有一個細緻和非常具體的空間結構, ” 解釋Bayraktar。",
+            "系統使用深層學習,一種機器學習的形式,在單個細胞的層面上重建基因調控網路."
+          ],
+          "source_hash": "520cf169e77e8a414391636f4a096d4d0e5feb373b3d61524ad86cdb7529fed4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "summary_bullets": [
+            "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
+            "\"By integrating the single-cell data with spatial transcriptomic data, we found that there is a meticulous and very specific spatial architecture of cancer cell states,\" explained Bayraktar.",
+            "The system uses deep learning, a form of machine learning, to reconstruct gene regulatory networks at the level of individual cells."
+          ],
+          "source_hash": "520cf169e77e8a414391636f4a096d4d0e5feb373b3d61524ad86cdb7529fed4",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 93,
@@ -8630,9 +8866,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "AI在創作方面戰勝了人類 但有一個令人驚訝的弱點",
+          "summary_bullets": [
+            "AI在創作方面戰勝了人類 但有一個令人驚訝的弱點",
+            "科學家們發現人類和AI為創造任務帶來了驚人的補充力量,AI增強了想象力,人類也維護了多樣性.",
+            "相反,隨著AI更深入地融入日常生活,承認和利用人與人工智慧之間的差異,可以幫助社會培養創造力並維護多樣性."
+          ],
+          "source_hash": "dea1ac198b17018ec27017f7c75706df0eeeea40eac0faecaed90b74c1262886",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI beats humans at creative writing but has one surprising weakness",
+          "summary_bullets": [
+            "AI beats humans at creative writing but has one surprising weakness",
+            "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity.",
+            "Instead, recognizing and taking advantage of the differences between human and artificial intelligence could help society foster creativity and preserve diversity as AI becomes more deeply integrated into everyday life."
+          ],
+          "source_hash": "dea1ac198b17018ec27017f7c75706df0eeeea40eac0faecaed90b74c1262886",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 91,
@@ -8706,9 +8963,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "AI可以在疼痛開始前幫助預防風溼性關節炎",
+          "summary_bullets": [
+            "AI可以在疼痛開始前幫助預防風溼性關節炎",
+            "研究者希望人工智慧能夠將這些訊號連線起來,以預測誰最有可能發展出這種疾病.",
+            "一種有希望的方法是機器學習,是人工智慧的一個分支,它利用計算模型來識別大資料集內的規律和關係."
+          ],
+          "source_hash": "cd1b45f6ceee475e08dc0fb268f8e39f0a5c9acd723b56e42068b53d36d8037b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "summary_bullets": [
+            "AI could help prevent rheumatoid arthritis before the pain begins",
+            "Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease.",
+            "One promising approach is machine learning, a branch of artificial intelligence that uses computational models to recognize patterns and relationships within large datasets."
+          ],
+          "source_hash": "cd1b45f6ceee475e08dc0fb268f8e39f0a5c9acd723b56e42068b53d36d8037b",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 90,
@@ -8786,9 +9064,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "超過銅的微小電線 可以使電腦晶片發生革命性改變",
+          "summary_bullets": [
+            "超過銅的微小電線 可以使電腦晶片發生革命性改變",
+            "斯坦福研究者發現,磷化ium在收縮時會更能進行電活,無視傳統銅接線的侷限性.",
+            "一個不超過郵戳的計算機晶片可以包含高達100公里(62英里)的銅接線,將數十億個電晶體和其他電子部件連線起來."
+          ],
+          "source_hash": "e209c982213af663ef7bec0a748719caee3c6fc35c94ed5be8a337973a61d270",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "summary_bullets": [
+            "Tiny wires that outperform copper could revolutionize computer chips",
+            "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.",
+            "A computer chip no larger than a postage stamp can contain up to 100 kilometers (62 miles) of copper wiring, linking billions of transistors and other electronic components."
+          ],
+          "source_hash": "e209c982213af663ef7bec0a748719caee3c6fc35c94ed5be8a337973a61d270",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 89,
@@ -8864,9 +9163,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "你的聲音可能揭示你的大腦和身體老化的速度",
+          "summary_bullets": [
+            "你的聲音可能揭示你的大腦和身體老化的速度",
+            "科學家們開發出一個人工智慧動力的\"說話鍾\",揭示出有關生物衰老,腦健康和痴呆症的出人意料的線索.",
+            "該研究發表於主要的國際期刊\"科學進步\"(Science Advances)上,引入了\"相聲鍾\",用機器學習來透過檢查一個人的說話的上百個特徵來估計一個人的時間年齡."
+          ],
+          "source_hash": "0f0e563ccc17c90f05f3365ef9b6fd85689bd9d9b20d7e0cc547077766dd28e1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "summary_bullets": [
+            "Your voice may reveal how fast your brain and body are aging",
+            "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+            "Published in the leading international journal Science Advances, the study introduces a \"speech clock\" that uses machine learning to estimate a person's chronological age by examining hundreds of characteristics of their speech."
+          ],
+          "source_hash": "0f0e563ccc17c90f05f3365ef9b6fd85689bd9d9b20d7e0cc547077766dd28e1",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 87,
@@ -8967,7 +9287,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -9045,9 +9365,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "這種細菌驅動的計算機隨著生長而變得更加強大",
+          "summary_bullets": [
+            "這種細菌驅動的計算機隨著生長而變得更加強大",
+            "這一突破有助於解決人工智慧、加密和分子生物學等極為複雜的問題。",
+            "該技術可以在加密、分子生物學和人工智慧領域得到應用(AI)。"
+          ],
+          "source_hash": "875638d0b716c607591c6187350a61b0681ab0d33f7d40ef87de2ad9cf7f204a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "summary_bullets": [
+            "This bacteria-powered computer gets more powerful as it grows",
+            "The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+            "The technology could have applications in encryption, molecular biology, and artificial intelligence (AI)."
+          ],
+          "source_hash": "875638d0b716c607591c6187350a61b0681ab0d33f7d40ef87de2ad9cf7f204a",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 84,
@@ -9148,7 +9489,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -9223,9 +9564,20 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "en": {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "summary_bullets": [
+            "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like “putting treacle rather than oil into a machine.”",
+            "Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
+            "Clarke noted that complaints written by AI often make claims that the claimants themselves “cannot explain.”"
+          ],
+          "source_hash": "5b7f2620433793fb7acf0c9e290677b410ae3c8c3261965c1eedd779b12c8ade",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 73,
@@ -9299,9 +9651,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+          "summary_bullets": [
+            "（中央社伊斯蘭馬巴德24日綜合外電報導）地方當局發言人表示，巴基斯坦西北部開柏普赫圖瓦省一場葬禮今天發生自殺炸彈攻擊，死亡人數增至27人，另外有37人受傷。",
+            "法新社報導，開柏普赫圖赫瓦省（Khyber Pakhtunkhwa）政府發言人畢魯（Samar Bilour）表示，爆炸發生在開柏地區（Khyber district），造成37人受傷。",
+            "當地緊急應變單位發言人費齊（Bilal Ahmed Faizi）指出，爆炸發生時民眾正在進行葬禮祈禱。"
+          ],
+          "source_hash": "12230a2b88b52074af0bd3538c747cc38b9d9dd36e9812ef5ceb73c70b175c00",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Pakistan's suicide bombing has increased to 27 dead and 37 wounded.",
+          "summary_bullets": [
+            "According to a local authority spokesperson (Central Society Islamic Marbad 24 Consolidated Extraterrestrial Report), a suicide bomb attack on a funeral today in Caperkhtwa province in north-western Pakistan increased to 27 deaths and 37 others were injured.",
+            "Agence France Presse reported that Samar Bilour, a government spokesman in Khyber Pakhtunkhwa province, had stated that the explosion had occurred in Khyber district, injuring 37 people.",
+            "The spokesperson for the local emergency response unit, Bilal Ahmed Faizi, stated that people were praying for a funeral at the time of the explosion."
+          ],
+          "source_hash": "12230a2b88b52074af0bd3538c747cc38b9d9dd36e9812ef5ceb73c70b175c00",
+          "is_machine": true
+        }
+      }
     },
     {
       "id": 62,
@@ -9375,9 +9748,30 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
-      "translations": {}
+      "translations": {
+        "zh-Hant": {
+          "title": "敘利亞大馬士革發生汽車爆炸,3人死亡,7人受傷",
+          "summary_bullets": [
+            "據敘利亞衛生部稱,敘利亞首都西南方向的一起爆炸已造成至少3人死亡並有7人受傷。",
+            "爆炸發生在Mezzeh區,敘利亞國內治安部隊在一份宣告中說。",
+            "自前總統巴沙爾·阿薩德於2024年12月倒臺以來,敘利亞經常被襲擊平民和安全部隊,確保安全仍然是新當局面臨的主要挑戰。"
+          ],
+          "source_hash": "7836a631e6483e39f95433b6fde92b4a70873b292cd2c7d677388e65530cb42c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+          "summary_bullets": [
+            "An explosion southwest of the Syrian capital has killed at least three people and injured seven others, according to Syria’s Ministry of Health.",
+            "The explosion occurred “in a taxi” in the Mezzeh district, Syria’s Internal Security Forces (ISF) said in a statement.",
+            "Syria has frequently been hit by attacks against civilians and security forces since the fall of former President Bashar al-Assad in December 2024, and ensuring security remains a key challenge for the new authorities."
+          ],
+          "source_hash": "7836a631e6483e39f95433b6fde92b4a70873b292cd2c7d677388e65530cb42c",
+          "is_machine": false
+        }
+      }
     },
     {
       "id": 46,
@@ -9453,7 +9847,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -9529,7 +9923,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -9608,7 +10002,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -9711,7 +10105,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -9787,7 +10181,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -9897,7 +10291,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -10002,7 +10396,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       }
     },
     {
@@ -10080,7 +10474,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10162,7 +10556,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10241,7 +10635,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10320,7 +10714,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10399,7 +10793,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10479,7 +10873,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10559,7 +10953,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10638,7 +11032,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10717,7 +11111,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10797,7 +11191,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10884,7 +11278,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -10964,7 +11358,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11050,7 +11444,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11126,7 +11520,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11204,7 +11598,7 @@
         "severity": 20.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11275,7 +11669,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 7.4,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -11353,7 +11747,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 5.7,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11421,7 +11815,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -11482,7 +11876,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 1.0
+        "recency": 0.996
       },
       "translations": {}
     },
@@ -11543,7 +11937,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 1.0
+        "recency": 0.996
       },
       "translations": {}
     },
@@ -11620,11 +12014,11 @@
       ],
       "source_hash": "0f0305bc8d95891352e122d368c5cb28cdd26249eced67a7e1f53da3109900a1",
       "score_breakdown": {
-        "total": 6.9,
+        "total": 6.8,
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 2.3,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -11695,11 +12089,11 @@
       ],
       "source_hash": "34f996d61e28e444a3ed4f01288f77758ba06cb3337ad69a03d9e773d386d47d",
       "score_breakdown": {
-        "total": 6.6,
+        "total": 6.5,
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 1.7,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -11770,7 +12164,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -11836,7 +12230,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -11906,7 +12300,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -11974,7 +12368,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -12044,7 +12438,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -12114,7 +12508,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.792
+        "recency": 0.789
       },
       "translations": {}
     },
@@ -12194,7 +12588,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12275,7 +12669,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12346,7 +12740,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12425,7 +12819,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12496,7 +12890,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12569,7 +12963,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12646,7 +13040,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12721,7 +13115,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12792,7 +13186,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.676
+        "recency": 0.673
       },
       "translations": {}
     },
@@ -12881,7 +13275,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -12960,7 +13354,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13039,7 +13433,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13115,7 +13509,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13191,7 +13585,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13269,7 +13663,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13352,7 +13746,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13428,7 +13822,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13504,7 +13898,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13580,7 +13974,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13656,7 +14050,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13732,7 +14126,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13811,7 +14205,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13887,7 +14281,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -13973,7 +14367,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14062,7 +14456,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14140,7 +14534,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14219,7 +14613,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14303,7 +14697,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14379,7 +14773,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14455,7 +14849,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14531,7 +14925,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14607,7 +15001,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14683,7 +15077,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14759,7 +15153,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14837,7 +15231,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14913,7 +15307,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -14999,7 +15393,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15077,7 +15471,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15153,7 +15547,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15230,7 +15624,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15317,7 +15711,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15395,7 +15789,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15471,7 +15865,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15547,7 +15941,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15623,7 +16017,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15702,7 +16096,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -15778,7 +16172,7 @@
         "severity": 8.0,
         "convergence": 0.0,
         "velocity": 0.0,
-        "recency": 0.666
+        "recency": 0.664
       },
       "translations": {}
     },
@@ -16524,7 +16918,7 @@
   ],
   "translations": {
     "updated": 20,
-    "failed": 0,
-    "deferred": 108
+    "failed": 1,
+    "deferred": 88
   }
 }
