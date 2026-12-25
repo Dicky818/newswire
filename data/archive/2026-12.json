@@ -1,0 +1,664 @@
+{
+  "month": "2026-12",
+  "total": 7,
+  "items": [
+    {
+      "id": 43,
+      "title": "Belgium's king uses Christmas message to call for end to political crisis",
+      "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:58:08Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Belgium's King Philippe has called for a swift end to the country's political crisis in his Christmas Eve address.",
+        "He said that if a fresh election was needed, he hoped it would lead to a fully functioning government with \"an ambitious, unifying vision\".",
+        "During that period, while the two main political parties fought over policy issues, the country was run by a temporary government led by a former prime minister."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Belgium's king uses Christmas message to call for end to political crisis",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "477b75528f2bba688ab8210f79e15959ef0d4626598996daa7f6d18539ddb7b5",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 23,
+      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T03:03:02Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Netflix"
+      ],
+      "summary_bullets": [
+        "Dunesday weekend has lifted movie ticket sales in the US and Canada past $10bn (£7.8bn) this year for the first time since the Covid-19 pandemic.",
+        "Avengers: Doomsday and Dune: Part Three opened together on 18 December, taking a combined $465m in the biggest theatrical opening weekend ever.",
+        "That was the year big blockbusters like Avengers: Infinity War, Black Panther and Incredibles 2 were released."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+          "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3739a367011ef526c71e5f9578adace7511fb624e5f35e571e8173a0d4d6580b",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 20,
+      "title": "Festive 1p supermarket veg sale causes farmer fury",
+      "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-22T15:02:11Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The sale of vegetable bags for as little as 1p in UK supermarkets has been met with anger by farmers who say it is hitting their own direct sales to customers and giving out the wrong message about the value of food.",
+        "One farmer who sells vegetables from a trailer in Suffolk told the BBC his sales had plummeted, saying \"what the supermarkets have done is destroying the small guy\".",
+        "Supermarkets, including Morrisons, Aldi and Lidl, are running 1p Christmas vegetable deals, while others are selling bags for 8p."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Festive 1p supermarket veg sale causes farmer fury",
+          "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "934460e2fe8be5163d1bd093b6c2f3e49b09067426e125d3908f9d879ea51e54",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 18,
+      "title": "Pet owners given more information on vet costs as reforms kick in",
+      "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T15:14:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The changes are aimed at helping pet owners better compare costs and assess the value for money of treatments, the Competition and Markets Authority (CMA) said.",
+        "But she said they can only go so far, and the government needs to modernise 60-year-old legislation that's \"no longer fit for purpose\".",
+        "\"We back the government's proposals, which if taken forward, will ensure that vet businesses are accountable to an independent regulator, while offering pet owners more protection and a fairer deal,\" she added."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Pet owners given more information on vet costs as reforms kick in",
+          "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6bff633e09c8a255002b4f5c03049cece87bcb863c0f5dbbccb6d6616ed1f5f5",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 17,
+      "title": "Giant airship company goes into administration",
+      "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:34:28Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The company behind the world's largest hybrid aircraft has gone into administration nearly 20 years after it was founded.",
+        "The Airlander was first developed for the US government as a surveillance aircraft, but the project was later shelved amid defence cutbacks.",
+        "In October 2025, HAV secured the aircraft's first reservations for use in the military."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Giant airship company goes into administration",
+          "url": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4496eacdf8c52bdb88df1321e4f3b809c03c105b5d32e6e3dcefd1f912284f78",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 13,
+      "title": "沙田小瀝源學生宿舍用地今日起招標　項目估值最少逾3億元",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882717-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T07:04:27Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "港鐵",
+        "方便往返大學"
+      ],
+      "summary_bullets": [
+        "政府首次以賣地形式推出的學生宿舍用地今日起招標，地皮位於沙田小瀝源源順圍與源康街交界，預計可以提供約600個宿位，將於明年1月22日截標。",
+        "美聯測量師行董事林子彬表示，參考市區同類項目的買賣及成本，預計項目估值約3.37億元，因為項目屬長線收租投資，亦不能拆售，風險較高，地價會較一般住宅用地低。",
+        "他表示，地皮鄰近港鐵站和不少高等院校，方便往返大學站及九龍塘，加上地價門檻低，整體開發成本或少於10億元，估計可吸引10個或以內的財團入標。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882717-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "沙田小瀝源學生宿舍用地今日起招標　項目估值最少逾3億元",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882717-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "091cd656fafeb4f2f9e80006b56a52cd851053c6a9a9a755a163196a8f2a5081",
+      "translations": {
+        "zh-Hant": {
+          "title": "沙田小瀝源學生宿舍用地今日起招標　專案估值最少逾3億元",
+          "summary_bullets": [
+            "政府首次以賣地形式推出的學生宿舍用地今日起招標，地皮位於沙田小瀝源源順圍與源康街交界，預計可以提供約600個宿位，將於明年1月22日截標。",
+            "美聯測量師行董事林子彬表示，參考市區同類專案的買賣及成本，預計專案估值約3.37億元，因為專案屬長線收租投資，亦不能拆售，風險較高，地價會較一般住宅用地低。",
+            "他表示，地皮鄰近港鐵站和不少高等院校，方便往返大學站及九龍塘，加上地價門檻低，整體開發成本或少於10億元，估計可吸引10個或以內的財團入標。"
+          ],
+          "source_hash": "091cd656fafeb4f2f9e80006b56a52cd851053c6a9a9a755a163196a8f2a5081",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The project is valued at a minimum of $300 million.",
+          "summary_bullets": [
+            "The Government's first-ever offer of land for student dormitories, in the form of land for sale, has been tendered today, and the land is located on the border between Shada's small asphalt source and Genkang Street, with approximately 600 places expected to be available and will be stopped on 22 January next year.",
+            "According to the board member of the United States Federation Surveyor, Lin Zibin, the project is expected to be valued at approximately $337 million, with reference to the sale and cost of similar projects in the urban area, as the project is a long-line rental investment that cannot be sold, is at higher risk, and the land price is lower than the average residential land.",
+            "He indicated that the proximity of the land to the port railway stations and a number of institutions of higher learning, which facilitated access to university stations and the Kowloon Tong, combined with the low price threshold, and the overall development cost of less than RMB 1 billion, could attract an estimated 10 or less consortiums."
+          ],
+          "source_hash": "091cd656fafeb4f2f9e80006b56a52cd851053c6a9a9a755a163196a8f2a5081",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    },
+    {
+      "id": 12,
+      "title": "信和集團預計旗下商場聖誕人流及營業額分別增約15%及10%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T08:28:55Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "信和集團表示，預計旗下商場在聖誕檔期，人流及營業額分別按年增長約15%及10%。",
+        "集團首席商務總裁蔡碧林表示，今年聖誕氣氛熾熱，集團在旗下商場合共投放2300萬元，透過不同節慶佈置、聖誕燈飾、特色市集及多元化活動，吸引本地市民及旅客消費，當中包括奧海城高達20米的戶外傳統聖誕樹，以及位中港城的主題市集等。",
+        "她又說，近日天氣轉冷，令聖誕更有氣氛，帶動市民及旅客更願意消費。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "信和集團預計旗下商場聖誕人流及營業額分別增約15%及10%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882728-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-24T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8f67f139cc8d769ad1d263890c16d91803ab3b08a6c737c7f1985d1d355d696c",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.217
+      }
+    }
+  ]
+}
