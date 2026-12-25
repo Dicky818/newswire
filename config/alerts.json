@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "site_url": "https://dicky818.github.io/newswire",
+  "cooldown_minutes": 60,
+  "max_alerts_per_run": 10,
+  "p0_immediate": true,
+  "p1_enabled": true,
+  "watchlist_enabled": true,
+  "ops_consecutive_failures_threshold": 3,
+  "channels": {
+    "telegram": {
+      "max_chars": 4000,
+      "parse_mode": "HTML"
+    },
+    "discord": {
+      "max_embeds_per_post": 5,
+      "username": "NewsWire Bot"
+    }
+  }
+}

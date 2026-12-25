@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "delay_note_zh": "延遲公開市場報價僅供參考，非投資建議。",
+  "delay_note_en": "Delayed public market quotes for reference only; not investment advice.",
+  "alert_thresholds": {
+    "default_abs_pct": 3.0,
+    "vix_threshold": 25.0
+  },
+  "indices": [
+    {
+      "symbol": "^HSI",
+      "name_zh": "恒生指數",
+      "name_en": "Hang Seng",
+      "region": "HK",
+      "desk": "HK Stocks",
+      "aliases": ["hang seng", "hsi", "恒指", "恒生", "恆指", "港股"]
+    },
+    {
+      "symbol": "HSTECH.HK",
+      "name_zh": "恒生科技",
+      "name_en": "HS Tech",
+      "region": "HK",
+      "desk": "HK Stocks",
+      "aliases": ["hang seng tech", "hstech", "科指", "恒科", "恒生科技"]
+    },
+    {
+      "symbol": "^GSPC",
+      "name_zh": "標普 500",
+      "name_en": "S&P 500",
+      "region": "US",
+      "desk": "US Stocks",
+      "aliases": ["s&p 500", "s&p", "標普", "标普"]
+    },
+    {
+      "symbol": "^NDX",
+      "name_zh": "納指 100",
+      "name_en": "Nasdaq 100",
+      "region": "US",
+      "desk": "US Stocks",
+      "aliases": ["nasdaq", "納指", "纳指", "那指"]
+    },
+    {
+      "symbol": "^VIX",
+      "name_zh": "恐慌指數",
+      "name_en": "VIX",
+      "region": "US",
+      "desk": "Central Banks & Macro",
+      "alert_price": 25.0,
+      "aliases": ["vix", "volatility index", "恐慌指數"]
+    },
+    {
+      "symbol": "DX-Y.NYB",
+      "name_zh": "美元指數",
+      "name_en": "DXY",
+      "region": "US",
+      "desk": "Central Banks & Macro",
+      "aliases": ["dollar index", "dxy", "美元指數", "美元"]
+    },
+    {
+      "symbol": "^TNX",
+      "name_zh": "10Y 美債",
+      "name_en": "US 10Y",
+      "region": "US",
+      "desk": "Central Banks & Macro",
+      "unit": "%",
+      "aliases": ["10-year treasury", "treasury yield", "bond yield", "美債", "殖利率"]
+    }
+  ],
+  "commodities": [
+    {
+      "symbol": "GC=F",
+      "name_zh": "黃金",
+      "name_en": "Gold",
+      "region": "GLOBAL",
+      "desk": "Commodities",
+      "aliases": ["gold", "bullion", "黃金", "黄金", "金價"]
+    },
+    {
+      "symbol": "CL=F",
+      "name_zh": "WTI 原油",
+      "name_en": "WTI Crude",
+      "region": "GLOBAL",
+      "desk": "Commodities",
+      "aliases": ["wti", "crude oil", "oil", "opec", "原油", "油價"]
+    },
+    {
+      "symbol": "BZ=F",
+      "name_zh": "布蘭特原油",
+      "name_en": "Brent Crude",
+      "region": "GLOBAL",
+      "desk": "Commodities",
+      "aliases": ["brent", "布蘭特", "布伦特", "原油"]
+    },
+    {
+      "symbol": "HG=F",
+      "name_zh": "銅期貨",
+      "name_en": "Copper",
+      "region": "GLOBAL",
+      "desk": "Commodities",
+      "aliases": ["copper", "銅", "铜"]
+    }
+  ],
+  "focus_tickers": [
+    {"symbol": "NVDA", "name_zh": "輝達", "name_en": "NVIDIA", "region": "US", "desk": "US Stocks"},
+    {"symbol": "MSFT", "name_zh": "微軟", "name_en": "Microsoft", "region": "US", "desk": "US Stocks"},
+    {"symbol": "AAPL", "name_zh": "蘋果", "name_en": "Apple", "region": "US", "desk": "US Stocks"},
+    {"symbol": "TSM", "name_zh": "台積電 ADR", "name_en": "TSMC", "region": "TW", "desk": "US Stocks"},
+    {"symbol": "AVGO", "name_zh": "博通", "name_en": "Broadcom", "region": "US", "desk": "US Stocks"},
+    {"symbol": "AMZN", "name_zh": "亞馬遜", "name_en": "Amazon", "region": "US", "desk": "US Stocks"},
+    {"symbol": "META", "name_zh": "Meta", "name_en": "Meta", "region": "US", "desk": "US Stocks"},
+    {"symbol": "GOOGL", "name_zh": "Alphabet", "name_en": "Alphabet", "region": "US", "desk": "US Stocks"},
+    {"symbol": "AMD", "name_zh": "AMD", "name_en": "AMD", "region": "US", "desk": "US Stocks"},
+    {"symbol": "0700.HK", "name_zh": "騰訊控股", "name_en": "Tencent", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "9988.HK", "name_zh": "阿里巴巴", "name_en": "Alibaba", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "3690.HK", "name_zh": "美團", "name_en": "Meituan", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "1810.HK", "name_zh": "小米集團", "name_en": "Xiaomi", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "0005.HK", "name_zh": "滙豐控股", "name_en": "HSBC", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "1299.HK", "name_zh": "友邦保險", "name_en": "AIA", "region": "HK", "desk": "HK Stocks"},
+    {"symbol": "0941.HK", "name_zh": "中國移動", "name_en": "China Mobile", "region": "HK", "desk": "HK Stocks"}
+  ]
+}

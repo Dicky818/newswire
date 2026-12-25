@@ -9,10 +9,13 @@ on:
     paths:
       - 'index.html'
       - 'feeds.json'
+      - 'config/**'
       - 'app/processor.py'
       - 'app/offline_translation.py'
       - 'app/static/**'
       - 'scripts/crawl_static_news.py'
+      - 'scripts/fetch_market_snapshot.py'
+      - 'scripts/dispatch_alerts.py'
       - 'scripts/prepare_translation_models.py'
       - 'scripts/translation_models.json'
       - 'scripts/requirements-crawler.txt'
@@ -89,6 +92,29 @@ jobs:
             --translation-limit 20 \
             --translation-budget-seconds 30
 
+      - name: Fetch delayed market snapshot
+        run: |
+          python scripts/fetch_market_snapshot.py \
+            --watchlist config/watchlist.json \
+            --news _state/data/news.json \
+            --existing _state/data/market.json \
+            --output _state/data/market.json \
+            --allow-stale
+
+      - name: Dispatch instant alerts (Telegram / Discord)
+        continue-on-error: true
+        env:
+          TG_BOT_TOKEN: ${{ secrets.TG_BOT_TOKEN }}
+          TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: |
+          python scripts/dispatch_alerts.py \
+            --config config/alerts.json \
+            --watchlist config/watchlist.json \
+            --news _state/data/news.json \
+            --market _state/data/market.json \
+            --state _state/data/alert_state.json
+
       - name: Commit updated state to orphan data branch
         run: |
           cd _state
@@ -96,7 +122,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if ! git diff --cached --quiet; then
-            git commit -m "data: update news, seen_urls & archives ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
+            git commit -m "data: update news, market, seen_urls, alert_state & archives ($(date -u +%Y-%m-%dT%H:%M:%SZ))"
             git push origin HEAD:refs/heads/data
           else
             echo "No state changes to push to data branch."
@@ -107,7 +133,13 @@ jobs:
           mkdir -p _site/app _site/data
           cp index.html _site/index.html
           cp -r app/static _site/app/static
-          cp -r _state/data/* _site/data/
+          cp _state/data/news.json _site/data/news.json
+          if [ -f _state/data/market.json ]; then
+            cp _state/data/market.json _site/data/market.json
+          fi
+          if [ -d _state/data/archive ]; then
+            cp -r _state/data/archive _site/data/archive
+          fi
           touch _site/.nojekyll
 
       - name: Configure Pages

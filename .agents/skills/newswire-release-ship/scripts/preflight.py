@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Stdlib-only pre-release hygiene & contract checker for NewsWire."""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import re
+import sys
+from typing import Any
+
+RUNTIME_FILES = (
+    "index.html",
+    "app.config.ts",
+    "Dockerfile",
+    "app/i18n.py",
+    "app/website.py",
+    "app/config.py",
+    "app/processor.py",
+    "app/offline_translation.py",
+    "scripts/crawl_static_news.py",
+    "scripts/fetch_market_snapshot.py",
+    "scripts/dispatch_alerts.py",
+    "scripts/prepare_translation_models.py",
+    "scripts/translation_models.json",
+    ".github/workflows/crawl-news.yml",
+    ".github/workflows/ci.yml",
+)
+LEGACY_URL_RE = re.compile(r"manus\.space|manuscdn\.com", re.I)
+SECRET_PATTERNS = (
+    ("telegram_bot_token", re.compile(r"\bbot\d{6,}:[A-Za-z0-9_-]{25,}\b")),
+    ("discord_webhook", re.compile(r"https://(?:canary\.|ptb\.)?discord\.com/api/webhooks/\d+/[A-Za-z0-9_-]{20,}")),
+    ("github_pat", re.compile(r"\b(?:ghp|gho|ghs)_[A-Za-z0-9]{25,}\b")),
+    ("openai_key", re.compile(r"\bsk-[A-Za-z0-9]{30,}\b")),
+)
+VALID_DESKS = {
+    "US Stocks",
+    "HK Stocks",
+    "Central Banks & Macro",
+    "Geopolitics",
+    "Semiconductors & AI",
+    "Commodities",
+}
+
+
+def finding(check: str, severity: str, message: str) -> dict[str, str]:
+    return {"check": check, "severity": severity, "message": message}
+
+
+def _scan_files(repo_root: Path) -> list[Path]:
+    files: list[Path] = []
+    for rel in RUNTIME_FILES:
+        p = repo_root / rel
+        if p.is_file():
+            files.append(p)
+    for folder in ("config", ".agents/skills", "web/src"):
+        base = repo_root / folder
+        if base.is_dir():
+            for p in base.rglob("*"):
+                if p.is_file() and p.suffix in {".py", ".ts", ".js", ".json", ".yml", ".yaml", ".md", ".html", ".css"}:
+                    files.append(p)
+    return list(dict.fromkeys(files))
+
+
+def run_preflight(repo_root: Path) -> dict[str, Any]:
+    findings: list[dict[str, str]] = []
+    targets = _scan_files(repo_root)
+
+    # 1) Legacy Manus runtime URL scan
+    manus_hits: list[str] = []
+    for p in targets:
+        try:
+            text = p.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        rel = str(p.relative_to(repo_root))
+        # Allow explicit negative test assertions in preflight.py itself
+        if rel.endswith("preflight.py"):
+            continue
+        if LEGACY_URL_RE.search(text):
+            manus_hits.append(rel)
+    if manus_hits:
+        findings.append(finding("legacy_manus_urls", "CRITICAL", f"Found legacy Manus URL(s) in: {', '.join(manus_hits)}"))
+    else:
+        findings.append(finding("legacy_manus_urls", "OK", f"No legacy Manus URLs across {len(targets)} runtime/config files"))
+
+    # 2) Hardcoded secret scan
+    secret_hits: list[str] = []
+    for p in targets:
+        rel = str(p.relative_to(repo_root))
+        if rel.endswith("preflight.py"):
+            continue
+        try:
+            text = p.read_text(encoding="utf-8")
+        except Exception:
+            continue
+        for label, pat in SECRET_PATTERNS:
+            if pat.search(text):
+                secret_hits.append(f"{rel}:{label}")
+    if secret_hits:
+        findings.append(finding("secret_scan", "CRITICAL", f"Potential hardcoded secret(s) detected: {', '.join(secret_hits)}"))
+    else:
+        findings.append(finding("secret_scan", "OK", "No hardcoded tokens or webhook URLs detected"))
+
+    # 3) feeds.json schema
+    feeds_path = repo_root / "feeds.json"
+    if not feeds_path.is_file():
+        findings.append(finding("feeds_json", "CRITICAL", "Missing feeds.json"))
+    else:
+        try:
+            feeds = json.loads(feeds_path.read_text(encoding="utf-8"))
+            if not isinstance(feeds, list) or not feeds:
+                findings.append(finding("feeds_json", "CRITICAL", "feeds.json must be a non-empty JSON array"))
+            else:
+                bad_cats = [f.get("name") for f in feeds if f.get("category_hint") not in VALID_DESKS]
+                if bad_cats:
+                    findings.append(finding("feeds_json", "CRITICAL", f"Invalid category_hint in feeds: {bad_cats}"))
+                else:
+                    enabled = sum(1 for f in feeds if f.get("enabled", True))
+                    findings.append(finding("feeds_json", "OK", f"{enabled}/{len(feeds)} feeds valid across 6 vertical desks"))
+        except Exception as exc:
+            findings.append(finding("feeds_json", "CRITICAL", f"Invalid feeds.json: {exc}"))
+
+    # 4) config/watchlist.json schema
+    wl_path = repo_root / "config" / "watchlist.json"
+    if not wl_path.is_file():
+        findings.append(finding("watchlist_json", "INFO", "config/watchlist.json not configured"))
+    else:
+        try:
+            wl = json.loads(wl_path.read_text(encoding="utf-8"))
+            count = sum(len(wl.get(g) or []) for g in ("indices", "commodities", "focus_tickers"))
+            if count == 0:
+                findings.append(finding("watchlist_json", "WARN", "config/watchlist.json has 0 symbols"))
+            else:
+                findings.append(finding("watchlist_json", "OK", f"watchlist.json valid ({count} symbols)"))
+        except Exception as exc:
+            findings.append(finding("watchlist_json", "CRITICAL", f"Invalid config/watchlist.json: {exc}"))
+
+    # 5) config/alerts.json schema
+    alerts_path = repo_root / "config" / "alerts.json"
+    if not alerts_path.is_file():
+        findings.append(finding("alerts_json", "INFO", "config/alerts.json not configured"))
+    else:
+        try:
+            al = json.loads(alerts_path.read_text(encoding="utf-8"))
+            if not isinstance(al.get("cooldown_minutes"), int) or al["cooldown_minutes"] < 1:
+                findings.append(finding("alerts_json", "WARN", "alerts.json cooldown_minutes should be a positive int"))
+            else:
+                findings.append(finding("alerts_json", "OK", f"alerts.json valid (cooldown={al['cooldown_minutes']}m)"))
+        except Exception as exc:
+            findings.append(finding("alerts_json", "CRITICAL", f"Invalid config/alerts.json: {exc}"))
+
+    # 6) translation_models.json canonical URLs
+    models_path = repo_root / "scripts" / "translation_models.json"
+    if models_path.is_file():
+        try:
+            specs = json.loads(models_path.read_text(encoding="utf-8"))
+            non_canonical = [s.get("pair") for s in specs if not str(s.get("url", "")).startswith("https://argos-net.com/v1/")]
+            if non_canonical:
+                findings.append(finding("translation_models", "CRITICAL", f"Non-canonical model URLs: {non_canonical}"))
+            else:
+                findings.append(finding("translation_models", "OK", f"{len(specs)} translation models pinned to argos-net.com"))
+        except Exception as exc:
+            findings.append(finding("translation_models", "CRITICAL", f"Invalid translation_models.json: {exc}"))
+
+    # 7) index.html version history & sort toggle guard
+    index_path = repo_root / "index.html"
+    if index_path.is_file():
+        idx_text = index_path.read_text(encoding="utf-8")
+        if "#/changelog" in idx_text and "sort-chrono-btn" in idx_text:
+            findings.append(finding("frontend_guards", "OK", "index.html preserves changelog tab and chronological sort toggle"))
+        else:
+            findings.append(finding("frontend_guards", "WARN", "index.html missing changelog route or chronological sort toggle"))
+
+    summary = {
+        "CRITICAL": sum(1 for f in findings if f["severity"] == "CRITICAL"),
+        "WARN": sum(1 for f in findings if f["severity"] == "WARN"),
+        "OK": sum(1 for f in findings if f["severity"] == "OK"),
+        "INFO": sum(1 for f in findings if f["severity"] == "INFO"),
+    }
+    return {"repo_root": str(repo_root), "summary": summary, "findings": findings}
+
+
+def print_markdown(report: dict[str, Any]) -> None:
+    s = report["summary"]
+    print("## NewsWire Release Preflight Report\n")
+    print(f"- **Repo root**: `{report['repo_root']}`")
+    print(f"- **Summary**: CRITICAL={s['CRITICAL']} | WARN={s['WARN']} | OK={s['OK']} | INFO={s['INFO']}\n")
+    print("| Severity | Check | Message |")
+    print("| --- | --- | --- |")
+    for item in report["findings"]:
+        print(f"| **{item['severity']}** | `{item['check']}` | {item['message']} |")
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = argparse.ArgumentParser(description="Pre-release hygiene & contract checker for NewsWire.")
+    parser.add_argument("--repo-root", type=Path, default=Path(__file__).resolve().parents[4])
+    parser.add_argument("--json", action="store_true")
+    args = parser.parse_args(argv)
+
+    report = run_preflight(args.repo_root.resolve())
+    if args.json:
+        print(json.dumps(report, ensure_ascii=False, indent=2))
+    else:
+        print_markdown(report)
+    return 1 if report["summary"]["CRITICAL"] > 0 else 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
