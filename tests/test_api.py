@@ -485,15 +485,15 @@ def test_list_news_supports_since_until_media_name_and_min_sources(client, news_
 
 def test_list_news_lang_uses_cached_translation_without_writing(client, news_factory, db):
     from app.models import ArticleTranslation
-    from app.translation_cache import source_hash_for_article
+    from app.translation_cache import VERSION, source_hash
 
     article = news_factory(status="processed", title="English headline")
     db.add(
         ArticleTranslation(
             news_id=article.id,
             lang="zh-Hant",
-            source_hash=source_hash_for_article(article),
-            engine_version="test-v1",
+            source_hash=source_hash(article.title, article.summary_bullets),
+            engine_version=VERSION,
             title="繁中快訊標題",
             summary_bullets=["重點一。", "重點二。", "重點三。"],
             translated_at=NOW,

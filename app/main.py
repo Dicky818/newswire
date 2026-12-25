@@ -147,12 +147,13 @@ def health(db:DB):
     return {'status':'ok','scheduler_enabled':settings.scheduler_enabled,'external_llm':False}
 
 @app.get('/api/news',response_model=NewsPage,tags=['News'])
-def list_news(db:DB, category:Category | None=None, importance:str | None=None,tag:str | None=Query(None,max_length=100),
+def list_news(db:DB, category:Category | None=None, importance:str | None=None,
+              tag:Annotated[str | None, Query(max_length=100)]=None,
               include_keywords:str | None=None,exclude_keywords:str | None=None,
               lang:Literal['zh-Hant','en'] | None=None,
               since:datetime | None=None,until:datetime | None=None,
-              media_name:str | None=Query(None,max_length=255),
-              min_sources:int | None=Query(None,ge=1,le=50),
+              media_name:Annotated[str | None, Query(max_length=255)]=None,
+              min_sources:Annotated[int | None, Query(ge=1,le=50)]=None,
               page:int=Query(1,ge=1),limit:int=Query(20,ge=1,le=100)):
     conditions = [News.status=='processed']
     if category:
