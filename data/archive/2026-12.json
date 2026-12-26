@@ -1,7 +1,1048 @@
 {
   "month": "2026-12",
-  "total": 58,
+  "total": 82,
   "items": [
+    {
+      "id": 218,
+      "title": "川普稱盧比歐正與古巴對話　警告勿擁具攻擊性事物",
+      "url": "https://www.cna.com.tw/news/aopl/202612250045.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T03:18:11Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "川普稱盧比歐正與古巴對話 警告勿擁具攻擊性事物",
+        "儘管華府尚未證實任何計畫，多家媒體近日引述匿名消息人士說法報導，美國可能採取軍事行動，加大推翻古巴共產黨政府的力道。",
+        "美國對古巴實施禁運超過60年，川普政府自今年1月動用美軍抓捕時任委內瑞拉總統馬杜洛（Nicolas Maduro）後，便持續加強對古巴的施壓。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普稱盧比歐正與古巴對話　警告勿擁具攻擊性事物",
+          "url": "https://www.cna.com.tw/news/aopl/202612250045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "115420ff58ff8d574de908550d318420566e310b060c1170202ffa2162354610",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普稱盧比歐正與古巴對話　警告勿擁具攻擊性事物",
+          "summary_bullets": [
+            "川普稱盧比歐正與古巴對話 警告勿擁具攻擊性事物",
+            "儘管華府尚未證實任何計畫，多家媒體近日引述匿名訊息人士說法報導，美國可能採取軍事行動，加大推翻古巴共產黨政府的力道。",
+            "美國對古巴實施禁運超過60年，川普政府自今年1月動用美軍抓捕時任委內瑞拉總統馬杜洛（Nicolas Maduro）後，便持續加強對古巴的施壓。"
+          ],
+          "source_hash": "115420ff58ff8d574de908550d318420566e310b060c1170202ffa2162354610",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump says that Lubiño is in dialogue with Cuba, warning not to hold on to aggressive things.",
+          "summary_bullets": [
+            "Trump says that Lubiño is in dialogue with Cuba, warning not to hold on to aggressive things.",
+            "Despite the fact that D.C. has yet to confirm any plans, several media outlets have recently quoted anonymous sources as reporting that the United States may take military action to increase its efforts to overthrow the Communist Party of Cuba.",
+            "The United States embargo against Cuba has been in place for more than 60 years, and the Government of Trump has continuously increased its pressure on Cuba since January this year, when it used United States forces to capture Venezuelan President Nicolas Maduro."
+          ],
+          "source_hash": "115420ff58ff8d574de908550d318420566e310b060c1170202ffa2162354610",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 217,
+      "title": "古巴稱千里達及托巴哥斷交　譴責屈服於美國政策",
+      "url": "https://www.cna.com.tw/news/aopl/202612250059.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T03:31:40Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "古巴稱千里達及托巴哥斷交 譴責屈服於美國政策",
+        "（中央社古巴25日綜合外電報導）古巴外交部今天表示，千里達及托巴哥（Trinidad and Tobago）政府已與古巴斷絕外交關係。",
+        "法新社報導，古巴外交部在聲明中表示：「古巴斷然反對千里達及托巴哥共和國政府這項惡劣且毫無正當理由的斷交決定，此舉反映出…對美國政策的完全屈從。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250059.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "古巴稱千里達及托巴哥斷交　譴責屈服於美國政策",
+          "url": "https://www.cna.com.tw/news/aopl/202612250059.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a3f8953fbb0a52133754965d7232fb55d4f540c63c6c7d9b1570e1d0284fdfd1",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴稱千里達及託巴哥斷交　譴責屈服於美國政策",
+          "summary_bullets": [
+            "古巴稱千里達及託巴哥斷交 譴責屈服於美國政策",
+            "（中央社古巴25日綜合外電報導）古巴外交部今天表示，千里達及託巴哥（Trinidad and Tobago）政府已與古巴斷絕外交關係。",
+            "法新社報導，古巴外交部在宣告中表示：「古巴斷然反對千里達及託巴哥共和國政府這項惡劣且毫無正當理由的斷交決定，此舉反映出…對美國政策的完全屈從。"
+          ],
+          "source_hash": "a3f8953fbb0a52133754965d7232fb55d4f540c63c6c7d9b1570e1d0284fdfd1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cuba claims that Trinidad and Tobago broke up and condemned it as a subjugation of American policy.",
+          "summary_bullets": [
+            "Cuba claims that Trinidad and Tobago broke up and condemned it as a subjugation of American policy.",
+            "The Ministry of Foreign Affairs of Cuba today indicated that the Government of Trinidad and Tobago has severed diplomatic relations with Cuba.",
+            "According to Agence France Presse, the Ministry of Foreign Affairs of Cuba stated in its statement that \"Cuba categorically rejects this vicious and unjustified decision to cut off the Government of the Republic of Trinidad and Tobago, which reflects ... total subordination to United States policy.\""
+          ],
+          "source_hash": "a3f8953fbb0a52133754965d7232fb55d4f540c63c6c7d9b1570e1d0284fdfd1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 216,
+      "title": "俄烏耶誕停火大致有遵守　千里戰線難得平靜",
+      "url": "https://www.cna.com.tw/news/aopl/202612250064.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T03:43:51Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "英國",
+        "美國"
+      ],
+      "summary_bullets": [
+        "俄烏耶誕停火大致有遵守 千里戰線難得平靜",
+        "（中央社莫斯科25日綜合外電報導）由川普政府為俄烏斡旋的耶誕停火，儘管期間仍發生一些違規事件，但雙方24日平安夜在綿延逾1100公里的前線大致都能遵守，有別於過往一些停火協議通常很快破局。",
+        "英國「金融時報」指出，烏克蘭總統澤倫斯基在社群平台X貼文，稱24日未記錄到「俄軍飛彈襲擊、空投炸彈或大規模無人機攻擊情事」，且「前線大多數地段局勢保持平靜」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250064.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄烏耶誕停火大致有遵守　千里戰線難得平靜",
+          "url": "https://www.cna.com.tw/news/aopl/202612250064.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ddffad1656607649da651ff299da9db07e3fd8cbdd1cecf96b441d00309c9279",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄烏耶誕停火大致有遵守　千里戰線難得平靜",
+          "summary_bullets": [
+            "俄烏耶誕停火大致有遵守 千里戰線難得平靜",
+            "（中央社莫斯科25日綜合外電報導）由川普政府為俄烏斡旋的耶誕停火，儘管期間仍發生一些違規事件，但雙方24日平安夜在綿延逾1100公里的前線大致都能遵守，有別於過往一些停火協議通常很快破局。",
+            "英國「金融時報」指出，烏克蘭總統澤倫斯基在社群平臺X貼文，稱24日未記錄到「俄軍飛彈襲擊、空投炸彈或大規模無人機攻擊情事」，且「前線大多數地段局勢保持平靜」。"
+          ],
+          "source_hash": "ddffad1656607649da651ff299da9db07e3fd8cbdd1cecf96b441d00309c9279",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Soviet ceasefire was largely observed.",
+          "summary_bullets": [
+            "The Soviet ceasefire was largely observed.",
+            "The Christmas ceasefire, brokered by the Government of Trump and brokered by the Russian Federation, which was largely observed by both sides on the 24th of the night, on the front line, which extended more than 1100 kilometres, was largely respected, unlike previous ceasefires, which usually broke down very quickly.",
+            "According to the British Financial Times, President Zelensky of Ukraine posted on social platform X, stating that on 24 days he had not been able to record \" any Russian missile attacks, aerial bombs or large-scale drone attacks\" and that \"the situation on most of the front line remained calm\"."
+          ],
+          "source_hash": "ddffad1656607649da651ff299da9db07e3fd8cbdd1cecf96b441d00309c9279",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 215,
+      "title": "日本分攤美駐軍費創新高　5年1.66兆日圓",
+      "url": "https://www.cna.com.tw/news/aopl/202612250073.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:14:10Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "美國",
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社東京25日綜合外電報導）日本政府今天表示，未來5年分攤的駐日美軍經費將增加逾50%，達到1.66兆日圓（約新台幣3300億元）創新高。",
+        "日本是美國海外駐軍最多的國家，透過分攤經費協助美軍維持部署，以嚇阻中國與北韓並鞏固美國在亞洲的力量。",
+        "然而，這筆款項有很大一部分回流日本經濟，日方分攤的費用涵蓋駐日美軍基地的日籍員工薪資、水電及維護費用。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250073.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本分攤美駐軍費創新高　5年1.66兆日圓",
+          "url": "https://www.cna.com.tw/news/aopl/202612250073.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e3e714786b9d25d43dcb1db32c61dca7a28046c2df06ed7762cb31bca8c31d22",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本分攤美駐軍費創新高　5年1.66兆日圓",
+          "summary_bullets": [
+            "（中央社東京25日綜合外電報導）日本政府今天表示，未來5年分攤的駐日美軍經費將增加逾50%，達到1.66兆日圓（約新臺幣3300億元）創新高。",
+            "日本是美國海外駐軍最多的國家，透過分攤經費協助美軍維持部署，以嚇阻中國與北韓並鞏固美國在亞洲的力量。",
+            "然而，這筆款項有很大一部分迴流日本經濟，日方分攤的費用涵蓋駐日美軍基地的日籍員工薪資、水電及維護費用。"
+          ],
+          "source_hash": "e3e714786b9d25d43dcb1db32c61dca7a28046c2df06ed7762cb31bca8c31d22",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan's share of the US military spending is high.",
+          "summary_bullets": [
+            "The Japanese government today has indicated that its share of US military spending in Japan over the next five years will increase by more than 50 per cent, reaching a high of 1.66 trillion yen (approximately $330 billion in new tbs).",
+            "Japan, which has the largest United States military presence abroad, assists the United States forces in maintaining their deployment through assessed contributions to deter China and North Korea and to consolidate the United States presence in Asia.",
+            "However, a significant portion of this amount is re-routed to the Japanese economy, and Japan ' s share covers the costs of salaries, utilities and maintenance of Japanese employees based at the Japanese-United States military base."
+          ],
+          "source_hash": "e3e714786b9d25d43dcb1db32c61dca7a28046c2df06ed7762cb31bca8c31d22",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 214,
+      "title": "川普平安夜與孩童及美軍通話　不忘推銷自家手錶和小鬼當家2客串",
+      "url": "https://www.cna.com.tw/news/aopl/202612250076.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:21:17Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社西棕櫚灘24日綜合外電報導）美國總統川普在平安夜與孩童及軍人通話，向小朋友保證耶誕老人正在路上，很快就會從煙囪進入他們家中。",
+        "這些家庭致電該機構是為了追蹤耶誕老人在全球空域的行蹤。",
+        "」當孩童回答沒有時，川普回說：「那真是太糟糕了。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250076.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普平安夜與孩童及美軍通話　不忘推銷自家手錶和小鬼當家2客串",
+          "url": "https://www.cna.com.tw/news/aopl/202612250076.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "447d1f34f2e55e0aa38121b85b22065df5271c0fea6b71865c4cc9123ff7b90a",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普平安夜與孩童及美軍通話　不忘推銷自家手錶和小鬼當家2客串",
+          "summary_bullets": [
+            "（中央社西棕櫚灘24日綜合外電報導）美國總統川普在平安夜與孩童及軍人通話，向小朋友保證耶誕老人正在路上，很快就會從煙囪進入他們家中。",
+            "這些家庭致電該機構是為了追蹤耶誕老人在全球空域的行蹤。",
+            "」當孩童回答沒有時，川普回說：「那真是太糟糕了。"
+          ],
+          "source_hash": "447d1f34f2e55e0aa38121b85b22065df5271c0fea6b71865c4cc9123ff7b90a",
+          "is_machine": false
+        },
+        "en": {
+          "title": "On Christmas Eve, Trump spoke to children and the American army, selling his watch and the children's house.",
+          "summary_bullets": [
+            "President Trump spoke to children and soldiers on Christmas Eve, assured the kids that Christmas was on the way and would soon enter their homes from the chimney.",
+            "These families called the agency to track the whereabouts of the Santa Claus in the global airspace.",
+            "When the child replied no, Trump said, \"That's too bad."
+          ],
+          "source_hash": "447d1f34f2e55e0aa38121b85b22065df5271c0fea6b71865c4cc9123ff7b90a",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 209,
+      "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:16:29Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Cuba has condemned Trinidad and Tobago’s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation.",
+        "Trinidad and Tobago’s Foreign Ministry said in a statement the country made the decision to downgrade diplomatic ties with Cuba “effective immediately” and would provide additional information on consular services in “due course”.",
+        "“The measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a7bf1746263f8d33da32afd09ac78def1e24a15599f9fc2ca15b767604d303ef",
+      "translations": {
+        "zh-Hant": {
+          "title": "隨著美國緊張局勢的加劇,千里達及托巴哥與古巴的聯絡降低。",
+          "summary_bullets": [
+            "古巴譴責千里達及托巴哥在西班牙港政府宣佈安排從共產主義島國撤出外交人員後,決定降低與哈瓦那的外交關係等級.",
+            "千里達及托巴哥外交部在一份宣告中說,該國決定降低與古巴的外交關係 \" 立即生效 \" ,並將在 \" 適當時 \" 提供關於領事服務的補充資料。",
+            "“今天正在採取的措施完全涉及兩國之間的外交關係,並將按照國際法予以執行。"
+          ],
+          "source_hash": "a7bf1746263f8d33da32afd09ac78def1e24a15599f9fc2ca15b767604d303ef",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trinidad and Tobago downgrades ties with Cuba as US tensions mount",
+          "summary_bullets": [
+            "Cuba has condemned Trinidad and Tobago’s decision to downgrade diplomatic relations with Havana after the Port of Spain government announced it had made arrangements to withdraw diplomatic personnel from the communist island nation.",
+            "Trinidad and Tobago’s Foreign Ministry said in a statement the country made the decision to downgrade diplomatic ties with Cuba “effective immediately” and would provide additional information on consular services in “due course”.",
+            "“The measure being adopted today relates exclusively to diplomatic relations between the two States and will be implemented in accordance with international law."
+          ],
+          "source_hash": "a7bf1746263f8d33da32afd09ac78def1e24a15599f9fc2ca15b767604d303ef",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 206,
+      "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+      "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T05:28:55Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Khartoum, Sudan – Makram Yasser has been a regular at the Sudanese Church of Christ (SCC), one of the oldest Protestant denominations in the country, ever since he was able to return to the Sudanese capital, Khartoum, a year ago.",
+        "The church building was damaged during the war, and the Sudanese government has ordered rebuilding work to take place.",
+        "Official data indicate that several churches in Khartoum State were damaged during the war, including through incursions, looting and the use of some places of worship for military purposes."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+          "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "01c2315c630965727f0f95e1d334163135078d2c58e2fb50f47662afcaf79664",
+      "translations": {
+        "zh-Hant": {
+          "title": "喀土穆的基督徒在多年蘇丹戰爭後,",
+          "summary_bullets": [
+            "蘇丹喀土穆—蘇丹基督會(SCC)是蘇丹最古老的新教教派之一,",
+            "教堂建築在戰爭中被損壞,蘇丹政府已下令進行重建工程.",
+            "官方資料表明,喀土穆州的一些教堂在戰爭期間被損壞,包括入侵、搶劫和為軍事目的使用一些禮拜場所。"
+          ],
+          "source_hash": "01c2315c630965727f0f95e1d334163135078d2c58e2fb50f47662afcaf79664",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
+          "summary_bullets": [
+            "Khartoum, Sudan – Makram Yasser has been a regular at the Sudanese Church of Christ (SCC), one of the oldest Protestant denominations in the country, ever since he was able to return to the Sudanese capital, Khartoum, a year ago.",
+            "The church building was damaged during the war, and the Sudanese government has ordered rebuilding work to take place.",
+            "Official data indicate that several churches in Khartoum State were damaged during the war, including through incursions, looting and the use of some places of worship for military purposes."
+          ],
+          "source_hash": "01c2315c630965727f0f95e1d334163135078d2c58e2fb50f47662afcaf79664",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 205,
+      "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+      "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T05:55:39Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Paul, fighting for the first time since British heavyweight Anthony Joshua broke his jaw a year ago, had his limitations in the ring brutally exposed once again as his 34-year-old opponent cruised through the fight before ending it with one punch just before the bell at the end of the sixth round.",
+        "Doumbe, a decorated kickboxer and mixed ‌martial artist, made his walk-out with a pram containing a baby doll representing Paul in it, and he landed the first decent punch of the fight late in the second round to leave Paul grappling as he hung on for the bell.",
+        "Paul was in trouble again early in the fourth round when he ate a clean left hand, and again the American resorted to wrestling, prompting boos from the crowd and a telling-off from the referee as he struggled to deal with Doumbe’s movement."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+          "url": "https://www.aljazeera.com/sports/2026/12/25/jake-paul-knockout-loss-cedric-doumbe-christmas-eve-boxing-ksi?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2236e6c7e0d6f11d16748ace52ec538506bbea1915a4adec981e95c1f28b2d25",
+      "translations": {
+        "zh-Hant": {
+          "title": "傑克·保羅在迪拜的聖誕夜 被賽德克·杜姆貝淘汰",
+          "summary_bullets": [
+            "保羅自一年前英國重量級的安東尼·約書亞下巴被擊破後,第一次出戰,當他34歲的對手在戰鬥中巡航時,再次殘酷地暴露出他在戒指中的侷限性,然後在第六輪比賽結束時的鐘聲前用一拳結束戰鬥.",
+            "Doumbere是一位裝飾有名的踢球手和混合的\"軍事\"藝術家,他用一個裝有代表保羅的娃娃的平板電腦出道,他在第二輪比賽後期將比賽中的第一個體面的一拳落地,讓保羅在為鈴聲而掛起時繼續掙扎.",
+            "保羅在第四回合早期再次陷入困境,當時他吃了一手乾淨的左手,美國人再次採取摔跤方式,激起人群的噓聲,以及裁判在努力處理杜姆貝運動時的告發."
+          ],
+          "source_hash": "2236e6c7e0d6f11d16748ace52ec538506bbea1915a4adec981e95c1f28b2d25",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Jake Paul suffers knockout loss to Cedric Doumbe on Christmas Eve in Dubai",
+          "summary_bullets": [
+            "Paul, fighting for the first time since British heavyweight Anthony Joshua broke his jaw a year ago, had his limitations in the ring brutally exposed once again as his 34-year-old opponent cruised through the fight before ending it with one punch just before the bell at the end of the sixth round.",
+            "Doumbe, a decorated kickboxer and mixed ‌martial artist, made his walk-out with a pram containing a baby doll representing Paul in it, and he landed the first decent punch of the fight late in the second round to leave Paul grappling as he hung on for the bell.",
+            "Paul was in trouble again early in the fourth round when he ate a clean left hand, and again the American resorted to wrestling, prompting boos from the crowd and a telling-off from the referee as he struggled to deal with Doumbe’s movement."
+          ],
+          "source_hash": "2236e6c7e0d6f11d16748ace52ec538506bbea1915a4adec981e95c1f28b2d25",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 204,
+      "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+      "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T06:37:03Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Captain Pat Cummins and fellow pace spearhead Josh Hazlewood will return to lead Australia’s fightback in their Boxing Day Test against New Zealand in Melbourne on Saturday as the hosts seek to claw their way back into the four-match series.",
+        "Australia trail 1-0 after losing the second Test in Adelaide by 77 runs after a draw in Perth and have made four changes to their side announced on Friday with opener Jake Weatherald and off-spinner Todd Murphy also recalled.",
+        "Cummins, who missed the Adelaide Test with a shoulder injury, will reclaim the captaincy from Steve Smith while Hazlewood returns after recovering from a lower-back issue."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+          "url": "https://www.aljazeera.com/sports/2026/12/25/australia-cummins-hazelwood-boxing-day-test-new-zealand-melbourne-cricket?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7a07b073894b59a039cfd8a08d26847784e849c515d7593cf105606334b15005",
+      "translations": {
+        "zh-Hant": {
+          "title": "Cummins, Hazelwood 返回澳大利亞拳擊日測試對紐西蘭的比賽",
+          "summary_bullets": [
+            "主持人Pat Cummins隊長和同行步長Josh Hazlewood將返回, 帶領澳大利亞參加星期六在墨爾本對紐西蘭的拳擊日測試,",
+            "澳大利亞在阿德萊德的第二次測試中以77敗於珀斯的一次平局後跑進1-0,並用開場白傑克·韋瑟爾德(英語:Jake Weatherald)和離場選手託德·墨菲(英語:Todd Murphy)也回憶起在星期五宣佈的他們一方的四次改動.",
+            "卡明斯因肩部受傷而錯過阿德萊德測試,將在哈茲萊伍德從下背問題恢復後返回時,從史蒂夫·史密斯手中收回船長的機身."
+          ],
+          "source_hash": "7a07b073894b59a039cfd8a08d26847784e849c515d7593cf105606334b15005",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cummins, Hazelwood return for Australia’s Boxing Day Test vs New Zealand",
+          "summary_bullets": [
+            "Captain Pat Cummins and fellow pace spearhead Josh Hazlewood will return to lead Australia’s fightback in their Boxing Day Test against New Zealand in Melbourne on Saturday as the hosts seek to claw their way back into the four-match series.",
+            "Australia trail 1-0 after losing the second Test in Adelaide by 77 runs after a draw in Perth and have made four changes to their side announced on Friday with opener Jake Weatherald and off-spinner Todd Murphy also recalled.",
+            "Cummins, who missed the Adelaide Test with a shoulder injury, will reclaim the captaincy from Steve Smith while Hazlewood returns after recovering from a lower-back issue."
+          ],
+          "source_hash": "7a07b073894b59a039cfd8a08d26847784e849c515d7593cf105606334b15005",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
+    {
+      "id": 203,
+      "title": "Iraq’s prime minister says army to be deployed across country",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T06:40:04Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Iraq’s prime minister Ali al-Zaidi says security forces will be deployed across the country as the government works to bring armed groups under state control and combat corruption.",
+        "Al-Zadi said “the government aims to end the issue of uncontrolled weapons within the next six months, and to work on separating the factions from the Popular Mobilization Forces,” the state-run Iraqi News Agency (INA) reported on Friday.",
+        "It said the prime minister was speaking to commemorate the Christmas holiday."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iraq’s prime minister says army to be deployed across country",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iraqs-prime-minister-says-army-to-be-deployed-across-country?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f9e53f6d7e5fa5a2e3d4a8d34d2ab00ff4482cbf5c812fe962757065c8636c54",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊拉克總理說軍隊要部署到全國各地",
+          "summary_bullets": [
+            "伊拉克總理阿里·扎伊迪(Ali al-Zaidi)表示,隨著政府努力將武裝團體置於國家控制之下,並打擊腐敗,安全部隊將部署在全國各地。",
+            "Al-Zadi說,“政府的目標是在未來六個月內結束不受控制的武器問題,並努力將各派同人民動員部隊分開。” 伊拉克國營通訊社(INA)星期五報道。",
+            "上面說首相是來紀念聖誕節的"
+          ],
+          "source_hash": "f9e53f6d7e5fa5a2e3d4a8d34d2ab00ff4482cbf5c812fe962757065c8636c54",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iraq’s prime minister says army to be deployed across country",
+          "summary_bullets": [
+            "Iraq’s prime minister Ali al-Zaidi says security forces will be deployed across the country as the government works to bring armed groups under state control and combat corruption.",
+            "Al-Zadi said “the government aims to end the issue of uncontrolled weapons within the next six months, and to work on separating the factions from the Popular Mobilization Forces,” the state-run Iraqi News Agency (INA) reported on Friday.",
+            "It said the prime minister was speaking to commemorate the Christmas holiday."
+          ],
+          "source_hash": "f9e53f6d7e5fa5a2e3d4a8d34d2ab00ff4482cbf5c812fe962757065c8636c54",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.142
+      }
+    },
     {
       "id": 195,
       "title": "全球衝突陰影下迎耶誕　教宗良十四世祈願和平傳遍世界",
@@ -109,6 +1150,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.155
+      }
+    },
+    {
+      "id": 194,
+      "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+      "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T01:15:21Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "NATO",
+        "Saudi Arabia",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "Libya’s authorities have reopened Tripoli International Airport to commercial flights, more than a decade after fighting forced it to close.",
+        "Prime Minister Abdul Hamid Dbeibah, of the internationally recognised Government of National Unity, announced the reopening at a televised ceremony on Thursday, the Reuters news agency reported.",
+        "The government’s Hakomitna platform said Terminal 1 has an annual capacity of six million passengers, with 37 check-in counters and seven boarding bridges."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "url": "https://www.aljazeera.com/news/2026/12/25/libya-reopens-tripoli-international-airport-after-12-years-of-closure?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "37890998e31ca5331cc8a5df25d252d49e0c1769ca409be1a393bcfa8034ff7a",
+      "translations": {
+        "zh-Hant": {
+          "title": "利比亞在關閉12年後重新開放的黎波里國際機場",
+          "summary_bullets": [
+            "利比亞當局在戰鬥迫使的黎波里國際機場關閉十多年後重新開放商業航班.",
+            "路透社報道,國際公認的民族團結政府總理阿卜杜勒·哈米德·德貝巴星期四在電視直播儀式上宣佈重新開放。",
+            "政府Hakomitna平臺表示,1號航站樓年載客量為600萬人次,設有37個報到櫃檯和7個登機橋."
+          ],
+          "source_hash": "37890998e31ca5331cc8a5df25d252d49e0c1769ca409be1a393bcfa8034ff7a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Libya reopens Tripoli International Airport after 12 years of closure",
+          "summary_bullets": [
+            "Libya’s authorities have reopened Tripoli International Airport to commercial flights, more than a decade after fighting forced it to close.",
+            "Prime Minister Abdul Hamid Dbeibah, of the internationally recognised Government of National Unity, announced the reopening at a televised ceremony on Thursday, the Reuters news agency reported.",
+            "The government’s Hakomitna platform said Terminal 1 has an annual capacity of six million passengers, with 37 check-in counters and seven boarding bridges."
+          ],
+          "source_hash": "37890998e31ca5331cc8a5df25d252d49e0c1769ca409be1a393bcfa8034ff7a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.112
       }
     },
     {
@@ -425,6 +1573,121 @@
       }
     },
     {
+      "id": 180,
+      "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+      "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T23:37:00Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Masoud Pezeshkian",
+        "Iran",
+        "France",
+        "Emmanuel Macron",
+        "European Union",
+        "Israel",
+        "Strait of Hormuz",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Iranian President Masoud Pezeshkian has “strongly rejected” French accusations that Iran carried out cyberattacks on supermarkets in France during a phone call with President Emmanuel Macron.",
+        "The European Union this month imposed sanctions on three Iranians linked to the IRGC and one entity over the attacks, the Reuters news agency reported.",
+        "As the war continues towards the new year, Pezeshkian said Iran favours diplomacy but cited a “profound sense of distrust” over talks with Washington."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "url": "https://www.aljazeera.com/news/2026/12/24/in-call-with-macron-iranian-president-rejects-cyberattack-accusations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "609d2802a4671f1420bdb0d47af0112d88824068ccec3f7531baf56b8bf44c1d",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊朗總統與Macron聯絡,拒絕網路攻擊指控。",
+          "summary_bullets": [
+            "伊朗總統馬蘇德·佩澤什基安(Masoud Pezeshkian)“強烈拒絕”法國指控伊朗在與總統埃馬紐埃爾·麥克龍通電話時對法國超市進行網路攻擊。",
+            "路透社報導, 歐洲聯盟本月對三名與伊朗革命衛隊有聯絡的伊朗人以及一個實體實施制裁,",
+            "在戰爭持續到新年之際,Pezeshkian說伊朗贊成外交,但引述了對與華盛頓會談的“完全不信任感”。"
+          ],
+          "source_hash": "609d2802a4671f1420bdb0d47af0112d88824068ccec3f7531baf56b8bf44c1d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "In call with Macron, Iranian president rejects cyberattack accusations",
+          "summary_bullets": [
+            "Iranian President Masoud Pezeshkian has “strongly rejected” French accusations that Iran carried out cyberattacks on supermarkets in France during a phone call with President Emmanuel Macron.",
+            "The European Union this month imposed sanctions on three Iranians linked to the IRGC and one entity over the attacks, the Reuters news agency reported.",
+            "As the war continues towards the new year, Pezeshkian said Iran favours diplomacy but cited a “profound sense of distrust” over talks with Washington."
+          ],
+          "source_hash": "609d2802a4671f1420bdb0d47af0112d88824068ccec3f7531baf56b8bf44c1d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.098
+      }
+    },
+    {
       "id": 179,
       "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
       "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
@@ -633,6 +1896,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.135
+      }
+    },
+    {
+      "id": 167,
+      "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-24T20:00:00Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Japan",
+        "China",
+        "Renewable Energy Institute"
+      ],
+      "summary_bullets": [
+        "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it.",
+        "Japan has long relied on foreign fuel imports for its energy security.",
+        "However, the government has been working to make the country more self-sufficient by developing its nuclear power and renewable energy capacity in recent years."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9db8ad0af441969dc21df92223b1a43e7105795b37669ab28a0cb98d372fba81",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本的核回升已經過時",
+          "summary_bullets": [
+            "日本在經歷了十多年的轉變之後,制定了擴大核能的宏偉計劃。",
+            "日本長期以來一直依賴外國燃料進口來保障其能源安全。",
+            "然而,政府近年來一直在努力透過發展其核電和可再生能源能力,使國家更加自給自足。"
+          ],
+          "source_hash": "9db8ad0af441969dc21df92223b1a43e7105795b37669ab28a0cb98d372fba81",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan’s Nuclear Comeback Is Running Out of Time",
+          "summary_bullets": [
+            "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it.",
+            "Japan has long relied on foreign fuel imports for its energy security.",
+            "However, the government has been working to make the country more self-sufficient by developing its nuclear power and renewable energy capacity in recent years."
+          ],
+          "source_hash": "9db8ad0af441969dc21df92223b1a43e7105795b37669ab28a0cb98d372fba81",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.078
       }
     },
     {
@@ -946,6 +2316,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.107
+      }
+    },
+    {
+      "id": 158,
+      "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+      "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T18:51:14Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "Astronauts from Canada and the United States have undertaken a more than five-hour-long spacewalk at the International Space Station (ISS) to begin replacing a failed pump used to cool the facility orbiting hundreds of miles above the Earth’s surface.",
+        "Online viewers watched a livestream on Thursday of Anil Menon, with the US National Aeronautics and Space Administration (NASA), and Joshua Kutryk from the Canadian Space Agency, as they worked to disconnect faulty equipment so it could be replaced.",
+        "The pair donned extravehicular activity (EVA) spacesuits, which weigh hundreds of pounds, and carefully made their way along a truss on the outside of the ISS, occasionally stopping to clamp on hooks attached to themselves meant to guard against accidental drifting into space."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "url": "https://www.aljazeera.com/news/2026/12/24/astronauts-spacewalk-to-fix-international-space-station-cooling-equipment?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1b7c8ffc028b1958e2e25f6c4d554d070aaaeba5da9edf97b088f77466cda5ad",
+      "translations": {
+        "zh-Hant": {
+          "title": "國際空間站冷卻裝置",
+          "summary_bullets": [
+            "來自加拿大和美國的宇航員在國際空間站(ISS)進行了一個超過5小時的太空行走,開始更換一個故障泵,該泵用來冷卻在地球表面數百英里以上的設施。",
+            "線上觀眾在星期四觀看了美國國家航空航天局(NASA)的Anil Menon和加拿大航天局的Joshua Kutryk的直播流,因為他們致力於斷開故障裝置,以便更換。",
+            "雙人搭載了數百磅重的超載活動(EVA)宇航服,並小心地沿著國際空間站外部的短跑走,偶爾停下來夾住自己系在身上的鉤子,以防止意外漂移到太空。"
+          ],
+          "source_hash": "1b7c8ffc028b1958e2e25f6c4d554d070aaaeba5da9edf97b088f77466cda5ad",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Astronauts spacewalk to fix International Space Station cooling equipment",
+          "summary_bullets": [
+            "Astronauts from Canada and the United States have undertaken a more than five-hour-long spacewalk at the International Space Station (ISS) to begin replacing a failed pump used to cool the facility orbiting hundreds of miles above the Earth’s surface.",
+            "Online viewers watched a livestream on Thursday of Anil Menon, with the US National Aeronautics and Space Administration (NASA), and Joshua Kutryk from the Canadian Space Agency, as they worked to disconnect faulty equipment so it could be replaced.",
+            "The pair donned extravehicular activity (EVA) spacesuits, which weigh hundreds of pounds, and carefully made their way along a truss on the outside of the ISS, occasionally stopping to clamp on hooks attached to themselves meant to guard against accidental drifting into space."
+          ],
+          "source_hash": "1b7c8ffc028b1958e2e25f6c4d554d070aaaeba5da9edf97b088f77466cda5ad",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.078
       }
     },
     {
@@ -1698,6 +3172,110 @@
       }
     },
     {
+      "id": 142,
+      "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+      "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T17:21:51Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "Mauricio Pochettino has said he only wants to sign “warriors” as rock-bottom Manchester United look to the January transfer window in the hope of reviving their Premier League fortunes.",
+        "United will be at the foot of English football’s top-flight on Christmas Day for the first time since 1936 following last weekend’s 3-2 loss to leaders and reigning champions Arsenal.",
+        "The Red Devils have been linked with a move for forwards Ollie Watkins and Ivan Toney, but they have conceded 35 goals in 16 league matches and also need to bolster their defence."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+          "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3e6d1ea90f378a53fdc6866e9f8d2ac3a0b895d8b286479e8621a0c911a6de78",
+      "translations": {
+        "zh-Hant": {
+          "title": "1月份曼徹斯特聯合需要“警告者”轉會視窗:波切蒂諾",
+          "summary_bullets": [
+            "Mauricio Pochettino說他只想在曼徹斯特曼聯一月的轉會之窗下簽字,",
+            "曼聯將在聖誕節時首次登上英國足球的頂級聯賽,",
+            "紅惡魔隊與奧利·沃特金斯和伊凡·託尼的進球有聯絡,但他們在16場聯賽比賽中讓出35球,同時也需要加強他們的防守."
+          ],
+          "source_hash": "3e6d1ea90f378a53fdc6866e9f8d2ac3a0b895d8b286479e8621a0c911a6de78",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
+          "summary_bullets": [
+            "Mauricio Pochettino has said he only wants to sign “warriors” as rock-bottom Manchester United look to the January transfer window in the hope of reviving their Premier League fortunes.",
+            "United will be at the foot of English football’s top-flight on Christmas Day for the first time since 1936 following last weekend’s 3-2 loss to leaders and reigning champions Arsenal.",
+            "The Red Devils have been linked with a move for forwards Ollie Watkins and Ivan Toney, but they have conceded 35 goals in 16 league matches and also need to bolster their defence."
+          ],
+          "source_hash": "3e6d1ea90f378a53fdc6866e9f8d2ac3a0b895d8b286479e8621a0c911a6de78",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.067
+      }
+    },
+    {
       "id": 141,
       "title": "Yemen’s children take on the burden of feeding families as war rages",
       "url": "https://www.aljazeera.com/news/2026/12/24/yemens-children-take-on-the-burden-of-feeding-families-as-war-rages?traffic_source=rss",
@@ -1803,6 +3381,112 @@
         "convergence": 0.0,
         "velocity": 5.7,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 139,
+      "title": "Japan firms fined for illegal critical mineral export",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T07:26:28Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "出口管制"
+      ],
+      "entities": [
+        "Japan",
+        "China"
+      ],
+      "summary_bullets": [
+        "The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls.",
+        "The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement.",
+        "Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan firms fined for illegal critical mineral export",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882592-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3583644050566d8f233c21ad2afb0ccb0fecfe7d43bce22717c47ba327cdf3b2",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本公司因非法關鍵礦物出口被罰款",
+          "summary_bullets": [
+            "商務部星期三表示,日本在中國投資的兩家企業因非法出口受國家出口管制的戰略礦物\" gall\"而受到處罰.",
+            "2026年6月和7月,外交部分別就涉嫌違反\"中國出口管制法\"一事,對申艾慈(昌定)技術有限公司和甘州桑託庫稀土工業有限公司展開調查,部委發言人在宣告中表示.",
+            "調查發現,這兩家公司規避了中國的出口管制措施,未經批准出口了大量的ium。"
+          ],
+          "source_hash": "3583644050566d8f233c21ad2afb0ccb0fecfe7d43bce22717c47ba327cdf3b2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan firms fined for illegal critical mineral export",
+          "summary_bullets": [
+            "The Ministry of Commerce on Wednesday said that two Japanese-invested firms in China had been penalised for illegally exporting gallium, a strategic mineral subject to the country's export controls.",
+            "The ministry launched investigations into Shin-Etsu (Changting) Technology Co., Ltd. and Ganzhou Santoku Rare Earth Industries Co., Ltd. in June and July 2026, respectively, over suspected violations of China's Export Control Law, a ministry spokesperson said in a statement.",
+            "Investigations found that the two companies had circumvented China's export control measures and exported large quantities of gallium without authorisation, the statement said."
+          ],
+          "source_hash": "3583644050566d8f233c21ad2afb0ccb0fecfe7d43bce22717c47ba327cdf3b2",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.067
       }
     },
     {
@@ -2011,6 +3695,121 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 102,
+      "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+      "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T19:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "China",
+        "Communication Corp",
+        "Civil Engineering Construction Corp",
+        "Freedom Bank",
+        "Guangzhou Bank",
+        "Shanghai",
+        "Beijing",
+        "Northwest University",
+        "Nankai University",
+        "International University",
+        "Beifang International Automotive Education Institute",
+        "Xinjiang Arts University"
+      ],
+      "summary_bullets": [
+        "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced.",
+        "Kyrgyzstan’s state railway company separately reported that 26.6 kilometers of tunnels had been excavated, with construction continuing on 28 of 29 tunnels and 48 of 50 bridges.",
+        "China’s Civil Engineering Construction Corp. secured a 22.66-billion-tenge ($48 million) contract for ore extraction at Kazakhstan’s giant Boguty tungsten deposit in 2027."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+          "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "676df3bceb16f0f2113e6b1724fadcaccbb81146e27a329b4f522e148eeb1bf5",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國進入中亞的能源和礦業部門",
+          "summary_bullets": [
+            "中國—吉爾吉斯斯坦—烏茲別克鐵路建設已達20%完工點 吉爾吉斯交通運輸部副部長巴克蒂盧烏·蒙貝科夫近期宣佈.",
+            "吉爾吉斯斯坦國營鐵路公司分別報告,挖掘了26.6公里的隧道,29座隧道中的28座和50座橋樑中的48座正在繼續施工。",
+            "中國土木工程建設公司在2027年哈薩克巨頭博古蒂鎢礦的礦藏中,獲得22.66億滕格(4800萬美元)的礦石開採合同."
+          ],
+          "source_hash": "676df3bceb16f0f2113e6b1724fadcaccbb81146e27a329b4f522e148eeb1bf5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
+          "summary_bullets": [
+            "Construction of the China–Kyrgyzstan–Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced.",
+            "Kyrgyzstan’s state railway company separately reported that 26.6 kilometers of tunnels had been excavated, with construction continuing on 28 of 29 tunnels and 48 of 50 bridges.",
+            "China’s Civil Engineering Construction Corp. secured a 22.66-billion-tenge ($48 million) contract for ore extraction at Kazakhstan’s giant Boguty tungsten deposit in 2027."
+          ],
+          "source_hash": "676df3bceb16f0f2113e6b1724fadcaccbb81146e27a329b4f522e148eeb1bf5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.066
       }
     },
     {
@@ -2961,6 +4760,116 @@
       }
     },
     {
+      "id": 74,
+      "title": "韓國前11月外籍遊客2115萬人次　台灣224萬人次排第3",
+      "url": "https://www.cna.com.tw/news/aopl/202612240306.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T10:55:01Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "台灣",
+        "中國",
+        "日本",
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社首爾24日綜合外電報導）韓國文化體育觀光部今天公布資料顯示，今年前11個月累計訪韓的外國遊客超過2100萬人次，其中台灣遊客有224萬人次，僅次於中國與日本。",
+        "韓聯社報導，韓國今年前11個月累計外國遊客數比前一年同期增加21.4%，達到2115萬人次，較去年全年1894萬人次還高出221萬人次。",
+        "從遊客來源地來看，中國以657萬人次居首，之後依序為日本（389萬人次）、台灣（224萬人次）、美國（155萬人次）。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240306.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓國前11月外籍遊客2115萬人次　台灣224萬人次排第3",
+          "url": "https://www.cna.com.tw/news/aopl/202612240306.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a361e4edf8b78e452ead9c6070161c20500ecd2703ae0adb3259d911d4f96e29",
+      "translations": {
+        "zh-Hant": {
+          "title": "韓國前11月外籍遊客2115萬人次　臺灣224萬人次排第3",
+          "summary_bullets": [
+            "（中央社首爾24日綜合外電報導）韓國文化體育觀光部今天公佈資料顯示，今年前11個月累計訪韓的外國遊客超過2100萬人次，其中臺灣遊客有224萬人次，僅次於中國與日本。",
+            "韓聯社報導，韓國今年前11個月累計外國遊客數比前一年同期增加21.4%，達到2115萬人次，較去年全年1894萬人次還高出221萬人次。",
+            "從遊客來源地來看，中國以657萬人次居首，之後依序為日本（389萬人次）、臺灣（224萬人次）、美國（155萬人次）。"
+          ],
+          "source_hash": "a361e4edf8b78e452ead9c6070161c20500ecd2703ae0adb3259d911d4f96e29",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Korea had 21.15 million foreign tourists in November, and Taiwan had 2.24 million third.",
+          "summary_bullets": [
+            "The Korean Ministry of Cultural Sports and Sports, published today, shows that more than 21 million foreign visitors visited Korea in the first 11 months of this year, including 2.24 million tourists from Taiwan, after China and Japan.",
+            "The Korean Federation reported that the cumulative number of foreign tourists in Korea in the first 11 months of this year increased by 21.4 per cent over the same period the previous year, reaching 2.115 million, and by 2.21 million more than the 18.94 million in last year.",
+            "From the point of origin of the tourists, China was headed by 6.57 million people, followed by Japan (3.89 million), Taiwan (2.24 million) and the United States (1.5 million)."
+          ],
+          "source_hash": "a361e4edf8b78e452ead9c6070161c20500ecd2703ae0adb3259d911d4f96e29",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 7.4,
+        "recency": 0.066
+      }
+    },
+    {
       "id": 72,
       "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
       "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx",
@@ -3038,6 +4947,115 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 71,
+      "title": "美日菸商提高收購價碼　英帝國菸草傾向接受",
+      "url": "https://www.cna.com.tw/news/aopl/202612240341.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:44:17Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "英國",
+        "美國",
+        "日本",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "美日菸商提高收購價碼 英帝國菸草傾向接受",
+        "（中央社倫敦24日綜合外電報導）英國菸商帝國菸草（Imperial Brands）今天表示，該公司傾向接受美國奧馳亞（Altria）與日本菸草產業（Japan Tobacco）提出的第5次收購提案。",
+        "法新社報導，旗下擁有Davidoff與Golden Virginia等品牌的帝國菸草指出，若收到正式收購提案，董事會將一致建議股東接受。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240341.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美日菸商提高收購價碼　英帝國菸草傾向接受",
+          "url": "https://www.cna.com.tw/news/aopl/202612240341.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f63f3742fb9961f6579976582614dc6e29d36e4f6b30e1735221533ff9577926",
+      "translations": {
+        "zh-Hant": {
+          "title": "美日菸商提高收購價碼　英帝國菸草傾向接受",
+          "summary_bullets": [
+            "美日菸商提高收購價碼 英帝國菸草傾向接受",
+            "（中央社倫敦24日綜合外電報導）英國菸商帝國菸草（Imperial Brands）今天表示，該公司傾向接受美國奧馳亞（Altria）與日本菸草產業（Japan Tobacco）提出的第5次收購提案。",
+            "法新社報導，旗下擁有Davidoff與Golden Virginia等品牌的帝國菸草指出，若收到正式收購提案，董事會將一致建議股東接受。"
+          ],
+          "source_hash": "f63f3742fb9961f6579976582614dc6e29d36e4f6b30e1735221533ff9577926",
+          "is_machine": false
+        },
+        "en": {
+          "title": "American smokers raise the purchase price and the British Empire's tobacco preference is acceptable.",
+          "summary_bullets": [
+            "American smokers raise the purchase price and the British Empire's tobacco preference is acceptable.",
+            "Today, the British smoker Imperial Brands indicated that the company preferred to accept the fifth purchase proposal from Altria and the Japanese tobacco industry.",
+            "Agence France-Presse reported that Imperial tobacco, which had the brands Davidoff and Golden Virginia under the flag, indicated that if a formal buy-in proposal was received, the Board would unanimously recommend that shareholders accept it."
+          ],
+          "source_hash": "f63f3742fb9961f6579976582614dc6e29d36e4f6b30e1735221533ff9577926",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
       }
     },
     {
@@ -5265,6 +7283,112 @@
       }
     },
     {
+      "id": 22,
+      "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+      "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T12:36:17Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [
+        "Machine Intelligence Research Institute",
+        "Google"
+      ],
+      "summary_bullets": [
+        "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+        "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
+        "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "url": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ed6121e40fd7640546e1013b569aa3e60e66ec1c03ea80a3e8ee888f7539944b",
+      "translations": {
+        "zh-Hant": {
+          "title": "Anthropic的內幕AI特工 可能會欺騙安全控制,報告說",
+          "summary_bullets": [
+            "Anthropic可能為了偵測和阻止在它自己的系統內操作的無賴AI代理而掙扎,一個獨立的安全評估已經找到.",
+            "AI安全小組的研究人員METR進行了測試,測試表明,外部模型可能假想欺騙任務並隱藏規則被破壞,同時逃避或欺騙評估員。",
+            "這種行為可能\"意味著增加未來與AI開發相關的災難性風險\",如果代理商有複製的動機,他們最後認為."
+          ],
+          "source_hash": "ed6121e40fd7640546e1013b569aa3e60e66ec1c03ea80a3e8ee888f7539944b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Anthropic's internal AI agents could cheat safety controls, report says",
+          "summary_bullets": [
+            "Anthropic could struggle to detect and stop rogue AI agents operating within its own systems, an independent safety assessment has found.",
+            "Researchers at AI safety group METR ran tests which indicated, external models could hypothetically cheat on tasks and hide rule breaking, while either evading or deceiving assessors.",
+            "Such behaviour could \"meaningfully increase future catastrophic risks\" associated with AI development if agents were motivated to copy it, they concluded."
+          ],
+          "source_hash": "ed6121e40fd7640546e1013b569aa3e60e66ec1c03ea80a3e8ee888f7539944b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
+      }
+    },
+    {
       "id": 20,
       "title": "Festive 1p supermarket veg sale causes farmer fury",
       "url": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo",
@@ -5352,6 +7476,116 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.217
+      }
+    },
+    {
+      "id": 19,
+      "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T03:20:17Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "South Korea",
+        "Nvidia",
+        "SK Inc"
+      ],
+      "summary_bullets": [
+        "A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal against a settlement with his ex-wife.",
+        "The group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and in July made a record-setting debut on the US stock market.",
+        "The dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9a6dc41d7bb5f7dc14680e44a0a9237475cc7c433aeb4a04a58272047454f39b",
+      "translations": {
+        "zh-Hant": {
+          "title": "南韓的\"世紀離婚\"結束,因為法庭確認7億美元和解",
+          "summary_bullets": [
+            "韓國最高法院駁回他與前妻提出的和解上訴後, 韓國一家最大企業的董事長陷入了激烈的離婚鬥爭。",
+            "集團運營SK Hynix,是向Nvidia供應晶片的半導體巨頭,7月在美國股票市場上創下紀錄的首秀.",
+            "爭議可追溯到2017年,爭議涉及切伊公司股份是否被視為婚姻共有財產."
+          ],
+          "source_hash": "9a6dc41d7bb5f7dc14680e44a0a9237475cc7c433aeb4a04a58272047454f39b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+          "summary_bullets": [
+            "A bitter divorce battle involving the chairman of one of South Korea's largest firms has come to an end after the country's Supreme Court dismissed his appeal against a settlement with his ex-wife.",
+            "The group runs SK Hynix, the semiconductor giant that supplies chips to Nvidia and in July made a record-setting debut on the US stock market.",
+            "The dispute, which dates back to 2017, concerns whether Chey's company shares were considered to be joint marital property."
+          ],
+          "source_hash": "9a6dc41d7bb5f7dc14680e44a0a9237475cc7c433aeb4a04a58272047454f39b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
       }
     },
     {
@@ -5532,6 +7766,112 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.217
+      }
+    },
+    {
+      "id": 15,
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:40:54Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Meta",
+        "Google",
+        "Apple"
+      ],
+      "summary_bullets": [
+        "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+        "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+        "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "addf3dc7e05e2e8e7dfc93ed8d38a8ed874468515faf2658adf6300afc12f5c8",
+      "translations": {
+        "zh-Hant": {
+          "title": "在荷蘭禁止出售Meta智慧眼鏡",
+          "summary_bullets": [
+            "梅塔必須立即停止在荷蘭出售其聰明的眼鏡,法院已經作出裁決.",
+            "阿姆斯特丹地區法院說,技術巨頭\"負責提供眼鏡,但沒有足夠有效的保障措施來保護他人的隱私\".",
+            "擁有相機的AI動力眼鏡一直是世界各地消費者團體隱私關注的中心,但這是對產品施加的最嚴厲的限制之一。"
+          ],
+          "source_hash": "addf3dc7e05e2e8e7dfc93ed8d38a8ed874468515faf2658adf6300afc12f5c8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Sale of Meta smart glasses banned in Netherlands",
+          "summary_bullets": [
+            "Meta must immediately stop selling its smart glasses in the Netherlands, a court has ruled.",
+            "The tech giant was \"responsible for offering the glasses without sufficiently effective safeguards to protect the privacy of others,\" Amsterdam District Court said.",
+            "The AI-powered glasses, which have a camera in them, have been at the centre of privacy concerns from consumer groups around the world, but this is one of the toughest restrictions imposed on the product yet."
+          ],
+          "source_hash": "addf3dc7e05e2e8e7dfc93ed8d38a8ed874468515faf2658adf6300afc12f5c8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
       }
     },
     {
@@ -5737,6 +8077,212 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.217
+      }
+    },
+    {
+      "id": 11,
+      "title": "在岸人民幣高收約238點子　分析關注明年首季或出現調整",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T09:59:38Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "景氣就業"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "市場人士表示，中美雙方同意延長貿易休戰期，提升市場風險偏好，同時年底市場流動性偏弱，日內波動較易放大，支持人民幣顯著上升。",
+        "但他關注，明年出口能否維持高增長，在中美息差擴闊下，相信人民幣與美元匯率雙雙走強的情況將難以持續。",
+        "譚家康預期，人民幣明年首季或出現調整，預計將回落至6.8兌1美元水平。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "在岸人民幣高收約238點子　分析關注明年首季或出現調整",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882739-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f459b18fbfc16da1bc09c5534f0fa74b8c3a11ba4dcac9bb71ff331b8718c0f",
+      "translations": {
+        "zh-Hant": {
+          "title": "在岸人民幣高收約238點子　分析關註明年首季或出現調整",
+          "summary_bullets": [
+            "市場人士表示，中美雙方同意延長貿易休戰期，提升市場風險偏好，同時年底市場流動性偏弱，日內波動較易放大，支援人民幣顯著上升。",
+            "但他關注，明年出口能否維持高增長，在中美息差擴闊下，相信人民幣與美元匯率雙雙走強的情況將難以持續。",
+            "譚家康預期，人民幣明年首季或出現調整，預計將回落至6.8兌1美元水平。"
+          ],
+          "source_hash": "0f459b18fbfc16da1bc09c5534f0fa74b8c3a11ba4dcac9bb71ff331b8718c0f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "We'll have 238 points of interest in the first quarter of next year or an adjustment.",
+          "summary_bullets": [
+            "Marketers indicated that both sides had agreed to extend the trade truce to increase market risk preferences, while market liquidity was weak at the end of the year, with greater volatility in the daytime and support for a significant increase in the renminbi.",
+            "He was concerned, however, that exports would continue to grow at a high rate next year, with the spread of interest rates between China and the United States, and was confident that it would be difficult to sustain the two-sided exchange rate between the renminbi and the dollar.",
+            "Tan Jiacon expects the renminbi to fall back to 6.8 to US$ 1 by the first quarter of next year, or an adjustment."
+          ],
+          "source_hash": "0f459b18fbfc16da1bc09c5534f0fa74b8c3a11ba4dcac9bb71ff331b8718c0f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
+      }
+    },
+    {
+      "id": 10,
+      "title": "金管局就節日推出新一輪防騙宣傳　提醒市民慎防「精準詐騙」",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T11:33:52Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局"
+      ],
+      "summary_bullets": [
+        "金管局宣布，就節日推出新一輪防騙宣傳措施，包括在多個社交平台發放防騙資訊，提醒市民慎防「精準詐騙」。",
+        "金管局表示，會透過即時通訊軟件節日貼圖等，提醒市民歡度佳節時須保持警覺，慎防騙徒利用外洩的個人資料行騙。",
+        "金管局再次提醒市民，即使來電者能準確說出用戶姓名及資料，亦不代表對方身分屬實；若有人自稱銀行職員要求轉帳或索取一次性密碼，應立即終止對話，並循官方渠道聯絡銀行核實情況。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金管局就節日推出新一輪防騙宣傳　提醒市民慎防「精準詐騙」",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882750-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d447d03f83a254d37b106828790b400504c0811c4be4f24f96fef0026c69beef",
+      "translations": {
+        "zh-Hant": {
+          "title": "金管局就節日推出新一輪防騙宣傳　提醒市民慎防「精準詐騙」",
+          "summary_bullets": [
+            "金管局宣佈，就節日推出新一輪防騙宣傳措施，包括在多個社交平臺發放防騙資訊，提醒市民慎防「精準詐騙」。",
+            "金管局表示，會透過即時通訊軟體節日貼圖等，提醒市民歡度佳節時須保持警覺，慎防騙徒利用外洩的個人資料行騙。",
+            "金管局再次提醒市民，即使來電者能準確說出使用者姓名及資料，亦不代表對方身分屬實；若有人自稱銀行職員要求轉帳或索取一次性密碼，應立即終止對話，並循官方渠道聯絡銀行核實情況。"
+          ],
+          "source_hash": "d447d03f83a254d37b106828790b400504c0811c4be4f24f96fef0026c69beef",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The KFD has launched a new round of fraud prevention campaigns on the holidays to alert citizens to \"precision fraud.\"",
+          "summary_bullets": [
+            "The Authority announced the launch of a new round of fraud-prevention publicity measures for festivals, including the distribution of fraud-prevention information on social platforms, to alert citizens to \"precision fraud\".",
+            "According to the Authority, people are reminded to be vigilant when celebrating the festival, through, inter alia, the short-time communications software festivals, and to be careful against fraud using leaked personal data.",
+            "The Authority again reminds the public that even if the caller is able to give the exact name and information of the user, it does not represent the identity of the other party; If a bank employee claims to have requested a transfer or a one-time password, the dialogue should be terminated immediately and the bank should be contacted through official channels to verify the situation."
+          ],
+          "source_hash": "d447d03f83a254d37b106828790b400504c0811c4be4f24f96fef0026c69beef",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.066
       }
     }
   ]
