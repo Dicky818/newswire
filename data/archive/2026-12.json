@@ -1,7 +1,1297 @@
 {
   "month": "2026-12",
-  "total": 19,
+  "total": 33,
   "items": [
+    {
+      "id": 92,
+      "title": "Scientists give robots glowing skin that lights up with every move",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-15T12:17:26Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "Soon Moon",
+        "Kunwoo Lee"
+      ],
+      "summary_bullets": [
+        "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics.",
+        "The research was led by Professor Soon Moon Jeong of the Department of Advanced Technology at the Graduate School of Engineering Practice, DGIST (President Kunwoo Lee).",
+        "The result was a \"battery-free optical sensor\" that makes it possible to directly visualize where and how a robot bends or stretches."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Scientists give robots glowing skin that lights up with every move",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5483743505fadf76cfd2a05fdd31aa0a270b6adac2555701640601f394434015",
+      "translations": {
+        "zh-Hant": {
+          "title": "科學家給機器人發光的皮膚 照亮每一步",
+          "summary_bullets": [
+            "科學家們開發了靈活的纖維,使軟機器人在移動時發光,使得他們的運動可以在沒有電池或複雜的電子裝置的情況下被跟蹤.",
+            "該研究由工程實踐研究生院高階技術系教授Soon Moon Jeong(校長李昆宇)領導.",
+            "其結果是\"無電池光學感測器\",使得機器人能夠直接直觀地看到在哪裡和如何彎曲或伸展."
+          ],
+          "source_hash": "5483743505fadf76cfd2a05fdd31aa0a270b6adac2555701640601f394434015",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Scientists give robots glowing skin that lights up with every move",
+          "summary_bullets": [
+            "Scientists have developed flexible fibers that make soft robots glow as they move, allowing their movements to be tracked without batteries or complex electronics.",
+            "The research was led by Professor Soon Moon Jeong of the Department of Advanced Technology at the Graduate School of Engineering Practice, DGIST (President Kunwoo Lee).",
+            "The result was a \"battery-free optical sensor\" that makes it possible to directly visualize where and how a robot bends or stretches."
+          ],
+          "source_hash": "5483743505fadf76cfd2a05fdd31aa0a270b6adac2555701640601f394434015",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 88,
+      "title": "A 72-year-old invention could unlock more powerful quantum computers",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-19T14:11:11Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程"
+      ],
+      "entities": [
+        "Okinawa Institute",
+        "Yuimaru Kubo"
+      ],
+      "summary_bullets": [
+        "A 72-year-old invention could unlock more powerful quantum computers",
+        "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges.",
+        "Certain quantum computing technologies, including semiconductor-based spin qubits, depend on magnetic fields that can interfere with conventional superconducting amplifiers."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "A 72-year-old invention could unlock more powerful quantum computers",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "703cc7eae548e999d2a99186c5e5f26908558965a29b6560f75474a09752e0a3",
+      "translations": {
+        "zh-Hant": {
+          "title": "一個72年的發明 可以解鎖更強大的量子計算機",
+          "summary_bullets": [
+            "一個72年的發明 可以解鎖更強大的量子計算機",
+            "在鐳射之前發明的幾乎被遺忘的技術 能夠幫助克服量子計算的最大挑戰之一。",
+            "某些量子計算技術,包括基於半導體的自旋量子,依賴於能夠干擾常規超導放大器的磁場."
+          ],
+          "source_hash": "703cc7eae548e999d2a99186c5e5f26908558965a29b6560f75474a09752e0a3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "A 72-year-old invention could unlock more powerful quantum computers",
+          "summary_bullets": [
+            "A 72-year-old invention could unlock more powerful quantum computers",
+            "A nearly forgotten technology invented before the laser could help overcome one of quantum computing’s biggest challenges.",
+            "Certain quantum computing technologies, including semiconductor-based spin qubits, depend on magnetic fields that can interfere with conventional superconducting amplifiers."
+          ],
+          "source_hash": "703cc7eae548e999d2a99186c5e5f26908558965a29b6560f75474a09752e0a3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 85,
+      "title": "Roku's home screen is recommending Fox apps following acquisition",
+      "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T17:20:38Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One.",
+        "Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps.",
+        "This includes promotions for free trials for Fox Nation and Fox One alongside the “Top Picks for You,” section of Roku OS’ home screen, Cord Cutters News reported this week."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Roku's home screen is recommending Fox apps following acquisition",
+          "url": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "52ea1b2de8c68fa536084207009162348515e6e4c3822726dae6f11c26b992cd",
+      "translations": {
+        "zh-Hant": {
+          "title": "Roku主屏在收購後推薦Fox應用",
+          "summary_bullets": [
+            "Roku OS鼓勵使用者開始流用Fox的一些應用,包括Fox Nation和Fox One.",
+            "上月部分使用者報告看到流傳作業系統推薦福克斯擁有的應用程式.",
+            "包括Fox Nation和Fox One免費試用的推廣,"
+          ],
+          "source_hash": "52ea1b2de8c68fa536084207009162348515e6e4c3822726dae6f11c26b992cd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Roku's home screen is recommending Fox apps following acquisition",
+          "summary_bullets": [
+            "Roku OS is encouraging users to start streaming some of Fox’s apps, including Fox Nation and Fox One.",
+            "Some users over the past month have reported seeing the streaming operating system recommend Fox-owned apps.",
+            "This includes promotions for free trials for Fox Nation and Fox One alongside the “Top Picks for You,” section of Roku OS’ home screen, Cord Cutters News reported this week."
+          ],
+          "source_hash": "52ea1b2de8c68fa536084207009162348515e6e4c3822726dae6f11c26b992cd",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 83,
+      "title": "Hundreds of papers include randomly generated data",
+      "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T17:50:51Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The polymath and computer pioneer John von Neumann once wrote, “Anyone who considers arithmetical methods of producing random digits is, of course, in the state of sin.”",
+        "They’re generated through a procedure based on a seed, and a list of random numbers generated from the same seed will always be the same.",
+        "That doesn’t usually matter; numbers generated from a long, obscure seed are pretty hard to guess."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hundreds of papers include randomly generated data",
+          "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "74c93b8ac66b119d0cc9b7e7772d36ed0603b8930c82777f02cf134c4875a442",
+      "translations": {
+        "zh-Hant": {
+          "title": "數百篇論文包括隨機生成的資料",
+          "summary_bullets": [
+            "聚馬思和計算機先驅約翰·馮·諾伊曼曾寫道 : “ 任何認為產生隨機數字的算術方法的人當然處於罪狀之中。 ”",
+            "他們透過一個基於種子的程式產生,從同一個種子中產生的隨機數字清單將永遠是相同的.",
+            "這通常並不重要;由長而模糊的種子生成的數字很難猜到。"
+          ],
+          "source_hash": "74c93b8ac66b119d0cc9b7e7772d36ed0603b8930c82777f02cf134c4875a442",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hundreds of papers include randomly generated data",
+          "summary_bullets": [
+            "The polymath and computer pioneer John von Neumann once wrote, “Anyone who considers arithmetical methods of producing random digits is, of course, in the state of sin.”",
+            "They’re generated through a procedure based on a seed, and a list of random numbers generated from the same seed will always be the same.",
+            "That doesn’t usually matter; numbers generated from a long, obscure seed are pretty hard to guess."
+          ],
+          "source_hash": "74c93b8ac66b119d0cc9b7e7772d36ed0603b8930c82777f02cf134c4875a442",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 81,
+      "title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T19:00:10Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "Japan"
+      ],
+      "summary_bullets": [
+        "The European Space Agency says its BepiColombo spacecraft failed to jettison a sunshield after arriving in orbit around Mercury last month, a snag that could curtail a subset of the $2 billion mission’s planned science operations.",
+        "Engineers are studying the problem, but they may not have any solid answers for at least several weeks.",
+        "BepiColombo and Mercury are entering a period of solar conjunction, when the planet passes behind the Sun from the perspective of Earth."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dd6b7c91e5471e4eeb126deb3fe2fe3902075c6805a87238b86b6d706fe61520",
+      "translations": {
+        "zh-Hant": {
+          "title": "有史以來最複雜的行星任務之一 被它本身的複雜性所困擾",
+          "summary_bullets": [
+            "歐洲航天局說,它的貝皮科倫博航天器在上個月抵達水星周圍軌道後未能拋棄一個遮陽器,而這一障礙可能削減20億美元計劃中的科學行動的一部分。",
+            "工程師們正在研究這個問題,但是他們可能至少幾周沒有可靠的答案.",
+            "貝皮·科倫博和水星正進入太陽交匯期,當行星從地球的角度經過太陽之後."
+          ],
+          "source_hash": "dd6b7c91e5471e4eeb126deb3fe2fe3902075c6805a87238b86b6d706fe61520",
+          "is_machine": true
+        },
+        "en": {
+          "title": "One of the most intricate planetary missions ever stung by its own complexity",
+          "summary_bullets": [
+            "The European Space Agency says its BepiColombo spacecraft failed to jettison a sunshield after arriving in orbit around Mercury last month, a snag that could curtail a subset of the $2 billion mission’s planned science operations.",
+            "Engineers are studying the problem, but they may not have any solid answers for at least several weeks.",
+            "BepiColombo and Mercury are entering a period of solar conjunction, when the planet passes behind the Sun from the perspective of Earth."
+          ],
+          "source_hash": "dd6b7c91e5471e4eeb126deb3fe2fe3902075c6805a87238b86b6d706fe61520",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 79,
+      "title": "In Memoriam: Our top 12 Clint Eastwood films",
+      "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T23:10:59Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Legendary actor/director Clint Eastwood has died at the age of 96 of natural causes.",
+        "Tough-guy action movies were Eastwood’s bread and butter, but he also showed a knack for comedy (Every Which Way But Loose) and even romantic drama (The Bridges of Madison County).",
+        "As a director, his output proved even more diverse, including Bird, a wonderful 1988 biopic of jazz saxophonist Charlie “Bird” Parker (Eastwood was a lifelong jazz aficionado)."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "In Memoriam: Our top 12 Clint Eastwood films",
+          "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "737b70bf814b16d3b5bbb62b2dd5b0b1aab1b26f1306551fb2a22aaaefef8ab8",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 78,
+      "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+      "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:00:10Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "There was plenty for space reporters to write about in 2026.",
+        "Two Chinese companies landed orbital-class rocket boosters, a feat only SpaceX and Blue Origin had accomplished before.",
+        "Several important space science and exploration missions launched this year."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+          "url": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c64af96e0bf16df5b2db9de51b116587c0c29e78e80d227bd6117f485e0bc92d",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 77,
+      "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+      "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:00:41Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Hobbyists and PC enthusiasts are being priced out of their own hobbies in a market that seems more concerned with meeting the demands of enterprise customers.",
+        "Even when the price is right, that new functionality often feels like a novelty more than something that improves my life.",
+        "It just doesn’t offer enough advantages over my existing hardware."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+          "url": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bc34252c0c37e1c15fde03fb153cedc1f8f1c4ef008f92aa6efc6a213af87729",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 76,
+      "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+      "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-24T15:00:23Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "In the image, our planet takes up less than a pixel—what Carl Sagan would later call the Pale Blue Dot.",
+        "Today, NASA is planning the Habitable Worlds Observatory, projected to launch in 2040s.",
+        "It is meant to image Earth-like planets around nearby stars, so astronomers need to start to understand what a living, watery world looks like when all they can see is a single point of light."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+          "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3fd9a9e97a8d7126889433dd64029a0e05ff2a204d3869be1fcea35018d8acbf",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 72,
+      "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+      "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:32:15Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者黃自強吉隆坡24日專電）紛擾多日的馬來西亞政局出現新的發展，國家元首蘇丹伊布拉欣今天諭令所有正副部長留任，以政治穩定及施政延續性為優先。",
+        "國家皇宮今天發布聲明指出，伊布拉欣（Sultan Ibrahim）已接獲安華呈交有意辭去聯邦政府職務的部長及副部長名單，但為確保政府穩定與延續性，以及國家行政事務運作順暢，諭令所有部長及副部長繼續留任，讓政府完成既定任期。",
+        "阿斯拉夫主張，根據聯邦憲法條文，這些部長及副部長已無法繼續留任聯邦政府，這也符合巫統最高理事會決議，不再參與團結政府，並對安華失去信心。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "馬來西亞執政聯盟分裂　國家元首諭令內閣留任穩定政局",
+          "url": "https://www.cna.com.tw/news/aopl/202612240340.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b9be6c349c5ee187f4ea61a46310d492f0845e7dfa2588d74b5bae2e04e766cb",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 70,
+      "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
+      "url": "https://www.cna.com.tw/news/aopl/202612240348.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:06:32Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "台灣"
+      ],
+      "summary_bullets": [
+        "（中央社基輔24日綜合外電報導）烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。",
+        "這是交戰雙方少數維持合作的領域，俄烏已展開為期2天耶誕停火。",
+        "俄羅斯2022年2月全面入侵烏克蘭以來，雙方已交換數以千計戰俘和陣亡軍人遺體。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240348.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
+          "url": "https://www.cna.com.tw/news/aopl/202612240348.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "02557e8bc936987dddb48d5d8a6d974623023c73db00cade58681764108e13ff",
+      "translations": {
+        "zh-Hant": {
+          "title": "耶誕前夕俄羅斯移交251具烏軍遺體　烏克蘭歸還22具",
+          "summary_bullets": [
+            "（中央社基輔24日綜合外電報導）烏克蘭政府機構表示，在與俄羅斯的交換行動中接收251具推定為軍人的遺體，並移交22具給俄方。",
+            "這是交戰雙方少數維持合作的領域，俄烏已展開為期2天耶誕停火。",
+            "俄羅斯2022年2月全面入侵烏克蘭以來，雙方已交換數以千計戰俘和陣亡軍人遺體。"
+          ],
+          "source_hash": "02557e8bc936987dddb48d5d8a6d974623023c73db00cade58681764108e13ff",
+          "is_machine": false
+        },
+        "en": {
+          "title": "On Christmas Eve, Russia handed over 251 Ukrainian remains.",
+          "summary_bullets": [
+            "The Ukrainian government authorities indicated that 251 bodies presumed to be military personnel had been received and 22 handed over to the Russian side during exchanges with Russia.",
+            "This is an area in which the warring parties maintain their cooperation, and the Russian Federation has launched a two-day Christmas ceasefire.",
+            "Since the full-scale Russian invasion of Ukraine in February 2022, the parties have exchanged the remains of thousands of prisoners of war and military personnel killed in action."
+          ],
+          "source_hash": "02557e8bc936987dddb48d5d8a6d974623023c73db00cade58681764108e13ff",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 69,
+      "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
+      "url": "https://www.cna.com.tw/news/aopl/202612240354.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:34:47Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "俄烏耶誕停火 澤倫斯基：前線大致平靜仍有部分違規",
+        "（中央社基輔24日綜合外電報導）烏克蘭與俄羅斯為期兩天的耶誕停火已正式生效。",
+        "烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，截至今天下午， 雙方停火在多數前線地區大致維持，但仍記錄到部分違規情事。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240354.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄烏耶誕停火　澤倫斯基：前線大致平靜仍有部分違規",
+          "url": "https://www.cna.com.tw/news/aopl/202612240354.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2f66beeff714033a4295fa46985e6bf1c307e6e6753e5ac57418913844a304ee",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 68,
+      "title": "加強海上保安　日本宣布2031年度前增2000億日圓預算",
+      "url": "https://www.cna.com.tw/news/aopl/202612240357.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:48:56Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "加強海上保安 日本宣布2031年度前增2000億日圓預算",
+        "（中央社東京24日綜合外電報導）日本政府今天在首相官邸召開加強海上保安能力相關會議，決定了有關加強海上保安能力的新方針，首相高市早苗宣布，到2031年度前，海上保安廳預算將增加來到大約5000億日圓。",
+        "共同社報導，以尖閣諸島（釣魚台列嶼）等周邊海域局勢日漸嚴峻為由，高市早苗表示，到2031年度前海上保安廳的預算將達到約5000億日圓，較現在增加約2000億日圓。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240357.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "加強海上保安　日本宣布2031年度前增2000億日圓預算",
+          "url": "https://www.cna.com.tw/news/aopl/202612240357.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9aa51e4ef484a76bd34d00fe13ebaaf095da2323c3321d503101f3112ea446ac",
+      "translations": {
+        "zh-Hant": {
+          "title": "加強海上保安　日本宣佈2031年度前增2000億日圓預算",
+          "summary_bullets": [
+            "加強海上保安 日本宣佈2031年度前增2000億日圓預算",
+            "（中央社東京24日綜合外電報導）日本政府今天在首相官邸召開加強海上保安能力相關會議，決定了有關加強海上保安能力的新方針，首相高市早苗宣佈，到2031年度前，海上保安廳預算將增加來到大約5000億日圓。",
+            "共同社報導，以尖閣諸島（釣魚臺列嶼）等周邊海域局勢日漸嚴峻為由，高市早苗表示，到2031年度前海上保安廳的預算將達到約5000億日圓，較現在增加約2000億日圓。"
+          ],
+          "source_hash": "9aa51e4ef484a76bd34d00fe13ebaaf095da2323c3321d503101f3112ea446ac",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan announced an increase of 200 billion yen by 2031",
+          "summary_bullets": [
+            "Japan announced an increase of 200 billion yen by 2031",
+            "The Government of Japan today convened a conference at the Prime Minister's residence on strengthening maritime security capabilities, which set a new approach to strengthening maritime security capabilities. Prime Minister Koo-Shuyumi announced that by 2031 the budget of the Coast Guard would have increased by approximately 500 billion yen.",
+            "The Common Society reported that, in view of the increasingly serious situation in the surrounding maritime areas, such as Senkaku Islands (Fish Tsai), the City ' s Early Sing indicated that the budget of the Maritime Security Department would amount to approximately 500 billion yen by 2031, an increase of about 200 billion yen over the current level."
+          ],
+          "source_hash": "9aa51e4ef484a76bd34d00fe13ebaaf095da2323c3321d503101f3112ea446ac",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
+    {
+      "id": 60,
+      "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+      "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:57:21Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Red Sea"
+      ],
+      "summary_bullets": [
+        "For more than a decade, Ethiopia and Egypt have been at odds over the Grand Ethiopian Renaissance Dam (GERD), Africa’s largest hydroelectric project.",
+        "Egypt also backs the Sudanese Armed Forces (SAF) in neighbouring Sudan, where the military-backed government accuses Ethiopia of aiding the army’s rival, the paramilitary Rapid Support Forces (RSF), an allegation that Addis Ababa denies.",
+        "Cairo has also pledged closer cooperation with Eritrea, which sees landlocked Ethiopia’s push for access to the Red Sea as a threat to its security."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T07:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T14:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "91ef91c5bed754b91a834ad652f85714651249d40cb414f1611751dbef2a3cd3",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.131
+      }
+    },
     {
       "id": 59,
       "title": "Can India challenge China’s manufacturing dominance?",
