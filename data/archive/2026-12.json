@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total": 82,
+  "total": 96,
   "items": [
     {
       "id": 218,
@@ -529,6 +529,334 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.142
+      }
+    },
+    {
+      "id": 212,
+      "title": "超級月亮伴馬來西亞過耶誕　朝野籲尊重多元",
+      "url": "https://www.cna.com.tw/news/aopl/202612250085.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:41:36Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "印度"
+      ],
+      "summary_bullets": [
+        "來自歐洲、赴馬來西亞度假的遊客史蒂芬（Steven）告訴中央社記者，有別於歐洲冬季的耶誕景象，在熱帶國家度過沒有雪花、卻同樣充滿節慶氣氛的耶誕節，別有一番風情。",
+        "吉隆坡交通調查及執法組（JSPT KL）也在社群媒體臉書貼文，昨晚約有3000名民眾在武吉免登一帶迎接耶誕節，交通情況順暢，未傳出意外事件。",
+        "除了街頭繽紛的耶誕燈飾，昨晚高掛夜空的年度最大滿月也成為民眾觀賞焦點。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250085.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "超級月亮伴馬來西亞過耶誕　朝野籲尊重多元",
+          "url": "https://www.cna.com.tw/news/aopl/202612250085.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0cdb520e4d921c97d38a9434d41b73da77cfa4f6f98680686b097f7bf5206dfe",
+      "translations": {
+        "zh-Hant": {
+          "title": "超級月亮伴馬來西亞過耶誕　朝野籲尊重多元",
+          "summary_bullets": [
+            "來自歐洲、赴馬來西亞度假的遊客史蒂芬（Steven）告訴中央社記者，有別於歐洲冬季的耶誕景象，在熱帶國家度過沒有雪花、卻同樣充滿節慶氣氛的耶誕節，別有一番風情。",
+            "吉隆坡交通調查及執法組（JSPT KL）也在社群媒體臉書貼文，昨晚約有3000名民眾在武吉免登一帶迎接耶誕節，交通情況順暢，未傳出意外事件。",
+            "除了街頭繽紛的耶誕燈飾，昨晚高掛夜空的年度最大滿月也成為民眾觀賞焦點。"
+          ],
+          "source_hash": "0cdb520e4d921c97d38a9434d41b73da77cfa4f6f98680686b097f7bf5206dfe",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Super moon with Malaysia.",
+          "summary_bullets": [
+            "Steven, a tourist from Europe and from Malaysia on holiday, told CIA reporters that, unlike the European winter Christmas scene, there is no need to spend Christmas without snow in tropical countries, but with the same festivities.",
+            "The Kuala Lumpur Transport Investigation and Enforcement Unit (JSPT KL) also posted on social media Facebook, and last night some 3,000 people were on the road to Christmas Day in the Vukegi area, with good traffic and no accidents.",
+            "In addition to street Christmas lanterns, the biggest full month of last night's high night sky has also become the focus of public attention."
+          ],
+          "source_hash": "0cdb520e4d921c97d38a9434d41b73da77cfa4f6f98680686b097f7bf5206dfe",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 211,
+      "title": "日本2027年度預算近31兆創新高  防衛費大增48%",
+      "url": "https://www.cna.com.tw/news/aopl/202612250109.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T05:50:29Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "日本央行"
+      ],
+      "summary_bullets": [
+        "高市早苗政府將明年度定位為「負責任的積極財政元年」，首次主導全面編列年度預算，受成長投資及防衛費增加等因素影響，一般會計歲出總額達151兆6587億日圓（約新台幣30.9兆元），創歷史新高。",
+        "為帶動經濟成長，高市政府新設「強大且富裕的日本」投資框架，在一般會計中編列7兆9080億日圓。",
+        "隨著人口持續高齡化、醫療給付標準調整，以及政府將推出依所得發放的補助金，減輕就業者負擔，社會保障支出攀升至41兆4682億日圓，創下新高。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250109.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本2027年度預算近31兆創新高  防衛費大增48%",
+          "url": "https://www.cna.com.tw/news/aopl/202612250109.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6c8a5cbe5dbc7d57ab4eed44371f990247f75af5b09e30552f638ec5828aee6c",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本2027年度預算近31兆創新高  防衛費大增48%",
+          "summary_bullets": [
+            "高市早苗政府將明年度定位為「負責任的積極財政元年」，首次主導全面編列年度預算，受成長投資及防衛費增加等因素影響，一般會計歲出總額達151兆6587億日圓（約新臺幣30.9兆元），創歷史新高。",
+            "為帶動經濟成長，高市政府新設「強大且富裕的日本」投資框架，在一般會計中編列7兆9080億日圓。",
+            "隨著人口持續高齡化、醫療給付標準調整，以及政府將推出依所得發放的補助金，減輕就業者負擔，社會保障支出攀升至41兆4682億日圓，創下新高。"
+          ],
+          "source_hash": "6c8a5cbe5dbc7d57ab4eed44371f990247f75af5b09e30552f638ec5828aee6c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan's 2027 budget is nearly 31 trillion in innovation, and defense costs are up 48%.",
+          "summary_bullets": [
+            "The Government of the City of Gao, which has designated the year ahead as the \"year of responsible and active fiscal activity\", has for the first time taken the lead in the overall annual budget, which has reached an all-time high of 151 trillion yen (30.9 trillion yen) in general accounting, influenced by growth investment and increased defence costs.",
+            "In order to boost economic growth, the High City Government has established a \"strong and rich Japan\" investment framework, with 720,908 billion yen in general accounting.",
+            "Social security spending rose to 4,120,46.2 billion yen, with the continued ageing of the population, the adjustment of the criteria for the payment of medical care and the introduction of income-based benefits by the Government, which reduced the burden on the employed."
+          ],
+          "source_hash": "6c8a5cbe5dbc7d57ab4eed44371f990247f75af5b09e30552f638ec5828aee6c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 210,
+      "title": "南韓外海油輪碰撞漏油　強風大浪阻礙圍堵作業",
+      "url": "https://www.cna.com.tw/news/aopl/202612250114.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T06:08:40Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "台灣"
+      ],
+      "summary_bullets": [
+        "（中央社首爾25日綜合外電報導）南韓西南部外海2艘油輪今天凌晨發生碰撞事故，引發漏油。",
+        "路透社報導，韓國海洋警察廳表示，2艘油輪於25日凌晨4時20分（台灣時間凌晨3時20分）發生碰撞，導致其中1艘7333噸成品油油輪船身出現長3.5公尺、寬2.5公尺的破洞，短時間內難以封堵。",
+        "南韓總統李在明（Lee Jae Myung）已下令官員動員所有可用資源，確保應變人員安全，並提醒漁民提高警覺。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "南韓外海油輪碰撞漏油　強風大浪阻礙圍堵作業",
+          "url": "https://www.cna.com.tw/news/aopl/202612250114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "de957645788edd3e54f7203792b6d815ea1960b21df9d239b1785f164604942b",
+      "translations": {
+        "zh-Hant": {
+          "title": "南韓外海油輪碰撞漏油　強風大浪阻礙圍堵作業",
+          "summary_bullets": [
+            "（中央社首爾25日綜合外電報導）南韓西南部外海2艘油輪今天凌晨發生碰撞事故，引發漏油。",
+            "路透社報導，韓國海洋警察廳表示，2艘油輪於25日凌晨4時20分（臺灣時間凌晨3時20分）發生碰撞，導致其中1艘7333噸成品油油輪船身出現長3.5公尺、寬2.5公尺的破洞，短時間內難以封堵。",
+            "南韓總統李在明（Lee Jae Myung）已下令官員動員所有可用資源，確保應變人員安全，並提醒漁民提高警覺。"
+          ],
+          "source_hash": "de957645788edd3e54f7203792b6d815ea1960b21df9d239b1785f164604942b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The oil spill from the South Korean offshore oil tankers was blocked by a strong wind wave.",
+          "summary_bullets": [
+            "Two oil tankers in the south-west sea off South Korea crashed early today, causing oil spills.",
+            "Reuters reported that the Korea Marine Police Office stated that two tankers had collided at 4.20 a.m. (Taiwan time, 3.20 a.m.) on 25 a.m., resulting in a gap of 3.5 metres long and 2.5 metres wide in one of the 7333 tons of oil tankers.",
+            "South Korean President Lee Jae Myung has ordered officials to mobilize all available resources to ensure the safety of the responders and alert fishermen."
+          ],
+          "source_hash": "de957645788edd3e54f7203792b6d815ea1960b21df9d239b1785f164604942b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
       }
     },
     {
@@ -1257,6 +1585,117 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.112
+      }
+    },
+    {
+      "id": 193,
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T02:30:16Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Tunis, Tunisia – The United States is pushing to unite Libya’s rival military forces, but a new appointment in the country’s east has highlighted a central contradiction in that effort: Power is becoming increasingly concentrated within the family Washington needs to bring to the negotiating table.",
+        "Attempts to establish a unified government, hold national elections and bring competing armed groups under a single command have repeatedly stalled.",
+        "Its work was intended to help maintain the ceasefire and advance military coordination."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Can Libya overcome its divisions and build a unified army?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ebf8c138a747f98f60a680d110796c75060dff68609e8e6282091a0b4d0de314",
+      "translations": {
+        "zh-Hant": {
+          "title": "利比亞能否克服分裂,建立一支統一的軍隊?",
+          "summary_bullets": [
+            "突尼西亞突尼西亞 — — 美國正在推動利比亞的敵對軍事力量聯合起來,但該國東部的新任命凸顯了這一努力中的核心矛盾:權力正日益集中在家庭內部,華盛頓需要把談判擺到談判桌上。",
+            "建立統一政府、舉行全國選舉和將相互競爭的武裝團體置於單一指揮之下的企圖一再陷於停頓。",
+            "委員會的工作旨在幫助維持停火和推進軍事協調。"
+          ],
+          "source_hash": "ebf8c138a747f98f60a680d110796c75060dff68609e8e6282091a0b4d0de314",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Can Libya overcome its divisions and build a unified army?",
+          "summary_bullets": [
+            "Tunis, Tunisia – The United States is pushing to unite Libya’s rival military forces, but a new appointment in the country’s east has highlighted a central contradiction in that effort: Power is becoming increasingly concentrated within the family Washington needs to bring to the negotiating table.",
+            "Attempts to establish a unified government, hold national elections and bring competing armed groups under a single command have repeatedly stalled.",
+            "Its work was intended to help maintain the ceasefire and advance military coordination."
+          ],
+          "source_hash": "ebf8c138a747f98f60a680d110796c75060dff68609e8e6282091a0b4d0de314",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.091
       }
     },
     {
@@ -2209,6 +2648,117 @@
         "convergence": 0.0,
         "velocity": 3.4,
         "recency": 0.107
+      }
+    },
+    {
+      "id": 160,
+      "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+      "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T18:01:52Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Chris Coons",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Ethiopia has warned Sudan’s paramilitary Rapid Support Forces (RSF), who are fighting the Sudanese army, to stay away from its borders after Khartoum said drones from Ethiopia crossed into its airspace.",
+        "In a statement posted on X on Thursday, Prime Minister Abiy Ahmed said Ethiopia would not allow attacks on Sudan from its territory, as the Sudanese military asserted its right to respond to alleged cross-border drone strikes.",
+        "Abiy said Ethiopia was neutral in the conflict and renewed his offer to host peace talks involving Sudanese military and civilian groups."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "43ab7e6e4dfb56bb30957c43eaf91cc04def9c0d019d8467c0a03e35c2b3b718",
+      "translations": {
+        "zh-Hant": {
+          "title": "衣索比亞的阿比警告蘇丹的準軍事部隊無國界記者遠離邊境",
+          "summary_bullets": [
+            "衣索比亞警告正在與蘇丹軍隊作戰的蘇丹準軍事快速支援部隊(RSF),在喀土穆說來自衣索比亞的無人機進入其領空後,要遠離邊界。",
+            "阿比·艾哈邁德總理在星期四張貼的X號宣告說,衣索比亞不允許從其領土對蘇丹發動攻擊,因為蘇丹軍方聲稱有權對據稱的跨界無人機攻擊作出反應。",
+            "阿比說衣索比亞在衝突中是中立的,並再次提出主辦蘇丹軍事和平民團體參加的和平談判。"
+          ],
+          "source_hash": "43ab7e6e4dfb56bb30957c43eaf91cc04def9c0d019d8467c0a03e35c2b3b718",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Ethiopia’s Abiy warns Sudan’s paramilitary RSF to stay away from border",
+          "summary_bullets": [
+            "Ethiopia has warned Sudan’s paramilitary Rapid Support Forces (RSF), who are fighting the Sudanese army, to stay away from its borders after Khartoum said drones from Ethiopia crossed into its airspace.",
+            "In a statement posted on X on Thursday, Prime Minister Abiy Ahmed said Ethiopia would not allow attacks on Sudan from its territory, as the Sudanese military asserted its right to respond to alleged cross-border drone strikes.",
+            "Abiy said Ethiopia was neutral in the conflict and renewed his offer to host peace talks involving Sudanese military and civilian groups."
+          ],
+          "source_hash": "43ab7e6e4dfb56bb30957c43eaf91cc04def9c0d019d8467c0a03e35c2b3b718",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.063
       }
     },
     {
@@ -5454,6 +6004,123 @@
       }
     },
     {
+      "id": 65,
+      "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+      "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T14:36:36Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "Volodymyr Zelenskyy",
+        "Donald Trump",
+        "Joe Biden"
+      ],
+      "summary_bullets": [
+        "SpaceX has publicly defended its decision to place speed limitations on Ukraine’s Starlink satellite service back in October, saying the move was over suspected “unauthorised drone use”.",
+        "Kyiv has also used Starshield, SpaceX’s military-grade satellite service, through a United States government arrangement.",
+        "Olesia Horiainova, co-founder and Deputy Head at the Ukrainian Security & Cooperation Center, has questioned SpaceX’s arguments about Starlink’s use in offensive military actions."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d92a4b9c0701ccca47f6adbff9d1e5b16b787e12b2e874221866024b4b3e3a42",
+      "translations": {
+        "zh-Hant": {
+          "title": "穆斯克證實烏克蘭星鏈減速:基輔是否違反SpaceX合同?.",
+          "summary_bullets": [
+            "SpaceX在10月公開為烏克蘭的Starlink衛星服務設定速度限制的決定辯護,稱此舉超越了懷疑的 \" 未經授權使用無人機 \" 。",
+            "基輔還透過美國政府的安排,使用Starshield,Space-s軍用級衛星服務.",
+            "烏克蘭安全與合作中心共同創始人兼副主管Olesia Horiainova質疑Space_Qs關於Starlink在進攻性軍事行動中的使用的論點。"
+          ],
+          "source_hash": "d92a4b9c0701ccca47f6adbff9d1e5b16b787e12b2e874221866024b4b3e3a42",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "summary_bullets": [
+            "SpaceX has publicly defended its decision to place speed limitations on Ukraine’s Starlink satellite service back in October, saying the move was over suspected “unauthorised drone use”.",
+            "Kyiv has also used Starshield, SpaceX’s military-grade satellite service, through a United States government arrangement.",
+            "Olesia Horiainova, co-founder and Deputy Head at the Ukrainian Security & Cooperation Center, has questioned SpaceX’s arguments about Starlink’s use in offensive military actions."
+          ],
+          "source_hash": "d92a4b9c0701ccca47f6adbff9d1e5b16b787e12b2e874221866024b4b3e3a42",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
       "id": 64,
       "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
       "url": "https://www.aljazeera.com/news/2026/12/24/turkiye-drops-s-400s-for-f-35s-is-russia-losing-the-global-arms-market?traffic_source=rss",
@@ -7191,6 +7858,778 @@
       }
     },
     {
+      "id": 30,
+      "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-01T21:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+        "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure.",
+        "For example, the final rule would allow FedNow participants to use FedNow to transact with correspondent banks to facilitate the international portion of a cross-border payment."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/other20261201a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ab7f68874355bd833718d8a947aac59080beff89298394e0fe6157a69b559c24",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦儲備委員會最終確定了允許美國銀行和信用社利用中介機構透過聯邦儲備局的即時支付基礎設施FedNow服務轉移資金的規則.",
+          "summary_bullets": [
+            "聯邦儲備委員會最終確定了允許美國銀行和信用社利用中介機構透過聯邦儲備局的即時支付基礎設施FedNow服務轉移資金的規則.",
+            "美聯儲理事會星期二敲定了一項規則,允許美國銀行和信用社利用中介機構透過美聯儲的即時支付基礎設施FedNow Service轉移資金.",
+            "例如,最終規則將允許FedNow參與者使用FedNow與代理銀行進行交易,為跨國支付的國際部分提供便利."
+          ],
+          "source_hash": "ab7f68874355bd833718d8a947aac59080beff89298394e0fe6157a69b559c24",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+          "summary_bullets": [
+            "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
+            "The Federal Reserve Board on Tuesday finalized a rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve's instant payments infrastructure.",
+            "For example, the final rule would allow FedNow participants to use FedNow to transact with correspondent banks to facilitate the international portion of a cross-border payment."
+          ],
+          "source_hash": "ab7f68874355bd833718d8a947aac59080beff89298394e0fe6157a69b559c24",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 29,
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-09T19:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
+        "The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+        "Economic activity is expanding at a strong pace."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve issues FOMC statement",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4f45c89d7dc2b0ce11e35eadbb2b84ebfbbe53ccadfd78a3573316901229cf48",
+      "translations": {
+        "zh-Hant": {
+          "title": "美聯儲釋出FOMC宣告",
+          "summary_bullets": [
+            "聯邦開放市場委員會以12-0表決透過了以下宣告:",
+            "委員會繼續其維持銀行系統充足準備金的政策。",
+            "經濟活動正在以強勁的速度擴充套件。"
+          ],
+          "source_hash": "4f45c89d7dc2b0ce11e35eadbb2b84ebfbbe53ccadfd78a3573316901229cf48",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve issues FOMC statement",
+          "summary_bullets": [
+            "The Federal Open Market Committee approved the following statement for release by a 12-0 vote:",
+            "The Committee is continuing its policy of maintaining ample reserves in the banking system.",
+            "Economic activity is expanding at a strong pace."
+          ],
+          "source_hash": "4f45c89d7dc2b0ce11e35eadbb2b84ebfbbe53ccadfd78a3573316901229cf48",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 28,
+      "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-10T16:45:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+        "The final rule improves the risk-based capital framework by enhancing risk sensitivity, reducing complexity, and improving transparency and consistency across banks, as well as implementing the final components of the Basel III standards.",
+        "The Federal Reserve Board today issued a second final rule to improve the measurement of systemic risk used to determine the additional capital requirement for the largest and most complex bank holding companies."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261210a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f22f74c8e4e36ec2bbc2416b4f5a639c11dc6f97e38fdaaee0894c408e31d642",
+      "translations": {
+        "zh-Hant": {
+          "title": "各機構釋出最終規則,使資本管制框架現代化並保持銀行系統的實力",
+          "summary_bullets": [
+            "該規則一般類似於3月所出的建議,有幾處修改主要是為了提高該規則的風險敏感性.",
+            "最終規則透過提高風險敏感性、減少複雜性、提高銀行透明度和一致性,以及實施巴塞爾III標準的最後組成部分,改進了基於風險的資本框架。",
+            "聯邦儲備委員會今天釋出了第二項最終規則,以改進用於確定最大和最複雜的銀行控股公司所需額外資本的系統風險的衡量。"
+          ],
+          "source_hash": "f22f74c8e4e36ec2bbc2416b4f5a639c11dc6f97e38fdaaee0894c408e31d642",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Agencies issue final rules to modernize the regulatory capital framework and maintain the strength of the banking system",
+          "summary_bullets": [
+            "The rule is generally similar to proposals issued in March, with several changes largely aimed at increasing the rule's risk sensitivity.",
+            "The final rule improves the risk-based capital framework by enhancing risk sensitivity, reducing complexity, and improving transparency and consistency across banks, as well as implementing the final components of the Basel III standards.",
+            "The Federal Reserve Board today issued a second final rule to improve the measurement of systemic risk used to determine the additional capital requirement for the largest and most complex bank holding companies."
+          ],
+          "source_hash": "f22f74c8e4e36ec2bbc2416b4f5a639c11dc6f97e38fdaaee0894c408e31d642",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 27,
+      "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-17T16:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Peoples Bank"
+      ],
+      "summary_bullets": [
+        "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+        "The Federal Reserve Board on Thursday announced the termination of the enforcement action listed below:",
+        "Additional enforcement actions can be searched for here."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217b.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ed1b3de5e77717d1913824097e536f08b238a0b0f0a7841dd956f715a03f57ce",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦儲備委員會宣佈終止對人民-馬裡恩銀行股份有限公司和人民銀行的強制執行行動",
+          "summary_bullets": [
+            "聯邦儲備委員會宣佈終止對人民-馬裡恩銀行股份有限公司和人民銀行的強制執行行動",
+            "美聯儲理事會星期四宣佈終止下列強制行動:",
+            "在此可搜尋其他執行行動。"
+          ],
+          "source_hash": "ed1b3de5e77717d1913824097e536f08b238a0b0f0a7841dd956f715a03f57ce",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+          "summary_bullets": [
+            "Federal Reserve Board announces termination of enforcement action with Peoples-Marion Bancorp, Inc. and The Peoples Bank",
+            "The Federal Reserve Board on Thursday announced the termination of the enforcement action listed below:",
+            "Additional enforcement actions can be searched for here."
+          ],
+          "source_hash": "ed1b3de5e77717d1913824097e536f08b238a0b0f0a7841dd956f715a03f57ce",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 26,
+      "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-17T16:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Heritage State Bank"
+      ],
+      "summary_bullets": [
+        "The Federal Reserve Board on Thursday announced that it had prohibited Kevin Kavanaugh from future participation in the banking industry and fined him $125,000.",
+        "Kavanaugh is the former President and Chief Executive Officer, and a former director, of Heritage State Bank.",
+        "In those roles, Kavanaugh caused the bank to approve loans and loan renewals that were collateralized by real estate that was subject to improper appraisals and that was subsequently reappraised at significantly lower values."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "21771e44587e0b3947a160937d1ae097d8f76c103834013fd9109755d8c19add",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦儲備委員會向遺產州銀行前僱員釋出強制執行行動",
+          "summary_bullets": [
+            "美聯儲星期四宣佈已禁止凱文·卡瓦諾今後參與銀行業,並罰款125 000美元.",
+            "卡瓦諾是遺產國家銀行的前行長和執行長,也是前行長.",
+            "在這些作用中,卡瓦諾促使銀行批准貸款和貸款續期,這些貸款和續期由房地產抵押,這些房地產受到不適當的評估,隨後又以低得多的價值重新評估。"
+          ],
+          "source_hash": "21771e44587e0b3947a160937d1ae097d8f76c103834013fd9109755d8c19add",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve Board issues enforcement action with former employee of Heritage State Bank",
+          "summary_bullets": [
+            "The Federal Reserve Board on Thursday announced that it had prohibited Kevin Kavanaugh from future participation in the banking industry and fined him $125,000.",
+            "Kavanaugh is the former President and Chief Executive Officer, and a former director, of Heritage State Bank.",
+            "In those roles, Kavanaugh caused the bank to approve loans and loan renewals that were collateralized by real estate that was subject to improper appraisals and that was subsequently reappraised at significantly lower values."
+          ],
+          "source_hash": "21771e44587e0b3947a160937d1ae097d8f76c103834013fd9109755d8c19add",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 25,
+      "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-17T20:30:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "This proposal would maintain a proportional relationship between the thresholds and overall U.S. economic activity, and would establish an automatic indexing mechanism that adjusts these thresholds every five years.",
+        "\"Over time, small and regional banks have become subject to requirements designed for larger banks,\" said Vice Chair for Supervision Michelle W.",
+        "Comments on the proposal are due 60 days after it publishes in the Federal Register."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261217a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6734aff54931bb34cedc1bf0b5759800ab2b7541b8fab1680fc7a92863b250c5",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦儲備委員會請各方就更新其銀行條例中20個固定美元門檻值以反映經濟變化的提議提出意見。",
+          "summary_bullets": [
+            "這一提議將維持閾值與美國總體經濟活動之間的比例關係,並建立一個自動索引機制,每五年調整這些閾值.",
+            "“隨著時間的推移,小型和區域性銀行已受到為大型銀行設計的要求的約束,”",
+            "對該提案的評論應在聯邦登記冊公佈後60天提出。"
+          ],
+          "source_hash": "6734aff54931bb34cedc1bf0b5759800ab2b7541b8fab1680fc7a92863b250c5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve Board invites comment on proposal to update more than 20 fixed-dollar thresholds across its banking regulations to reflect changes in the economy",
+          "summary_bullets": [
+            "This proposal would maintain a proportional relationship between the thresholds and overall U.S. economic activity, and would establish an automatic indexing mechanism that adjusts these thresholds every five years.",
+            "\"Over time, small and regional banks have become subject to requirements designed for larger banks,\" said Vice Chair for Supervision Michelle W.",
+            "Comments on the proposal are due 60 days after it publishes in the Federal Register."
+          ],
+          "source_hash": "6734aff54931bb34cedc1bf0b5759800ab2b7541b8fab1680fc7a92863b250c5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 24,
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-21T21:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+        "The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect.",
+        "While changes to this additional capital requirement were finalized earlier this month, they will become effective on January 1, 2028."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "73f4257fc1d9c6406d6232dc55b3bd5635906dc9a010083895aa75e0738bcab0",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦儲備委員會宣佈,對最大和最複雜的銀行的額外資本需求將維持到2027年12月31日,直至其修訂要求的最後規則生效。",
+          "summary_bullets": [
+            "聯邦儲備委員會宣佈,對最大和最複雜的銀行的額外資本需求將維持到2027年12月31日,直至其修訂要求的最後規則生效。",
+            "美聯儲理事會星期一宣佈,對最大和最複雜銀行的額外資本需求將維持到2027年12月31日,直至其修訂要求的最後規則生效.",
+            "雖然本月早些時候最後確定了這一額外基本建設需求的變動,但將於2028年1月1日生效。"
+          ],
+          "source_hash": "73f4257fc1d9c6406d6232dc55b3bd5635906dc9a010083895aa75e0738bcab0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+          "summary_bullets": [
+            "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+            "The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect.",
+            "While changes to this additional capital requirement were finalized earlier this month, they will become effective on January 1, 2028."
+          ],
+          "source_hash": "73f4257fc1d9c6406d6232dc55b3bd5635906dc9a010083895aa75e0738bcab0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
       "id": 23,
       "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
       "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o",
@@ -7872,6 +9311,123 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.066
+      }
+    },
+    {
+      "id": 14,
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T15:28:06Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Japan",
+        "Germany",
+        "France",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
+        "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
+        "However, Susannah Streeter, chief investment strategist at Wealth Club, said the potential loss of such a big company from the UK stock market would be \"another blow to London's fortunes\"."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP",
+        "UK",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-25T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-25T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3a30d3f61edb616becf1c415f3b8584ebaf4fd1c726e4101e16154e2816c1a12",
+      "translations": {
+        "zh-Hant": {
+          "title": "菸草巨頭帝國品牌公司 準備以30英鎊收購 離開英國股票市場",
+          "summary_bullets": [
+            "英國最大的菸草公司之一帝國品牌公司董事會表示,接受美國和日本財團的30英鎊收購提議是\"思想\"的.",
+            "如果交易得到確認 帝國將是今年一連串外國收購後 離開英國股票市場的最新大公司",
+            "然而,財富俱樂部首席投資戰略家蘇珊納·斯德勒(Susannah Streeter)表示,英國股市中如此一家大公司的潛在損失將是\"倫敦財富的另一個打擊\"."
+          ],
+          "source_hash": "3a30d3f61edb616becf1c415f3b8584ebaf4fd1c726e4101e16154e2816c1a12",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+          "summary_bullets": [
+            "The board of Imperial Brands, one of the UK's largest tobacco companies, has said it is \"minded\" to accept a £30bn takeover offer from a US and Japanese consortium.",
+            "If the deal is confirmed, Imperial would be the latest big company to leave the UK stock market following a string of foreign takeovers this year.",
+            "However, Susannah Streeter, chief investment strategist at Wealth Club, said the potential loss of such a big company from the UK stock market would be \"another blow to London's fortunes\"."
+          ],
+          "source_hash": "3a30d3f61edb616becf1c415f3b8584ebaf4fd1c726e4101e16154e2816c1a12",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.053
       }
     },
     {
