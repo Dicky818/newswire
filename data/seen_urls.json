@@ -283,13 +283,38 @@
     "https://www.cna.com.tw/news/aopl/202612260015.aspx": "2026-12-26T04:56:00.753812Z",
     "https://www.cna.com.tw/news/aopl/202612260013.aspx": "2026-12-26T04:56:00.753812Z",
     "https://www.cna.com.tw/news/aopl/202612260012.aspx": "2026-12-26T04:56:00.753812Z",
-    "https://www.cna.com.tw/news/aopl/202612260010.aspx": "2026-12-26T04:56:00.753812Z"
+    "https://www.cna.com.tw/news/aopl/202612260010.aspx": "2026-12-26T04:56:00.753812Z",
+    "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo": "2026-12-26T11:24:52.987435Z",
+    "https://www.bbc.co.uk/news/articles/cwy88y54lv9jo": "2026-12-26T11:24:52.987435Z",
+    "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo": "2026-12-26T11:24:52.987435Z",
+    "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo": "2026-12-26T11:24:52.987435Z",
+    "https://www.bbc.co.uk/news/articles/cqz00rxr929lo": "2026-12-26T11:24:52.987435Z",
+    "https://www.bbc.co.uk/news/articles/cmy5530nvexxo": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260133.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260125.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260120.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260115.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260114.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260093.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260089.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260082.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260081.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.cna.com.tw/news/aopl/202612260080.aspx": "2026-12-26T11:24:52.987435Z",
+    "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true": "2026-12-26T11:24:52.987435Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2dd0-NZ0MosqyVGJnrKBXgnLoSSUS1BQ\""
+      "etag": "W/\"2da9-BHXIiuEQHWA7q4jnHilLQLPFI40\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -299,83 +324,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "etag": "\"47c8-66381e7fa18d5\"",
-      "last_modified": "Sat, 26 Dec 2026 04:30:54 GMT"
+      "etag": "\"47c8-66387a175b4db\"",
+      "last_modified": "Sat, 26 Dec 2026 11:20:40 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
       "etag": "\"3647f3478e91dd1:0\"",
       "last_modified": "Mon, 21 Dec 2026 21:00:16 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-7bfbda79\""
+      "etag": "\"myra-7c22201c\""
     },
     "bbc-world": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "etag": "W/\"ac0fb264bbd13f98b9524de9b7fd0bc5\"",
-      "last_modified": "Sat, 26 Dec 2026 04:35:16 GMT"
+      "etag": "W/\"52f4c6a31a33eed9f113b20526bcc9ae\"",
+      "last_modified": "Sat, 26 Dec 2026 11:06:39 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "last_modified": "Sat, 26 Dec 2026 04:35:00 GMT"
+      "last_modified": "Sat, 26 Dec 2026 10:57:26 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
       "etag": "\"c8187fbab6f211331af72e9c2f3d06c9\"",
       "last_modified": "Fri, 25 Dec 2026 11:00:28 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
       "last_modified": "Fri, 25 Dec 2026 15:41:29 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0,
-      "etag": "\"c02b-66381e566edfc\"",
-      "last_modified": "Sat, 26 Dec 2026 04:30:10 GMT"
+      "etag": "\"c02b-66387a0393511\"",
+      "last_modified": "Sat, 26 Dec 2026 11:20:20 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2026-12-26T04:56:00.753812Z",
+      "last_fetched_at": "2026-12-26T11:24:52.987435Z",
       "consecutive_failures": 0
     }
   }
