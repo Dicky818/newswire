@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total": 169,
+  "total": 185,
   "items": [
     {
       "id": 248,
@@ -104,6 +104,214 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 245,
+      "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:00:28Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Google"
+      ],
+      "summary_bullets": [
+        "This holiday season, many of us will buy electronics for the people we love.",
+        "Before you do, let me tell you about my smoke alarm.",
+        "In September, my smoke alarm announced through its speaker that it was about to expire."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "url": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c25ca58db528791ea8772ec776f81123683b1a516905df51d55d9c244e4f6bec",
+      "translations": {
+        "zh-Hant": {
+          "title": "煙霧警鈴像一盒牛奶一樣過期,",
+          "summary_bullets": [
+            "這個節日季節,我們許多人會為我們所愛的人購買電子產品.",
+            "在你之前,讓我告訴你我的煙霧警報。",
+            "9月,我的煙霧警報透過其發言者宣佈,它即將到期。"
+          ],
+          "source_hash": "c25ca58db528791ea8772ec776f81123683b1a516905df51d55d9c244e4f6bec",
+          "is_machine": true
+        },
+        "en": {
+          "title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+          "summary_bullets": [
+            "This holiday season, many of us will buy electronics for the people we love.",
+            "Before you do, let me tell you about my smoke alarm.",
+            "In September, my smoke alarm announced through its speaker that it was about to expire."
+          ],
+          "source_hash": "c25ca58db528791ea8772ec776f81123683b1a516905df51d55d9c244e4f6bec",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.042
+      }
+    },
+    {
+      "id": 244,
+      "title": "馬爾地夫禁止慶祝耶誕節　澳洲更新赴當地旅遊警示",
+      "url": "https://www.cna.com.tw/news/aopl/202612250213.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:03:14Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社瑪萊25日綜合外電報導）以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節，範圍包括觀光度假村及民宿，並指示執法單位制止相關活動，對主辦者採取法律行動；同時，澳洲更新對馬爾地夫的旅遊警示。",
+        "「新印度快報」（The New Indian Express）報導，馬爾地夫伊斯蘭事務與宗教基金部（Ministry of Islamic Affairs and Endowments）於12月21日發布命令，禁止慶祝或宣傳耶誕節活動，包括設置耶誕樹、穿著耶誕老人服裝，以及舉辦音樂表演和派對等聚會。",
+        "限制範圍涵蓋商業場所，還有外國遊客經常造訪的有人居住島嶼。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250213.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "馬爾地夫禁止慶祝耶誕節　澳洲更新赴當地旅遊警示",
+          "url": "https://www.cna.com.tw/news/aopl/202612250213.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f50eef9d6b35617d707c78f72709a63fc867d3892782b00d4b4c856dca27f869",
+      "translations": {
+        "zh-Hant": {
+          "title": "馬爾地夫禁止慶祝耶誕節　澳洲更新赴當地旅遊警示",
+          "summary_bullets": [
+            "（中央社瑪萊25日綜合外電報導）以伊斯蘭教為國教的馬爾地夫，政府已下令全國停止慶祝耶誕節，範圍包括觀光度假村及民宿，並指示執法單位制止相關活動，對主辦者採取法律行動；同時，澳洲更新對馬爾地夫的旅遊警示。",
+            "「新印度快報」（The New Indian Express）報導，馬爾地夫伊斯蘭事務與宗教基金部（Ministry of Islamic Affairs and Endowments）於12月21日發布命令，禁止慶祝或宣傳耶誕節活動，包括設定耶誕樹、穿著耶誕老人服裝，以及舉辦音樂表演和派對等聚會。",
+            "限制範圍涵蓋商業場所，還有外國遊客經常造訪的有人居住島嶼。"
+          ],
+          "source_hash": "f50eef9d6b35617d707c78f72709a63fc867d3892782b00d4b4c856dca27f869",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Mardiv forbids Christmas celebrations.",
+          "summary_bullets": [
+            "(a) Mardiv, with Islam as the religion of the State, has been ordered by the Government to stop the celebration of Christmas throughout the country, including tourist resorts and residential accommodation, and to instruct law enforcement units to stop related activities and take legal action against the organizers; At the same time, Australia has updated its tourist alert for the Maldives.",
+            "The New India Express reported that the Ministry of Islamic Affairs and Endowments issued an order on December 21 prohibiting the celebration or promotion of Christmas events, including Christmas trees, the wearing of Christmas costumes, and the holding of concerts and parties.",
+            "The restrictions cover commercial premises and include inhabited islands visited frequently by foreign tourists."
+          ],
+          "source_hash": "f50eef9d6b35617d707c78f72709a63fc867d3892782b00d4b4c856dca27f869",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.042
       }
     },
     {
@@ -414,6 +622,219 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 234,
+      "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T10:37:24Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Israel",
+        "Gaza",
+        "Hebrew University",
+        "Meta",
+        "Utrecht University"
+      ],
+      "summary_bullets": [
+        "Behind them, an elderly Palestinian woman lies slumped on a sofa in her own home, apparently unconscious.",
+        "The photo has drawn widespread anger since Ahmad Tibi, a Palestinian member of the Israeli parliament, or Knesset, shared the image on X on Thursday.",
+        "Israel’s genocidal war on Gaza, which began in October 2023, has produced a vast new archive of such material."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-a-viral-photo-israeli-officers-took-with-elderly-palestinian?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "19b6434962ecc10852b237e085ff1672e55e4302d4dd6b7db21cff64876d854b",
+      "translations": {
+        "zh-Hant": {
+          "title": "憤怒的是,以色列軍官與無意識的巴勒斯坦婦女自拍",
+          "summary_bullets": [
+            "在她們身後,一名巴勒斯坦老年婦女在自己的家中睡在沙發上,顯然昏迷不醒。",
+            "以色列議會或以色列議會的一位巴勒斯坦議員艾哈邁德·蒂比星期四在十日分享照片後,",
+            "2023年10月開始的以色列對加沙的種族滅絕戰爭產生了大量新的此類材料檔案。"
+          ],
+          "source_hash": "19b6434962ecc10852b237e085ff1672e55e4302d4dd6b7db21cff64876d854b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Anger after Israeli officers take selfie with unconscious Palestinian woman",
+          "summary_bullets": [
+            "Behind them, an elderly Palestinian woman lies slumped on a sofa in her own home, apparently unconscious.",
+            "The photo has drawn widespread anger since Ahmad Tibi, a Palestinian member of the Israeli parliament, or Knesset, shared the image on X on Thursday.",
+            "Israel’s genocidal war on Gaza, which began in October 2023, has produced a vast new archive of such material."
+          ],
+          "source_hash": "19b6434962ecc10852b237e085ff1672e55e4302d4dd6b7db21cff64876d854b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.042
+      }
+    },
+    {
+      "id": 233,
+      "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+      "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T10:48:41Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Dhaka, Bangladesh – A wall of sandbags has been erected across the road leading to the Benapole-Petrapole border crossing between Bangladesh and India about 230km (143 miles) southwest of Dhaka.",
+        "The barricade is part of a series of heightened security measures in case ousted Prime Minister Sheikh Hasina returns from exile in India amid weeks of political violence.",
+        "On Wednesday, the government briefed diplomats from more than 30 countries, saying 10,000 security personnel have been deployed across six districts and accusing exiled Awami League leaders of directing violence from abroad."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5d6df89eb42c00a2909be0b0577e3420edb1e81210d53bb83786768b3c6d8d67",
+      "translations": {
+        "zh-Hant": {
+          "title": "沙袋和外交:孟加拉國警惕可能哈西娜返回",
+          "summary_bullets": [
+            "孟加拉國達卡 — — 達卡西南約230km(143英里)的孟加拉國和印度之間Benapole-Petapole邊界過境點的公路對面建起了一堵沙袋牆。",
+            "這些路障是一系列加強安全措施的一部分,以防謝赫·哈西納總理在數週的政治暴力中從流亡印度返回。",
+            "星期三,政府向來自30多個國家的外交官作了簡報,表示已在6個區部署了10,000名保安人員,並指責流亡的人民聯盟領導人從國外指揮暴力行動."
+          ],
+          "source_hash": "5d6df89eb42c00a2909be0b0577e3420edb1e81210d53bb83786768b3c6d8d67",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "summary_bullets": [
+            "Dhaka, Bangladesh – A wall of sandbags has been erected across the road leading to the Benapole-Petrapole border crossing between Bangladesh and India about 230km (143 miles) southwest of Dhaka.",
+            "The barricade is part of a series of heightened security measures in case ousted Prime Minister Sheikh Hasina returns from exile in India amid weeks of political violence.",
+            "On Wednesday, the government briefed diplomats from more than 30 countries, saying 10,000 security personnel have been deployed across six districts and accusing exiled Awami League leaders of directing violence from abroad."
+          ],
+          "source_hash": "5d6df89eb42c00a2909be0b0577e3420edb1e81210d53bb83786768b3c6d8d67",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.042
       }
     },
     {
@@ -2525,6 +2946,110 @@
       }
     },
     {
+      "id": 188,
+      "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+      "url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T19:38:41Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "新加坡"
+      ],
+      "summary_bullets": [
+        "（中央社新加坡24日綜合外電報導）新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。",
+        "路透社報導，Synapxe今天在臉書（Facebook）專頁發布新聞稿指出，110萬人的姓名、聯絡資料、國民身分證號碼、年齡及慢性病相關的行政代碼，可能遭到未經授權的存取。",
+        "這顯示，這可能又是一起利用人工智慧（AI）工具尋找漏洞、伺機發動的攻擊。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+          "url": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d17ca739b1a56ed14fbf7d8d0d470ee6ad8ae07118064046b4e6fa69ff94fb67",
+      "translations": {
+        "zh-Hant": {
+          "title": "新加坡醫療集團疑遭AI駭客入侵　逾百萬居民個資恐外洩",
+          "summary_bullets": [
+            "（中央社新加坡24日綜合外電報導）新加坡公立醫療集團NHG Health與國家醫療科技機構Synapxe發布聯合新聞稿表示，NHG Health疑似遭到利用AI工具發動的網路攻擊，可能導致超過100萬居民的個人資料外洩。",
+            "路透社報導，Synapxe今天在臉書（Facebook）專頁發布新聞稿指出，110萬人的姓名、聯絡資料、國民身分證號碼、年齡及慢性病相關的行政程式碼，可能遭到未經授權的存取。",
+            "這顯示，這可能又是一起利用人工智慧（AI）工具尋找漏洞、伺機發動的攻擊。"
+          ],
+          "source_hash": "d17ca739b1a56ed14fbf7d8d0d470ee6ad8ae07118064046b4e6fa69ff94fb67",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Singapore Medical Corporation is suspected of being invaded by an Ai hacker, and over a million residents are in danger of getting out.",
+          "summary_bullets": [
+            "NHG Health, a public health group in Singapore, and Synapxe, a national medical science and technology agency, have issued a joint press release stating that NHG Health is suspected of being subjected to cyberattacks using AI tools, which could lead to the release of personal data from more than 1 million residents.",
+            "Reuters reports that Synapxe released a press release today on Facebook that 1.1 million people may be subject to unauthorized access to their names, contact information, national identity card numbers, age and administrative codes related to chronic diseases.",
+            "This suggests that this could be another attack using the AI tool as a tool to find a loophole and to pre-empt it."
+          ],
+          "source_hash": "d17ca739b1a56ed14fbf7d8d0d470ee6ad8ae07118064046b4e6fa69ff94fb67",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
       "id": 187,
       "title": "川普接受NBC訪問　稱數週內決定是否對古巴動武",
       "url": "https://www.cna.com.tw/news/aopl/202612250009.aspx",
@@ -2835,6 +3360,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.135
+      }
+    },
+    {
+      "id": 181,
+      "title": "What’s behind the $1 trillion US holiday shopping spree?",
+      "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:08:21Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據",
+        "銀行信貸"
+      ],
+      "entities": [
+        "TD Bank"
+      ],
+      "summary_bullets": [
+        "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.",
+        "Americans will take on an average of $1,240 in debt for the holidays, with half planning to give fewer gifts due to inflation and one-third still paying off last year’s holiday loans, according to a LendingTree survey released last week.",
+        "Among those taking on debt this year, most have used credit cards with interest rates significantly higher than inflation, while one-third have relied on buy now, pay later schemes."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What’s behind the $1 trillion US holiday shopping spree?",
+          "url": "https://www.aljazeera.com/economy/2026/12/24/whats-behind-the-record-1-trillion-us-holiday-shopping-spree?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5e56bb11bae3c403437e279fce6c2dd143b8263a56584324f2bfc34c1de29344",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國1萬億美元節日購物熱潮背後有什麼?",
+          "summary_bullets": [
+            "美國消費者在這個節日季節將花費創紀錄的1.01萬億美元,儘管通貨膨脹不斷上升,而且生活費用危機一直是許多美國人關注的主要問題。",
+            "根據上週釋出的LendingTree調查, 美國人將平均承擔1,240美元的假期債務, 一半人計劃因通貨膨脹而贈送的禮物減少, 三分之一的人仍在償還去年的假日貸款。",
+            "今年債務國中,大多數使用利率大大高於通貨膨脹的信用卡,三分之一依靠現在的購買,支付以後的計劃。"
+          ],
+          "source_hash": "5e56bb11bae3c403437e279fce6c2dd143b8263a56584324f2bfc34c1de29344",
+          "is_machine": true
+        },
+        "en": {
+          "title": "What’s behind the $1 trillion US holiday shopping spree?",
+          "summary_bullets": [
+            "US consumers are expected to spend a record-breaking $1.01 trillion this holiday season despite rising inflation and a cost-of-living crisis that has been a major concern for many Americans.",
+            "Americans will take on an average of $1,240 in debt for the holidays, with half planning to give fewer gifts due to inflation and one-third still paying off last year’s holiday loans, according to a LendingTree survey released last week.",
+            "Among those taking on debt this year, most have used credit cards with interest rates significantly higher than inflation, while one-third have relied on buy now, pay later schemes."
+          ],
+          "source_hash": "5e56bb11bae3c403437e279fce6c2dd143b8263a56584324f2bfc34c1de29344",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
       }
     },
     {
@@ -3161,6 +3791,751 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.135
+      }
+    },
+    {
+      "id": 177,
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T23:14:29Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Kathy Hochul"
+      ],
+      "summary_bullets": [
+        "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
+        "Over 570 flights within, into, or out of the US were cancelled on Thursday and over 4,800 were delayed, according to the aviation tracking service FlightAware.",
+        "Some of the busiest airports on the East Coast, including John F Kennedy International Airport (JFK) in New York and Newark Liberty International (EWR) in New Jersey, had ground stops due to high winds."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8a89b3a746c568767f59bb23ef37819755ed456f1ba733171aa35d9ce541e628",
+      "translations": {
+        "zh-Hant": {
+          "title": "聖誕夜風暴給美國帶來航班混亂和洪水警報",
+          "summary_bullets": [
+            "美國各地的冬季風暴對節假日旅行造成了嚴重破壞,成千上萬的旅行者由於惡劣的天氣而面臨延誤、取消和地面停留。",
+            "根據航空跟蹤服務FlightAware,星期四取消了570多次在美國境內、進出美國的航班,並推遲了4,800多次航班。",
+            "東海岸一些最繁忙的機場,包括紐約的約翰·肯尼迪國際機場(JFK)和新澤西的紐瓦克自由國際(EWR),由於大風而有地面停靠."
+          ],
+          "source_hash": "8a89b3a746c568767f59bb23ef37819755ed456f1ba733171aa35d9ce541e628",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+          "summary_bullets": [
+            "Winter storms across the US are wreaking havoc on holiday travel as thousands of travellers face delays, cancellations, and ground stops due to inclement weather.",
+            "Over 570 flights within, into, or out of the US were cancelled on Thursday and over 4,800 were delayed, according to the aviation tracking service FlightAware.",
+            "Some of the busiest airports on the East Coast, including John F Kennedy International Airport (JFK) in New York and Newark Liberty International (EWR) in New Jersey, had ground stops due to high winds."
+          ],
+          "source_hash": "8a89b3a746c568767f59bb23ef37819755ed456f1ba733171aa35d9ce541e628",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 174,
+      "title": "道指高收432點　晶片股多數下跌",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882781-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T21:43:51Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "上市融資"
+      ],
+      "entities": [
+        "Meta",
+        "Alphabet",
+        "微軟",
+        "Tesla",
+        "美國",
+        "英特爾",
+        "美光",
+        "AMD",
+        "Nvidia"
+      ],
+      "summary_bullets": [
+        "美股在聖誕節前夕交易時間縮短，3大指數收市上升，大型科技股多數向上，中美延長貿易休戰亦帶動市場氣氛。",
+        "Anthropic創上市新高，高見161.87美元，收市升近3%。",
+        "美股在聖誕節假期休市，全星期道指累計升約2%，納指升1.2%，標普500指數升近1.8%，均連升兩星期。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "META",
+        "GOOGL",
+        "MSFT",
+        "TSLA",
+        "INTC",
+        "MU",
+        "AMD",
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882781-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "道指高收432點　晶片股多數下跌",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882781-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9892546ef6630a2d528d0ec6e496694fa063f405c92e151110fa5a195792f5e3",
+      "translations": {
+        "zh-Hant": {
+          "title": "道指高收432點　晶片股多數下跌",
+          "summary_bullets": [
+            "美股在聖誕節前夕交易時間縮短，3大指數收市上升，大型科技股多數向上，中美延長貿易休戰亦帶動市場氣氛。",
+            "Anthropic創上市新高，高見161.87美元，收市升近3%。",
+            "美股在聖誕節假期休市，全星期道指累計升約2%，納指升1.2%，標普500指數升近1.8%，均連升兩星期。"
+          ],
+          "source_hash": "9892546ef6630a2d528d0ec6e496694fa063f405c92e151110fa5a195792f5e3",
+          "is_machine": false
+        },
+        "en": {
+          "title": "It's 432 points of high revenue, and most of the chip stock is down.",
+          "summary_bullets": [
+            "The US share has been reduced in trading time on Christmas Eve, with three major index markets rising, most of the large technology shares going up, and the prolonged US-China trade truce has contributed to the market climate.",
+            "Anthropic has been listed at a new high level of $161.87, and the closing market has risen by almost 3 per cent.",
+            "The United States shares are on holiday for Christmas, and the week-round represents a cumulative increase of approximately 2 per cent, a 1.2 per cent increase, and the Standard 500 index of nearly 1.8 per cent, which is two weeks in a row."
+          ],
+          "source_hash": "9892546ef6630a2d528d0ec6e496694fa063f405c92e151110fa5a195792f5e3",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 173,
+      "title": "英法股市連升6日　本周累升逾2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:30:01Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "英國",
+        "法國"
+      ],
+      "summary_bullets": [
+        "英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。",
+        "英國富時100指數收市報10938點，升30點，升幅近0.3%。",
+        "英法德股市將於聖誕節休市，本星期英股升近2.4%，法股升近2.8%，德股升3.3%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "英法股市連升6日　本周累升逾2%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882783-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d35613f4ea6bc5683787b4686d11b4734d10c606e75d16b515a84a85ca4f3b9b",
+      "translations": {
+        "zh-Hant": {
+          "title": "英法股市連升6日　本週累升逾2%",
+          "summary_bullets": [
+            "英國和法國股市在聖誕節前夕都提早收市，兩者都連升6個交易日。",
+            "英國富時100指數收市報10938點，升30點，升幅近0.3%。",
+            "英法德股市將於聖誕節休市，本星期英股升近2.4%，法股升近2.8%，德股升3.3%。"
+          ],
+          "source_hash": "d35613f4ea6bc5683787b4686d11b4734d10c606e75d16b515a84a85ca4f3b9b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The English-French stock market rose six days ago, and this week it's up over 2%.",
+          "summary_bullets": [
+            "Both the British and French stock markets closed early on Christmas Eve, and both rose six trading days.",
+            "The British FUN 100 index is reported to have been 10938 points, 30 points, or nearly 0.3 per cent.",
+            "The English-German stock market will be on Christmas break, rising by nearly 2.4 per cent this week, the French share by nearly 2.8 per cent and the German share by 3.3 per cent."
+          ],
+          "source_hash": "d35613f4ea6bc5683787b4686d11b4734d10c606e75d16b515a84a85ca4f3b9b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 172,
+      "title": "美元指數偏軟　債息大致持平",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:30:31Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "央行政策"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。",
+        "歐元兌美元升近0.3%，較早時報1.0702美元。",
+        "英鎊兌美元升0.3%，報1.2788美元。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美元指數偏軟　債息大致持平",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882784-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3109f5753a0f60282dc4a245b372586c1530dab327ff3b4f49d9f6173e859cb7",
+      "translations": {
+        "zh-Hant": {
+          "title": "美元指數偏軟　債息大致持平",
+          "summary_bullets": [
+            "節假日期間交投清淡，美元指數偏軟，一度失守106水平，在紐約尾市報106.11，跌幅逾0.2%。",
+            "歐元兌美元升近0.3%，較早時報1.0702美元。",
+            "英鎊兌美元升0.3%，報1.2788美元。"
+          ],
+          "source_hash": "3109f5753a0f60282dc4a245b372586c1530dab327ff3b4f49d9f6173e859cb7",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The dollar index is soft. The debt is roughly flat.",
+          "summary_bullets": [
+            "During the holidays, the United States dollar index was soft, at one point at 106, and the New York End City newspaper, 106.11, fell by more than 0.2 per cent.",
+            "The euro rose by almost 0.3 per cent to the United States dollar, with an earlier report of $1.0702.",
+            "The pound sterling rose by 0.3 per cent to the United States dollar and reported US$1.2788."
+          ],
+          "source_hash": "3109f5753a0f60282dc4a245b372586c1530dab327ff3b4f49d9f6173e859cb7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 171,
+      "title": "美元回軟帶動金價向上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:31:29Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "能源原物料"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "金價上升，受美元走弱帶動。",
+        "現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。",
+        "紐約2月期金收市報3646.7美元，升幅近0.8%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美元回軟帶動金價向上",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882786-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "00632a46deb575deaf30fb36e9d75877aca4ff0d52ebb6f5b434d2b8415f4010",
+      "translations": {
+        "zh-Hant": {
+          "title": "美元回軟帶動金價向上",
+          "summary_bullets": [
+            "金價上升，受美元走弱帶動。",
+            "現貨金在每盎司3600美元以上徘徊，一度升至3662美元水平，升幅逾1%，較早時報3636.52美元，升幅近0.4%。",
+            "紐約2月期金收市報3646.7美元，升幅近0.8%。"
+          ],
+          "source_hash": "00632a46deb575deaf30fb36e9d75877aca4ff0d52ebb6f5b434d2b8415f4010",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The dollar goes back to soft-enabled gold up.",
+          "summary_bullets": [
+            "The price of gold rose, driven by the weakening of the dollar.",
+            "The cash position hovered over $3,600 per ounce, rising to a level of $3662 at one time by more than 1 per cent and, at an earlier time, by $366.52, by nearly 0.4 per cent.",
+            "New York's February deposit report amounted to $3646.7, an increase of nearly 0.8 per cent."
+          ],
+          "source_hash": "00632a46deb575deaf30fb36e9d75877aca4ff0d52ebb6f5b434d2b8415f4010",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 170,
+      "title": "國際油價收市個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-24T22:32:23Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "能源原物料"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "國際油價收市個別發展。",
+        "倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。",
+        "紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "國際油價收市個別發展",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882787-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "42e9ad51f29802eabbc0f7c4d8afca5eb31151df90bf714e41a90981f214e58f",
+      "translations": {
+        "zh-Hant": {
+          "title": "國際油價收市個別發展",
+          "summary_bullets": [
+            "國際油價收市個別發展。",
+            "倫敦布蘭特期油收市報每桶90.8美元，升15美仙，升幅近0.2%。",
+            "紐約期油報每桶80.93美元，跌36美仙，跌幅0.4%。"
+          ],
+          "source_hash": "42e9ad51f29802eabbc0f7c4d8afca5eb31151df90bf714e41a90981f214e58f",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Individual developments in international oil price capture",
+          "summary_bullets": [
+            "International oil prices have grown individually.",
+            "The London Brent Oil Collection Report was $90.8 per barrel, 15 cent centimetres, an increase of nearly 0.2 per cent.",
+            "The New York Oil Bulletin fell by 0.4 per cent at $80.93 per barrel, down by 36 cents."
+          ],
+          "source_hash": "42e9ad51f29802eabbc0f7c4d8afca5eb31151df90bf714e41a90981f214e58f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 168,
+      "title": "Oil Wavers as Hormuz Flows Hold Steady",
+      "url": "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-24T19:38:55Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "West Texas Intermediate futures traded just above $80 a barrel ahead of the Christmas break, having dropped 3.6% in the prior session.",
+        "Trump said this week he had no immediate plan to resume attacks against Iran, and alleged more oil is coming out of the waterway than before the war.",
+        "As well as a firmer US dollar, an unexpected build in US crude stockpiles, and thin activity, the market appears to have read Trump's comments as a \"near-term de-escalation signal,\" said Francesco Tassello, a senior oil shipping analyst at Harbour, a Dubai-based shipbroker."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Wavers as Hormuz Flows Hold Steady",
+          "url": "https://www.rigzone.com/news/wire/oil_wavers_as_hormuz_flows_hold_steady-24-dec-2026-185405-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "198baf29ec335994306b0c7928574d570de443e249857e58ad40777a9121f35a",
+      "translations": {
+        "zh-Hant": {
+          "title": "石油瓦斯作為霍爾木茲流 穩住",
+          "summary_bullets": [
+            "西德克薩斯州中期期貨交易在聖誕節前每桶80美元左右,在上屆交易中下降了3.6%.",
+            "特朗普本週表示,他沒有立即恢復對伊朗的攻擊的計劃,並稱比戰前更多的石油出水道.",
+            "加上更堅固的美元,美國原油儲備的出人意料的積累,以及稀薄的活動,市場似乎把特朗普的評論看成是\"近期降級訊號\",一位以迪拜為基地的船舶經紀人,港內石油航運高階分析師弗朗切斯科·塔塞洛(Francesco Tassello)說."
+          ],
+          "source_hash": "198baf29ec335994306b0c7928574d570de443e249857e58ad40777a9121f35a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Wavers as Hormuz Flows Hold Steady",
+          "summary_bullets": [
+            "West Texas Intermediate futures traded just above $80 a barrel ahead of the Christmas break, having dropped 3.6% in the prior session.",
+            "Trump said this week he had no immediate plan to resume attacks against Iran, and alleged more oil is coming out of the waterway than before the war.",
+            "As well as a firmer US dollar, an unexpected build in US crude stockpiles, and thin activity, the market appears to have read Trump's comments as a \"near-term de-escalation signal,\" said Francesco Tassello, a senior oil shipping analyst at Harbour, a Dubai-based shipbroker."
+          ],
+          "source_hash": "198baf29ec335994306b0c7928574d570de443e249857e58ad40777a9121f35a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.015
       }
     },
     {
@@ -3577,6 +4952,116 @@
         "convergence": 0.0,
         "velocity": 2.9,
         "recency": 0.019
+      }
+    },
+    {
+      "id": 163,
+      "title": "川普：很快會簽署晶片出口管制法案",
+      "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T18:38:34Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "北京",
+        "日本"
+      ],
+      "summary_bullets": [
+        "川普：很快會簽署晶片出口管制法案",
+        "（中央社華盛頓24日綜合外電報導）美國總統川普今天告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。",
+        "這項針對人工智慧（AI）晶片與晶片製造設備的美國新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普：很快會簽署晶片出口管制法案",
+          "url": "https://www.cna.com.tw/news/aopl/202612250004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "24645237a90ca180958510d70404231d70a54997de867e97c89e10913e2f2b47",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普：很快會簽署晶片出口管制法案",
+          "summary_bullets": [
+            "川普：很快會簽署晶片出口管制法案",
+            "（中央社華盛頓24日綜合外電報導）美國總統川普今天告訴國家廣播公司新聞網（NBC News），他將批准加強管制中國取得美國的敏感晶片技術，並將一項全面改革美國出口管制的法案簽署成法。",
+            "這項針對人工智慧（AI）晶片與晶片製造裝置的美國新出口限制一旦簽署生效，預料將加劇華府與北京之間的緊張關係。"
+          ],
+          "source_hash": "24645237a90ca180958510d70404231d70a54997de867e97c89e10913e2f2b47",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump: The chip export control bill will be signed soon",
+          "summary_bullets": [
+            "Trump: The chip export control bill will be signed soon",
+            "United States President Trump told the National Broadcasting Corporation News (NBC News) today that he would approve stronger controls on China’s access to US sensitive chip technology and sign into law a bill to overhaul United States export controls.",
+            "This new United States export restrictions on AI chip and chip manufacturing equipment, once signed, are expected to increase tensions between Washington and Beijing."
+          ],
+          "source_hash": "24645237a90ca180958510d70404231d70a54997de867e97c89e10913e2f2b47",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.015
       }
     },
     {
@@ -7500,6 +8985,126 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 115,
+      "title": "TSMC’s November sales jump as AI chip demand stays strong",
+      "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-10T05:56:26Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "科技股"
+      ],
+      "entities": [
+        "TSMC",
+        "Taiwan",
+        "Taiwan Semiconductor",
+        "Google",
+        "Donald Trump",
+        "Apple",
+        "AMD",
+        "Broadcom",
+        "Qualcomm"
+      ],
+      "summary_bullets": [
+        "Taiwan Semiconductor Manufacturing Co. on Thursday reported November revenue of 561.91 billion New Taiwan dollars ($17 billion), up 63.5% from a year earlier and down 4.3% from the previous month.",
+        "Revenue for the first 11 months of 2026 rose 45.3% from a year earlier to NT$5,047.52 billion, the company said.",
+        "Taiwan's exports surged 44.8% year on year to $92.73 billion in November, the second-highest monthly level on record, according to a Google translation of a statement released Wednesday by the island's Ministry of Finance."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "TSM",
+        "GOOGL",
+        "AAPL",
+        "AMD",
+        "AVGO",
+        "QCOM"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "TSMC’s November sales jump as AI chip demand stays strong",
+          "url": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "60ec79c9d14786ea2db9c5f7943d47d3de518816f51b3285d4e1f63a991a3f27",
+      "translations": {
+        "zh-Hant": {
+          "title": "TSMC11月的銷售躍升,",
+          "summary_bullets": [
+            "臺灣半導體制造公司星期四報道,11月收入為5619.1億新臺灣元(170億美元),比上一年增長63.5%,比上個月下降4.3%。",
+            "該公司說,2026年頭11個月的收入從一年前增加到50 475.2億新元,增長了45.3%。",
+            "臺灣出口每年猛增44.8%,11月達到927.3億美元,創下紀錄的第二高月水平,據島國財政部星期三釋出的一份宣告的谷歌譯出."
+          ],
+          "source_hash": "60ec79c9d14786ea2db9c5f7943d47d3de518816f51b3285d4e1f63a991a3f27",
+          "is_machine": true
+        },
+        "en": {
+          "title": "TSMC’s November sales jump as AI chip demand stays strong",
+          "summary_bullets": [
+            "Taiwan Semiconductor Manufacturing Co. on Thursday reported November revenue of 561.91 billion New Taiwan dollars ($17 billion), up 63.5% from a year earlier and down 4.3% from the previous month.",
+            "Revenue for the first 11 months of 2026 rose 45.3% from a year earlier to NT$5,047.52 billion, the company said.",
+            "Taiwan's exports surged 44.8% year on year to $92.73 billion in November, the second-highest monthly level on record, according to a Google translation of a statement released Wednesday by the island's Ministry of Finance."
+          ],
+          "source_hash": "60ec79c9d14786ea2db9c5f7943d47d3de518816f51b3285d4e1f63a991a3f27",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.013
       }
     },
     {
@@ -12091,6 +13696,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 67,
+      "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
+      "url": "https://www.cna.com.tw/news/aopl/202612240358.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T13:58:58Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "新加坡",
+        "美國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "知名商圈烏節路在平安夜舉辦封街派對，有國際遊客向中央社分享，對於在亞洲「穿短袖過耶誕」感到興奮；商家表示，年末節日期間業績較平日成長約2成。",
+        "新加坡警察部隊在臉書發文表示，為配合在烏節路舉行的平安夜耶誕活動（The Great Christmas Eve Street Party 2026），烏節路部分道路於今天傍晚暫停車輛通行。",
+        "一家義式餐酒館負責人受訪表示，有大型燈飾、商業促銷與完善治安的加持，以及新加坡成熟的觀光接待量能，年末節日期間業績較平日成長約2成，期盼藉由聖誕檔期進一步拉抬消費動能。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240358.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
+          "url": "https://www.cna.com.tw/news/aopl/202612240358.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bdb98038904b6fdbe96bb907ba1a56bf67f45e4459c7ab40c0809c340cf233f1",
+      "translations": {
+        "zh-Hant": {
+          "title": "短袖過耶誕　新加坡封街派對帶動歲末商機",
+          "summary_bullets": [
+            "知名商圈烏節路在平安夜舉辦封街派對，有國際遊客向中央社分享，對於在亞洲「穿短袖過耶誕」感到興奮；商家表示，年末節日期間業績較平日成長約2成。",
+            "新加坡警察部隊在臉書發文表示，為配合在烏節路舉行的平安夜耶誕活動（The Great Christmas Eve Street Party 2026），烏節路部分道路於今天傍晚暫停車輛通行。",
+            "一家義式餐酒館負責人受訪表示，有大型燈飾、商業促銷與完善治安的加持，以及新加坡成熟的觀光接待量能，年末節日期間業績較平日成長約2成，期盼藉由聖誕檔期進一步拉抬消費動能。"
+          ],
+          "source_hash": "bdb98038904b6fdbe96bb907ba1a56bf67f45e4459c7ab40c0809c340cf233f1",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Singapore Street Banner Party is the end of the business.",
+          "summary_bullets": [
+            "In Asia, the \"Christmas Through Short-Sleeve\" is exciting for international tourists who share their stories with the Central Society on Christmas Eve. Businesses indicated that performance during the end of the year was about 20 per cent higher than at the same time.",
+            "In a Facebook post, the Singapore Police Force indicated that, in conjunction with the Christmas Christmas celebrations on Olympus Road (The Great Christmas Eve Street Party 2026), some of the Ulyslav Road roads were suspended in the evening.",
+            "The head of a tavern visited said that Singapore ' s mature tourist service capacity, with large lights, commercial promotion and improved security, had grown by about 20 per cent during the end of the year, and looked forward to further boosting the consumption of kinetic energy through the Christmas period."
+          ],
+          "source_hash": "bdb98038904b6fdbe96bb907ba1a56bf67f45e4459c7ab40c0809c340cf233f1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.013
       }
     },
     {
