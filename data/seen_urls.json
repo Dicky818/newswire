@@ -346,13 +346,27 @@
     "https://www.cna.com.tw/news/aopl/202612270004.aspx": "2026-12-26T20:37:03.407900Z",
     "https://www.cna.com.tw/news/aopl/202612270003.aspx": "2026-12-26T20:37:03.407900Z",
     "https://www.cna.com.tw/news/aopl/202612270002.aspx": "2026-12-26T20:37:03.407900Z",
-    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html": "2026-12-26T20:37:03.407900Z"
+    "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html": "2026-12-26T20:37:03.407900Z",
+    "https://www.bbc.co.uk/news/articles/cw5yy4l24873o": "2026-12-27T00:00:10.247061Z",
+    "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss": "2026-12-27T00:00:10.247061Z",
+    "https://www.cna.com.tw/news/aopl/202612270011.aspx": "2026-12-27T00:00:10.247061Z",
+    "https://www.cna.com.tw/news/aopl/202612270010.aspx": "2026-12-27T00:00:10.247061Z",
+    "https://www.cna.com.tw/news/aopl/202612270009.aspx": "2026-12-27T00:00:10.247061Z",
+    "https://www.cna.com.tw/news/aopl/202612270008.aspx": "2026-12-27T00:00:10.247061Z",
+    "https://www.cna.com.tw/news/aopl/202612270007.aspx": "2026-12-27T00:00:10.247061Z",
+    "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html": "2026-12-27T00:00:10.247061Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2da9-CiDoBBMFXRiHTHI1plusAkK0myY\""
+      "etag": "W/\"2da9-0ZwvM12PasCugF/oknY7AqqiM2Y\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -362,83 +376,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "etag": "\"483a-6638f4f058691\"",
-      "last_modified": "Sat, 26 Dec 2026 20:30:17 GMT"
+      "etag": "\"483a-66391f793ce6b\"",
+      "last_modified": "Sat, 26 Dec 2026 23:40:35 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
       "etag": "\"3647f3478e91dd1:0\"",
       "last_modified": "Mon, 21 Dec 2026 21:00:16 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-7dfa46df\""
+      "etag": "\"myra-7e0d80a0\""
     },
     "bbc-world": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "etag": "W/\"b6d5713c4d6bb933b2546cab2c84c84f\"",
-      "last_modified": "Sat, 26 Dec 2026 20:30:14 GMT"
+      "etag": "W/\"8b45c3da7461f57d4e0120519160a13e\"",
+      "last_modified": "Sat, 26 Dec 2026 23:51:00 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "last_modified": "Sat, 26 Dec 2026 19:42:25 GMT"
+      "last_modified": "Sat, 26 Dec 2026 22:52:09 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
       "etag": "\"c8187fbab6f211331af72e9c2f3d06c9\"",
       "last_modified": "Fri, 25 Dec 2026 11:00:28 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
       "last_modified": "Sat, 26 Dec 2026 17:55:27 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0,
-      "etag": "\"c02b-6638f4fc9a5cf\"",
-      "last_modified": "Sat, 26 Dec 2026 20:30:30 GMT"
+      "etag": "\"c02b-66391f6d41816\"",
+      "last_modified": "Sat, 26 Dec 2026 23:40:22 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2026-12-26T20:37:03.407900Z",
+      "last_fetched_at": "2026-12-27T00:00:10.247061Z",
       "consecutive_failures": 0
     }
   }

@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total": 96,
+  "total": 110,
   "items": [
     {
       "id": 218,
@@ -4363,6 +4363,110 @@
       }
     },
     {
+      "id": 93,
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-11T12:54:29Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Cornell University"
+      ],
+      "summary_bullets": [
+        "AI beats humans at creative writing but has one surprising weakness",
+        "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity.",
+        "Instead, recognizing and taking advantage of the differences between human and artificial intelligence could help society foster creativity and preserve diversity as AI becomes more deeply integrated into everyday life."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI beats humans at creative writing but has one surprising weakness",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dea1ac198b17018ec27017f7c75706df0eeeea40eac0faecaed90b74c1262886",
+      "translations": {
+        "zh-Hant": {
+          "title": "AI在創作方面戰勝了人類 但有一個令人驚訝的弱點",
+          "summary_bullets": [
+            "AI在創作方面戰勝了人類 但有一個令人驚訝的弱點",
+            "科學家們發現人類和AI為創造任務帶來了驚人的補充力量,AI增強了想象力,人類也維護了多樣性.",
+            "相反,隨著AI更深入地融入日常生活,承認和利用人與人工智慧之間的差異,可以幫助社會培養創造力並維護多樣性."
+          ],
+          "source_hash": "dea1ac198b17018ec27017f7c75706df0eeeea40eac0faecaed90b74c1262886",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI beats humans at creative writing but has one surprising weakness",
+          "summary_bullets": [
+            "AI beats humans at creative writing but has one surprising weakness",
+            "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity.",
+            "Instead, recognizing and taking advantage of the differences between human and artificial intelligence could help society foster creativity and preserve diversity as AI becomes more deeply integrated into everyday life."
+          ],
+          "source_hash": "dea1ac198b17018ec27017f7c75706df0eeeea40eac0faecaed90b74c1262886",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
       "id": 92,
       "title": "Scientists give robots glowing skin that lights up with every move",
       "url": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
@@ -4468,6 +4572,318 @@
       }
     },
     {
+      "id": 91,
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-15T13:24:02Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "AI could help prevent rheumatoid arthritis before the pain begins",
+        "Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease.",
+        "One promising approach is machine learning, a branch of artificial intelligence that uses computational models to recognize patterns and relationships within large datasets."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cd1b45f6ceee475e08dc0fb268f8e39f0a5c9acd723b56e42068b53d36d8037b",
+      "translations": {
+        "zh-Hant": {
+          "title": "AI可以在疼痛開始前幫助預防風溼性關節炎",
+          "summary_bullets": [
+            "AI可以在疼痛開始前幫助預防風溼性關節炎",
+            "研究者希望人工智慧能夠將這些訊號連線起來,以預測誰最有可能發展出這種疾病.",
+            "一種有希望的方法是機器學習,是人工智慧的一個分支,它利用計算模型來識別大資料集內的規律和關係."
+          ],
+          "source_hash": "cd1b45f6ceee475e08dc0fb268f8e39f0a5c9acd723b56e42068b53d36d8037b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+          "summary_bullets": [
+            "AI could help prevent rheumatoid arthritis before the pain begins",
+            "Researchers hope artificial intelligence can connect these signals to predict who is most likely to develop the disease.",
+            "One promising approach is machine learning, a branch of artificial intelligence that uses computational models to recognize patterns and relationships within large datasets."
+          ],
+          "source_hash": "cd1b45f6ceee475e08dc0fb268f8e39f0a5c9acd723b56e42068b53d36d8037b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
+      "id": 90,
+      "title": "Tiny wires that outperform copper could revolutionize computer chips",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-14T11:31:17Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "工業金屬"
+      ],
+      "entities": [
+        "Stanford University",
+        "Precourt Institute",
+        "Stanford Institute"
+      ],
+      "summary_bullets": [
+        "Tiny wires that outperform copper could revolutionize computer chips",
+        "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.",
+        "A computer chip no larger than a postage stamp can contain up to 100 kilometers (62 miles) of copper wiring, linking billions of transistors and other electronic components."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e209c982213af663ef7bec0a748719caee3c6fc35c94ed5be8a337973a61d270",
+      "translations": {
+        "zh-Hant": {
+          "title": "超過銅的微小電線 可以使電腦晶片發生革命性改變",
+          "summary_bullets": [
+            "超過銅的微小電線 可以使電腦晶片發生革命性改變",
+            "斯坦福研究者發現,磷化ium在收縮時會更能進行電活,無視傳統銅接線的侷限性.",
+            "一個不超過郵戳的計算機晶片可以包含高達100公里(62英里)的銅接線,將數十億個電晶體和其他電子部件連線起來."
+          ],
+          "source_hash": "e209c982213af663ef7bec0a748719caee3c6fc35c94ed5be8a337973a61d270",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tiny wires that outperform copper could revolutionize computer chips",
+          "summary_bullets": [
+            "Tiny wires that outperform copper could revolutionize computer chips",
+            "Stanford researchers have discovered that niobium phosphide becomes better at conducting electricity as it shrinks, defying the limitations of conventional copper wiring.",
+            "A computer chip no larger than a postage stamp can contain up to 100 kilometers (62 miles) of copper wiring, linking billions of transistors and other electronic components."
+          ],
+          "source_hash": "e209c982213af663ef7bec0a748719caee3c6fc35c94ed5be8a337973a61d270",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
+      "id": 89,
+      "title": "Your voice may reveal how fast your brain and body are aging",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-18T10:47:39Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Global Brain Health Institute"
+      ],
+      "summary_bullets": [
+        "Your voice may reveal how fast your brain and body are aging",
+        "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+        "Published in the leading international journal Science Advances, the study introduces a \"speech clock\" that uses machine learning to estimate a person's chronological age by examining hundreds of characteristics of their speech."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f0e563ccc17c90f05f3365ef9b6fd85689bd9d9b20d7e0cc547077766dd28e1",
+      "translations": {
+        "zh-Hant": {
+          "title": "你的聲音可能揭示你的大腦和身體老化的速度",
+          "summary_bullets": [
+            "你的聲音可能揭示你的大腦和身體老化的速度",
+            "科學家們開發出一個人工智慧動力的\"說話鍾\",揭示出有關生物衰老,腦健康和痴呆症的出人意料的線索.",
+            "該研究發表於主要的國際期刊\"科學進步\"(Science Advances)上,引入了\"相聲鍾\",用機器學習來透過檢查一個人的說話的上百個特徵來估計一個人的時間年齡."
+          ],
+          "source_hash": "0f0e563ccc17c90f05f3365ef9b6fd85689bd9d9b20d7e0cc547077766dd28e1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Your voice may reveal how fast your brain and body are aging",
+          "summary_bullets": [
+            "Your voice may reveal how fast your brain and body are aging",
+            "Scientists have developed an AI-powered “speech clock” that reveals surprising clues about biological aging, brain health, and dementia.",
+            "Published in the leading international journal Science Advances, the study introduces a \"speech clock\" that uses machine learning to estimate a person's chronological age by examining hundreds of characteristics of their speech."
+          ],
+          "source_hash": "0f0e563ccc17c90f05f3365ef9b6fd85689bd9d9b20d7e0cc547077766dd28e1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
       "id": 88,
       "title": "A 72-year-old invention could unlock more powerful quantum computers",
       "url": "https://www.sciencedaily.com/releases/2026/12/261215010444.htm",
@@ -4570,6 +4986,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 86,
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-22T03:47:23Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "McGill University"
+      ],
+      "summary_bullets": [
+        "This bacteria-powered computer gets more powerful as it grows",
+        "The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+        "The technology could have applications in encryption, molecular biology, and artificial intelligence (AI)."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "875638d0b716c607591c6187350a61b0681ab0d33f7d40ef87de2ad9cf7f204a",
+      "translations": {
+        "zh-Hant": {
+          "title": "這種細菌驅動的計算機隨著生長而變得更加強大",
+          "summary_bullets": [
+            "這種細菌驅動的計算機隨著生長而變得更加強大",
+            "這一突破有助於解決人工智慧、加密和分子生物學等極為複雜的問題。",
+            "該技術可以在加密、分子生物學和人工智慧領域得到應用(AI)。"
+          ],
+          "source_hash": "875638d0b716c607591c6187350a61b0681ab0d33f7d40ef87de2ad9cf7f204a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "This bacteria-powered computer gets more powerful as it grows",
+          "summary_bullets": [
+            "This bacteria-powered computer gets more powerful as it grows",
+            "The breakthrough could help tackle extraordinarily complex problems in artificial intelligence, encryption, and molecular biology.",
+            "The technology could have applications in encryption, molecular biology, and artificial intelligence (AI)."
+          ],
+          "source_hash": "875638d0b716c607591c6187350a61b0681ab0d33f7d40ef87de2ad9cf7f204a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -4774,6 +5295,108 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 82,
+      "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+      "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T18:30:32Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like “putting treacle rather than oil into a machine.”",
+        "Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
+        "Clarke noted that complaints written by AI often make claims that the claimants themselves “cannot explain.”"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "url": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5b7f2620433793fb7acf0c9e290677b410ae3c8c3261965c1eedd779b12c8ade",
+      "translations": {
+        "en": {
+          "title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
+          "summary_bullets": [
+            "AI-powered complaints to the Employment Tribunals in England and Wales have surged so dramatically that Judge Barry Clarke, President of the Tribunals, said this week that the situation is like “putting treacle rather than oil into a machine.”",
+            "Clarke and his fellow judges are drowning in a sea of words, as the AI word machines spout new prose faster than judges can read it.",
+            "Clarke noted that complaints written by AI often make claims that the claimants themselves “cannot explain.”"
+          ],
+          "source_hash": "5b7f2620433793fb7acf0c9e290677b410ae3c8c3261965c1eedd779b12c8ade",
+          "is_machine": false
+        },
+        "zh-Hant": {
+          "title": "\"避免美國主義\":在AI抱怨中溺水,英國法官建議更好的誘因.",
+          "summary_bullets": [
+            "AI向英格蘭和威爾士就業法庭提出的強力投訴如此猛增,以至於這兩個法庭庭長巴里·克拉克法官本週說,情況就像“把絆腳石而不是油塞進機器裡”。",
+            "克拉克和他的同行評委們正在沉溺於一股詞海中,因為AI單詞機比評委們能讀得更快地噴出新的流言.",
+            "Clarke指出,大赦國際撰寫的申訴常常聲稱,申訴人自己“無法解釋”。"
+          ],
+          "source_hash": "5b7f2620433793fb7acf0c9e290677b410ae3c8c3261965c1eedd779b12c8ade",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -5417,6 +6040,108 @@
         "convergence": 0.0,
         "velocity": 7.4,
         "recency": 0.066
+      }
+    },
+    {
+      "id": 73,
+      "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+      "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T11:29:42Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社伊斯蘭馬巴德24日綜合外電報導）地方當局發言人表示，巴基斯坦西北部開柏普赫圖瓦省一場葬禮今天發生自殺炸彈攻擊，死亡人數增至27人，另外有37人受傷。",
+        "法新社報導，開柏普赫圖赫瓦省（Khyber Pakhtunkhwa）政府發言人畢魯（Samar Bilour）表示，爆炸發生在開柏地區（Khyber district），造成37人受傷。",
+        "當地緊急應變單位發言人費齊（Bilal Ahmed Faizi）指出，爆炸發生時民眾正在進行葬禮祈禱。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+          "url": "https://www.cna.com.tw/news/aopl/202612240325.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "12230a2b88b52074af0bd3538c747cc38b9d9dd36e9812ef5ceb73c70b175c00",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴基斯坦自殺炸彈攻擊增至27死　另37人受傷",
+          "summary_bullets": [
+            "（中央社伊斯蘭馬巴德24日綜合外電報導）地方當局發言人表示，巴基斯坦西北部開柏普赫圖瓦省一場葬禮今天發生自殺炸彈攻擊，死亡人數增至27人，另外有37人受傷。",
+            "法新社報導，開柏普赫圖赫瓦省（Khyber Pakhtunkhwa）政府發言人畢魯（Samar Bilour）表示，爆炸發生在開柏地區（Khyber district），造成37人受傷。",
+            "當地緊急應變單位發言人費齊（Bilal Ahmed Faizi）指出，爆炸發生時民眾正在進行葬禮祈禱。"
+          ],
+          "source_hash": "12230a2b88b52074af0bd3538c747cc38b9d9dd36e9812ef5ceb73c70b175c00",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Pakistan's suicide bombing has increased to 27 dead and 37 wounded.",
+          "summary_bullets": [
+            "According to a local authority spokesperson (Central Society Islamic Marbad 24 Consolidated Extraterrestrial Report), a suicide bomb attack on a funeral today in Caperkhtwa province in north-western Pakistan increased to 27 deaths and 37 others were injured.",
+            "Agence France Presse reported that Samar Bilour, a government spokesman in Khyber Pakhtunkhwa province, had stated that the explosion had occurred in Khyber district, injuring 37 people.",
+            "The spokesperson for the local emergency response unit, Bilal Ahmed Faizi, stated that people were praying for a funeral at the time of the explosion."
+          ],
+          "source_hash": "12230a2b88b52074af0bd3538c747cc38b9d9dd36e9812ef5ceb73c70b175c00",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -6318,6 +7043,108 @@
       }
     },
     {
+      "id": 62,
+      "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+      "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T15:00:34Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "An explosion southwest of the Syrian capital has killed at least three people and injured seven others, according to Syria’s Ministry of Health.",
+        "The explosion occurred “in a taxi” in the Mezzeh district, Syria’s Internal Security Forces (ISF) said in a statement.",
+        "Syria has frequently been hit by attacks against civilians and security forces since the fall of former President Bashar al-Assad in December 2024, and ensuring security remains a key challenge for the new authorities."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+          "url": "https://www.aljazeera.com/news/2026/12/24/several-injured-in-car-explosion-in-the-syrias-damascus?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7836a631e6483e39f95433b6fde92b4a70873b292cd2c7d677388e65530cb42c",
+      "translations": {
+        "zh-Hant": {
+          "title": "敘利亞大馬士革發生汽車爆炸,3人死亡,7人受傷",
+          "summary_bullets": [
+            "據敘利亞衛生部稱,敘利亞首都西南方向的一起爆炸已造成至少3人死亡並有7人受傷。",
+            "爆炸發生在Mezzeh區,敘利亞國內治安部隊在一份宣告中說。",
+            "自前總統巴沙爾·阿薩德於2024年12月倒臺以來,敘利亞經常被襲擊平民和安全部隊,確保安全仍然是新當局面臨的主要挑戰。"
+          ],
+          "source_hash": "7836a631e6483e39f95433b6fde92b4a70873b292cd2c7d677388e65530cb42c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Three killed, seven injured in car explosion in Syria’s Damascus",
+          "summary_bullets": [
+            "An explosion southwest of the Syrian capital has killed at least three people and injured seven others, according to Syria’s Ministry of Health.",
+            "The explosion occurred “in a taxi” in the Mezzeh district, Syria’s Internal Security Forces (ISF) said in a statement.",
+            "Syria has frequently been hit by attacks against civilians and security forces since the fall of former President Bashar al-Assad in December 2024, and ensuring security remains a key challenge for the new authorities."
+          ],
+          "source_hash": "7836a631e6483e39f95433b6fde92b4a70873b292cd2c7d677388e65530cb42c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
       "id": 60,
       "title": "Why is Ethiopia demanding Egypt pay $22.5bn for Nile water projects?",
       "url": "https://www.aljazeera.com/news/2026/12/24/why-is-ethiopia-demanding-egypt-pay-22-5bn-for-nile-water-projects?traffic_source=rss",
@@ -6635,6 +7462,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.175
+      }
+    },
+    {
+      "id": 57,
+      "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+      "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T13:38:37Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "The mother of Henry Nowak's killer has been refused permission by a senior judge to challenge her impending deportation to India.",
+        "Kaur was freed from her sentence on 8 December under the government's early release scheme, and the following day was refused bail after a judge ruled her removal was \"imminent\".",
+        "Prime Minister Andy Burnham has said the government will do \"everything in our power\" to ensure she is deported."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+          "url": "https://www.bbc.co.uk/news/articles/crd66qdx25e7o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a2a61cc165880df841986755a075ee79540dffafb04c7c006b70ccd723a7147f",
+      "translations": {
+        "zh-Hant": {
+          "title": "殺害亨利·諾瓦克的母親拒絕了驅逐上訴",
+          "summary_bullets": [
+            "殺害亨利·諾瓦克的母親被一名高階法官拒絕,以質疑她即將被驅逐到印度.",
+            "考爾於12月8日根據政府的提前釋放計劃從她的刑期中解脫出來,第二天在法官裁定她被遣送出境\"迫在眉睫\"後被拒絕保釋.",
+            "總理安迪·伯納姆表示,政府會\"盡我們所能\"確保她被驅逐."
+          ],
+          "source_hash": "a2a61cc165880df841986755a075ee79540dffafb04c7c006b70ccd723a7147f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Mother of Henry Nowak's killer refused major deportation appeal",
+          "summary_bullets": [
+            "The mother of Henry Nowak's killer has been refused permission by a senior judge to challenge her impending deportation to India.",
+            "Kaur was freed from her sentence on 8 December under the government's early release scheme, and the following day was refused bail after a judge ruled her removal was \"imminent\".",
+            "Prime Minister Andy Burnham has said the government will do \"everything in our power\" to ensure she is deported."
+          ],
+          "source_hash": "a2a61cc165880df841986755a075ee79540dffafb04c7c006b70ccd723a7147f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -7564,6 +8495,110 @@
       }
     },
     {
+      "id": 46,
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:35:23Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "South African police have launched a double murder inquiry after prominent Zimbabwean political activist Rutendo Matinyarare was shot dead alongside another man near the capital, Pretoria.",
+        "Matinyarare, 40, made his career as a vocal supporter of Zimbabwe's ruling Zanu-PF party and campaigned for the lifting of US and EU sanctions, though he had become more critical of the government of late.",
+        "After Emmerson Mnangagwa took over as president in 2017, Matinyarare founded Zimbabweans Unite Against US War Sanctions and later became chairman of the Zimbabwe Anti-Sanctions Movement, which was registered in South Africa in 2021."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "52eadeef88955c8b15da24f93d46ad56158a195a81b77d19ed2a300481614a4a",
+      "translations": {
+        "zh-Hant": {
+          "title": "辛巴威著名反制裁活動人士在南非被槍殺",
+          "summary_bullets": [
+            "南非警方在辛巴威著名政治活動家Rutendo Matinyarare被槍殺後,",
+            "40歲的馬蒂尼亞拉雷以辛巴威執政的扎努-PF黨的聲名狼藉的支持者身份,併發起取消美國和歐盟制裁的運動,儘管他最近對政府更加持批評態度.",
+            "2017年埃默森·姆南加格瓦接任總統後,馬蒂尼亞拉雷成立了辛巴威聯合抗美援朝戰爭制裁組織,後出任辛巴威反制裁運動會長,2021年在南非註冊."
+          ],
+          "source_hash": "52eadeef88955c8b15da24f93d46ad56158a195a81b77d19ed2a300481614a4a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+          "summary_bullets": [
+            "South African police have launched a double murder inquiry after prominent Zimbabwean political activist Rutendo Matinyarare was shot dead alongside another man near the capital, Pretoria.",
+            "Matinyarare, 40, made his career as a vocal supporter of Zimbabwe's ruling Zanu-PF party and campaigned for the lifting of US and EU sanctions, though he had become more critical of the government of late.",
+            "After Emmerson Mnangagwa took over as president in 2017, Matinyarare founded Zimbabweans Unite Against US War Sanctions and later became chairman of the Zimbabwe Anti-Sanctions Movement, which was registered in South Africa in 2021."
+          ],
+          "source_hash": "52eadeef88955c8b15da24f93d46ad56158a195a81b77d19ed2a300481614a4a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
       "id": 45,
       "title": "Australian mainland set for first white Christmas in 20 years",
       "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo",
@@ -7651,6 +8686,108 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.175
+      }
+    },
+    {
+      "id": 44,
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T14:22:48Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Nasa has leaned into the festive spirit by sharing an image of a cluster of young stars shaped like a twinkling Christmas tree about 2,500 light-years from Earth.",
+        "The cosmic formation is made up of interstellar gas and dust in the region NGC 2264 - otherwise known as the Christmas Tree Star Cluster - in the constellation Monoceros (the Unicorn), which is part of the Milky Way galaxy.",
+        "Nasa used a technique known as \"false colour\" to reveal the tree-shaped interstellar gas and dust surrounding the stars."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0978333c268aa8d2cf9ad50641025c56bb05955e6c9da0cc138f2c1d2769f4fd",
+      "translations": {
+        "zh-Hant": {
+          "title": "Nasa分享聖誕樹星團在節日前夕的相片",
+          "summary_bullets": [
+            "Nasa透過分享一組年輕恆星的影像, 以示他們與地球約相距2500光年的聖誕樹相仿。",
+            "宇宙形成由星際氣體和塵埃組成,位於星座摩諾塞羅斯(即獨角獸)中,屬於銀河系的一部分NGC 2264-又稱\"聖誕樹之星群\".",
+            "納薩用一種被稱作\"假相相\"(false color)的技術來揭示環繞恆星的樹形星際氣體和塵埃."
+          ],
+          "source_hash": "0978333c268aa8d2cf9ad50641025c56bb05955e6c9da0cc138f2c1d2769f4fd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+          "summary_bullets": [
+            "Nasa has leaned into the festive spirit by sharing an image of a cluster of young stars shaped like a twinkling Christmas tree about 2,500 light-years from Earth.",
+            "The cosmic formation is made up of interstellar gas and dust in the region NGC 2264 - otherwise known as the Christmas Tree Star Cluster - in the constellation Monoceros (the Unicorn), which is part of the Milky Way galaxy.",
+            "Nasa used a technique known as \"false colour\" to reveal the tree-shaped interstellar gas and dust surrounding the stars."
+          ],
+          "source_hash": "0978333c268aa8d2cf9ad50641025c56bb05955e6c9da0cc138f2c1d2769f4fd",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -7742,6 +8879,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.217
+      }
+    },
+    {
+      "id": 42,
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T15:31:12Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Asif Ali",
+        "Faisal Karim"
+      ],
+      "summary_bullets": [
+        "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.",
+        "Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.",
+        "Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ab193fcfa6f32379e9c75b1665d16f81a07688130c8910ac5f477febdb75e0a7",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴基斯坦葬禮上至少有19人被自殺式炸彈炸死",
+          "summary_bullets": [
+            "巴基斯坦西北部的一場葬禮上發生了一起自殺式爆炸事件,至少造成19人死亡,50多人受傷,官員說.",
+            "巴基斯坦總統阿西夫·阿里·扎爾達里星期四在一份宣告中譴責了這次襲擊,向遇難者家屬表示慰問並祝願傷者迅速康復。",
+            "巴基斯坦國營電臺報道,總理謝巴茲·謝里夫指示當局確保向傷員提供儘可能最好的醫療,並下令對事件進行詳細調查。"
+          ],
+          "source_hash": "ab193fcfa6f32379e9c75b1665d16f81a07688130c8910ac5f477febdb75e0a7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+          "summary_bullets": [
+            "A suicide bombing at a funeral in northwest Pakistan has killed at least 19 people and wounded more than 50 others, officials say.",
+            "Pakistan President Asif Ali Zardari condemned the attack in a statement on Thursday, offering his condolences to the families of those killed and wishing a speedy recovering to the injured.",
+            "Prime Minister Shehbaz Sharif was reported by the state-run Radio Pakistan as directing authorities to ensure the best possible medical treatment was provided to the injured, as well as ordering for a detailed probe into the incident."
+          ],
+          "source_hash": "ab193fcfa6f32379e9c75b1665d16f81a07688130c8910ac5f477febdb75e0a7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
@@ -7855,6 +9097,214 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.09
+      }
+    },
+    {
+      "id": 37,
+      "title": "Monetary policy decisions",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-17T13:15:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The energy shock that started in March has proved more persistent over recent months.",
+        "The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.",
+        "In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Monetary policy decisions",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "29ed5b87f88ecbc91e3a78123308e22a9e8d555d338160016cd610eea45ae3de",
+      "translations": {
+        "zh-Hant": {
+          "title": "貨幣政策決定",
+          "summary_bullets": [
+            "3月份開始的能源衝擊在最近幾個月中更加持久。",
+            "理事會致力於制定貨幣政策,以確保中期通貨膨脹率穩定在2%的目標上。",
+            "特別是,理事會的利率決定將基於其對通貨膨脹前景及其風險的評估,並參照即將收到的經濟和金融資料,以及基本通貨膨脹的動態和貨幣政策傳播的力度。"
+          ],
+          "source_hash": "29ed5b87f88ecbc91e3a78123308e22a9e8d555d338160016cd610eea45ae3de",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Monetary policy decisions",
+          "summary_bullets": [
+            "The energy shock that started in March has proved more persistent over recent months.",
+            "The Governing Council is committed to setting monetary policy to ensure that inflation stabilises at its 2% target in the medium term.",
+            "In particular, the Governing Council’s interest rate decisions will be based on its assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission."
+          ],
+          "source_hash": "29ed5b87f88ecbc91e3a78123308e22a9e8d555d338160016cd610eea45ae3de",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
+      }
+    },
+    {
+      "id": 32,
+      "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-21T11:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "European Central Bank"
+      ],
+      "summary_bullets": [
+        "The European Central Bank (ECB) today published its updated macroprudential policy strategy for the banking sector, drawing on the experience gained since 2014 when the ECB assumed macroprudential responsibilities for capital-based measures.",
+        "The primary objective of the updated strategy is to ensure that the banking sector remains sufficiently resilient to systemic risks and continues providing credit to households and firms when systemic shocks materialise.",
+        "The updated strategy also describes practices that are shared among many national authorities for the implementation of borrower-based measures for housing loans, such as limits linked to borrowers’ income or the value of the property securing a loan."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221_1~3342f1c4a1.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T04:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e91ba4f47ef797d48e05ea199c6dc67953476d317cd5f784ebac17cd44a9dc08",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲央行更新銀行部門的宏觀審慎政策戰略,重點是建立可釋放資本緩衝",
+          "summary_bullets": [
+            "歐洲中央銀行(ECB)今天公佈了其更新的銀行部門宏觀審慎政策戰略,借鑑了2014年歐洲央行承擔基於資本措施的宏觀審慎責任以來取得的經驗。",
+            "最新戰略的主要目標是確保銀行部門對系統風險保持足夠的復原力,並在系統衝擊發生時繼續向家庭和公司提供信貸。",
+            "最新戰略還介紹了許多國家當局在執行以借款人為基礎的住房貸款措施方面共有的做法,例如與借款人的收入或獲得貸款的財產價值掛鉤的限制。"
+          ],
+          "source_hash": "e91ba4f47ef797d48e05ea199c6dc67953476d317cd5f784ebac17cd44a9dc08",
+          "is_machine": true
+        },
+        "en": {
+          "title": "ECB updates macroprudential policy strategy for banking sector focusing on build-up of releasable capital buffers",
+          "summary_bullets": [
+            "The European Central Bank (ECB) today published its updated macroprudential policy strategy for the banking sector, drawing on the experience gained since 2014 when the ECB assumed macroprudential responsibilities for capital-based measures.",
+            "The primary objective of the updated strategy is to ensure that the banking sector remains sufficiently resilient to systemic risks and continues providing credit to households and firms when systemic shocks materialise.",
+            "The updated strategy also describes practices that are shared among many national authorities for the implementation of borrower-based measures for housing loans, such as limits linked to borrowers’ income or the value of the property securing a loan."
+          ],
+          "source_hash": "e91ba4f47ef797d48e05ea199c6dc67953476d317cd5f784ebac17cd44a9dc08",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.044
       }
     },
     {
