@@ -377,13 +377,33 @@
     "https://www.cna.com.tw/news/aopl/202612270043.aspx": "2026-12-27T05:08:05.967649Z",
     "https://www.cna.com.tw/news/aopl/202612270040.aspx": "2026-12-27T05:08:05.967649Z",
     "https://www.cna.com.tw/news/aopl/202612270037.aspx": "2026-12-27T05:08:05.967649Z",
-    "https://www.cna.com.tw/news/aopl/202612270036.aspx": "2026-12-27T05:08:05.967649Z"
+    "https://www.cna.com.tw/news/aopl/202612270036.aspx": "2026-12-27T05:08:05.967649Z",
+    "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-launches-wave-of-attacks-on-eastern-lebanons-bekaa-valley?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/news/2026/12/27/gaza-doctor-abu-safia-completes-two-years-in-israeli-detention-all-to-know?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/news/2026/12/27/yemen-govt-forces-launch-air-raids-on-houthi-targets-in-several-provinces?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/news/2026/12/27/israel-kills-hezbollah-commander-lebanon-protests-suspended-what-we-know?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270155.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270152.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270150.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270145.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270142.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270141.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270139.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270138.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270120.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.cna.com.tw/news/aopl/202612270117.aspx": "2026-12-27T11:44:37.464740Z",
+    "https://www.rigzone.com/news/wire/former_bp_ceo_joins_mercuria_as_chair-27-dec-2026-185404-article/?rss=true": "2026-12-27T11:44:37.464740Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2da9-Ks3WLXzj/w58NI78VHp/PK5+KlM\""
+      "etag": "W/\"2d92-ahgRQ2K6CFBIXgOoBUi5JoMlMlw\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -393,83 +413,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "etag": "\"483a-6639674553a55\"",
-      "last_modified": "Sun, 27 Dec 2026 05:01:48 GMT"
+      "etag": "\"483a-6639c06a3c4be\"",
+      "last_modified": "Sun, 27 Dec 2026 11:40:37 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
       "etag": "\"3647f3478e91dd1:0\"",
       "last_modified": "Mon, 21 Dec 2026 21:00:16 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-7e310fbd\""
+      "etag": "\"myra-7e63a485\""
     },
     "bbc-world": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "etag": "W/\"b937cc823aac47da4dc0c6910d0bb231\"",
-      "last_modified": "Sun, 27 Dec 2026 04:51:34 GMT"
+      "etag": "W/\"299cf724a30d96dc374700a529aae113\"",
+      "last_modified": "Sun, 27 Dec 2026 11:16:44 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "last_modified": "Sun, 27 Dec 2026 04:51:53 GMT"
+      "last_modified": "Sun, 27 Dec 2026 11:25:44 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
       "etag": "\"c8187fbab6f211331af72e9c2f3d06c9\"",
       "last_modified": "Fri, 25 Dec 2026 11:00:28 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
       "last_modified": "Sat, 26 Dec 2026 17:55:27 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0,
-      "etag": "\"b894-6639673a1c8a3\"",
-      "last_modified": "Sun, 27 Dec 2026 05:01:36 GMT"
+      "etag": "\"b894-6639c0739afcf\"",
+      "last_modified": "Sun, 27 Dec 2026 11:40:47 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2026-12-27T05:08:05.967649Z",
+      "last_fetched_at": "2026-12-27T11:44:37.464740Z",
       "consecutive_failures": 0
     }
   }

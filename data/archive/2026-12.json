@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total": 127,
+  "total": 147,
   "items": [
     {
       "id": 218,
@@ -3722,6 +3722,235 @@
       }
     },
     {
+      "id": 144,
+      "title": "US Expects $45B LNG Sales to Europe Long Term",
+      "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:24:44Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United States",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "US Expects $45B LNG Sales to Europe Long Term",
+        "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+        "White is set to announce the plans in the coming days, along with Washington's bid to replace Novatek PJSC, which currently handles Russian LNG shipments at a terminal in Belgium."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US Expects $45B LNG Sales to Europe Long Term",
+          "url": "https://www.rigzone.com/news/wire/us_expects_45b_lng_sales_to_europe_long_term-24-dec-2026-185401-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "50c43c10504dcdbb0828005bc0a6517db532810532cea5682c7fac44466dcebc",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國預計向歐洲長期銷售45B LNG",
+          "summary_bullets": [
+            "美國預計向歐洲長期銷售45B LNG",
+            "美國預計在未來13年向歐洲出售價值450億美元的液化天然氣,",
+            "懷特計劃在未來幾天內宣佈計劃,同時華盛頓公司也出價更換目前在比利時一個航站樓處理俄羅斯LNG貨運的Novatek PJSC."
+          ],
+          "source_hash": "50c43c10504dcdbb0828005bc0a6517db532810532cea5682c7fac44466dcebc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US Expects $45B LNG Sales to Europe Long Term",
+          "summary_bullets": [
+            "US Expects $45B LNG Sales to Europe Long Term",
+            "The US expects to sell $45 billion worth of liquefied natural gas to Europe over the next 13 years as an upcoming ban on Russian supplies creates opportunities for American exporters, the Financial Times reported.",
+            "White is set to announce the plans in the coming days, along with Washington's bid to replace Novatek PJSC, which currently handles Russian LNG shipments at a terminal in Belgium."
+          ],
+          "source_hash": "50c43c10504dcdbb0828005bc0a6517db532810532cea5682c7fac44466dcebc",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 143,
+      "title": "These Zombie Energy Projects Are Rising From the Dead",
+      "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-24T18:00:00Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "貴金屬"
+      ],
+      "entities": [
+        "United Kingdom",
+        "United States",
+        "Iran",
+        "European Commission",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Over the course of the global clean energy transition, we’ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen.",
+        "CCS has garnered major attention as a potential method of reducing emissions from the oil and gas industry by capturing greenhouse gases and burying them underground.",
+        "The approach has had major government backing as well as private sector enthusiasm, while many energy and environmental experts have vocally dismissed it as blatant greenwashing, allowing Big Oil to make decarbonization claims while continuing to pump as much oil and gas out of the ground as ever."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "These Zombie Energy Projects Are Rising From the Dead",
+          "url": "https://oilprice.com/Energy/Energy-General/These-Zombie-Energy-Projects-Are-Rising-From-the-Dead.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "14e53c50580c592d6d056fa0b776d08171a101ab32d2e35b18d1a1ff1fcb0b90",
+      "translations": {
+        "zh-Hant": {
+          "title": "這些殭屍能源專案正在從死亡中興起",
+          "summary_bullets": [
+            "在全球清潔能源轉型過程中, 我們承諾了許多銀色的解決方案, 這些解決方案本應拯救世界和氣候, 從核聚變到藻類生物燃料,再到綠色氫氣。",
+            "CCS作為減少石油和天然氣工業排放的一種潛在方法,透過捕獲溫室氣體並將其埋在地下,得到了人們的極大關注。",
+            "這種做法得到了政府的重大支援,也得到了私營部門的熱情,而許多能源和環境專家卻大聲地說,這種做法是公然的洗綠,使得大石油公司能夠提出去碳化索賠,同時繼續像以往一樣將石油和天然氣從地上抽出。"
+          ],
+          "source_hash": "14e53c50580c592d6d056fa0b776d08171a101ab32d2e35b18d1a1ff1fcb0b90",
+          "is_machine": true
+        },
+        "en": {
+          "title": "These Zombie Energy Projects Are Rising From the Dead",
+          "summary_bullets": [
+            "Over the course of the global clean energy transition, we’ve been promised many silver-bullet solutions that were supposed to save the world and the climate, from nuclear fusion to algal biofuels to green hydrogen.",
+            "CCS has garnered major attention as a potential method of reducing emissions from the oil and gas industry by capturing greenhouse gases and burying them underground.",
+            "The approach has had major government backing as well as private sector enthusiasm, while many energy and environmental experts have vocally dismissed it as blatant greenwashing, allowing Big Oil to make decarbonization claims while continuing to pump as much oil and gas out of the ground as ever."
+          ],
+          "source_hash": "14e53c50580c592d6d056fa0b776d08171a101ab32d2e35b18d1a1ff1fcb0b90",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 142,
       "title": "Manchester United need ‘warriors’ in January transfer window: Pochettino",
       "url": "https://www.aljazeera.com/sports/2026/12/24/pochettino-says-man-utd-need-warriors-in-transfer-window?traffic_source=rss",
@@ -3931,6 +4160,122 @@
         "convergence": 0.0,
         "velocity": 5.7,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 140,
+      "title": "Hang Seng shrugs off Wall Street tech slump",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T03:08:29Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "China",
+        "Beijing",
+        "Shanghai",
+        "Shenzhen",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing.",
+        "The Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday.",
+        "In Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hang Seng shrugs off Wall Street tech slump",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882562-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9695372bb163d276326293638022f95c16bdba1bfaa72f266036401ab461a9c7",
+      "translations": {
+        "zh-Hant": {
+          "title": "華爾街科技低迷的杭森高手",
+          "summary_bullets": [
+            "儘管美國立法者批准更嚴格地限制對中國的晶片出口, 但當地股權卻更高, 這一舉動導致科技股一夜之間在華爾街大打出手, 投資者擔心華盛頓和北京之間貿易緊張。",
+            "杭生指數獲得192分,0.86%,週三開通22,422分.",
+            "在日本,由於美國半導體股票對國內部門的影響過大,股票在星期三的上午交易中跌落到第二次直線交易。"
+          ],
+          "source_hash": "9695372bb163d276326293638022f95c16bdba1bfaa72f266036401ab461a9c7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hang Seng shrugs off Wall Street tech slump",
+          "summary_bullets": [
+            "Local shares opened higher despite American lawmakers approving tighter restrictions on chip exports to China, a move which saw tech stocks take a beating on Wall Street overnight as investors fret about new trade tensions between Washington and Beijing.",
+            "The Hang Seng Index gained 192 points, or 0.86 percent, to open at 22,422 on Wednesday.",
+            "In Japan, equities fell for a second straight session in morning trade on Wednesday as an overnight rout in US semiconductor stocks weighed on the domestic sector."
+          ],
+          "source_hash": "9695372bb163d276326293638022f95c16bdba1bfaa72f266036401ab461a9c7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
@@ -4146,6 +4491,122 @@
       }
     },
     {
+      "id": 137,
+      "title": "HSI ends higher despite fears over chip restrictions",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882615-20261223.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T09:29:07Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "Hong Kong",
+        "Shanghai",
+        "Shenzhen",
+        "Japan",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped on concerns about US chip curbs.",
+        "On the mainland, stocks closed lower, with the benchmark Shanghai Composite Index down 0.68 percent while the Shenzhen Component Index closed 1.73 percent lower.",
+        "Banking and insurance stocks led the gains, while those related to education, electronic components and co-packaged optics were among the biggest losers."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882615-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "HSI ends higher despite fears over chip restrictions",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882615-20261223.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c06bad146c33f35090eef6d7fd2b2982edf72bf33f2e76d5cca9511ad32ae874",
+      "translations": {
+        "zh-Hant": {
+          "title": "儘管擔心晶片限制,HSI的結局還是更高",
+          "summary_bullets": [
+            "香港在週三的節日交易中,",
+            "在大陸,股票封存率較低,基準上海綜合指數下降0.68%,而深圳成份指數則關閉1.73%.",
+            "銀行和保險庫存收益最多,而與教育、電子部件和合裝光學有關的收益是最大的輸家之一。"
+          ],
+          "source_hash": "c06bad146c33f35090eef6d7fd2b2982edf72bf33f2e76d5cca9511ad32ae874",
+          "is_machine": true
+        },
+        "en": {
+          "title": "HSI ends higher despite fears over chip restrictions",
+          "summary_bullets": [
+            "Hong Kong stocks their extended gains amid thin holiday trade on Wednesday as internet companies rallied, while mainland shares dipped on concerns about US chip curbs.",
+            "On the mainland, stocks closed lower, with the benchmark Shanghai Composite Index down 0.68 percent while the Shenzhen Component Index closed 1.73 percent lower.",
+            "Banking and insurance stocks led the gains, while those related to education, electronic components and co-packaged optics were among the biggest losers."
+          ],
+          "source_hash": "c06bad146c33f35090eef6d7fd2b2982edf72bf33f2e76d5cca9511ad32ae874",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 130,
       "title": "韓股高收逾0.4%　本周累計升近2%",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm",
@@ -4245,6 +4706,1482 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 129,
+      "title": "內地股市靠穩收市　滬股升逾0.1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T08:13:43Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "內地股市上升，人形機器人、醫療服務、工程機械等股份造好，乳業、旅遊及酒店、豬肉及白酒等股份下跌。",
+        "上證指數收市報3583點，升5點，升幅0.14%。",
+        "深證成份指數報10478點，升40點，升幅0.39%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地股市靠穩收市　滬股升逾0.1%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882721-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "44720b00a606782aa5850339a651a7b5228c93101585aa932ad5bdb7b5935dda",
+      "translations": {
+        "zh-Hant": {
+          "title": "內地股市靠穩收市　滬股升逾0.1%",
+          "summary_bullets": [
+            "內地股市上升，人形機器人、醫療服務、工程機械等股份造好，乳業、旅遊及酒店、豬肉及白酒等股份下跌。",
+            "上證指數收市報3583點，升5點，升幅0.14%。",
+            "深證成份指數報10478點，升40點，升幅0.39%。"
+          ],
+          "source_hash": "44720b00a606782aa5850339a651a7b5228c93101585aa932ad5bdb7b5935dda",
+          "is_machine": false
+        },
+        "en": {
+          "title": "In the interior, the market has been sturdy, and the stock has risen by more than 0.1%.",
+          "summary_bullets": [
+            "The interior stock market has risen, shares in human robots, medical services, engineering machinery have been made, and shares in dairy, tourism and hotels, pork and white wine have fallen.",
+            "The index was reported at 3583 points, up 5 points, or 0.14 per cent.",
+            "The SDI reported 10478 points, 40 points, or 0.39 per cent."
+          ],
+          "source_hash": "44720b00a606782aa5850339a651a7b5228c93101585aa932ad5bdb7b5935dda",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 126,
+      "title": "美股三大指數初段升近1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T14:49:29Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "紐約股市初段上升。",
+        "道瓊斯指數較早時報50412點，升306點，升幅0.61%。",
+        "納斯達克指數報25197點，升168點，升幅0.67%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美股三大指數初段升近1%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882763-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "97af05d8b09b35f36313d40885046d8efdbc0d6bc64a9d2dd581ef21eb7af5e3",
+      "translations": {
+        "zh-Hant": {
+          "title": "美股三大指數初段升近1%",
+          "summary_bullets": [
+            "紐約股市初段上升。",
+            "道瓊斯指數較早時報50412點，升306點，升幅0.61%。",
+            "納斯達克指數報25197點，升168點，升幅0.67%。"
+          ],
+          "source_hash": "97af05d8b09b35f36313d40885046d8efdbc0d6bc64a9d2dd581ef21eb7af5e3",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The U.S. shares rose by almost 1% at the beginning of the three major indices.",
+          "summary_bullets": [
+            "The stock market in New York rose at the beginning.",
+            "The Dow Jones Index was reported at 50412 points earlier, 306 points higher and 0.61 per cent higher.",
+            "The NASDAQ index reported 25197 points, up 168 points, or 0.67 per cent."
+          ],
+          "source_hash": "97af05d8b09b35f36313d40885046d8efdbc0d6bc64a9d2dd581ef21eb7af5e3",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 124,
+      "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+      "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-17T00:01:01Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Bank of England",
+        "European Central Bank",
+        "England's Bank",
+        "Russia",
+        "Ukraine",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.",
+        "Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m. ET and 8.15 a.m. ET respectively.",
+        "On Wednesday, markets were pricing in close to an 80% chance that the Bank of England will raise its key interest rate by 25 basis points at its December meeting, which would be its second hike of the year."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f5414c04a0b2d904d843f697e38ca02a8cd169eb462beceb1a3dee7f43ea8bf5",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲主要央行準備跟隨美聯儲的年終利率上升",
+          "summary_bullets": [
+            "兩大中央銀行預計星期四將跟隨美聯儲提高利率,因為能源成本使通貨膨脹持續上升.",
+            "英格蘭銀行和歐洲中央銀行或歐洲中央銀行的決策者定於上午7時披露其當年的最後貨幣政策決定。ET和上午8時15分分別為ET.",
+            "在星期三,市場定價接近80%的機會,英格蘭銀行將在12月的會議上將關鍵利率提高25個基點,這將是其今年的第二次漲價。"
+          ],
+          "source_hash": "f5414c04a0b2d904d843f697e38ca02a8cd169eb462beceb1a3dee7f43ea8bf5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+          "summary_bullets": [
+            "Two major central banks are expected to follow the Federal Reserve with interest rate hikes on Thursday, as energy costs keep inflation elevated.",
+            "Policymakers at the Bank of England and the European Central Bank, or ECB, are set to reveal their final monetary policy decisions of the year at 7 a.m. ET and 8.15 a.m. ET respectively.",
+            "On Wednesday, markets were pricing in close to an 80% chance that the Bank of England will raise its key interest rate by 25 basis points at its December meeting, which would be its second hike of the year."
+          ],
+          "source_hash": "f5414c04a0b2d904d843f697e38ca02a8cd169eb462beceb1a3dee7f43ea8bf5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 123,
+      "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+      "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-17T03:52:12Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Singapore",
+        "DBS Bank",
+        "China"
+      ],
+      "summary_bullets": [
+        "Singapore's non-oil domestic exports growth plunged sharply in November, missing estimates by a wide margin, government data released Thursday showed.",
+        "Exports rose at their slowest pace since July, climbing 28.3% year on year and missing Reuters-polled economists' median estimates of 51.1%.",
+        "Export growth had hit a multi-decade record of 79.8% in October."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "10af36e4ee9647b129e141778512579a004f96030f17dedf76e15724b9488f84",
+      "translations": {
+        "zh-Hant": {
+          "title": "新加坡非石油出口增長在11月猛跌,遠低於預期",
+          "summary_bullets": [
+            "新加坡非石油國內出口增長在11月急劇回落,",
+            "出口以自7月以來最緩慢的速度增長,年增長率為28.3%,路透社的經濟學家估計中位數為51.1%。",
+            "10月,出口增長創下了79.8%的多十年記錄。"
+          ],
+          "source_hash": "10af36e4ee9647b129e141778512579a004f96030f17dedf76e15724b9488f84",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "summary_bullets": [
+            "Singapore's non-oil domestic exports growth plunged sharply in November, missing estimates by a wide margin, government data released Thursday showed.",
+            "Exports rose at their slowest pace since July, climbing 28.3% year on year and missing Reuters-polled economists' median estimates of 51.1%.",
+            "Export growth had hit a multi-decade record of 79.8% in October."
+          ],
+          "source_hash": "10af36e4ee9647b129e141778512579a004f96030f17dedf76e15724b9488f84",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 119,
+      "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+      "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-22T02:48:32Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "China",
+        "Japan",
+        "Beijing",
+        "Singapore",
+        "People's Bank",
+        "People's Bank of China"
+      ],
+      "summary_bullets": [
+        "China's relentless bond rally is flashing an ominous signal for the world's second-largest economy: the risk of a prolonged stagnation similar to the one that haunted Japan for decades.",
+        "With households saving rather than spending and businesses reluctant to borrow, banks and institutional investors are increasingly channeling excess liquidity into government bonds, driving yields lower.",
+        "The relentless decline in Chinese government bond yields has drawn comparisons with Japan's decades of economic stagnation after its asset bubble burst in the early 1990s."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+          "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "14b5c5fbc5bcaf474fbfd01070d46e086f0026b78c5295133d28cd1118952673",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國創紀錄的低債券收益率 令人擔心日本式的停滯",
+          "summary_bullets": [
+            "中國無情的債券集聚正在向世界第二大經濟體發出一個不祥的訊號:與困擾日本數十年的類似長期停滯的風險。",
+            "由於家庭儲蓄而不是開支,而且企業不願借款,銀行和機構投資者越來越多地將多餘的流動性輸送到政府債券中,導致收益下降。",
+            "中國政府債券收益率的無情下降與日本在1990年代初期資產泡沫破裂後數十年的經濟停滯狀況進行了比較。"
+          ],
+          "source_hash": "14b5c5fbc5bcaf474fbfd01070d46e086f0026b78c5295133d28cd1118952673",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
+          "summary_bullets": [
+            "China's relentless bond rally is flashing an ominous signal for the world's second-largest economy: the risk of a prolonged stagnation similar to the one that haunted Japan for decades.",
+            "With households saving rather than spending and businesses reluctant to borrow, banks and institutional investors are increasingly channeling excess liquidity into government bonds, driving yields lower.",
+            "The relentless decline in Chinese government bond yields has drawn comparisons with Japan's decades of economic stagnation after its asset bubble burst in the early 1990s."
+          ],
+          "source_hash": "14b5c5fbc5bcaf474fbfd01070d46e086f0026b78c5295133d28cd1118952673",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 118,
+      "title": "Japan’s megabanks are betting billions on India’s credit boom",
+      "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-23T05:07:39Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸",
+        "景氣就業"
+      ],
+      "entities": [
+        "Japan",
+        "India",
+        "Singapore",
+        "Mizuho Bank"
+      ],
+      "summary_bullets": [
+        "Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.",
+        "Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.",
+        "In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the \"resilient domestic economic environment\" and the growing appetite for credit across sectors of the Indian economy."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan’s megabanks are betting billions on India’s credit boom",
+          "url": "https://www.cnbc.com/2026/12/23/japan-bank-india-economy-invest.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "JP",
+        "IN",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "732850209db79b9cac6f8adbb52da521cb831b74c5129876f7235f2b2dd71262",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本的大銀行對印度的信用繁榮投下數十億的注資",
+          "summary_bullets": [
+            "日本最大的銀行向印度放款人和金融公司注資數十億美元,大膽地打賭世界增長最快的主要經濟的長期增長.",
+            "在這些市場中,印度在人口、經濟規模以及國內生產總值和信貸增長的強勁前景方面表現突出,並且仍然是SMBC增長的最重要市場之一,池田又說。",
+            "在2026年3月結束的財政年度,印度銀行的信貸增長上升了近16%,財政部表示這反映了\"國內經濟環境具有抗禦力\",並且印度各經濟部門對信貸的胃口也越來越大."
+          ],
+          "source_hash": "732850209db79b9cac6f8adbb52da521cb831b74c5129876f7235f2b2dd71262",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan’s megabanks are betting billions on India’s credit boom",
+          "summary_bullets": [
+            "Japan's biggest banks are pouring billions of dollars into Indian lenders and financial firms, taking bold bets on the long-term growth of the world's fastest-growing major economy.",
+            "Among those markets, India stands out for its population, economic scale and strong prospects for GDP and credit growth, and remains one of the most important markets for SMBC's growth, Ikeda added.",
+            "In the financial year ending March 2026, credit growth of Indian banks rose nearly 16%, which the finance ministry said reflected the \"resilient domestic economic environment\" and the growing appetite for credit across sectors of the Indian economy."
+          ],
+          "source_hash": "732850209db79b9cac6f8adbb52da521cb831b74c5129876f7235f2b2dd71262",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 116,
+      "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+      "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-24T06:41:17Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "South Korea",
+        "Lee Jae",
+        "Nvidia",
+        "KT Corp",
+        "Singapore"
+      ],
+      "summary_bullets": [
+        "In artificial intelligence-generated graphics, they brandished tridents and rode on the wings of jumbo jets.",
+        "The AI boom also changed what South Korea's chip workers expected to earn.",
+        "His November budget proposal called for 21.3 trillion won in spending on AI and projects spanning semiconductors, physical AI and data centers."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "KR",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f437f29b1f97e7d0799a13df84928ff5552333fa3470c2c82ac63d2aa2a916f9",
+      "translations": {
+        "zh-Hant": {
+          "title": "從KOSPI的繁榮到K-pop AI:2026年科技如何重塑韓國.",
+          "summary_bullets": [
+            "在人工智慧生成的圖形中,他們將三叉戟打出烙印並騎上大通噴氣式飛機的翅膀.",
+            "AI的繁榮也改變了韓國晶片工人的預期收入.",
+            "他的11月擬議預算呼籲在AI和涵蓋半導體、物理AI和資料中心的專案上花費21.3萬億韓元。"
+          ],
+          "source_hash": "f437f29b1f97e7d0799a13df84928ff5552333fa3470c2c82ac63d2aa2a916f9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+          "summary_bullets": [
+            "In artificial intelligence-generated graphics, they brandished tridents and rode on the wings of jumbo jets.",
+            "The AI boom also changed what South Korea's chip workers expected to earn.",
+            "His November budget proposal called for 21.3 trillion won in spending on AI and projects spanning semiconductors, physical AI and data centers."
+          ],
+          "source_hash": "f437f29b1f97e7d0799a13df84928ff5552333fa3470c2c82ac63d2aa2a916f9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 114,
+      "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+      "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-11T01:16:12Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "It certainly looks like Costco has gotten back to its winning ways.",
+        "Earnings per share (EPS) in the 12-week period rose 26% to $5.66.",
+        "That helps explain why shares aren't doing a whole lot in extended trading but have been building on their upward trajectory since the prior earnings print in September."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+          "url": "https://www.cnbc.com/investingclub/2026/12/10/costco-keeps-its-comeback-alive-and-were-raising-our-price-target-after-a-solid-quarter.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a29314e892463191385d78f2dbf858eb6d7bf8610d4eefe19eb0fdb4deec2540",
+      "translations": {
+        "zh-Hant": {
+          "title": "我們正提高價格目標,",
+          "summary_bullets": [
+            "看來好市多已經回到了贏家的境界",
+            "12周內每股收入增長26%至5.66美元。",
+            "這有助於解釋為什麼股票在擴充套件交易中並沒有做很多事情,但自從9月的上一次收益印出以來,股票一直在走上升軌跡。"
+          ],
+          "source_hash": "a29314e892463191385d78f2dbf858eb6d7bf8610d4eefe19eb0fdb4deec2540",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+          "summary_bullets": [
+            "It certainly looks like Costco has gotten back to its winning ways.",
+            "Earnings per share (EPS) in the 12-week period rose 26% to $5.66.",
+            "That helps explain why shares aren't doing a whole lot in extended trading but have been building on their upward trajectory since the prior earnings print in September."
+          ],
+          "source_hash": "a29314e892463191385d78f2dbf858eb6d7bf8610d4eefe19eb0fdb4deec2540",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 113,
+      "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-14T23:51:05Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "科技股"
+      ],
+      "entities": [
+        "Oracle",
+        "Nvidia",
+        "Google",
+        "Meta",
+        "Clay Magouyrk",
+        "Microsoft"
+      ],
+      "summary_bullets": [
+        "Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.",
+        "The stock rose in extended trading.",
+        "- Earnings per share: $2.04 adjusted vs. $1.89 expected"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "ORCL",
+        "NVDA",
+        "GOOGL",
+        "META",
+        "MSFT"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a04495dfd9d76c3d5090aac6801188a7646bcfdb776a7133677262570ceb8048",
+      "translations": {
+        "zh-Hant": {
+          "title": "甲骨文在收入和指導上被打敗,因為雲收入猛增了80%",
+          "summary_bullets": [
+            "甲骨文組織星期一報告季度結果比預期的好,併為本期釋出了強有力的指導。",
+            "股票在擴充套件交易中上升。",
+            "- 每股收入:調整後2.04美元,預計為1.89美元"
+          ],
+          "source_hash": "a04495dfd9d76c3d5090aac6801188a7646bcfdb776a7133677262570ceb8048",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+          "summary_bullets": [
+            "Oracle reported better-than-expected quarterly results on Monday and issued strong guidance for the current period.",
+            "The stock rose in extended trading.",
+            "- Earnings per share: $2.04 adjusted vs. $1.89 expected"
+          ],
+          "source_hash": "a04495dfd9d76c3d5090aac6801188a7646bcfdb776a7133677262570ceb8048",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 112,
+      "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+      "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-16T13:52:39Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "UnitedHealth Group on Wednesday said it is carving out its pharmacy benefit manager as a standalone business under Optum Rx and shifting specialty pharmacy into Optum Health.",
+        "The news came after UnitedHealth on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027.",
+        "The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+          "url": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c45d443dfe518c305edcc1eb4d5ce37274f75ab79e1bc0042dc694034fc76109",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合衛生組織重組PBM作為獨立單位,2027年前景參差不齊",
+          "summary_bullets": [
+            "聯合健康小組星期三說,它正在將藥房福利經理劃出,作為Optum Rx公司的一個獨立業務,並將專業藥房轉移到Optum健康公司。",
+            "訊息是在週二聯合衛生髮布年度最後一個季度的積極指導後傳出,但也為2027年提供了好壞參半的展望.",
+            "醫療巨頭將2026年的調整後利潤前景提高到了每股20.75美元."
+          ],
+          "source_hash": "c45d443dfe518c305edcc1eb4d5ce37274f75ab79e1bc0042dc694034fc76109",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+          "summary_bullets": [
+            "UnitedHealth Group on Wednesday said it is carving out its pharmacy benefit manager as a standalone business under Optum Rx and shifting specialty pharmacy into Optum Health.",
+            "The news came after UnitedHealth on Tuesday issued positive guidance for the final quarter of the year, but also offered a mixed outlook for 2027.",
+            "The healthcare giant raised its adjusted profit outlook for 2026 to $20.75 per share."
+          ],
+          "source_hash": "c45d443dfe518c305edcc1eb4d5ce37274f75ab79e1bc0042dc694034fc76109",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 111,
+      "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-16T19:42:05Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Micron",
+        "Apple"
+      ],
+      "summary_bullets": [
+        "Doing so could provide meaningful support for the stock while boosting earnings per share.",
+        "Despite the buyback potential and recent rebound in its stock, Wall Street remains deeply divided over the durability of Micron's extraordinary earnings power.",
+        "What we want to see Thursday evening is management capitalizing on that momentum by putting its enormous cash-generating capabilities to work for shareholders via stock buybacks and giving Wall Street greater confidence that the company's earnings power is more sustainable than its valuation suggests."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "MU",
+        "AAPL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+          "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cc001887b2e99c4cbd2caf9d2a7a82cf480c07109e4cdf22c6f47b0bda8f41fa",
+      "translations": {
+        "zh-Hant": {
+          "title": "Micron的\"蘋果\"大回想交易是一串取勝中最新的.今來大考.",
+          "summary_bullets": [
+            "這樣做可以為股票提供有意義的支援,同時提高每股收益。",
+            "儘管回購潛力和最近股票反彈,華爾街仍然對Micron超乎尋常的收入力量的耐久性有著深刻的分歧.",
+            "我們希望看到的是,管理層利用這一勢頭,透過股票回購為股東提供巨大的創收能力,並使華爾街更相信公司的收入能力比其估值所顯示的更可持續。"
+          ],
+          "source_hash": "cc001887b2e99c4cbd2caf9d2a7a82cf480c07109e4cdf22c6f47b0bda8f41fa",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+          "summary_bullets": [
+            "Doing so could provide meaningful support for the stock while boosting earnings per share.",
+            "Despite the buyback potential and recent rebound in its stock, Wall Street remains deeply divided over the durability of Micron's extraordinary earnings power.",
+            "What we want to see Thursday evening is management capitalizing on that momentum by putting its enormous cash-generating capabilities to work for shareholders via stock buybacks and giving Wall Street greater confidence that the company's earnings power is more sustainable than its valuation suggests."
+          ],
+          "source_hash": "cc001887b2e99c4cbd2caf9d2a7a82cf480c07109e4cdf22c6f47b0bda8f41fa",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 109,
+      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+      "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-18T10:25:10Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Micron",
+        "South Korea",
+        "Sanjay Mehrotra",
+        "Apple"
+      ],
+      "summary_bullets": [
+        "Micron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips.",
+        "The stock, which is up about 200% this year, was trading down 5.4% in extended trading as of 5.19 a.m. ET on Friday.",
+        "For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "MU",
+        "AAPL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4dfc94f5b6bd7a6ba90aac17a94950edcf6051e38c640db594aa5386adbd1b40",
+      "translations": {
+        "zh-Hant": {
+          "title": "微額收入比收入高出四倍。股票還減少",
+          "summary_bullets": [
+            "微量公司報告的收入和收入在記憶晶片需求持續激增的情況下,超過了估計。",
+            "今年股票增長了約200%,截至上午5時19分,在擴充套件交易中交易額下降了5.4%。週五的電話",
+            "在第二季度財政方面,Micron預測收入約為680億美元,每筆收入為43.15美元。"
+          ],
+          "source_hash": "4dfc94f5b6bd7a6ba90aac17a94950edcf6051e38c640db594aa5386adbd1b40",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+          "summary_bullets": [
+            "Micron reported earnings and revenue that topped estimates amid a continued surge in demand for memory chips.",
+            "The stock, which is up about 200% this year, was trading down 5.4% in extended trading as of 5.19 a.m. ET on Friday.",
+            "For the fiscal second quarter, Micron forecast revenue of about $68 billion and earnings per share of $43.15."
+          ],
+          "source_hash": "4dfc94f5b6bd7a6ba90aac17a94950edcf6051e38c640db594aa5386adbd1b40",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 108,
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-18T12:41:17Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Micron",
+        "Sanjay Mehrotra"
+      ],
+      "summary_bullets": [
+        "Memory chip giant Micron on Thursday evening delivered very strong quarterly results, with guidance for the current quarter ahead of expectations.",
+        "Adjusted earnings per share (EPS) increased 737% to $39.93, beating expectations of $38.34, LSEG data showed.",
+        "MU YTD mountain Micron YTD Despite the strong numbers, shares lost more than 6% in after-hours trading, a move we attribute partly to profit-taking following the strong regular-hours session and likely some disappointment in the buyback authorization increase."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "MU"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "16d1fde5d5de3a3b715cdeb739a60d092d7d23ca6c3a79a1f96c1f8e4e8d32be",
+      "translations": {
+        "zh-Hant": {
+          "title": "Micron的擊打和打鬥是不夠的。是什麼打到股票和我們的立場",
+          "summary_bullets": [
+            "記憶晶片巨頭Micron在星期四晚會的季後賽中取得了非常強的成績,本季度的指導比預期提前.",
+            "調整後的每股收入(EPS)增加737 %,達到39.93美元,比預期的38.34美元高,LSEG資料顯示。",
+            "MU YTD Mountain Micron YTD 儘管數量龐大, 股票在小時後交易中損失了6%以上,"
+          ],
+          "source_hash": "16d1fde5d5de3a3b715cdeb739a60d092d7d23ca6c3a79a1f96c1f8e4e8d32be",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+          "summary_bullets": [
+            "Memory chip giant Micron on Thursday evening delivered very strong quarterly results, with guidance for the current quarter ahead of expectations.",
+            "Adjusted earnings per share (EPS) increased 737% to $39.93, beating expectations of $38.34, LSEG data showed.",
+            "MU YTD mountain Micron YTD Despite the strong numbers, shares lost more than 6% in after-hours trading, a move we attribute partly to profit-taking following the strong regular-hours session and likely some disappointment in the buyback authorization increase."
+          ],
+          "source_hash": "16d1fde5d5de3a3b715cdeb739a60d092d7d23ca6c3a79a1f96c1f8e4e8d32be",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
@@ -4573,6 +6510,115 @@
       }
     },
     {
+      "id": 104,
+      "title": "U.S. Oil Rig Count Continues to Creep Up",
+      "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T18:53:10Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday.",
+        "The number of active oil rigs rose to 477 during the latest reporting period, according to the data.",
+        "Oil prices were trading down on Wednesday prior to the data release, with Brent now trading at $90.68 (-3.32%) per barrel."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "U.S. Oil Rig Count Continues to Creep Up",
+          "url": "https://oilprice.com/Energy/Energy-General/US-Oil-Rig-Count-Continues-to-Creep-Up.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "75bc246bcc02cb0a8b29d7f45d18427466f992a893c9e3fcfdb6d381acea550b",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國.油脂計數會繼續攀升",
+          "summary_bullets": [
+            "根據貝克·休斯星期五公佈的新資料,美國石油和天然氣的活躍鑽井機總數在最近報告所述期間有所增加。",
+            "根據有關資料,在最近報告所述期間,活躍的石油鑽井平臺數目增至477個。",
+            "石油價格在資料釋出之前的星期三出現下跌,現在布倫特每桶交易90.68美元(-3.32%)."
+          ],
+          "source_hash": "75bc246bcc02cb0a8b29d7f45d18427466f992a893c9e3fcfdb6d381acea550b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "U.S. Oil Rig Count Continues to Creep Up",
+          "summary_bullets": [
+            "The total number of active drilling rigs for oil and gas in the United States rose in the latest reporting period, according to new data that Baker Hughes published Friday.",
+            "The number of active oil rigs rose to 477 during the latest reporting period, according to the data.",
+            "Oil prices were trading down on Wednesday prior to the data release, with Brent now trading at $90.68 (-3.32%) per barrel."
+          ],
+          "source_hash": "75bc246bcc02cb0a8b29d7f45d18427466f992a893c9e3fcfdb6d381acea550b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 103,
       "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
@@ -4789,6 +6835,127 @@
         "convergence": 0.0,
         "velocity": 4.0,
         "recency": 0.066
+      }
+    },
+    {
+      "id": 101,
+      "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+      "url": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T20:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "出口管制"
+      ],
+      "entities": [
+        "China",
+        "Beijing",
+        "Donald Trump",
+        "ASML",
+        "United States",
+        "India",
+        "OPEC",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains.",
+        "Chinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter.",
+        "The measures have already triggered strong opposition from European governments, particularly the Netherlands, home to semiconductor equipment giant ASML, which has warned of potentially significant disruptions to global chip supply chains."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+          "url": "https://oilprice.com/Energy/Energy-General/China-Eyes-Rare-Earth-Export-Ban-as-US-Chip-War-Escalates.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR",
+        "ME",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6719e2c276fe77694c629cde200defd9eb3e2f45ba41570b3fdc3b1f897c60c7",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國眼稀土出口禁令作為美國.晶片戰爭升級器",
+          "summary_bullets": [
+            "華盛頓最近遏制中國半導體野心的嘗試可能會大為反彈,北京考慮掃蕩新的稀土出口限制,這有可能破壞西方技術供應鏈。",
+            "中國官員正在權衡幾項報復措施,包括可能徹底禁止稀土出口,限制外國製造的含有中國稀土材料的半導體制造裝置,路透社星期三報道,引用了熟悉此事的人.",
+            "這些措施已經引起歐洲各國政府,特別是荷蘭的強烈反對,荷蘭是半導體裝置巨頭ASML的所在地,它警告說,全球晶片供應鏈可能會受到重大幹擾。"
+          ],
+          "source_hash": "6719e2c276fe77694c629cde200defd9eb3e2f45ba41570b3fdc3b1f897c60c7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
+          "summary_bullets": [
+            "Washington’s latest attempt to curb China’s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Western technology supply chains.",
+            "Chinese officials are weighing several retaliatory measures, including a potential outright ban on rare earth exports and restrictions on foreign-made semiconductor manufacturing equipment containing Chinese rare earth materials, Reuters reported on Wednesday, citing people familiar with the matter.",
+            "The measures have already triggered strong opposition from European governments, particularly the Netherlands, home to semiconductor equipment giant ASML, which has warned of potentially significant disruptions to global chip supply chains."
+          ],
+          "source_hash": "6719e2c276fe77694c629cde200defd9eb3e2f45ba41570b3fdc3b1f897c60c7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
@@ -5851,6 +8018,118 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 87,
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-18T12:53:19Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Manufacturing Engineering",
+        "United States",
+        "Nicole Etter",
+        "Tim Brearly"
+      ],
+      "summary_bullets": [
+        "AI could spot early signs of Alzheimer’s in under a minute",
+        "Identifying the disease earlier could help reduce the severity of some of its debilitating symptoms and make others easier to manage, according to Hui Yang, the Gary and Sheila Bello Chair in Industrial and Manufacturing Engineering at Penn State.",
+        "Yang and Kevin Mekulu, a doctoral candidate in industrial engineering and operations research, have co-authored a series of studies investigating how artificial intelligence (AI) could improve our understanding of neurodegenerative conditions such as dementia and Alzheimer's disease."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dcf380e92bb1885845969e97b42c76d2f9d11bd0c3bde6165bc4d92d41ffc136",
+      "translations": {
+        "zh-Hant": {
+          "title": "AI可能在不到一分鐘的時間裡發現阿爾茨海默症的早期徵兆。",
+          "summary_bullets": [
+            "AI可能在不到一分鐘的時間裡發現阿爾茨海默症的早期徵兆。",
+            "早期發現該病可能有助於減輕其一些衰弱症狀的嚴重性,並使其他症狀更容易管理,據惠陽,賓州工業和製造工程專業的加里和希拉·貝洛(英語:Sheila Bello)主席稱.",
+            "楊和工業工程與業務研究博士候選人凱文·梅庫魯(Kevin Mekulu)共同撰寫了一系列研究報告,調查人工智慧(AI)如何能增進我們對痴呆症和阿爾茨海默氏病等神經退化症的瞭解."
+          ],
+          "source_hash": "dcf380e92bb1885845969e97b42c76d2f9d11bd0c3bde6165bc4d92d41ffc136",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI could spot early signs of Alzheimer’s in under a minute",
+          "summary_bullets": [
+            "AI could spot early signs of Alzheimer’s in under a minute",
+            "Identifying the disease earlier could help reduce the severity of some of its debilitating symptoms and make others easier to manage, according to Hui Yang, the Gary and Sheila Bello Chair in Industrial and Manufacturing Engineering at Penn State.",
+            "Yang and Kevin Mekulu, a doctoral candidate in industrial engineering and operations research, have co-authored a series of studies investigating how artificial intelligence (AI) could improve our understanding of neurodegenerative conditions such as dementia and Alzheimer's disease."
+          ],
+          "source_hash": "dcf380e92bb1885845969e97b42c76d2f9d11bd0c3bde6165bc4d92d41ffc136",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
