@@ -1,6 +1,6 @@
 {
   "month": "2026-12",
-  "total": 110,
+  "total": 127,
   "items": [
     {
       "id": 218,
@@ -4248,6 +4248,435 @@
       }
     },
     {
+      "id": 107,
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-18T15:57:44Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Rick Cardenas"
+      ],
+      "summary_bullets": [
+        "Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.",
+        "Shares of the company rose about 5% in morning trading.",
+        "For fiscal 2027, Darden changed its outlook for net earnings per share from continuing operations to a range of $11.20 to $11.35, narrowing its prior estimated range of $11.10 to $11.35."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "url": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "834780e04ba46b14da38203e79fa32672a5628bb8ee05a09bba017aaf4b8d862",
+      "translations": {
+        "zh-Hant": {
+          "title": "達登餐廳的股票在Uber Eats 合夥企業上上升,橄欖園反彈",
+          "summary_bullets": [
+            "達登餐廳星期五宣佈與Uber獨家合作,並報道其最大的餐廳連鎖店\"橄欖花園\"的同店季度銷售增長比預期的要好.",
+            "公司股票在晨間交易中上升了約5%.",
+            "就2027財政年度而言,達登將每筆份額淨收益的前景從持續業務改為11.20至11.35,將先前的估計範圍縮小為11.10至11.35。"
+          ],
+          "source_hash": "834780e04ba46b14da38203e79fa32672a5628bb8ee05a09bba017aaf4b8d862",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+          "summary_bullets": [
+            "Darden Restaurants on Friday announced an exclusive partnership with Uber and reported better-than-expected quarterly same-store sales growth for Olive Garden, its largest restaurant chain.",
+            "Shares of the company rose about 5% in morning trading.",
+            "For fiscal 2027, Darden changed its outlook for net earnings per share from continuing operations to a range of $11.20 to $11.35, narrowing its prior estimated range of $11.10 to $11.35."
+          ],
+          "source_hash": "834780e04ba46b14da38203e79fa32672a5628bb8ee05a09bba017aaf4b8d862",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 106,
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-19T18:19:58Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Goldman Sachs",
+        "Nvidia",
+        "Jensen Huang",
+        "China",
+        "Micron",
+        "Apple"
+      ],
+      "summary_bullets": [
+        "For the week, the tech-heavy Nasdaq and S & P 500 rose 5.5% and 3.3%, respectively.",
+        "We bought a combined 200 shares of Constellation Brands on Tuesday and Thursday , capitalizing on the beer maker's attractive valuation and improving sales trends.",
+        "Fiscal first-quarter revenue surged 366% year over year, while adjusted earnings per share jumped 737%."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "GS",
+        "NVDA",
+        "MU",
+        "AAPL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "32fe5a7ecc61c3349c1cc1b7c3a2f2e89e6a3a92c34343eabd5724a96793587f",
+      "translations": {
+        "zh-Hant": {
+          "title": "從市場到團結:我們如何在股票中導航華爾街的狂野周?",
+          "summary_bullets": [
+            "這周,技術重的Nasdaq和S & P 500分別上升了5.5%和3.3%。",
+            "我們週二和週四買了兩百股星座品牌 利用啤酒製造商的有吸引力的估價 改善銷售趨勢",
+            "第一季度財政收入逐年猛增366%,而調整後的每股收入則猛增了737 %。"
+          ],
+          "source_hash": "32fe5a7ecc61c3349c1cc1b7c3a2f2e89e6a3a92c34343eabd5724a96793587f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+          "summary_bullets": [
+            "For the week, the tech-heavy Nasdaq and S & P 500 rose 5.5% and 3.3%, respectively.",
+            "We bought a combined 200 shares of Constellation Brands on Tuesday and Thursday , capitalizing on the beer maker's attractive valuation and improving sales trends.",
+            "Fiscal first-quarter revenue surged 366% year over year, while adjusted earnings per share jumped 737%."
+          ],
+          "source_hash": "32fe5a7ecc61c3349c1cc1b7c3a2f2e89e6a3a92c34343eabd5724a96793587f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 105,
+      "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T17:30:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Germany"
+      ],
+      "summary_bullets": [
+        "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals sector.",
+        "“The high cost of energy and raw materials is dampening the prospects for the chemical industry in the coming months,” ifo industry expert Anna Wolf said.",
+        "Companies plan to expand their production in the coming months, but the key driver will be predominantly domestic, thanks to Germany’s defense spending, AI demand, and public investment, while export expectations have slumped, Wolf said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f932d4eda9ae3163d2b938fdc9aaf39efab2c9db1407dafda41212cfeea81bef",
+      "translations": {
+        "zh-Hant": {
+          "title": "德國化學工業大獎賽2027年",
+          "summary_bullets": [
+            "今年早些時候德國化學工業曾短暫延期,但預計2027年將面臨更大的困難,因為能源和原材料成本高昂,預計這將暴露出歐洲化學部門的結構弱點。",
+            "“能源和原材料的高昂成本正在削弱化學工業未來幾個月的前景”,如果工業專家安娜·沃爾夫說。",
+            "公司計劃在未來幾個月內擴大生產,但關鍵驅動力將主要是國內的,這要歸功於德國的國防開支,AI需求,以及公共投資,而出口預期卻在下降,沃爾夫說."
+          ],
+          "source_hash": "f932d4eda9ae3163d2b938fdc9aaf39efab2c9db1407dafda41212cfeea81bef",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+          "summary_bullets": [
+            "Following a brief reprieve earlier this year, Germany’s chemicals industry expects a more difficult 2027 amid high energy and raw material costs, which are expected to expose the structural weakness of Europe’s chemicals sector.",
+            "“The high cost of energy and raw materials is dampening the prospects for the chemical industry in the coming months,” ifo industry expert Anna Wolf said.",
+            "Companies plan to expand their production in the coming months, but the key driver will be predominantly domestic, thanks to Germany’s defense spending, AI demand, and public investment, while export expectations have slumped, Wolf said."
+          ],
+          "source_hash": "f932d4eda9ae3163d2b938fdc9aaf39efab2c9db1407dafda41212cfeea81bef",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 103,
+      "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T19:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year.",
+        "Russia is getting more money for its oil, with the price of Russian crude used for tax calculations climbing 29% this year to $71.94 per barrel.",
+        "According to Interfax, the ministry has proposed a cap on the difference between international crude oil and refined fuel prices used to calculate the subsidies."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6de26f4ed4c055e84639d803eefd6eea342ca8cca16841ddba5dbfa8684af2bb",
+      "translations": {
+        "zh-Hant": {
+          "title": "儘管價格暴漲,但俄羅斯的石油收入仍為六年低頭",
+          "summary_bullets": [
+            "儘管今年布倫特原油價格飆升了50%,但俄羅斯有望獲得自2020年以來最低的年石油和天然氣收入。",
+            "俄羅斯的石油收入正在增加,今年用於計算稅收的俄羅斯原油價格攀升到29%,達到每桶71.94美元。",
+            "據Interfax稱,該部提議對用於計算補貼的國際原油和精煉燃料價格之間的差別設定上限。"
+          ],
+          "source_hash": "6de26f4ed4c055e84639d803eefd6eea342ca8cca16841ddba5dbfa8684af2bb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia’s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+          "summary_bullets": [
+            "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year.",
+            "Russia is getting more money for its oil, with the price of Russian crude used for tax calculations climbing 29% this year to $71.94 per barrel.",
+            "According to Interfax, the ministry has proposed a cap on the difference between international crude oil and refined fuel prices used to calculate the subsidies."
+          ],
+          "source_hash": "6de26f4ed4c055e84639d803eefd6eea342ca8cca16841ddba5dbfa8684af2bb",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
       "id": 102,
       "title": "China Makes New Inroads Into Central Asia’s Energy and Mining Sectors",
       "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
@@ -4360,6 +4789,442 @@
         "convergence": 0.0,
         "velocity": 4.0,
         "recency": 0.066
+      }
+    },
+    {
+      "id": 100,
+      "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+      "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T21:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "OPEC"
+      ],
+      "summary_bullets": [
+        "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers.",
+        "While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely up to half of the transits seen before the Iran war.",
+        "- OPEC Loses Its Grip on Oil Markets After Iran War"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+          "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4ab302809d70632e188124c35a03efa21b431272a6b2797b11c9bf5c93dbdd6d",
+      "translations": {
+        "zh-Hant": {
+          "title": "LNG Glut 將卡達的輸出中斷推回2027年",
+          "summary_bullets": [
+            "中東衝突改變了全球對即將到來的LNG過度供應的預期,因為透過霍爾木茲海峽的出口仍然受到嚴重限制,航運威脅隨著LNG油輪受到攻擊而加劇。",
+            "雖然從9月份以來,透過霍爾木茲海峽的原油流量已恢復到幾乎戰前的水平,但LNG流量仍然遠低於戰前的數量,僅佔伊朗戰爭前的一半。",
+            "- 歐佩克在伊朗戰爭後失去了石油市場網"
+          ],
+          "source_hash": "4ab302809d70632e188124c35a03efa21b431272a6b2797b11c9bf5c93dbdd6d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "LNG Glut Pushed Back as Qatar’s Export Disruptions Drag Into 2027",
+          "summary_bullets": [
+            "The Middle East conflict has shifted expectations of an imminent global LNG oversupply as exports via the Strait of Hormuz remain heavily constrained and threats to shipping intensify with attacks on LNG tankers.",
+            "While crude oil flows through the Strait of Hormuz have recovered since September to nearly pre-war levels, LNG flows remain well below pre-war volumes, barely up to half of the transits seen before the Iran war.",
+            "- OPEC Loses Its Grip on Oil Markets After Iran War"
+          ],
+          "source_hash": "4ab302809d70632e188124c35a03efa21b431272a6b2797b11c9bf5c93dbdd6d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 96,
+      "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Russia",
+        "Beijing",
+        "NATO",
+        "Iran",
+        "Israel",
+        "China",
+        "France",
+        "China National Petroleum Corporation",
+        "India",
+        "Saudi Arabia"
+      ],
+      "summary_bullets": [
+        "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West.",
+        "Before the civil war, Syria was producing around 400,000 bpd from proven reserves of 2.5 billion barrels; earlier still -- before recovery rates declined due to the lack of enhanced oil recovery techniques -- output had approached 600,000 bpd.",
+        "A wide range of international oil companies operated in Syria at the time, including the UK’s Shell, Petrofac, and Gulfsands Petroleum; France’s then-Total; China National Petroleum Corporation; India’s ONGC; Canada’s Suncor Energy; and Russia’s Tatneft and Stroytransgaz."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+          "url": "https://oilprice.com/Geopolitics/Middle-East/Syrias-Energy-Comeback-Threatens-Russias-Middle-Eastern-Ambitions.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "UK",
+        "EU",
+        "RU",
+        "IL",
+        "IR",
+        "SA",
+        "ME",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "274df5418638215bc58812f90a9f8a21a1b3bab0916369428f23dff1b90c00e4",
+      "translations": {
+        "zh-Hant": {
+          "title": "敘利亞的能源迴歸威脅著俄羅斯的中東野心",
+          "summary_bullets": [
+            "四家沙烏地阿拉伯公司上週在大馬士革與亨特國際中東公司簽訂的合同標誌著2025年12月巴沙爾·阿薩德被西方催化後,敘利亞石油、天然氣和電力基礎設施重建的下一個關鍵階段的開始。",
+            "在內戰前,敘利亞從25億桶的經證實的儲備中生產了大約40萬桶;早先 -- -- 在由於缺乏強化的石油回收技術而使回收率下降之前 -- -- 產出接近60萬桶。",
+            "當時在敘利亞境內經營著各種國際石油公司,包括英國的殼牌公司、Petrofac公司和海灣石油公司;法國當時的總數;中國國家石油公司;印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC; 印度的ONGC.加拿大的太陽能源;以及俄羅斯的塔特涅夫特和斯德羅伊特拉斯加茲。"
+          ],
+          "source_hash": "274df5418638215bc58812f90a9f8a21a1b3bab0916369428f23dff1b90c00e4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Syria’s Energy Comeback Threatens Russia’s Middle Eastern Ambitions",
+          "summary_bullets": [
+            "The contracts signed last week by four Saudi Arabian companies with Hunt International Middle East in Damascus mark the onset of the next key phase in the rebuilding of Syria’s oil, gas, and power infrastructure following the removal of Bashar al-Assad in December 2025 that was catalysed by the West.",
+            "Before the civil war, Syria was producing around 400,000 bpd from proven reserves of 2.5 billion barrels; earlier still -- before recovery rates declined due to the lack of enhanced oil recovery techniques -- output had approached 600,000 bpd.",
+            "A wide range of international oil companies operated in Syria at the time, including the UK’s Shell, Petrofac, and Gulfsands Petroleum; France’s then-Total; China National Petroleum Corporation; India’s ONGC; Canada’s Suncor Energy; and Russia’s Tatneft and Stroytransgaz."
+          ],
+          "source_hash": "274df5418638215bc58812f90a9f8a21a1b3bab0916369428f23dff1b90c00e4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 95,
+      "title": "A tiny electronic device that learns like the brain could transform AI",
+      "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-01T12:25:47Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A tiny electronic device that learns like the brain could transform AI",
+        "The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses.",
+        "A Würzburg-based research team from the Cluster of Excellence ctd.qmat – Complexity, Topology, and Dynamics in Quantum Matter – at the Universities of Würzburg and Dresden has now demonstrated that complex oxide materials are particularly well suited to this purpose."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "aa69550873fbb3b317c6811d747c2a6fb4772b85213392c7e397c8703c58c51e",
+      "translations": {
+        "zh-Hant": {
+          "title": "一個像大腦一樣的微小電子裝置 可以改變AI",
+          "summary_bullets": [
+            "一個像大腦一樣的微小電子裝置 可以改變AI",
+            "該技術使用特殊的氧化物材料來模仿神經元和突觸的基本行為.",
+            "位於維爾茨堡和德累斯頓大學的卓越ctd.qmat – 量子物質的複雜性、地貌學和動力學組的研究團隊已經證明,複雜的氧化物材料特別適合這一目的。"
+          ],
+          "source_hash": "aa69550873fbb3b317c6811d747c2a6fb4772b85213392c7e397c8703c58c51e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "A tiny electronic device that learns like the brain could transform AI",
+          "summary_bullets": [
+            "A tiny electronic device that learns like the brain could transform AI",
+            "The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses.",
+            "A Würzburg-based research team from the Cluster of Excellence ctd.qmat – Complexity, Topology, and Dynamics in Quantum Matter – at the Universities of Würzburg and Dresden has now demonstrated that complex oxide materials are particularly well suited to this purpose."
+          ],
+          "source_hash": "aa69550873fbb3b317c6811d747c2a6fb4772b85213392c7e397c8703c58c51e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 94,
+      "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-08T12:30:59Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [
+        "Wellcome Sanger Institute"
+      ],
+      "summary_bullets": [
+        "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
+        "\"By integrating the single-cell data with spatial transcriptomic data, we found that there is a meticulous and very specific spatial architecture of cancer cell states,\" explained Bayraktar.",
+        "The system uses deep learning, a form of machine learning, to reconstruct gene regulatory networks at the level of individual cells."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "520cf169e77e8a414391636f4a096d4d0e5feb373b3d61524ad86cdb7529fed4",
+      "translations": {
+        "zh-Hant": {
+          "title": "AI揭示出腦癌最致命形式的隱性弱點",
+          "summary_bullets": [
+            "科學家們破解了一些隱藏規則,允許膠原細胞改變其身份並逃避治療.",
+            "“透過將單細胞資料與空間轉錄資料結合起來, 我們發現癌症細胞狀態有一個細緻和非常具體的空間結構, ” 解釋Bayraktar。",
+            "系統使用深層學習,一種機器學習的形式,在單個細胞的層面上重建基因調控網路."
+          ],
+          "source_hash": "520cf169e77e8a414391636f4a096d4d0e5feb373b3d61524ad86cdb7529fed4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI reveals a hidden weakness in the deadliest form of brain cancer",
+          "summary_bullets": [
+            "Scientists have cracked some of the hidden rules that allow glioblastoma cells to change their identities and evade treatment.",
+            "\"By integrating the single-cell data with spatial transcriptomic data, we found that there is a meticulous and very specific spatial architecture of cancer cell states,\" explained Bayraktar.",
+            "The system uses deep learning, a form of machine learning, to reconstruct gene regulatory networks at the level of individual cells."
+          ],
+          "source_hash": "520cf169e77e8a414391636f4a096d4d0e5feb373b3d61524ad86cdb7529fed4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
       }
     },
     {
@@ -5193,6 +6058,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 84,
+      "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-23T17:22:03Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "China",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.",
+        "If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.",
+        "These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6f9e233262e9293eaeeb00bf6905b68291bd795465f7830f1312870cd2039fa6",
+      "translations": {
+        "zh-Hant": {
+          "title": "隨著特朗普警告“大規模貿易戰爭”,",
+          "summary_bullets": [
+            "在美國透過全面出口管制以打擊中國晶片走私之後,中國可能會採取報復措施,徹底禁止出口,切斷美國稀土或含有稀土的任何晶片製造裝置。 路透社報道說。",
+            "如果發生這種情況,它可能會減緩全球晶片生產,加深晶片的緊縮,至少一項分析可以被美國新的出口管制所緩解。",
+            "這些材料使得能夠編織出由於AI繁榮而需求特別高的更可靠的晶片."
+          ],
+          "source_hash": "6f9e233262e9293eaeeb00bf6905b68291bd795465f7830f1312870cd2039fa6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+          "summary_bullets": [
+            "After the US passed sweeping export controls to crack down on Chinese chip smuggling, China may retaliate with an outright export ban that cuts the US off from its rare earths or any chip-making equipment containing them, Reuters reported.",
+            "If that happened, it could slow down chip production globally, deepening a chip crunch that at least one analysis found could have been relieved by new US export controls.",
+            "These materials make it possible to fabricate more reliable chips that are in particularly high demand due to the AI boom."
+          ],
+          "source_hash": "6f9e233262e9293eaeeb00bf6905b68291bd795465f7830f1312870cd2039fa6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.032
       }
     },
     {
@@ -9100,6 +10072,220 @@
       }
     },
     {
+      "id": 39,
+      "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-14T15:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "European Central Bank",
+        "European Union",
+        "France"
+      ],
+      "summary_bullets": [
+        "- Governing Council has no objection to proposed candidates",
+        "The Governing Council of the European Central Bank (ECB) today adopted opinions on recommendations from the Council of the European Union on the appointment of the new President of the ECB and two members of its Executive Board.",
+        "Pablo Hernández de Cos is General Manager of the Bank for International Settlements, Laurence Boone head of Santander Corporate and Investment Banking France, and Markus K."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214_1~0cab69b29f.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "41e00ac25a81b9055e525502878a85eeff42b9692079c7862cccb500e7bf07ac",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲央行透過對其未來主席和兩名執行局成員的任命的意見",
+          "summary_bullets": [
+            "- 理事會不反對提名候選人",
+            "歐洲中央銀行(ECB)理事會今天透過了對歐洲聯盟理事會關於任命歐洲中央銀行新行長及其執行局兩名成員的建議的意見。",
+            "Pablo Hernández de Cos是國際清算銀行的總經理,Laurence Boone是桑坦德公司和投資銀行法國的負責人,Markus K."
+          ],
+          "source_hash": "41e00ac25a81b9055e525502878a85eeff42b9692079c7862cccb500e7bf07ac",
+          "is_machine": true
+        },
+        "en": {
+          "title": "ECB adopts opinions on appointment of its future President and two Executive Board members",
+          "summary_bullets": [
+            "- Governing Council has no objection to proposed candidates",
+            "The Governing Council of the European Central Bank (ECB) today adopted opinions on recommendations from the Council of the European Union on the appointment of the new President of the ECB and two members of its Executive Board.",
+            "Pablo Hernández de Cos is General Manager of the Bank for International Settlements, Laurence Boone head of Santander Corporate and Investment Banking France, and Markus K."
+          ],
+          "source_hash": "41e00ac25a81b9055e525502878a85eeff42b9692079c7862cccb500e7bf07ac",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 38,
+      "title": "ECB selects design for new euro banknotes",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-14T16:40:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "European Central Bank",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "- First new banknotes expected to enter circulation in early 2030s",
+        "The European Central Bank (ECB) today announced that design proposal H, based on the theme “Rivers and birds: resilience in diversity”, has been selected for the next series of euro banknotes.",
+        "“With this decision, we are shaping the future of euro banknotes, the most tangible symbol of European integration that connects us across borders and generations,” said Christine Lagarde, President of the ECB."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "ECB selects design for new euro banknotes",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261214~b573aaf2f2.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6471a3d1e0b9954fa37f5bf6d5d726144cfc12eef5f2f9ce6e428db3886bbd4e",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲央行為新歐元紙幣選擇設計",
+          "summary_bullets": [
+            "- 第一批新鈔預計將在2030年代初進入流通",
+            "歐洲中央銀行今天宣佈,根據“鳥類和小鳥:多樣性中的復原力”主題提出的設計建議H已選定為下一系列歐元紙幣。",
+            "歐洲央行行長克里斯蒂娜·拉加德(Christine Lagarde)說, “透過這一決定,我們正在塑造歐元紙幣的未來,歐元紙幣是連線我們跨越國界和世代的最具體的歐洲一體化象徵。 ”"
+          ],
+          "source_hash": "6471a3d1e0b9954fa37f5bf6d5d726144cfc12eef5f2f9ce6e428db3886bbd4e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "ECB selects design for new euro banknotes",
+          "summary_bullets": [
+            "- First new banknotes expected to enter circulation in early 2030s",
+            "The European Central Bank (ECB) today announced that design proposal H, based on the theme “Rivers and birds: resilience in diversity”, has been selected for the next series of euro banknotes.",
+            "“With this decision, we are shaping the future of euro banknotes, the most tangible symbol of European integration that connects us across borders and generations,” said Christine Lagarde, President of the ECB."
+          ],
+          "source_hash": "6471a3d1e0b9954fa37f5bf6d5d726144cfc12eef5f2f9ce6e428db3886bbd4e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
       "id": 37,
       "title": "Monetary policy decisions",
       "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
@@ -9200,6 +10386,443 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.044
+      }
+    },
+    {
+      "id": 36,
+      "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+      "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-17T14:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "France",
+        "Germany",
+        "Saudi Arabia",
+        "European Commission",
+        "NVIDIA"
+      ],
+      "summary_bullets": [
+        "In particular, our interest rate decisions will be based on our assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission.",
+        "More expensive credit is dampening demand in the parts of the economy most sensitive to higher interest rates, especially housing investment.",
+        "Our interest rate decisions will be based on our assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+          "url": "https://www.ecb.europa.eu//press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "UA",
+        "RU",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "05ca778c1b37df70e83d0871ad507a50202b644205652d19f8a2308210bd6b48",
+      "translations": {
+        "zh-Hant": {
+          "title": "克里斯蒂娜·拉加德,鮑里斯·武伊契奇:貨幣政策宣告(與QQA).",
+          "summary_bullets": [
+            "特別是,我們的利率決定將基於我們對通貨膨脹前景及其風險的評估,根據即將到來的經濟和金融資料,以及基本通貨膨脹的動態和貨幣政策傳播的力度。",
+            "更昂貴的信貸正在抑制經濟中對利率、特別是住房投資最敏感的部分的需求。",
+            "我們的利率決定將基於我們對通貨膨脹前景及其相關風險的評估,並參照即將到來的經濟和金融資料,以及基本通貨膨脹的動態和貨幣政策傳播的力度。"
+          ],
+          "source_hash": "05ca778c1b37df70e83d0871ad507a50202b644205652d19f8a2308210bd6b48",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Christine Lagarde, Boris Vujčić: Monetary policy statement (with Q&A)",
+          "summary_bullets": [
+            "In particular, our interest rate decisions will be based on our assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission.",
+            "More expensive credit is dampening demand in the parts of the economy most sensitive to higher interest rates, especially housing investment.",
+            "Our interest rate decisions will be based on our assessment of the inflation outlook and the risks surrounding it, in light of the incoming economic and financial data, as well as the dynamics of underlying inflation and the strength of monetary policy transmission."
+          ],
+          "source_hash": "05ca778c1b37df70e83d0871ad507a50202b644205652d19f8a2308210bd6b48",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 35,
+      "title": "ECB wage tracker at 2.7% in 2027",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-18T09:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "European Central Bank",
+        "Nationale Bank",
+        "France",
+        "De Nederlandsche Bank",
+        "Finlands Bank",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "- ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027",
+        "The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries).",
+        "- The ECB wage tracker is the result of a Eurosystem partnership currently comprising the ECB and nine euro area national central banks: the Nationale Bank van België/Banque nationale de Belgique, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, De Nederlandsche Bank, the Oesterreichische Nationalbank and Suomen Pankki – Finlands Bank."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "ECB wage tracker at 2.7% in 2027",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261218~93a5f27344.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "460ef3650d481d4873be996b7f92b0c9f9ae5b0e7ddbff0712207d030528d9f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "2027年歐洲央行工資跟蹤2.7%",
+          "summary_bullets": [
+            "- 歐洲中央銀行工資跟蹤系統,更新了2026年11月底簽署的工資協議;展望2027年底",
+            "歐洲中央銀行(ECB)頭條工資跟蹤系統涵蓋積極的集體談判協議,一次性付款在12個月中平穩進行,這表明2027年談判後的工資增長為2.7%(根據參與國僱員的30.6%的覆蓋率計算)。",
+            "- 歐洲央行工資跟蹤系統是歐洲央行和九個歐元區國家中央銀行(國家銀行:van België/Banque nationale de Belgique)、德意志聯邦銀行、希臘銀行、西班牙銀行、法國銀行、義大利銀行、荷蘭銀行、奧斯特雷西什國家銀行和Suomen Pankki — 芬蘭銀行)目前結成的歐洲系統夥伴關係的結果。"
+          ],
+          "source_hash": "460ef3650d481d4873be996b7f92b0c9f9ae5b0e7ddbff0712207d030528d9f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "ECB wage tracker at 2.7% in 2027",
+          "summary_bullets": [
+            "- ECB wage tracker updated with wage agreements signed up to end of November 2026; forward-looking horizon extended to end of 2027",
+            "The European Central Bank (ECB) headline wage tracker, which covers active collective bargaining agreements with one-off payments smoothed over 12 months, indicates negotiated wage growth of 2.7% in 2027 (based on a coverage of 30.6% of employees in participating countries).",
+            "- The ECB wage tracker is the result of a Eurosystem partnership currently comprising the ECB and nine euro area national central banks: the Nationale Bank van België/Banque nationale de Belgique, the Deutsche Bundesbank, the Bank of Greece, the Banco de España, the Banque de France, the Banca d’Italia, De Nederlandsche Bank, the Oesterreichische Nationalbank and Suomen Pankki – Finlands Bank."
+          ],
+          "source_hash": "460ef3650d481d4873be996b7f92b0c9f9ae5b0e7ddbff0712207d030528d9f6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 34,
+      "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-18T14:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Magyar Nemzeti Bank",
+        "Nationale Bank",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "On 2 December 2026 the ECB published a report on the digital euro project outlining the significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027.",
+        "ICASs operated by national central banks (NCBs) are an important source of credit assessments in the implementation of Eurosystem monetary policy collateralised credit operations.",
+        "The report is available on the ECB’s website and on the websites of the national central banks that also decided to publish it."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "url": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261218~2d21328f73.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7f7683ac9fc324ada39ff657dfba20aafc0a0daf31ff4e30f3c84abdc32df717",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲中央銀行理事會作出的決定(除確定利率的決定外)",
+          "summary_bullets": [
+            "2026年12月2日,歐洲央行發表了關於數字歐元專案的報告,概述了在籌備潛在數字歐元方面取得的重大進展,包括建立技術基礎和為定於2027年下半年開始的試點奠定基礎.",
+            "由各國中央銀行經營的國際信貸評估系統是實施歐洲體系貨幣政策擔保信貸業務的一個重要的信貸評估來源。",
+            "報告可在歐洲央行的網站上和決定發表報告的國家中央銀行的網站上查閱。"
+          ],
+          "source_hash": "7f7683ac9fc324ada39ff657dfba20aafc0a0daf31ff4e30f3c84abdc32df717",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+          "summary_bullets": [
+            "On 2 December 2026 the ECB published a report on the digital euro project outlining the significant progress made on preparations for a potential digital euro, including building the technical foundations and laying the groundwork for the pilot due to start in the second half of 2027.",
+            "ICASs operated by national central banks (NCBs) are an important source of credit assessments in the implementation of Eurosystem monetary policy collateralised credit operations.",
+            "The report is available on the ECB’s website and on the websites of the national central banks that also decided to publish it."
+          ],
+          "source_hash": "7f7683ac9fc324ada39ff657dfba20aafc0a0daf31ff4e30f3c84abdc32df717",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
+      }
+    },
+    {
+      "id": 33,
+      "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+      "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-21T11:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "European Commission",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "- Proposed reforms would address unnecessary complexities and allow more coordinated setting of capital requirements",
+        "The Eurosystem today published a position paper setting out operational proposals to simplify the EU prudential framework, increase consistency and efficiency in the setting of capital requirements while preserving the resilience of the European banking sector.",
+        "The proposals further operationalise the recommendations of the ECB High-Level Task Force on Simplification (HLTF) of December 2025 and the proposals in the Eurosystem’s response to the European Commission’s consultation on the competitiveness of the EU banking sector, published earlier in 2026."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "url": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261221~54ea4b183b.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲系統立場檔案概述了與即將進行的歐盟審慎框架改革有關的具體建議。",
+          "summary_bullets": [
+            "- 擬議改革將處理不必要的複雜問題,並能夠更協調地確定資本需求",
+            "今天,歐洲系統發表了一份立場檔案,提出了簡化歐盟審慎框架、提高資本要求制定的一致性和效率,同時保持歐洲銀行部門的復原力的業務建議。",
+            "這些建議進一步落實了2025年12月歐洲央行簡化問題高階別工作隊的建議以及2026年早些時候發表的歐洲體系對歐盟委員會關於歐盟銀行部門競爭力問題磋商的回應中的建議。"
+          ],
+          "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Eurosystem position paper outlines concrete proposals related to upcoming reform of EU prudential framework",
+          "summary_bullets": [
+            "- Proposed reforms would address unnecessary complexities and allow more coordinated setting of capital requirements",
+            "The Eurosystem today published a position paper setting out operational proposals to simplify the EU prudential framework, increase consistency and efficiency in the setting of capital requirements while preserving the resilience of the European banking sector.",
+            "The proposals further operationalise the recommendations of the ECB High-Level Task Force on Simplification (HLTF) of December 2025 and the proposals in the Eurosystem’s response to the European Commission’s consultation on the competitiveness of the EU banking sector, published earlier in 2026."
+          ],
+          "source_hash": "7aedb24d7ea86438769cf2b44e0602601fa8703223f9465c5480e821c41b1059",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.032
       }
     },
     {
@@ -9305,6 +10928,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.044
+      }
+    },
+    {
+      "id": 31,
+      "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+      "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+      "media_name": "European Central Bank",
+      "content_origin": "article",
+      "published_at": "2026-12-24T07:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "International Monetary Fund",
+        "IMF",
+        "France"
+      ],
+      "summary_bullets": [
+        "Ms Schnabel, you are leaving the ECB’s Executive Board on 3 January.",
+        "We have adopted a new monetary policy strategy that allows us to respond appropriately whether inflation is too high or too low.",
+        "We have also introduced a new operational framework for monetary policy implementation, which leads to a smaller central bank balance sheet."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+          "media_name": "European Central Bank",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ccc18f142489d43cd48c1a45bcda57a462435cacfeb088915a97ae1a7c4e4b86",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊莎貝爾·施納貝爾:對法蘭克福的採訪 阿爾熱梅內·澤通",
+          "summary_bullets": [
+            "施納貝爾女士,你將於1月3日離開歐洲央行執行局。",
+            "我們採取了一項新的貨幣政策戰略,使我們能夠對通貨膨脹過高或過低作出適當反應。",
+            "我們還提出了執行貨幣政策的新的業務框架,從而導致中央銀行資產負債表縮小。"
+          ],
+          "source_hash": "ccc18f142489d43cd48c1a45bcda57a462435cacfeb088915a97ae1a7c4e4b86",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+          "summary_bullets": [
+            "Ms Schnabel, you are leaving the ECB’s Executive Board on 3 January.",
+            "We have adopted a new monetary policy strategy that allows us to respond appropriately whether inflation is too high or too low.",
+            "We have also introduced a new operational framework for monetary policy implementation, which leads to a smaller central bank balance sheet."
+          ],
+          "source_hash": "ccc18f142489d43cd48c1a45bcda57a462435cacfeb088915a97ae1a7c4e4b86",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.032
       }
     },
     {
@@ -10275,6 +12006,119 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.066
+      }
+    },
+    {
+      "id": 21,
+      "title": "Why new US chip controls will be all but impossible to enforce",
+      "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T09:57:01Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "Singapore",
+        "Nvidia",
+        "China",
+        "Donald Trump's",
+        "Yusof Ishak Institute",
+        "National University",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.",
+        "While chip companies have spent billions making chips as small as they can, shipping them is no small business.",
+        "In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "url": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b2ccdd16787e9b7c3f6fa27e8b2d903c1ec99f39d6307ef542d9556b567ce952",
+      "translations": {
+        "zh-Hant": {
+          "title": "為什麼新的美國晶片控制系統 將無法執行",
+          "summary_bullets": [
+            "世界各國已譴責美國進一步限制海外最有實力的AI晶片銷售的計劃.",
+            "雖然晶片公司花費了數十億來製造晶片,但運輸晶片並不是小生意。",
+            "馬來西亞海關表示, 在過去幾個月中, 他們兩次扣押了高階AI晶片, 這些晶片被誤貼為電子或計算機零部件。"
+          ],
+          "source_hash": "b2ccdd16787e9b7c3f6fa27e8b2d903c1ec99f39d6307ef542d9556b567ce952",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Why new US chip controls will be all but impossible to enforce",
+          "summary_bullets": [
+            "Countries around the world have condemned US plans to further restrict the sale of the most powerful AI chips overseas.",
+            "While chip companies have spent billions making chips as small as they can, shipping them is no small business.",
+            "In the last few months, Malaysia's Customs Department says they have twice seized advanced AI chips that were mislabelled as electronic or computer spare parts."
+          ],
+          "source_hash": "b2ccdd16787e9b7c3f6fa27e8b2d903c1ec99f39d6307ef542d9556b567ce952",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.032
       }
     },
     {
