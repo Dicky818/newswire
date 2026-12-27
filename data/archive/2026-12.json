@@ -1,7 +1,833 @@
 {
   "month": "2026-12",
-  "total": 147,
+  "total": 169,
   "items": [
+    {
+      "id": 248,
+      "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+      "url": "https://www.rigzone.com/news/nnpc_starts_up_first_pipeline_to_carry_gas_to_abuja-25-dec-2026-185376-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:00:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "NNPC Ltd"
+      ],
+      "summary_bullets": [
+        "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+        "\"But beyond first gas, the real task is to ensure that the infrastructure built delivers industrialization: factories, data centers, CNG [compressed natural gas] networks and power plants that are dependent on reliable and affordable gas\".",
+        "The start-up \"represents a breakthrough in the delivery of one of Nigeria's most strategic energy infrastructure projects and a significant step towards expanding domestic gas utilization, strengthening energy security and accelerating industrial development\", NNPC said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/nnpc_starts_up_first_pipeline_to_carry_gas_to_abuja-25-dec-2026-185376-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+          "url": "https://www.rigzone.com/news/nnpc_starts_up_first_pipeline_to_carry_gas_to_abuja-25-dec-2026-185376-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5a8b708a0859d566f4242d800e5dffa725bdef110c884d2b55862a2ea0f5d222",
+      "translations": {
+        "zh-Hant": {
+          "title": "NNPC 啟動第一條管道,將天然氣運至阿布賈",
+          "summary_bullets": [
+            "NNPC 啟動第一條管道,將天然氣運至阿布賈",
+            "\"但除了第一氣之外,真正的任務是確保建造的基礎設施能夠提供工業化:工廠,資料中心,CNG[壓縮天然氣]網路和依賴可靠和負擔得起的天然氣的發電廠\".",
+            "啟動\"是奈及利亞最具戰略性的能源基礎設施專案之一交付的突破,也是擴大國內天然氣利用,加強能源安全和加快工業發展的重大步驟\",NNPC表示."
+          ],
+          "source_hash": "5a8b708a0859d566f4242d800e5dffa725bdef110c884d2b55862a2ea0f5d222",
+          "is_machine": true
+        },
+        "en": {
+          "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+          "summary_bullets": [
+            "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
+            "\"But beyond first gas, the real task is to ensure that the infrastructure built delivers industrialization: factories, data centers, CNG [compressed natural gas] networks and power plants that are dependent on reliable and affordable gas\".",
+            "The start-up \"represents a breakthrough in the delivery of one of Nigeria's most strategic energy infrastructure projects and a significant step towards expanding domestic gas utilization, strengthening energy security and accelerating industrial development\", NNPC said."
+          ],
+          "source_hash": "5a8b708a0859d566f4242d800e5dffa725bdef110c884d2b55862a2ea0f5d222",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 241,
+      "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
+      "url": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T12:28:45Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "NATO"
+      ],
+      "summary_bullets": [
+        "芬蘭擊落無人飛行物疑是俄羅斯飛彈 北約秘書長譴責",
+        "（中央社赫爾辛基25日綜合外電報導）芬蘭總統史塔布（Alexander Stubb）今天表示，芬蘭空軍擊落一架無人飛行物，可能是俄羅斯飛彈，但這起事件似乎並非蓄意針對芬蘭。",
+        "他還說，目前「芬蘭並未面臨直接軍事威脅」，這起事件「極為嚴重且罕見」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
+          "url": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a77e50ceb96b72b1de992bad2c8f2fb845f700bdb77b0c5f57302b17d3006368",
+      "translations": {
+        "zh-Hant": {
+          "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
+          "summary_bullets": [
+            "芬蘭擊落無人飛行物疑是俄羅斯飛彈 北約秘書長譴責",
+            "（中央社赫爾辛基25日綜合外電報導）芬蘭總統史塔布（Alexander Stubb）今天表示，芬蘭空軍擊落一架無人飛行物，可能是俄羅斯飛彈，但這起事件似乎並非蓄意針對芬蘭。",
+            "他還說，目前「芬蘭並未面臨直接軍事威脅」，這起事件「極為嚴重且罕見」。"
+          ],
+          "source_hash": "a77e50ceb96b72b1de992bad2c8f2fb845f700bdb77b0c5f57302b17d3006368",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The shooting down of unmanned aerial material by Finland is suspected to be a Russian missile, which was condemned by the NATO Secretary General.",
+          "summary_bullets": [
+            "The shooting down of unmanned aerial material by Finland is suspected to be a Russian missile, which was condemned by the NATO Secretary General.",
+            "The Finnish air force, according to the Finnish President Alexander Stubb today, shot down an unmanned aerial object, possibly a Russian missile, but this incident did not appear to have been deliberately directed against Finland.",
+            "He adds that “Finland does not face a direct military threat” and that this incident is “very serious and rare”."
+          ],
+          "source_hash": "a77e50ceb96b72b1de992bad2c8f2fb845f700bdb77b0c5f57302b17d3006368",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 238,
+      "title": "俄羅斯飛彈疑似侵犯芬蘭領空　歐盟譴責魯莽挑釁",
+      "url": "https://www.cna.com.tw/news/aopl/202612250234.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T12:51:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "NATO"
+      ],
+      "summary_bullets": [
+        "（中央社布魯塞爾25日綜合外電報導）在芬蘭指控俄羅斯侵犯其領空後，歐盟外交和安全政策高級代表卡拉斯（Kaja Kallas）今天譴責俄方做出「魯莽的挑釁行為」。",
+        "法新社報導，芬蘭總統史塔布（Alexander Stubb）在記者會上指出：「12月23日星期三侵犯我國領空的物體，極有可能是俄羅斯KH-101巡弋飛彈，且內含炸藥。",
+        "卡拉斯則在社群平台X發文表示：「芬蘭迅速且果斷的應對，展現芬蘭及北大西洋公約組織（NATO）保持警戒，準備好捍衛盟國領土。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250234.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄羅斯飛彈疑似侵犯芬蘭領空　歐盟譴責魯莽挑釁",
+          "url": "https://www.cna.com.tw/news/aopl/202612250234.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "78fdd86988e36a80ee415f34352f32f316323b3032802fdc7bd6ec543d3d4d1b",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯飛彈疑似侵犯芬蘭領空　歐盟譴責魯莽挑釁",
+          "summary_bullets": [
+            "（中央社布魯塞爾25日綜合外電報導）在芬蘭指控俄羅斯侵犯其領空後，歐盟外交和安全政策高階代表卡拉斯（Kaja Kallas）今天譴責俄方做出「魯莽的挑釁行為」。",
+            "法新社報導，芬蘭總統史塔布（Alexander Stubb）在記者會上指出：「12月23日星期三侵犯我國領空的物體，極有可能是俄羅斯KH-101巡弋飛彈，且內含炸藥。",
+            "卡拉斯則在社群平臺X發文表示：「芬蘭迅速且果斷的應對，展現芬蘭及北大西洋公約組織（NATO）保持警戒，準備好捍衛盟國領土。"
+          ],
+          "source_hash": "78fdd86988e36a80ee415f34352f32f316323b3032802fdc7bd6ec543d3d4d1b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russian missiles suspected of violating Finnish airspace.",
+          "summary_bullets": [
+            "After Finland accused Russia of violating its airspace, the EU High Representative for Foreign Affairs and Security Policy, Kaja Kallas, today denounced the Russian side's \"a reckless provocation\".",
+            "According to Agence France Presse (AFP), President Alexander Stubb of Finland stated at a press conference that “an object violating our airspace on Wednesday, 23 December is likely to be a Russian KH-101 patrol missile with explosives in it.",
+            "In a letter sent on social platform X, Karas said, \"Finland has responded quickly and decisively, showing that Finland and the North Atlantic Treaty Organization (NATO) are on alert and ready to defend the territory of the Allies."
+          ],
+          "source_hash": "78fdd86988e36a80ee415f34352f32f316323b3032802fdc7bd6ec543d3d4d1b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 236,
+      "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
+      "url": "https://www.cna.com.tw/news/aopl/202612250238.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T13:24:09Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者羅薇佳雅加達25日專電）印尼耶誕連假帶動民眾返鄉及出遊，據統計，18日至24日共有122萬9252輛車離開首都雅加達。",
+        "連假期間，首都市區仍有耶誕節慶活動，商場及公共空間可見相關布置，今年印尼總統府前也首度設置耶誕樹，增添節慶氣氛。",
+        "印尼是全球穆斯林人口最多的國家，近9成民眾信奉伊斯蘭教，但政府依法承認6種宗教，並將各宗教的重要節日列為國定假日。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250238.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
+          "url": "https://www.cna.com.tw/news/aopl/202612250238.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d184a3c0a2f3cb8920714d0720704fb6af8022e9b71501fc0beefc36d1c43b29",
+      "translations": {
+        "zh-Hant": {
+          "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
+          "summary_bullets": [
+            "（中央社記者羅薇佳雅加達25日專電）印尼耶誕連假帶動民眾返鄉及出遊，據統計，18日至24日共有122萬9252輛車離開首都雅加達。",
+            "連假期間，首都市區仍有耶誕節慶活動，商場及公共空間可見相關佈置，今年印尼總統府前也首度設定耶誕樹，增添節慶氣氛。",
+            "印尼是全球穆斯林人口最多的國家，近9成民眾信奉伊斯蘭教，但政府依法承認6種宗教，並將各宗教的重要節日列為國定假日。"
+          ],
+          "source_hash": "d184a3c0a2f3cb8920714d0720704fb6af8022e9b71501fc0beefc36d1c43b29",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Jakarta faked more than 1.22 million cars out of the city, and the head of the presidential palace was the Christmas tree.",
+          "summary_bullets": [
+            "In Indonesia, the Christmas holidays have led people to return and travel, and according to statistics, between 18 and 24, 122,952 vehicles left Jakarta.",
+            "During the holidays, Christmas celebrations were held in the capital city, and the shopping mall and public spaces were available, and the first Christmas tree was set up this year before the Indonesian presidency, adding to the celebration.",
+            "Indonesia had the largest Muslim population worldwide, with nearly 90 per cent of its population practising Islam, but the Government recognized six religions in accordance with the law and had designated important religious holidays as national holidays."
+          ],
+          "source_hash": "d184a3c0a2f3cb8920714d0720704fb6af8022e9b71501fc0beefc36d1c43b29",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 229,
+      "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T12:38:55Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "United States",
+        "Mikie Sherrill",
+        "Brian Kemp"
+      ],
+      "summary_bullets": [
+        "Powerful winter storms are upending Christmas travel across the United States, grounding flights in New York, flooding parts of New England and making Midwestern roads treacherous.",
+        "More than 700 flights were cancelled and 7,600 delayed on Thursday, according to the tracking website FlightAware.",
+        "New York’s three main airports took the heaviest blow on the East Coast."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9200f7b57da487e13279cac880bbd0992948a5f372f39b05206f88c6fc1db1da",
+      "translations": {
+        "zh-Hant": {
+          "title": "聖誕旅行因風暴而中斷, 洪水襲擊美國:最新訊息是什麼?",
+          "summary_bullets": [
+            "強大的冬季風暴使整個美國的聖誕旅行中斷,紐約的航班停飛,新英格蘭部分地區被淹,中西部道路變得險惡.",
+            "根據跟蹤網站FlightAware的記載,700多航班被取消,7600次航班在星期四被推遲.",
+            "紐約的三個主要機場在東海岸遭受了最沉重的打擊."
+          ],
+          "source_hash": "9200f7b57da487e13279cac880bbd0992948a5f372f39b05206f88c6fc1db1da",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Christmas travel disrupted as storms, floods hit US: What’s the latest?",
+          "summary_bullets": [
+            "Powerful winter storms are upending Christmas travel across the United States, grounding flights in New York, flooding parts of New England and making Midwestern roads treacherous.",
+            "More than 700 flights were cancelled and 7,600 delayed on Thursday, according to the tracking website FlightAware.",
+            "New York’s three main airports took the heaviest blow on the East Coast."
+          ],
+          "source_hash": "9200f7b57da487e13279cac880bbd0992948a5f372f39b05206f88c6fc1db1da",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 227,
+      "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T14:15:09Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Where is Santa: How a wrong phone call started a Christmas tradition",
+        "In 1955, a child trying to call Santa accidentally reached a US military command centre.",
+        "The unexpected call sparked a Christmas tradition that continues to this day."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d891a6dfc9704b4cf959ec4c79b3e1e0cc497429c026d24e7cabb59f44d4920a",
+      "translations": {
+        "zh-Hant": {
+          "title": "聖誕老人在哪裡:一個錯誤的電話是如何啟動聖誕節傳統的",
+          "summary_bullets": [
+            "聖誕老人在哪裡:一個錯誤的電話是如何啟動聖誕節傳統的",
+            "1955年,一名試圖給聖誕老人打電話的兒童意外地到達了美國的一個軍事指揮中心.",
+            "意外的召喚引發了延續至今的聖誕節傳統."
+          ],
+          "source_hash": "d891a6dfc9704b4cf959ec4c79b3e1e0cc497429c026d24e7cabb59f44d4920a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
+          "summary_bullets": [
+            "Where is Santa: How a wrong phone call started a Christmas tradition",
+            "In 1955, a child trying to call Santa accidentally reached a US military command centre.",
+            "The unexpected call sparked a Christmas tradition that continues to this day."
+          ],
+          "source_hash": "d891a6dfc9704b4cf959ec4c79b3e1e0cc497429c026d24e7cabb59f44d4920a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 225,
+      "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T13:26:26Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Winter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.",
+        "About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us, a monitoring webiste.",
+        "More than 600 flights originating or bound for the US have been affected, including 268 cancellations, according to the tracking service FlightAware."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1426be6bacd004819eea222a2a329caa0160506dc5787b47158cef56a23104d2",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國風暴造成超過20萬人停電,",
+          "summary_bullets": [
+            "冬季風暴威脅著美國各地的聖誕節慶祝活動,",
+            "大約239,000名客戶,主要在東海岸,截至05:20 EST(格林尼治平時10:00),據Poweroutage.us,一個監測網友稱,已經失去電力.",
+            "根據跟蹤服務FlightAware,600多架原產或運往美國的航班受到影響,包括268次取消。"
+          ],
+          "source_hash": "1426be6bacd004819eea222a2a329caa0160506dc5787b47158cef56a23104d2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
+          "summary_bullets": [
+            "Winter storms are threatening Christmas celebrations across the US as gusty winds, snow and rain leave hundreds of thousands without power and disrupt travel plans.",
+            "About 239,000 customers, mainly on the East Coast, had lost power as of 05:20 EST (10:00 GMT), according to Poweroutage.us, a monitoring webiste.",
+            "More than 600 flights originating or bound for the US have been affected, including 268 cancellations, according to the tracking service FlightAware."
+          ],
+          "source_hash": "1426be6bacd004819eea222a2a329caa0160506dc5787b47158cef56a23104d2",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 221,
+      "title": "內地3大指數低收逾0.7%至2%以上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882838-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T08:56:37Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "研發突破"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "滬深股市午後反覆下挫，3大指數跌逾0.7%至2%以上。",
+        "人形機器人、算力硬體股下跌；內銀、電池股等逆市上升。",
+        "上證指數收報3557點，跌25點，跌幅0.73%，創約1個月收市新低。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882838-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地3大指數低收逾0.7%至2%以上",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882838-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "36e39f6a135101e2b7e36f0a1b74b1ed153368d8bcecea7633504d8e7344d5ea",
+      "translations": {
+        "zh-Hant": {
+          "title": "內地3大指數低收逾0.7%至2%以上",
+          "summary_bullets": [
+            "滬深股市午後反覆下挫，3大指數跌逾0.7%至2%以上。",
+            "人形機器人、算力硬體股下跌；內銀、電池股等逆市上升。",
+            "上證指數收報3557點，跌25點，跌幅0.73%，創約1個月收市新低。"
+          ],
+          "source_hash": "36e39f6a135101e2b7e36f0a1b74b1ed153368d8bcecea7633504d8e7344d5ea",
+          "is_machine": false
+        },
+        "en": {
+          "title": "In the interior, 3 high-indexed lows of more than 0.7 to 2 per cent",
+          "summary_bullets": [
+            "The market fell repeatedly after noon, with three major indicators falling by more than 0.7 to 2 per cent.",
+            "(b) Decline in human-shaped robotics, computational hardweights; Inverse market rises in silver, batteries, etc.",
+            "The index reported 3557 points, down 25 points, down by 0.73 per cent, making it about a month old."
+          ],
+          "source_hash": "36e39f6a135101e2b7e36f0a1b74b1ed153368d8bcecea7633504d8e7344d5ea",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.053
+      }
+    },
     {
       "id": 218,
       "title": "川普稱盧比歐正與古巴對話　警告勿擁具攻擊性事物",
@@ -2445,6 +3271,108 @@
       }
     },
     {
+      "id": 166,
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-24T11:11:57Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+        "Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief.",
+        "In reality, everyone was communicating with a chatbot powered by GPT-4o, an AI model developed by OpenAI."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e007a3011bd3e679554c6aeca10c69f7c402e696c0d550a77a67bd7bc2a09c42",
+      "translations": {
+        "zh-Hant": {
+          "title": "只要5分鐘的人工智慧 就能改變3個人的心思",
+          "summary_bullets": [
+            "令人驚訝的是,當人們以為自己正在與一位人類專家交談時,聊天機器人最有說服力.",
+            "僅與AI聊天員對話5分鐘就足以說服29%的研究參與者放棄虛假的信仰.",
+            "在現實中,每個人都在與由GPT-4o(英語:GPT-4o)授權的聊天機進行交流,這是由OpenAI開發的AI模型."
+          ],
+          "source_hash": "e007a3011bd3e679554c6aeca10c69f7c402e696c0d550a77a67bd7bc2a09c42",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+          "summary_bullets": [
+            "Surprisingly, the chatbot was most persuasive when people thought they were speaking with a human expert.",
+            "Just five minutes of conversation with an AI chatbot was enough to convince 29% of participants in a study to abandon a false belief.",
+            "In reality, everyone was communicating with a chatbot powered by GPT-4o, an AI model developed by OpenAI."
+          ],
+          "source_hash": "e007a3011bd3e679554c6aeca10c69f7c402e696c0d550a77a67bd7bc2a09c42",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
       "id": 165,
       "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
@@ -2544,6 +3472,218 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.107
+      }
+    },
+    {
+      "id": 164,
+      "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+      "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T17:43:31Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Meta",
+        "德國"
+      ],
+      "summary_bullets": [
+        "（中央社阿姆斯特丹24日綜合外電報導）荷蘭法院今天禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行拍攝。",
+        "法院指出，儘管眼鏡正面的小燈在錄影時會閃爍，但裝置「設計不引人注意」及「指示燈效果有限」，讓使用者更容易在他人未察覺的情況下拍攝。",
+        "德國消費者保護協會日前表示，基於AI智慧眼鏡所涉及的資料隱私疑慮，將對Meta及製造商雷朋（Ray-Ban）採取法律行動。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+          "url": "https://www.cna.com.tw/news/aopl/202612250003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b3d882b4603f3de615c2031d3afbddee86690b5f90796646d73f982142ad8a88",
+      "translations": {
+        "zh-Hant": {
+          "title": "Meta智慧眼鏡易用於偷拍　荷蘭法院禁售",
+          "summary_bullets": [
+            "（中央社阿姆斯特丹24日綜合外電報導）荷蘭法院今天禁止在荷蘭境內販售Meta智慧眼鏡，理由是這類裝置太容易讓使用者在他人不知情的情況下進行拍攝。",
+            "法院指出，儘管眼鏡正面的小燈在錄影時會閃爍，但裝置「設計不引人注意」及「指示燈效果有限」，讓使用者更容易在他人未察覺的情況下拍攝。",
+            "德國消費者保護協會日前表示，基於AI智慧眼鏡所涉及的資料隱私疑慮，將對Meta及製造商雷朋（Ray-Ban）採取法律行動。"
+          ],
+          "source_hash": "b3d882b4603f3de615c2031d3afbddee86690b5f90796646d73f982142ad8a88",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Meta's smart glasses are easy to use in camera.",
+          "summary_bullets": [
+            "The Dutch courts today prohibited the sale of Meta ' s smart glasses in the Netherlands, on the grounds that such devices were too easy for users to film without the knowledge of others.",
+            "The Court noted that, although the light on the face of the glasses was flashing during the video, the devices were \"designed to attract attention\" and \"notice lights had a limited effect\", making it easier for users to film without anyone else being aware.",
+            "The German Consumer Protection Association has recently indicated that legal action will be taken against Meta and the manufacturer Ray-Ban on the basis of concerns about the privacy of the information involved in the AI smart glasses."
+          ],
+          "source_hash": "b3d882b4603f3de615c2031d3afbddee86690b5f90796646d73f982142ad8a88",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.019
+      }
+    },
+    {
+      "id": 162,
+      "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+      "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T18:49:36Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "英國",
+        "台灣"
+      ],
+      "summary_bullets": [
+        "英國廣播公司（BBC）報導，俄烏首輪48小時臨時停火已於23日晚間11時（台灣時間24日清晨5時）生效，預計持續至25日晚間，此外，雙方也同意在新年及明年1月6、7日東正教耶誕節期間各停火48小時。",
+        "路透社報導，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，多數戰場仍維持「平靜」，但俄軍在前線發動的攻擊造成數名平民死亡。",
+        "俄羅斯國際傳真社（Interfax）報導，俄國國防部表示，俄軍「嚴格遵守」停火協議，但記錄到烏方346起違規事件。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "url": "https://www.cna.com.tw/news/aopl/202612250005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "TW",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "842fea05e84b58cdaadf120bef9e25c13718ccff4279d32884bd8dcddf34f5a2",
+      "translations": {
+        "zh-Hant": {
+          "title": "烏克蘭與俄羅斯實施耶誕停火　雙方互控違規",
+          "summary_bullets": [
+            "英國廣播公司（BBC）報導，俄烏首輪48小時臨時停火已於23日晚間11時（臺灣時間24日清晨5時）生效，預計持續至25日晚間，此外，雙方也同意在新年及明年1月6、7日東正教耶誕節期間各停火48小時。",
+            "路透社報導，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，多數戰場仍維持「平靜」，但俄軍在前線發動的攻擊造成數名平民死亡。",
+            "俄羅斯國際傳真社（Interfax）報導，俄國國防部表示，俄軍「嚴格遵守」停火協議，但記錄到烏方346起違規事件。"
+          ],
+          "source_hash": "842fea05e84b58cdaadf120bef9e25c13718ccff4279d32884bd8dcddf34f5a2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Ukraine and Russia have a Christmas ceasefire.",
+          "summary_bullets": [
+            "The BBC reported that the first 48-hour temporary ceasefire in Russia and Ukraine had entered into force at 11 p.m. (24 a.m. Taiwan time) and was expected to last until the evening of 25 December. In addition, the two sides agreed to a 48-hour ceasefire for the New Year and the Orthodox Christmas Day on 6 and 7 January next.",
+            "Reuters reports that Ukrainian President Volodymyr Zelenskyy has stated that most battlefields remain “quiet”, but that Russian attacks on the front line have resulted in several civilian deaths.",
+            "The Russian International Fax Agency (Interfax) reported that the Russian Ministry of Defence had stated that the Russian army had “strictly complied” with the ceasefire agreement, but recorded 346 violations on the U.S. side."
+          ],
+          "source_hash": "842fea05e84b58cdaadf120bef9e25c13718ccff4279d32884bd8dcddf34f5a2",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.019
       }
     },
     {
@@ -3079,6 +4219,108 @@
       }
     },
     {
+      "id": 156,
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T19:28:18Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Three killed, several injured in Damascus taxi explosion",
+        "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus.",
+        "Authorities have launched an investigation into the incident."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Three killed, several injured in Damascus taxi explosion",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ee806fbefd36580162b92738ff548ab4efd432357fa9ae2626865aa7ae9b8d65",
+      "translations": {
+        "zh-Hant": {
+          "title": "大馬士革計程車爆炸造成3人死亡,多人受傷",
+          "summary_bullets": [
+            "大馬士革計程車爆炸造成3人死亡,多人受傷",
+            "在敘利亞首都大馬士革的大使館和聯合國辦事處所在地的一個街區,一輛計程車在安全檢查站附近爆炸,造成至少3人死亡,7人受傷。",
+            "當局已對事件展開調查。"
+          ],
+          "source_hash": "ee806fbefd36580162b92738ff548ab4efd432357fa9ae2626865aa7ae9b8d65",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Three killed, several injured in Damascus taxi explosion",
+          "summary_bullets": [
+            "Three killed, several injured in Damascus taxi explosion",
+            "At least three people were killed and seven others injured when a taxi exploded near a security checkpoint in a neighbourhood that is home to embassies and UN offices in Syria’s capital, Damascus.",
+            "Authorities have launched an investigation into the incident."
+          ],
+          "source_hash": "ee806fbefd36580162b92738ff548ab4efd432357fa9ae2626865aa7ae9b8d65",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
+      }
+    },
+    {
       "id": 155,
       "title": "Explosion hits vehicles in former Kataib Hezbollah stronghold in Iraq",
       "url": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
@@ -3182,6 +4424,111 @@
         "convergence": 0.0,
         "velocity": 5.1,
         "recency": 0.107
+      }
+    },
+    {
+      "id": 154,
+      "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T19:16:27Z",
+      "fetched_at": "2026-12-24T20:44:27.352502Z",
+      "updated_at": "2026-12-24T20:44:27.352502Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Canada Deposit Insurance Corporation"
+      ],
+      "summary_bullets": [
+        "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.",
+        "Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
+        "Last week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T20:44:27.352502Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T20:44:27.352502Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b128651ff13d21b0db94fb67a247002c8b6abbe793a2d0a55b8b3abcb4ea1b51",
+      "translations": {
+        "zh-Hant": {
+          "title": "加拿大銀行試圖在網路攻擊警告後緩解現金短缺問題.",
+          "summary_bullets": [
+            "渥太華告訴人們, 持有“最便宜的”現金, 以防網路攻擊破壞網路銀行業務。",
+            "加拿大中央銀行已確認現金需求增加,而幾家銀行則向客戶提供保證,他們可以管理任何需求波動。",
+            "上週,加拿大存款保險公司(CDIC)是一家政府皇家公司,如果銀行倒閉,則保護最高限額的儲蓄,該公司警告說,其保險不涵蓋欺詐、盜竊或網路攻擊造成的損失。"
+          ],
+          "source_hash": "b128651ff13d21b0db94fb67a247002c8b6abbe793a2d0a55b8b3abcb4ea1b51",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+          "summary_bullets": [
+            "Some Canadians have reported trouble withdrawing funds this week after Ottawa told people to keep a \"modest\" amount of cash on hand in case a cyber-attack disrupted online banking.",
+            "Canada's central bank has confirmed an increase in cash demand, while several banks are reassuring customers they can manage any demand fluctuations.",
+            "Last week, the Canada Deposit Insurance Corporation (CDIC), a government Crown corporation that protects savings up to a set limit if a bank fails, warned that its insurance does not cover losses resulting from fraud, theft or a cyber-attack."
+          ],
+          "source_hash": "b128651ff13d21b0db94fb67a247002c8b6abbe793a2d0a55b8b3abcb4ea1b51",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.019
       }
     },
     {
@@ -3408,6 +4755,115 @@
       }
     },
     {
+      "id": 150,
+      "title": "XRG to Acquire Stake in Browse Gas Project",
+      "url": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-24T08:21:38Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Woodside Energy Group Ltd",
+        "China",
+        "China National Petroleum Corp",
+        "Japan",
+        "Japan's Inpex Corp"
+      ],
+      "summary_bullets": [
+        "Abu Dhabi National Oil Co.'s international investment arm agreed to buy a stake in Woodside Energy Group Ltd.'s Browse offshore natural gas project in a boost for one of the largest planned developments in Australia.",
+        "XRG will acquire a 10.67 percent interest for $225 million, plus a further $175 million if the venture makes a final investment decision by June 30, 2032, Woodside said Thursday in an exchange filing.",
+        "The oil and gas producer exercised its preemptive rights to buy a 10.67 percent stake from a unit of China National Petroleum Corp. at a similar valuation in June, preventing its sale to a subsidiary of Japan's Inpex Corp. Woodside will hold 41.27 percent of Browse after the deal announced Thursday, assuming no other venture partner exercises its preemptive rights."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "XRG to Acquire Stake in Browse Gas Project",
+          "url": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "86a4dc8f157bc2281e61b2ba954381f371f266479d238fd1df67ce81c14d657f",
+      "translations": {
+        "zh-Hant": {
+          "title": "XRG 以瀏覽氣體專案獲取 Stake",
+          "summary_bullets": [
+            "阿布扎比國家石油公司的國際投資分支同意購買Woodside能源集團有限公司瀏覽器近海天然氣專案的股權,為澳大利亞最大的計劃開發專案之一助推.",
+            "XRG將以2.25億美元收購10.67%的利息,如果投資企業在2032年6月30日前作出最後投資決定,則另外還要獲得1.75億美元,Woodside在一份交易所的備案檔案中說,週四.",
+            "石油和天然氣生產商在6月的一次類似估值中行使了先發制人的權利,從中國國家石油公司的一個單位購買10.67%的股權,從而阻止了向日本Inpex公司的一個子公司出售股權。Woodside在週四宣佈交易後將持有41.27%的瀏覽量,"
+          ],
+          "source_hash": "86a4dc8f157bc2281e61b2ba954381f371f266479d238fd1df67ce81c14d657f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "XRG to Acquire Stake in Browse Gas Project",
+          "summary_bullets": [
+            "Abu Dhabi National Oil Co.'s international investment arm agreed to buy a stake in Woodside Energy Group Ltd.'s Browse offshore natural gas project in a boost for one of the largest planned developments in Australia.",
+            "XRG will acquire a 10.67 percent interest for $225 million, plus a further $175 million if the venture makes a final investment decision by June 30, 2032, Woodside said Thursday in an exchange filing.",
+            "The oil and gas producer exercised its preemptive rights to buy a 10.67 percent stake from a unit of China National Petroleum Corp. at a similar valuation in June, preventing its sale to a subsidiary of Japan's Inpex Corp. Woodside will hold 41.27 percent of Browse after the deal announced Thursday, assuming no other venture partner exercises its preemptive rights."
+          ],
+          "source_hash": "86a4dc8f157bc2281e61b2ba954381f371f266479d238fd1df67ce81c14d657f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.016
+      }
+    },
+    {
       "id": 149,
       "title": "Brazil Solar Installations Expected to Slow Down Further after Overbuild",
       "url": "https://www.rigzone.com/news/wire/brazil_solar_installations_expected_to_slow_down_further_after_overbuild-24-dec-2026-185396-article/?rss=true",
@@ -3620,6 +5076,114 @@
       }
     },
     {
+      "id": 147,
+      "title": "KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential",
+      "url": "https://www.rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-24T12:47:50Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Chevron",
+        "China",
+        "Chevron Corp",
+        "China National Offshore Oil Corp",
+        "Chemical Corp"
+      ],
+      "summary_bullets": [
+        "Kazakhstan's state-owned JSC NC KazMunayGas (KMG) has signed a preliminary agreement with Chevron Corp, Shell PLC, China National Offshore Oil Corp and China Petroleum and Chemical Corp to form a consortium to study the hydrocarbon potential of Paleozoic formations in the Pre-Caspian Sedimentary Basin.",
+        "The heads of agreement (HOA) document executed in Astana includes the acquisition of 60,000 kilometers (about 37,300 miles) of 2D seismic data, with exploration depths of up to 10,000 meters (over 32,800 feet), toward a \"comprehensive study\" of deep-seated sub-salt formations in the basin, KMG said in a press release Wednesday.",
+        "\"Out of the country's 15 oil and gas-bearing basins, 10 are underexplored."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential",
+          "url": "https://www.rigzone.com/news/kmg_brings_chevron_shell_china_oil_majors_to_probe_precaspian_potential-24-dec-2026-185398-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c63c14ed6a469dce7c24c20a2dc51cec6d9bd2fa923dd7c701d320e1ef777660",
+      "translations": {
+        "zh-Hant": {
+          "title": "KMG將雪佛龍,殼牌,中國石油少校帶到了潛伏前潛伏",
+          "summary_bullets": [
+            "哈薩克國有JSC NC KazMunayGas(KMG)與Chevron Corp, Shell PLC, 中國國家近海石油公司和中國石油和化學公司簽署了一項初步協議,以組成一個聯合體,研究Paleozoic形成在前加拿大沉積盆地的油氣潛力.",
+            "在阿斯塔納執行的協議負責人(HOA)檔案包括獲取6萬公里(約37,300英里)的二維地震資料,其探索深度可達10,000米(32,800英尺以上),朝向對盆地深層亞鹽層的\"綜合研究\",KMG在一份新聞稿中表示.",
+            "\"全國15個含油氣盆地中,有10個未充分發掘."
+          ],
+          "source_hash": "c63c14ed6a469dce7c24c20a2dc51cec6d9bd2fa923dd7c701d320e1ef777660",
+          "is_machine": true
+        },
+        "en": {
+          "title": "KMG Brings Chevron, Shell, China Oil Majors to Probe Pre-Caspian Potential",
+          "summary_bullets": [
+            "Kazakhstan's state-owned JSC NC KazMunayGas (KMG) has signed a preliminary agreement with Chevron Corp, Shell PLC, China National Offshore Oil Corp and China Petroleum and Chemical Corp to form a consortium to study the hydrocarbon potential of Paleozoic formations in the Pre-Caspian Sedimentary Basin.",
+            "The heads of agreement (HOA) document executed in Astana includes the acquisition of 60,000 kilometers (about 37,300 miles) of 2D seismic data, with exploration depths of up to 10,000 meters (over 32,800 feet), toward a \"comprehensive study\" of deep-seated sub-salt formations in the basin, KMG said in a press release Wednesday.",
+            "\"Out of the country's 15 oil and gas-bearing basins, 10 are underexplored."
+          ],
+          "source_hash": "c63c14ed6a469dce7c24c20a2dc51cec6d9bd2fa923dd7c701d320e1ef777660",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.016
+      }
+    },
+    {
       "id": 146,
       "title": "OMV, Wien Energie Aim to Commission 2nd Geothermal Plant by 2030",
       "url": "https://www.rigzone.com/news/omv_wien_energie_aim_to_commission_2nd_geothermal_plant_by_2030-24-dec-2026-185399-article/?rss=true",
@@ -3719,6 +5283,117 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 145,
+      "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
+      "url": "https://www.rigzone.com/news/venture_global_secures_40_mmt_lng_sales_to_asian_buyers-24-dec-2026-185400-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:13:12Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Asian Buyers\nVenture Global Inc",
+        "Japan",
+        "Japan's Marubeni Corp",
+        "Thailand's PTT Public Co Ltd",
+        "PTT International Trading Pte Ltd",
+        "LNG America Corp",
+        "Operator Exxon Mobil Corp",
+        "Exxon"
+      ],
+      "summary_bullets": [
+        "Venture Global Inc has announced two 20-year liquefied natural gas (LNG) contracts with Japan's Marubeni Corp and Thailand's PTT Public Co Ltd, each deal for one million metric tons per annum (MMtpa).",
+        "Deliveries will start 2030 under the agreement between the Arlington, Virginia-based LNG developer and PTT subsidiary PTT International Trading Pte Ltd. Venture Global chief executive Mike Sabel noted this is the company's first long-term supply agreement for Thailand.",
+        "Deliveries under Venture Global's agreement with Marubeni subsidiary Marubeni Natural Gas and LNG America Corp will begin 2031."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/venture_global_secures_40_mmt_lng_sales_to_asian_buyers-24-dec-2026-185400-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
+          "url": "https://www.rigzone.com/news/venture_global_secures_40_mmt_lng_sales_to_asian_buyers-24-dec-2026-185400-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0c8d5c60becd4af2ede2dd2bae0b89b5032eec5d825956e3cba877eb1367cd15",
+      "translations": {
+        "zh-Hant": {
+          "title": "風險全球安全 40 MMt LNG 銷售給亞洲買方",
+          "summary_bullets": [
+            "Venture Global Inc已宣佈與日本的Marubeni公司和泰國的PTT公共有限公司簽訂兩項為期20年的液化天然氣(LNG)合同,每年交易量為100萬噸(MMtpa)。",
+            "根據阿靈頓,弗吉尼亞州的LNG開發商和PTT子公司PTT國際貿易Pte有限公司之間的協議,2030年開始交付.Venture Global執行長Mike Sabel指出,這是該公司為泰國簽訂的第一份長期供應協議。",
+            "根據Venture Global與Marubeni子公司Marubeni天然氣公司和LNG America Corp簽訂的協議,2031年將開始交付."
+          ],
+          "source_hash": "0c8d5c60becd4af2ede2dd2bae0b89b5032eec5d825956e3cba877eb1367cd15",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Venture Global Secures 40 MMt LNG Sales to Asian Buyers",
+          "summary_bullets": [
+            "Venture Global Inc has announced two 20-year liquefied natural gas (LNG) contracts with Japan's Marubeni Corp and Thailand's PTT Public Co Ltd, each deal for one million metric tons per annum (MMtpa).",
+            "Deliveries will start 2030 under the agreement between the Arlington, Virginia-based LNG developer and PTT subsidiary PTT International Trading Pte Ltd. Venture Global chief executive Mike Sabel noted this is the company's first long-term supply agreement for Thailand.",
+            "Deliveries under Venture Global's agreement with Marubeni subsidiary Marubeni Natural Gas and LNG America Corp will begin 2031."
+          ],
+          "source_hash": "0c8d5c60becd4af2ede2dd2bae0b89b5032eec5d825956e3cba877eb1367cd15",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.016
       }
     },
     {
@@ -4607,6 +6282,114 @@
       }
     },
     {
+      "id": 134,
+      "title": "US Fed's preferred inflation gauge remains elevated",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T22:52:16Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Iran",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices.",
+        "Personal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said.",
+        "The Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US Fed's preferred inflation gauge remains elevated",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e7c327072a1198c3f4e3d9bc395d23ddee877c8e44b960c91cac604a04eac068",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國美聯儲的首選通脹率仍然上升",
+          "summary_bullets": [
+            "11月,美聯儲的首選通脹標準仍然接近三年高點,官方資料顯示在星期三,世界最大經濟體的物價持續居高不下。",
+            "經濟分析局說,11月個人消費支出(PCE)價格指數的通貨膨脹率為年同比3.8%。",
+            "美聯儲有一個長期目標,即PCE通脹率達到2%,但近六年來一直未能達到這一目標."
+          ],
+          "source_hash": "e7c327072a1198c3f4e3d9bc395d23ddee877c8e44b960c91cac604a04eac068",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US Fed's preferred inflation gauge remains elevated",
+          "summary_bullets": [
+            "The US Federal Reserve's preferred inflation gauge remained at close to a three-year high in November, official data showed on Wednesday, with the world's largest economy grappling with persistently high prices.",
+            "Personal Consumption Expenditures (PCE) Price Index inflation came in at 3.8 percent year-on-year in November, the Bureau of Economic Analysis said.",
+            "The Fed has a long-term target of two-percent for PCE inflation, but it has missed that goal for almost six years."
+          ],
+          "source_hash": "e7c327072a1198c3f4e3d9bc395d23ddee877c8e44b960c91cac604a04eac068",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.016
+      }
+    },
+    {
       "id": 130,
       "title": "韓股高收逾0.4%　本周累計升近2%",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882714-20261224.htm",
@@ -4813,6 +6596,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 127,
+      "title": "潘功勝與吳清舉行會談　深入討論完善資本市場穩市機制等議題",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T10:20:04Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "美債殖利率",
+        "銀行信貸"
+      ],
+      "entities": [
+        "中國",
+        "香港"
+      ],
+      "summary_bullets": [
+        "人民銀行行長潘功勝與中國證監會主席吳清舉行會談。",
+        "人行表示，雙方就共同推動用好支持資本市場兩項工具，進一步優化中央匯金公司的類「平準基金」功能，提供充足流動性保障，完善資本市場穩市機制，深化資本市場改革，推動債券市場互聯互通和協同監管等議題進行深入討論。",
+        "雙方就促進香港離岸人民幣市場發展、深化內地與香港金融市場互聯互通等共同關心的議題交換意見。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "潘功勝與吳清舉行會談　深入討論完善資本市場穩市機制等議題",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882743-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "315b254ad54b48254a77f0255f9c976d5113d47103a00bd99778950d2c9cba32",
+      "translations": {
+        "zh-Hant": {
+          "title": "潘功勝與吳清舉行會談　深入討論完善資本市場穩市機制等議題",
+          "summary_bullets": [
+            "人民銀行行長潘功勝與中國證監會主席吳清舉行會談。",
+            "人行表示，雙方就共同推動用好支援資本市場兩項工具，進一步最佳化中央匯金公司的類「平準基金」功能，提供充足流動性保障，完善資本市場穩市機制，深化資本市場改革，推動債券市場互聯互通和協同監管等議題進行深入討論。",
+            "雙方就促進香港離岸人民幣市場發展、深化內地與香港金融市場互聯互通等共同關心的議題交換意見。"
+          ],
+          "source_hash": "315b254ad54b48254a77f0255f9c976d5113d47103a00bd99778950d2c9cba32",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Pan Kung-sung and Wu Qing met to discuss, inter alia, the improvement of the capital market's smooth market mechanism.",
+          "summary_bullets": [
+            "The President of the People ' s Bank, Ban Kung-shin, met with the Chairman of the Chinese CVC, U Qing.",
+            "The Bank indicated that the two sides had engaged in in-depth discussions on the joint promotion of two instruments to support capital markets, further optimization of the Central Money Remittance Corporation's “equitable fund” function, provision of adequate liquidity guarantees, improvement of capital market stability mechanisms, deepening capital market reforms, and promotion of bond market connectivity and synergistic regulation.",
+            "The two sides exchanged views on issues of mutual interest, such as promoting the development of the Hong Kong ' s offshore renminbi market and deepening connectivity between the Mainland and Hong Kong ' s financial markets."
+          ],
+          "source_hash": "315b254ad54b48254a77f0255f9c976d5113d47103a00bd99778950d2c9cba32",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.016
       }
     },
     {
@@ -5153,6 +7043,116 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 122,
+      "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+      "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-17T08:56:23Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "India",
+        "European Union",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency.",
+        "The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the U.S. a preferential tariff edge.",
+        "While the final U.S. tariffs will be locked in once the deal is legally ratified, global brokerage Nomura expects the lower levy of 17% on Indian goods compared with several Asian competitors would give New Delhi \"longer-term advantages and higher exports visibility.\""
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "url": "https://www.cnbc.com/2026/12/17/us-india-eu-trade-deal-modi.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5a2ed0c77746be568401d72caae70ea3fee3185e09fe13f5f5efb904174e0be2",
+      "translations": {
+        "zh-Hant": {
+          "title": "Modi的巨型貿易交易可以把印度變成一個2萬億美元的出口動力基地",
+          "summary_bullets": [
+            "印度總理納倫德拉·莫迪在過去幾天裡已經與美國,歐盟和加拿大敲定了貿易交易,為新德里催生出口並加強其貨幣創造了機會.",
+            "世界上增長最快的主要經濟體已經與加拿大達成了一項協議,取消或削減95%以上的雙邊貿易的關稅和非關稅壁壘,星期一,加拿大與華盛頓締結了一項長期等待的臨時貿易協定,使印度出口到美國享有優惠關稅。",
+            "雖然最終的美國關稅將在協議獲得合法批准後鎖定,但全球經紀公司野村公司預計,印度商品的17%的稅比幾個亞洲競爭對手低,這將給新德里帶來\"更長期的好處和更高的出口能見度\"."
+          ],
+          "source_hash": "5a2ed0c77746be568401d72caae70ea3fee3185e09fe13f5f5efb904174e0be2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+          "summary_bullets": [
+            "Indian Prime Minister Narendra Modi has finalized trade deals with the U.S., the European Union and Canada over the past few days, creating an opportunity for New Delhi to catapult exports and strengthen its currency.",
+            "The world's fastest-growing major economy had finalized a deal with Canada eliminating or cutting tariff and non-tariff barriers on more than 95% of bilateral trade, and on Monday it concluded a long-pending interim trade agreement with Washington that offers Indian exports to the U.S. a preferential tariff edge.",
+            "While the final U.S. tariffs will be locked in once the deal is legally ratified, global brokerage Nomura expects the lower levy of 17% on Indian goods compared with several Asian competitors would give New Delhi \"longer-term advantages and higher exports visibility.\""
+          ],
+          "source_hash": "5a2ed0c77746be568401d72caae70ea3fee3185e09fe13f5f5efb904174e0be2",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.016
       }
     },
     {
@@ -7063,6 +9063,226 @@
         "convergence": 0.0,
         "velocity": 2.3,
         "recency": 0.032
+      }
+    },
+    {
+      "id": 99,
+      "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+      "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-23T23:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "貴金屬"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Red Sea",
+        "OPEC",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea.",
+        "Speaking of Australia, the country's government boasted this month that its LNG export earnings this year were set to exceed those from gold exports.",
+        "LNG made natural gas a globally traded commodity and while it is costlier than piped gas, LNG is flexible, which makes it a convenient option for many energy-hungry countries."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+          "url": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6fc167f1e2e925169a528ef442ac03e6be9b3a47e2dfea567a430587e396adaa",
+      "translations": {
+        "zh-Hant": {
+          "title": "320億美元LNG投資 暴漲 刺激過度供給恐懼",
+          "summary_bullets": [
+            "10月下旬,亞洲一噸LNG的價格自2022年底以來首次猛增,因為有報道稱LNG航空母艦成為霍爾木茲海峽和紅海的襲擊目標.",
+            "說到澳大利亞,澳大利亞政府本月吹噓說,今年的LNG出口收入將超過黃金出口收入。",
+            "LNG使天然氣成為全球交易商品,雖然它比管道天然氣成本更高,但LNG是靈活的,這使許多能源匱乏國家可以選擇天然氣。"
+          ],
+          "source_hash": "6fc167f1e2e925169a528ef442ac03e6be9b3a47e2dfea567a430587e396adaa",
+          "is_machine": true
+        },
+        "en": {
+          "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+          "summary_bullets": [
+            "In late October, the price of a ton of LNG in Asia surged past $30 per mmBtu for the first time since the end of 2022 amid reports about LNG carriers becoming targets of attacks in the Strait of Hormuz and the Red Sea.",
+            "Speaking of Australia, the country's government boasted this month that its LNG export earnings this year were set to exceed those from gold exports.",
+            "LNG made natural gas a globally traded commodity and while it is costlier than piped gas, LNG is flexible, which makes it a convenient option for many energy-hungry countries."
+          ],
+          "source_hash": "6fc167f1e2e925169a528ef442ac03e6be9b3a47e2dfea567a430587e396adaa",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.016
+      }
+    },
+    {
+      "id": 97,
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-24T15:08:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Iran",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply.",
+        "Late Wednesday, February WTI crude oil futures were trading at $81.42, up $0.73, or 0.90%, for the week.",
+        "WTI and Brent fell more than 3% Wednesday, wiping out Tuesday’s gains as a stronger dollar and higher U.S. crude stocks added to the pressure."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+          "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9125745fbc3e7520edb3b3dda1c0a77a817a827191582bdb8082b94715571c94",
+      "translations": {
+        "zh-Hant": {
+          "title": "油料在油輪攻擊後還原戰爭精液",
+          "summary_bullets": [
+            "石油貿易商本週在油輪遭到襲擊後將戰爭溢價重新投入原油,據報沙特能源設施遭到襲擊,使中東供應面臨風險。",
+            "2月下旬,WTI原油期貨交易額為81.42美元,上調0.73美元,即0.90%,為本週交易額.",
+            "WTI和布倫特週三跌了3 %以上,將星期二的收益沖銷為更堅固的美元和更高的美國原油儲備,從而增加了壓力。"
+          ],
+          "source_hash": "9125745fbc3e7520edb3b3dda1c0a77a817a827191582bdb8082b94715571c94",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+          "summary_bullets": [
+            "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply.",
+            "Late Wednesday, February WTI crude oil futures were trading at $81.42, up $0.73, or 0.90%, for the week.",
+            "WTI and Brent fell more than 3% Wednesday, wiping out Tuesday’s gains as a stronger dollar and higher U.S. crude stocks added to the pressure."
+          ],
+          "source_hash": "9125745fbc3e7520edb3b3dda1c0a77a817a827191582bdb8082b94715571c94",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.016
       }
     },
     {
@@ -10393,6 +12613,115 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.044
+      }
+    },
+    {
+      "id": 61,
+      "title": "Two Indian crew missing after tankers struck off Oman coast",
+      "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-24T16:04:11Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "India",
+        "Strait of Hormuz",
+        "Iran",
+        "United States"
+      ],
+      "summary_bullets": [
+        "India says at least two people are missing and three others have been injured after an oil tanker carrying 13 Indian crew members came under attack near Oman.",
+        "In a statement on Thursday, India’s Foreign Ministry condemned the attack targeting the Nicaragua-flagged vessel, MT AL TARF, adding that at least eight Indian crew members had been rescued safely after the incident.",
+        "Al Jazeera’s Rania Qasimi, reporting from Tehran, cited Iranian military officials saying three tankers suffered explosions and major fires after striking naval mines on Thursday along “unauthorised routes” in the Strait of Hormuz – which Tehran says proves that US claims of a safe, mine-cleared waterway are false."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Two Indian crew missing after tankers struck off Oman coast",
+          "url": "https://www.aljazeera.com/news/2026/12/24/two-indian-crew-missing-after-tankers-struck-off-oman-coast?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-26T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f9f044aa55961821610c6fa88d62506b9bdae9a64f92740781d6fbcdd8945442",
+      "translations": {
+        "zh-Hant": {
+          "title": "兩名印度船員在油輪從阿曼海岸襲擊後失蹤",
+          "summary_bullets": [
+            "印度說,在阿曼附近,一艘載有13名印度船員的油輪遭到襲擊,至少2人失蹤,另有3人受傷.",
+            "印度外交部星期四發表宣告,譴責針對懸掛尼加拉瓜國旗的船隻MT AL TARF的襲擊,並補充說至少8名印度船員在事件後安全獲救.",
+            "半島電視臺的Rania Qasimi在德黑蘭報道時引述伊朗軍方官員的話, 說三艘油輪星期四在霍爾木茲海峽的“未經批准的航線”上觸雷,"
+          ],
+          "source_hash": "f9f044aa55961821610c6fa88d62506b9bdae9a64f92740781d6fbcdd8945442",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Two Indian crew missing after tankers struck off Oman coast",
+          "summary_bullets": [
+            "India says at least two people are missing and three others have been injured after an oil tanker carrying 13 Indian crew members came under attack near Oman.",
+            "In a statement on Thursday, India’s Foreign Ministry condemned the attack targeting the Nicaragua-flagged vessel, MT AL TARF, adding that at least eight Indian crew members had been rescued safely after the incident.",
+            "Al Jazeera’s Rania Qasimi, reporting from Tehran, cited Iranian military officials saying three tankers suffered explosions and major fires after striking naval mines on Thursday along “unauthorised routes” in the Strait of Hormuz – which Tehran says proves that US claims of a safe, mine-cleared waterway are false."
+          ],
+          "source_hash": "f9f044aa55961821610c6fa88d62506b9bdae9a64f92740781d6fbcdd8945442",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.016
       }
     },
     {
