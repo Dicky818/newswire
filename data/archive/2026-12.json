@@ -1,7 +1,315 @@
 {
   "month": "2026-12",
-  "total": 203,
+  "total": 238,
   "items": [
+    {
+      "id": 282,
+      "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+      "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T03:31:11Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Daniel Noboa"
+      ],
+      "summary_bullets": [
+        "At least 17 people have been reported dead in Ecuador after heavy rains caused flooding and landslides in the northern coastal province of Esmeraldas.",
+        "Roberto Luque, Ecuador’s minister for infrastructure and technology, said on Friday that the deaths occurred in the cantons of Esmeraldas and Atacames in Esmeraldas province.",
+        "The minister also said he would travel to Esmeraldas on Saturday to oversee emergency response and relief efforts for affected residents."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+          "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ebd680df5480b4da5356b1b3a59233d44bcf408e45c6c3d901b4b21841076d06",
+      "translations": {
+        "zh-Hant": {
+          "title": "在厄爾尼諾連帶洪災和山體滑坡後,厄瓜多有17人死亡",
+          "summary_bullets": [
+            "據報道,在北部沿海的埃斯梅拉達斯省,暴雨導致洪災和山體滑坡,造成厄瓜多至少17人死亡.",
+            "厄瓜多基礎設施與技術部長Roberto Luque星期五表示, 死亡發生在埃斯梅拉達斯省Esmeraldas和Atacames兩縣。",
+            "部長還說,他將於星期六前往埃斯梅拉達斯,監督對受災居民的應急和救濟工作。"
+          ],
+          "source_hash": "ebd680df5480b4da5356b1b3a59233d44bcf408e45c6c3d901b4b21841076d06",
+          "is_machine": true
+        },
+        "en": {
+          "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
+          "summary_bullets": [
+            "At least 17 people have been reported dead in Ecuador after heavy rains caused flooding and landslides in the northern coastal province of Esmeraldas.",
+            "Roberto Luque, Ecuador’s minister for infrastructure and technology, said on Friday that the deaths occurred in the cantons of Esmeraldas and Atacames in Esmeraldas province.",
+            "The minister also said he would travel to Esmeraldas on Saturday to oversee emergency response and relief efforts for affected residents."
+          ],
+          "source_hash": "ebd680df5480b4da5356b1b3a59233d44bcf408e45c6c3d901b4b21841076d06",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
+      "id": 281,
+      "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T03:39:42Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+        "Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation.",
+        "The group has challenged the move in court and suspended its Florida operations."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/26-12-reported-shamahi-desantis?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6a5c7d93748dff6465c3b44cc609ed9f57010c25624bfa543f8aad05cb807faf",
+      "translations": {
+        "zh-Hant": {
+          "title": "羅恩·德桑蒂斯是如何利用佛羅里達州法律來打擊穆斯林民權團體的",
+          "summary_bullets": [
+            "羅恩·德桑蒂斯是如何利用佛羅里達州法律來打擊穆斯林民權團體的",
+            "Ron DeSantis支援將穆斯林民權團體CAIR定為國內恐怖組織。",
+            "該團體在法庭上對此舉提出質疑,並暫停其佛羅里達州的業務."
+          ],
+          "source_hash": "6a5c7d93748dff6465c3b44cc609ed9f57010c25624bfa543f8aad05cb807faf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+          "summary_bullets": [
+            "How Ron DeSantis is using Florida law to target Muslim civil rights groups",
+            "Ron DeSantis backed a state designation of Muslim civil rights group CAIR as a domestic terrorist organisation.",
+            "The group has challenged the move in court and suspended its Florida operations."
+          ],
+          "source_hash": "6a5c7d93748dff6465c3b44cc609ed9f57010c25624bfa543f8aad05cb807faf",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
+      "id": 279,
+      "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+      "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T04:19:01Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A wildfire in New Zealand’s South Island has destroyed at least 16 homes and forced hundreds of residents to evacuate.",
+        "More than 2,900 hectares (7,166 acres) of land in West Melton – a town just west of Christchurch, New Zealand’s second-largest city – have been burned, Fire and Emergency New Zealand said on Saturday.",
+        "New Zealand Prime Minister Christopher Luxon is scheduled to visit Christchurch on Saturday afternoon."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+          "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2ff9f29ed87ca74d5f397d16ae7c7ee6ee7d91d11a797afb59748e2784c3b28d",
+      "translations": {
+        "zh-Hant": {
+          "title": "紐西蘭野火摧毀了16座家園 迫使數百人撤離",
+          "summary_bullets": [
+            "紐西蘭南島的一場野火摧毀了至少16座房屋,迫使數百名居民撤離.",
+            "紐西蘭第二大城市克賴斯特徹奇以西的西梅爾頓(West Melton)有超過2900公頃(7,166英畝)的土地被燒燬,",
+            "紐西蘭總理克里斯托弗·盧克遜定於星期六下午訪問克里斯蒂安徹奇."
+          ],
+          "source_hash": "2ff9f29ed87ca74d5f397d16ae7c7ee6ee7d91d11a797afb59748e2784c3b28d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+          "summary_bullets": [
+            "A wildfire in New Zealand’s South Island has destroyed at least 16 homes and forced hundreds of residents to evacuate.",
+            "More than 2,900 hectares (7,166 acres) of land in West Melton – a town just west of Christchurch, New Zealand’s second-largest city – have been burned, Fire and Emergency New Zealand said on Saturday.",
+            "New Zealand Prime Minister Christopher Luxon is scheduled to visit Christchurch on Saturday afternoon."
+          ],
+          "source_hash": "2ff9f29ed87ca74d5f397d16ae7c7ee6ee7d91d11a797afb59748e2784c3b28d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
     {
       "id": 262,
       "title": "Europe’s far right says it is saving Christmas; but from whom?",
@@ -424,6 +732,212 @@
       }
     },
     {
+      "id": 252,
+      "title": "Texas Upstream Oil Jobs Count Holds Steady",
+      "url": "https://www.rigzone.com/news/texas_upstream_oil_jobs_count_holds_steady-25-dec-2026-185393-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-25T09:00:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Texas Upstream Oil Jobs Count Holds Steady",
+        "Texas maintained 198,200 upstream oil and gas jobs between October and November, according to an industry group.",
+        "“Support Activities for Oil and Gas Operations led in the ranking for unique job listings in November with 2,511 postings, followed by Gasoline Stations with Convenience Stores (2,224), Pipeline Transportation of Natural Gas (887) and Crude Petroleum Extraction (765)”, it said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/texas_upstream_oil_jobs_count_holds_steady-25-dec-2026-185393-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Texas Upstream Oil Jobs Count Holds Steady",
+          "url": "https://www.rigzone.com/news/texas_upstream_oil_jobs_count_holds_steady-25-dec-2026-185393-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c4b9e0a4108efe11b587f1f037815a99fa32acf804a00f880323be0dcafd6f7d",
+      "translations": {
+        "zh-Hant": {
+          "title": "德克薩斯州上游石油工作計數穩定",
+          "summary_bullets": [
+            "德克薩斯州上游石油工作計數穩定",
+            "據一個行業集團稱,德克薩斯州在10月至11月期間維持了198,200個上游石油和天然氣工作.",
+            "它說,“石油天然氣業務支助活動在11月對2 511個獨特的職務清單排名中領先,其次是有方便倉庫的汽油站(2 224個)、天然氣管道運輸站(887個)和原油採掘站(765個)。"
+          ],
+          "source_hash": "c4b9e0a4108efe11b587f1f037815a99fa32acf804a00f880323be0dcafd6f7d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Texas Upstream Oil Jobs Count Holds Steady",
+          "summary_bullets": [
+            "Texas Upstream Oil Jobs Count Holds Steady",
+            "Texas maintained 198,200 upstream oil and gas jobs between October and November, according to an industry group.",
+            "“Support Activities for Oil and Gas Operations led in the ranking for unique job listings in November with 2,511 postings, followed by Gasoline Stations with Convenience Stores (2,224), Pipeline Transportation of Natural Gas (887) and Crude Petroleum Extraction (765)”, it said."
+          ],
+          "source_hash": "c4b9e0a4108efe11b587f1f037815a99fa32acf804a00f880323be0dcafd6f7d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 250,
+      "title": "IRH to Invest $1.25B in Essar Energy Business",
+      "url": "https://www.rigzone.com/news/wire/irh_to_invest_125b_in_essar_energy_business-25-dec-2026-185389-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-25T10:00:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "IRH Global Trading Ltd"
+      ],
+      "summary_bullets": [
+        "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group’s energy businesses, which include the UK’s Stanlow oil refinery.",
+        "As part of the agreement, IRHGT plans to supply more crude oil to the refining business and to buy its fuels for sale on international markets.",
+        "Located in the northwest of England, the Stanlow plant — operated by Essar Group’s Essar Energy Transition Fuels — is a medium-sized refinery, capable of processing as much as 9 million tons of crude a year, equivalent to roughly 180,000 barrels a day."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/irh_to_invest_125b_in_essar_energy_business-25-dec-2026-185389-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "IRH to Invest $1.25B in Essar Energy Business",
+          "url": "https://www.rigzone.com/news/wire/irh_to_invest_125b_in_essar_energy_business-25-dec-2026-185389-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b44b59deaeceb0873669c9b698750bc07cac064a316d6360c170660e94371d82",
+      "translations": {
+        "zh-Hant": {
+          "title": "IRH 投資1.25B 投資Essar能源業務",
+          "summary_bullets": [
+            "阿布扎比國際資源控股的貿易部門同意投資12.5億美元給埃薩爾集團的能源企業,其中包括英國的斯坦洛煉油廠.",
+            "作為協議的一部分,IRHGT計劃向煉油企業提供更多的原油,併購買其燃料在國際市場上銷售.",
+            "斯坦洛工廠位於英格蘭西北部,由Essar集團的Essar能源過渡燃料公司經營,是一箇中型煉油廠,每年可加工900萬噸原油,相當於每天大約180 000桶。"
+          ],
+          "source_hash": "b44b59deaeceb0873669c9b698750bc07cac064a316d6360c170660e94371d82",
+          "is_machine": true
+        },
+        "en": {
+          "title": "IRH to Invest $1.25B in Essar Energy Business",
+          "summary_bullets": [
+            "The trading arm of Abu Dhabi-based International Resources Holding agreed to invest $1.25 billion in Essar Group’s energy businesses, which include the UK’s Stanlow oil refinery.",
+            "As part of the agreement, IRHGT plans to supply more crude oil to the refining business and to buy its fuels for sale on international markets.",
+            "Located in the northwest of England, the Stanlow plant — operated by Essar Group’s Essar Energy Transition Fuels — is a medium-sized refinery, capable of processing as much as 9 million tons of crude a year, equivalent to roughly 180,000 barrels a day."
+          ],
+          "source_hash": "b44b59deaeceb0873669c9b698750bc07cac064a316d6360c170660e94371d82",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 248,
       "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
       "url": "https://www.rigzone.com/news/nnpc_starts_up_first_pipeline_to_carry_gas_to_abuja-25-dec-2026-185376-article/?rss=true",
@@ -525,6 +1039,212 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 247,
+      "title": "VEN Grants Shell Exploration License for Offshore Field",
+      "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-25T12:00:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The award, which allows Shell to produce gas from the eastern portion of Plataforma Deltana, comes three weeks after BP Plc secured a similar license for the western part of the offshore block, which is located near Trinidad and Tobago.",
+        "Earlier, the world’s biggest oil-services provider SLB said it began a three-year well-maintenance program for Shell at the Carito and Pirital onshore fields in northeastern Venezuela.",
+        "Rebuilding Venezuela’s oil and gas sector and reviving production with the help of Western companies has been a key priority for the Trump administration since it deposed former leader Nicolás Maduro in January."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "VEN Grants Shell Exploration License for Offshore Field",
+          "url": "https://www.rigzone.com/news/wire/ven_grants_shell_exploration_license_for_offshore_field-25-dec-2026-185385-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "90d531af55f885944e10f4ae8b005b858e8662dd861eb6413ef26c895a232d2d",
+      "translations": {
+        "zh-Hant": {
+          "title": "VEN 近海油田贈款殼勘探許可證",
+          "summary_bullets": [
+            "該獎項允許殼牌公司從Plataforma Deltana的東部生產天然氣,是在BP Plc為位於千里達及托巴哥附近的岸外街區西部取得類似許可證三週後頒發的.",
+            "全球最大的石油服務供應商SLB表示, 它開始為殼牌公司在委內瑞拉東北部的Carito和Pirital岸上田地進行為期三年的維修計劃。",
+            "重建委內瑞拉的石油和天然氣部門,在西方公司的幫助下恢復生產,是特朗普政府自1月推翻前領導人尼科拉斯·馬杜羅以來的一個關鍵優先事項."
+          ],
+          "source_hash": "90d531af55f885944e10f4ae8b005b858e8662dd861eb6413ef26c895a232d2d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "VEN Grants Shell Exploration License for Offshore Field",
+          "summary_bullets": [
+            "The award, which allows Shell to produce gas from the eastern portion of Plataforma Deltana, comes three weeks after BP Plc secured a similar license for the western part of the offshore block, which is located near Trinidad and Tobago.",
+            "Earlier, the world’s biggest oil-services provider SLB said it began a three-year well-maintenance program for Shell at the Carito and Pirital onshore fields in northeastern Venezuela.",
+            "Rebuilding Venezuela’s oil and gas sector and reviving production with the help of Western companies has been a key priority for the Trump administration since it deposed former leader Nicolás Maduro in January."
+          ],
+          "source_hash": "90d531af55f885944e10f4ae8b005b858e8662dd861eb6413ef26c895a232d2d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
+      "id": 246,
+      "title": "Devon Faces $50MM Court Order in Wastewater Row",
+      "url": "https://www.rigzone.com/news/wire/devon_faces_50mm_court_order_in_wastewater_row-25-dec-2026-185402-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-25T14:00:00Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Wastewater Row\nDevon Energy Corp"
+      ],
+      "summary_bullets": [
+        "Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company's disposal of oil-field wastewater.",
+        "But due to growing oil output, the region is nearing its capacity limits for disposing of the produced water, according to a report earlier this month from the National Petroleum Council.",
+        "Stateline had said Devon pumped so much fluid underground in the Permian Basin that it leaked into an oil-producing layer of rock, making it all but impossible to extract crude, according to an April 2025 court filing."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/devon_faces_50mm_court_order_in_wastewater_row-25-dec-2026-185402-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Devon Faces $50MM Court Order in Wastewater Row",
+          "url": "https://www.rigzone.com/news/wire/devon_faces_50mm_court_order_in_wastewater_row-25-dec-2026-185402-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c015e84d90d825c19237fb51171de1df9f329f1cbe0a152b9f5538a8aef47d58",
+      "translations": {
+        "zh-Hant": {
+          "title": "Devon Faces 50MM 廢水排汙法庭命令",
+          "summary_bullets": [
+            "德文能源公司在一家小頁岩生產商聲稱其原油儲備被大公司處理油田廢水而澆水後,被西德克薩斯州的一個陪審團命令支付5000萬美元.",
+            "但是,根據本月早些時候國家石油理事會的一份報告,由於石油產量增加,該地區處理所生產水的能力已接近極限。",
+            "國營公司說,根據2025年4月的法院備案,德文在珀爾米安盆地的地下泵出大量液體,從而滲入了產油層的岩石,因此除了開採原油之外,還不可能。"
+          ],
+          "source_hash": "c015e84d90d825c19237fb51171de1df9f329f1cbe0a152b9f5538a8aef47d58",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Devon Faces $50MM Court Order in Wastewater Row",
+          "summary_bullets": [
+            "Devon Energy Corp. was ordered to pay $50 million by a jury in West Texas after a small shale producer claimed its crude reserves were watered out by the larger company's disposal of oil-field wastewater.",
+            "But due to growing oil output, the region is nearing its capacity limits for disposing of the produced water, according to a report earlier this month from the National Petroleum Council.",
+            "Stateline had said Devon pumped so much fluid underground in the Permian Basin that it leaked into an oil-producing layer of rock, making it all but impossible to extract crude, according to an April 2025 court filing."
+          ],
+          "source_hash": "c015e84d90d825c19237fb51171de1df9f329f1cbe0a152b9f5538a8aef47d58",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
@@ -736,6 +1456,112 @@
       }
     },
     {
+      "id": 243,
+      "title": "英國王后卡蜜拉罹患流感　將缺席王室耶誕節禮拜",
+      "url": "https://www.cna.com.tw/news/aopl/202612250216.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:16:21Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "英國",
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社倫敦25日綜合外電報導）英國白金漢宮發布聲明表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天舉行的王室傳統耶誕節禮拜活動。",
+        "法新社報導，英國王室年度耶誕節聚會將於英格蘭東部、英王查爾斯三世（King Charles III）的山均漢姆堡（Sandringham Estate）舉行。",
+        "白金漢宮（Buckingham Palace）指出：「王后（卡蜜拉）對於無法出席這項傳統教會禮拜活動，感到非常失望。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250216.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "英國王后卡蜜拉罹患流感　將缺席王室耶誕節禮拜",
+          "url": "https://www.cna.com.tw/news/aopl/202612250216.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3c932204a3a0ffa67da5c17eafebc0bfbc556fd6c8115701ce7e0f8053c2f4e4",
+      "translations": {
+        "zh-Hant": {
+          "title": "英國王后卡蜜拉罹患流感　將缺席王室耶誕節禮拜",
+          "summary_bullets": [
+            "（中央社倫敦25日綜合外電報導）英國白金漢宮發布宣告表示，王后卡蜜拉（Queen Camilla）罹患季節性流感，目前正康復中，將缺席今天舉行的王室傳統耶誕節禮拜活動。",
+            "法新社報導，英國王室年度耶誕節聚會將於英格蘭東部、英王查爾斯三世（King Charles III）的山均漢姆堡（Sandringham Estate）舉行。",
+            "白金漢宮（Buckingham Palace）指出：「王后（卡蜜拉）對於無法出席這項傳統教會禮拜活動，感到非常失望。"
+          ],
+          "source_hash": "3c932204a3a0ffa67da5c17eafebc0bfbc556fd6c8115701ce7e0f8053c2f4e4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The British Queen Carmela will be absent from the royal Christmas service due to influenza.",
+          "summary_bullets": [
+            "A statement from the Whiteham Palace in England (Central Agency, London, 25th Consolidated Extraterrestrial News) states that Queen Camilla is suffering from seasonal influenza and is now recovering from the absence of the traditional royal Christmas service that will take place today.",
+            "Agence France-Presse reported that the annual British royal Christmas party will be held in Sandringham Estate, East England, King Charles III.",
+            "The Buckingham Palace said: \"The Queen is very disappointed that she was unable to attend this traditional church service."
+          ],
+          "source_hash": "3c932204a3a0ffa67da5c17eafebc0bfbc556fd6c8115701ce7e0f8053c2f4e4",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 16.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 241,
       "title": "芬蘭擊落無人飛行物疑是俄羅斯飛彈　北約秘書長譴責",
       "url": "https://www.cna.com.tw/news/aopl/202612250227.aspx",
@@ -837,6 +1663,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 240,
+      "title": "教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火",
+      "url": "https://www.cna.com.tw/news/aopl/202612250228.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T12:37:47Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Gaza"
+      ],
+      "summary_bullets": [
+        "路透社報導，良十四世表示，在全球衝突持續之際，科技進步的速度「要求我們的良知覺醒」。",
+        "他曾嚴厲批評全球領袖的領導方向，並在其19個月的教宗任期中，將AI引發的擔憂列為核心議題。",
+        "Peter's Basilica）的陽台發表「致全城與全球」（Urbi et Orbi）文告並降福信眾，下方廣場據估約有2萬5000名民眾。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250228.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火",
+          "url": "https://www.cna.com.tw/news/aopl/202612250228.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9134f5c7f9aedc1dc268ebeed164048e197494453a93f119894c1de0cc7169c3",
+      "translations": {
+        "zh-Hant": {
+          "title": "教宗良十四世耶誕文告　籲世人正視AI風險與全球戰火",
+          "summary_bullets": [
+            "路透社報導，良十四世表示，在全球衝突持續之際，科技進步的速度「要求我們的良知覺醒」。",
+            "他曾嚴厲批評全球領袖的領導方向，並在其19個月的教宗任期中，將AI引發的擔憂列為核心議題。",
+            "Peter's Basilica）的陽臺發表「致全城與全球」（Urbi et Orbi）文告並降福信眾，下方廣場據估約有2萬5000名民眾。"
+          ],
+          "source_hash": "9134f5c7f9aedc1dc268ebeed164048e197494453a93f119894c1de0cc7169c3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Pope Liang's message on the 14th is that the world should face the dangers of AI and global war.",
+          "summary_bullets": [
+            "Reuters reports that Leung XIV says that, as global conflicts persist, the pace of scientific and technological progress \"requires our conscience to awaken.\"",
+            "He had harshly criticized the leadership direction of global leaders and had placed the concerns raised by AI at the centre of his 19-month mandate as a Pope.",
+            "Peter's Basilica's balcony published a message to the city and the world and blessed the people, with an estimated 25,000 people in the lower square."
+          ],
+          "source_hash": "9134f5c7f9aedc1dc268ebeed164048e197494453a93f119894c1de0cc7169c3",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.022
       }
     },
     {
@@ -944,6 +1874,110 @@
       }
     },
     {
+      "id": 237,
+      "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
+      "url": "https://www.cna.com.tw/news/aopl/202612250237.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T13:23:07Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社記者戴雅真東京25日專電）日本一名陸上自衛隊員參加「私人訓練」後死亡，防衛省今天公布初期報告，指出多項顯示事件異常及可能涉及犯罪的重要資訊，未能呈報防衛大臣小泉進次郎。",
+        "小泉坦承自身也有該反省之處，下令今後除了病故外，所有自衛隊員死亡案件均須由各幕僚長直接向防衛大臣報告。",
+        "日本放送協會（NHK）報導，防衛省特別防衛監察初期報告指出，防衛省及自衛隊向小泉提交的報告，並未完整反映所有重要資訊；防衛省被稱為「西服組」的文職官僚內部部局，以及被稱為「制服組」的陸上幕僚監部，雙方的通報態度均有檢討空間。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250237.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
+          "url": "https://www.cna.com.tw/news/aopl/202612250237.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9f4f5a05a19c270b1bdda3925b13ca43c2f4deb59d84f1c760b6337c914748f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "日自衛隊員虐死案通報失靈　防相下令病故外一律直接上報",
+          "summary_bullets": [
+            "（中央社記者戴雅真東京25日專電）日本一名陸上自衛隊員參加「私人訓練」後死亡，防衛省今天公佈初期報告，指出多項顯示事件異常及可能涉及犯罪的重要資訊，未能呈報防衛大臣小泉進次郎。",
+            "小泉坦承自身也有該反省之處，下令今後除了病故外，所有自衛隊員死亡案件均須由各幕僚長直接向防衛大臣報告。",
+            "日本放送協會（NHK）報導，防衛省特別防衛監察初期報告指出，防衛省及自衛隊向小泉提交的報告，並未完整反映所有重要資訊；防衛省被稱為「西服組」的文職官僚內部部局，以及被稱為「制服組」的陸上幕僚監部，雙方的通報態度均有檢討空間。"
+          ],
+          "source_hash": "9f4f5a05a19c270b1bdda3925b13ca43c2f4deb59d84f1c760b6337c914748f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Japanese self-defense team reported a failure to report the death, and the police ordered the death to be reported directly.",
+          "summary_bullets": [
+            "After the death of a Japanese Land Self-Defence Officer in \"private training\", the Ministry of Defence released an initial report today, stating that important information showing the irregularities and possible criminal implications of the incident had not been submitted to Defence Minister Koizumi Jiro.",
+            "Koizumi admitted that she had such a reflection, and ordered that, in future, all cases of death of members of the Self-Defence Forces, except for those resulting from illness, must be reported directly to the Minister of Defence by the Chiefs of Staff.",
+            "(a) The Japan Senders Association (NHK) reported that the initial report of the Ministry of Defence ' s Special Defence Inspection indicated that the report submitted to Koizumi by the Ministry of Defence and the Self-Defence Forces did not fully reflect all important information; The internal bureau of the Civil Bureau of the Ministry of Defence, known as the \"Swipe Group\", as well as the department of the Department of Onshore Staff, known as the \"Softs Group\", have a space for review of both sides' communication."
+          ],
+          "source_hash": "9f4f5a05a19c270b1bdda3925b13ca43c2f4deb59d84f1c760b6337c914748f6",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 236,
       "title": "雅加達連假逾122萬車出城　總統府前首設耶誕樹",
       "url": "https://www.cna.com.tw/news/aopl/202612250238.aspx",
@@ -1043,6 +2077,109 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 235,
+      "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
+      "url": "https://www.cna.com.tw/news/aopl/202612250240.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T13:31:14Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者劉郁葶布拉格25日專電）匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣布，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的圖像與影片，盼保障人類創意及專業工作者的就業機會。",
+        "他也質疑AI系統的訓練方式，認為相關技術大量使用人類創作者製作的圖像，卻未必取得原創者同意。",
+        "索普羅尼警告，AI普及可能衝擊文案撰寫、翻譯、平面設計、插畫、攝影及編輯等專業工作者的生計，尤其對剛進入職場的年輕人影響甚鉅。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250240.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
+          "url": "https://www.cna.com.tw/news/aopl/202612250240.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d296d773e26fda9836aa06efe49cab13f7b77f7a3a9fbf880427ec5f433ce8c7",
+      "translations": {
+        "zh-Hant": {
+          "title": "布達佩斯區政府禁公部門用AI製圖　盼保障創意工作者",
+          "summary_bullets": [
+            "（中央社記者劉鬱葶布拉格25日專電）匈牙利首都布達佩斯第6區特雷茲城區（Terézváros）宣佈，禁止區內市政府所屬企業及機構在官方宣傳中使用人工智慧（AI）生成的影象與影片，盼保障人類創意及專業工作者的就業機會。",
+            "他也質疑AI系統的訓練方式，認為相關技術大量使用人類創作者製作的影象，卻未必取得原創者同意。",
+            "索普羅尼警告，AI普及可能衝擊文案撰寫、翻譯、平面設計、插畫、攝影及編輯等專業工作者的生計，尤其對剛進入職場的年輕人影響甚鉅。"
+          ],
+          "source_hash": "d296d773e26fda9836aa06efe49cab13f7b77f7a3a9fbf880427ec5f433ce8c7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Budapest District Government's forbidden-public department uses AI mapping to secure creative workers.",
+          "summary_bullets": [
+            "The municipality of Budapest, District 6 (Terézváros), announced that enterprises and institutions belonging to the municipality in the area were prohibited from using images and films generated by artificial intelligence (AI) in official propaganda, and that it was looking forward to guaranteeing employment opportunities for human creative and professional workers.",
+            "He also questioned the way in which the AI system was being trained, arguing that the technology used images produced by human creators in large numbers, without necessarily obtaining the consent of the original.",
+            "Soproni warns that the livelihood of professionals such as potential writers, translators, graphic design, illustrations, photography and editors is widely available in AI, particularly for young people who have just entered the workplace."
+          ],
+          "source_hash": "d296d773e26fda9836aa06efe49cab13f7b77f7a3a9fbf880427ec5f433ce8c7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
       }
     },
     {
@@ -1571,6 +2708,110 @@
       }
     },
     {
+      "id": 226,
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T23:14:26Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Daniel Bumba"
+      ],
+      "summary_bullets": [
+        "At least 115 people have died this week in severe flooding in the Democratic Republic of Congo's capital Kinshasa, local officials say.",
+        "As many as 81 people were killed in just a few hours on Wednesday night, and another 12 were still missing.",
+        "After inspecting the scene, Kinshasa Governor Daniel Bumba said the flooding had destroyed communities along the banks of the Congo river."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fd4e21755efd0fe075efdba83a857fde35f3e78d2d9cd26e58bd42cfa04233c6",
+      "translations": {
+        "zh-Hant": {
+          "title": "DR 剛果洪災在金沙薩至少造成115人死亡",
+          "summary_bullets": [
+            "當地官員說,本週剛果民主共和國首都金沙薩至少有115人死於嚴重洪災。",
+            "週三晚間僅幾個小時就有多達81人喪生,另有12人仍然失蹤.",
+            "金沙薩省長Daniel Bumba在視察現場後說,洪水摧毀了剛果河沿岸的社群。"
+          ],
+          "source_hash": "fd4e21755efd0fe075efdba83a857fde35f3e78d2d9cd26e58bd42cfa04233c6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "DR Congo floods kill at least 115 in Kinshasa",
+          "summary_bullets": [
+            "At least 115 people have died this week in severe flooding in the Democratic Republic of Congo's capital Kinshasa, local officials say.",
+            "As many as 81 people were killed in just a few hours on Wednesday night, and another 12 were still missing.",
+            "After inspecting the scene, Kinshasa Governor Daniel Bumba said the flooding had destroyed communities along the banks of the Congo river."
+          ],
+          "source_hash": "fd4e21755efd0fe075efdba83a857fde35f3e78d2d9cd26e58bd42cfa04233c6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.022
+      }
+    },
+    {
       "id": 225,
       "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno",
@@ -1670,6 +2911,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 222,
+      "title": "China to expand fiscal spending in 2027: Lan Fo'an",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882863-20261225.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T14:03:29Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "美債殖利率"
+      ],
+      "entities": [
+        "China"
+      ],
+      "summary_bullets": [
+        "The nation will implement a more proactive and effective fiscal policy in 2027 and expand fiscal spending to strongly support economic growth, Finance Minister Lan Fo'an said.",
+        "Lan said China will rationally allocate the quota for new local government debt, use bond proceeds more precisely, and strengthen coordination between fiscal and financial policies to amplify the multiplier effect of government spending.",
+        "He said efforts will be made to promote employment among key groups, implement childcare subsidy policies, support efforts to accelerate the establishment of a long-term care insurance system, and appropriately raise basic old-age benefits for urban and rural residents and basic pensions for retirees."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882863-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China to expand fiscal spending in 2027: Lan Fo'an",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882863-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0eb11b151460b5de326721f570263dbbfe6f8544a487c7d0c5f3b67a2d9bdb4e",
+      "translations": {
+        "zh-Hant": {
+          "title": "2027年中國擴大財政支出:蘭福安",
+          "summary_bullets": [
+            "國家將在2027年實施更加主動有效的財政政策,擴大財政支出,有力支援經濟增長,財政部長蘭福安說.",
+            "蘭說,中國將合理分配地方政府新增債務的定額,更準確地使用債券收益,並加強財政與金融政策之間的協調,擴大政府支出的倍增效應.",
+            "他說,將努力促進關鍵群體的就業,執行兒童保育補貼政策,支援加快建立長期護理保險制度,適當提高城鄉居民的基本養老福利和退休人員的基本養老金。"
+          ],
+          "source_hash": "0eb11b151460b5de326721f570263dbbfe6f8544a487c7d0c5f3b67a2d9bdb4e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China to expand fiscal spending in 2027: Lan Fo'an",
+          "summary_bullets": [
+            "The nation will implement a more proactive and effective fiscal policy in 2027 and expand fiscal spending to strongly support economic growth, Finance Minister Lan Fo'an said.",
+            "Lan said China will rationally allocate the quota for new local government debt, use bond proceeds more precisely, and strengthen coordination between fiscal and financial policies to amplify the multiplier effect of government spending.",
+            "He said efforts will be made to promote employment among key groups, implement childcare subsidy policies, support efforts to accelerate the establishment of a long-term care insurance system, and appropriately raise basic old-age benefits for urban and rural residents and basic pensions for retirees."
+          ],
+          "source_hash": "0eb11b151460b5de326721f570263dbbfe6f8544a487c7d0c5f3b67a2d9bdb4e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.022
       }
     },
     {
@@ -2304,6 +3649,111 @@
       }
     },
     {
+      "id": 213,
+      "title": "美2028大選新變數？選民寧要AI門外漢不愛重度使用者",
+      "url": "https://www.cna.com.tw/news/aopl/202612250084.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:40:34Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "選民寧要AI門外漢不愛重度使用者",
+        "這項由POLITICO與民調機構PF Global合作的最新調查發現，40%的受訪美國民眾表示，他們較願意投給聲稱自己從不使用AI、對這項技術也不太了解的總統候選人；相較之下，31%偏好經常使用AI的候選人，另有29%表示沒有特定偏好或尚未決定。",
+        "他2025年在3場專訪裡自稱是「Grok 派」，表示自己用AI讓「網路搜尋更有效率」，還透露曾利用馬斯克（Elon Musk）旗下的聊天機器人為孩子製作一本動物主題的繪本。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250084.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美2028大選新變數？選民寧要AI門外漢不愛重度使用者",
+          "url": "https://www.cna.com.tw/news/aopl/202612250084.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7a74cd00fd130d5018c293f69e5b41ba320d775244ca1fd03dbf7c472b0c2032",
+      "translations": {
+        "zh-Hant": {
+          "title": "美2028大選新變數？選民寧要AI門外漢不愛重度使用者",
+          "summary_bullets": [
+            "選民寧要AI門外漢不愛重度使用者",
+            "這項由POLITICO與民調機構PF Global合作的最新調查發現，40%的受訪美國民眾表示，他們較願意投給聲稱自己從不使用AI、對這項技術也不太瞭解的總統候選人；相較之下，31%偏好經常使用AI的候選人，另有29%表示沒有特定偏好或尚未決定。",
+            "他2025年在3場專訪裡自稱是「Grok 派」，表示自己用AI讓「網路搜尋更有效率」，還透露曾利用馬斯克（Elon Musk）旗下的聊天機器人為孩子製作一本動物主題的繪本。"
+          ],
+          "source_hash": "7a74cd00fd130d5018c293f69e5b41ba320d775244ca1fd03dbf7c472b0c2032",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The new U.S. 2028 election variable? Voters prefer to have an Ai outsider who doesn't like heavy users.",
+          "summary_bullets": [
+            "Voters prefer to have an Ai outsider who doesn't like heavy users.",
+            "The latest survey, conducted by POLITICO in cooperation with the polling agency PF Global, found that 40 per cent of the people interviewed in the United States indicated that they were more willing to vote for presidential candidates who claimed that they had never used AI and had little knowledge of the technology; By contrast, 31 per cent preferred candidates who regularly used AI, while 29 per cent indicated that there was no specific preference or that a decision had not yet been taken.",
+            "In 2025, he described himself as a \"Grok faction\" in three interviews, stating that he used AI to make \"Internet search more efficient\" and revealing that he had used Elon Musk's chat robot to make a drawing for his children on animal themes."
+          ],
+          "source_hash": "7a74cd00fd130d5018c293f69e5b41ba320d775244ca1fd03dbf7c472b0c2032",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.014
+      }
+    },
+    {
       "id": 212,
       "title": "超級月亮伴馬來西亞過耶誕　朝野籲尊重多元",
       "url": "https://www.cna.com.tw/news/aopl/202612250085.aspx",
@@ -2733,6 +4183,119 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.142
+      }
+    },
+    {
+      "id": 208,
+      "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:52:42Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "Donald Trump",
+        "Beijing",
+        "WTO",
+        "Xi Jinping",
+        "South Korea"
+      ],
+      "summary_bullets": [
+        "China has called on the United States to stop politicising and weaponising trade and technology issues, as President Donald Trump says he will sign a bill restricting Beijing’s access to advanced artificial intelligence (AI) chips.",
+        "It also requires safeguards to track where exported chips end up.",
+        "China’s yuan weakened against the US dollar on Friday as the prospect of tighter US curbs on Chinese access to advanced AI chips hurt sentiment, Reuters reported."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bc804f38dc33d50667cec2e24eec1afdf12ee23d089b5ce45c406957f2310d56",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國指責美國將貿易“武器化”,",
+          "summary_bullets": [
+            "中國呼籲美國停止將貿易和技術問題政治化和武器化,正如唐納德·特朗普總統所言,他將簽署一項法案,限制北京獲得先進的人工智慧晶片.",
+            "還需要保障措施來跟蹤出口晶片的結局。",
+            "中國人民幣在星期五對美元貶值,"
+          ],
+          "source_hash": "bc804f38dc33d50667cec2e24eec1afdf12ee23d089b5ce45c406957f2310d56",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China accuses US of ‘weaponising’ trade as Trump to sign chip export bill",
+          "summary_bullets": [
+            "China has called on the United States to stop politicising and weaponising trade and technology issues, as President Donald Trump says he will sign a bill restricting Beijing’s access to advanced artificial intelligence (AI) chips.",
+            "It also requires safeguards to track where exported chips end up.",
+            "China’s yuan weakened against the US dollar on Friday as the prospect of tighter US curbs on Chinese access to advanced AI chips hurt sentiment, Reuters reported."
+          ],
+          "source_hash": "bc804f38dc33d50667cec2e24eec1afdf12ee23d089b5ce45c406957f2310d56",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.014
       }
     },
     {
@@ -3252,6 +4815,218 @@
       }
     },
     {
+      "id": 202,
+      "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+      "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T00:22:28Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Bangladesh's former Prime Minister Sheikh Hasina caused a \"lot of suffering\", says Nasima Khatun, a 25-year-old in the capital Dhaka.",
+        "Hasina fled to India two years ago after ordering a crackdown on an anti-government uprising, during which up to 1,400 people were killed by security forces according to a UN estimate.",
+        "At least nine people were killed in clashes between her supporters and security forces last week in Gopalganj and Madharipur, Awami League strongholds."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "856b90d922a8ac300282d70fa3ee568fda79c37e4d9ac18a73ec16ca4f48fa88",
+      "translations": {
+        "zh-Hant": {
+          "title": "正如孟加拉國被推翻的領袖說她隨時會回來, 人們害怕暴力",
+          "summary_bullets": [
+            "孟加拉國前總理謝赫·哈西娜造成了\"很多痛苦\",首都達卡25歲的納西瑪·哈通(Nasima Khatun)表示.",
+            "Hasina兩年前在下令鎮壓反政府起義後逃到印度,據聯合國估計,在起義期間,安全部隊有多達1 400人被殺死。",
+            "她的支持者和安全部隊上週在人民聯盟據點Gopalganj和Madharipur發生衝突,造成至少9人死亡。"
+          ],
+          "source_hash": "856b90d922a8ac300282d70fa3ee568fda79c37e4d9ac18a73ec16ca4f48fa88",
+          "is_machine": true
+        },
+        "en": {
+          "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "summary_bullets": [
+            "Bangladesh's former Prime Minister Sheikh Hasina caused a \"lot of suffering\", says Nasima Khatun, a 25-year-old in the capital Dhaka.",
+            "Hasina fled to India two years ago after ordering a crackdown on an anti-government uprising, during which up to 1,400 people were killed by security forces according to a UN estimate.",
+            "At least nine people were killed in clashes between her supporters and security forces last week in Gopalganj and Madharipur, Awami League strongholds."
+          ],
+          "source_hash": "856b90d922a8ac300282d70fa3ee568fda79c37e4d9ac18a73ec16ca4f48fa88",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.014
+      }
+    },
+    {
+      "id": 200,
+      "title": "Mainland, Tokyo slip amid break for other markets",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:11:25Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "Shanghai",
+        "Shenzhen",
+        "China"
+      ],
+      "summary_bullets": [
+        "Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577.",
+        "The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250.",
+        "In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Mainland, Tokyo slip amid break for other markets",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882813-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bab50735a90cfce1f85b10bfc855864e5d06c3b4c916d8c8d99306c372fa04bf",
+      "translations": {
+        "zh-Hant": {
+          "title": "內地,東京在其他市場空出時滑倒",
+          "summary_bullets": [
+            "內地股票於週五在多為封閉的亞洲市場開出更低的股價,基準上海綜合指數幾乎下降了6分,即0.16%,為3577分.",
+            "星綜合指數反映中國科普創新板上股票業績,開出近10分,即0.68%,下同為1,449分;而星50指數為12分,即1.02%,下同為1,250分.",
+            "在東京,Nikkei公司以60 493分的低點,即0.2%的低點, 追蹤美國晶片股票的移動情況。"
+          ],
+          "source_hash": "bab50735a90cfce1f85b10bfc855864e5d06c3b4c916d8c8d99306c372fa04bf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Mainland, Tokyo slip amid break for other markets",
+          "summary_bullets": [
+            "Mainland stocks opened lower on Friday in a mostly closed Asian market, with the benchmark Shanghai Composite Index down almost six points, or 0.16 per cent, to 3,577.",
+            "The Star Composite Index, which reflects the performance of stocks on China's sci-tech innovation board, opened almost 10 points, or 0.68 percent, lower at 1,449, while the Star50 Index was 12 points, or 1.02 percent, down at 1,250.",
+            "In Tokyo, the Nikkei opened down 122 points, or 0.2 percent, at 60,493 as tech stocks declined, tracking moves in US chip stocks overnight."
+          ],
+          "source_hash": "bab50735a90cfce1f85b10bfc855864e5d06c3b4c916d8c8d99306c372fa04bf",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.014
+      }
+    },
+    {
       "id": 199,
       "title": "滬指半日跌0.4%　深證成指跌逾1%",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
@@ -3351,6 +5126,329 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.021
+      }
+    },
+    {
+      "id": 198,
+      "title": "聯交所建議將GEM併入主板　分析料流動性不會短期急升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T05:16:40Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指",
+        "南向資金"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "聯交所建議將GEM併入主板，並在《主板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。",
+        "德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，具有增長潛力的中小企若要吸引南向資金、指數基金或機構投資者，「轉章」依然重要。",
+        "歐振興指出，今年首11個月GEM逾300間上市公司，總日均成交額1億多元，佔整體港股交投不足0.05%，併入主板可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升，又指出成長型企業可以透過主板第18A及18C章上市，亦可從內地資本市場及私募基金等融資，認為GEM改革是正確一步，但非終點。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "聯交所建議將GEM併入主板　分析料流動性不會短期急升",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882822-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6d239800bd27f004901e58cc0d984fe33cccf203580fa572d371ec32f2b78bf7",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯交所建議將GEM併入主機板　分析料流動性不會短期急升",
+          "summary_bullets": [
+            "聯交所建議將GEM併入主機板，並在《主機板上市規則》新增《第18D章》，繼續為中小企業提供適當監管的專屬上市渠道。",
+            "德勤中國華南區主管合夥人歐振興表示，按18D章上市的股份未符合納入恒生綜合指數及港股通資格，具有增長潛力的中小企若要吸引南向資金、指數基金或機構投資者，「轉章」依然重要。",
+            "歐振興指出，今年首11個月GEM逾300間上市公司，總日均成交額1億多元，佔整體港股交投不足0.05%，併入主機板可以消減GEM的標籤效應，但預計短期內流動性不會大幅提升，又指出成長型企業可以透過主機板第18A及18C章上市，亦可從內地資本市場及私募基金等融資，認為GEM改革是正確一步，但非終點。"
+          ],
+          "source_hash": "6d239800bd27f004901e58cc0d984fe33cccf203580fa572d371ec32f2b78bf7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "JC recommended that Gem be added to the main panel.",
+          "summary_bullets": [
+            "JS6 recommended the integration of GEM into the main board and the addition of Chapter 18D to the Master Board Listing Rules, which would continue to provide an exclusive market access channel for SMEs to provide appropriate regulation.",
+            "Deloitte’s Southern China District Officer-in-Charge, European Renewal, states that shares listed under Chapter 18D do not qualify for inclusion in the Heinogeneity Index and Hong Kong Stock Exchange, and that “retransfers” remain important if small and medium-sized enterprises with growth potential are to attract South-to-South financial, indexed, or institutional investors.",
+            "The European revitalization noted that, in the first 11 months of this year, GEM had over 300 listed companies, with a total turnover of 100 million a day, or less than 0.05 per cent of total Hong Kong stock, and that integration into the main board could reduce the labeling effect of the GEM, but that it was not expected that there would be a significant increase in liquidity in the short term, and that growth-oriented enterprises could be financed through the main board chapters 18A and 18C, as well as from capital markets in the interior, and private fund-raising, and that GEM reform was considered a step in the right direction, but not a final one."
+          ],
+          "source_hash": "6d239800bd27f004901e58cc0d984fe33cccf203580fa572d371ec32f2b78bf7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.014
+      }
+    },
+    {
+      "id": 197,
+      "title": "世衛：中國2015以來首度通報MERS病例　3人確診1人死亡",
+      "url": "https://www.cna.com.tw/news/aopl/202612250022.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T01:17:21Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社日內瓦24日綜合外電報導）世界衛生組織（WHO）今天指出，中國已分享針對3起人類感染中東呼吸症候群冠狀病毒（MERS）病例的實驗室檢測結果。",
+        "世衛表示，在發現這些病例後，昨天已召集病毒演化技術諮詢小組（TAG-VE）檢視最新科學證據。",
+        "世衛聲明指出，中國疾病預防控制中心在會議中，「分享針對新疆3起經實驗室確認MERS病例所進行的檢測結果」。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "世衛：中國2015以來首度通報MERS病例　3人確診1人死亡",
+          "url": "https://www.cna.com.tw/news/aopl/202612250022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1506435015c63186d402a7e6781cab166c23e7c4f903ebccc86f54c0c53544ea",
+      "translations": {
+        "zh-Hant": {
+          "title": "世衛：中國2015以來首度通報MERS病例　3人確診1人死亡",
+          "summary_bullets": [
+            "（中央社日內瓦24日綜合外電報導）世界衛生組織（WHO）今天指出，中國已分享針對3起人類感染中東呼吸症候群冠狀病毒（MERS）病例的實驗室檢測結果。",
+            "世衛表示，在發現這些病例後，昨天已召集病毒演化技術諮詢小組（TAG-VE）檢視最新科學證據。",
+            "世衛宣告指出，中國疾病預防控制中心在會議中，「分享針對新疆3起經實驗室確認MERS病例所進行的檢測結果」。"
+          ],
+          "source_hash": "1506435015c63186d402a7e6781cab166c23e7c4f903ebccc86f54c0c53544ea",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wei: China ' s first report on the MERS case since 2015: 3 confirmed deaths",
+          "summary_bullets": [
+            "The World Health Organization (WHO), as reported today by the Central Agency ' s Geneva 24 Comprehensive Extraelectrical Report, has shared the results of a laboratory test for three cases of human infections of the Middle East Respiratory Cyclops (MERS) virus.",
+            "After these cases were discovered, the TAG-VE team was called yesterday to examine the latest scientific evidence.",
+            "The World Health Organization (WHO) statement states that during the meeting, the China Centers for Disease Prevention and Control \"shared the results of the tests carried out in three cases identified by laboratories in Xinjiang, MERS. \""
+          ],
+          "source_hash": "1506435015c63186d402a7e6781cab166c23e7c4f903ebccc86f54c0c53544ea",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.011
+      }
+    },
+    {
+      "id": 196,
+      "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+      "url": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T01:52:30Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "輝達",
+        "中國",
+        "美國",
+        "Super Micro",
+        "台灣",
+        "新加坡"
+      ],
+      "summary_bullets": [
+        "紐時：美超微是輝達最老盟友 如今疑成晶片走私中國後門",
+        "（中央社紐約24日綜合外電報導）美國「紐約時報」報導，AI晶片巨擘輝達長期合作夥伴美超微電腦員工涉嫌利用職務之便，協助中國買家取得美國出口管制的輝達晶片，約兩年間涉及伺服器與受管制晶片交易規模達25億美元。",
+        "據報美國與台灣有關當局追查發現，部分大型晶片走私網絡涉及美超微員工，涉嫌利用接觸輝達技術的機會將美國禁止出口中國的晶片供應中國買家。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+          "url": "https://www.cna.com.tw/news/aopl/202612250026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d4190ff4afef01fef63097c42e1c1a6c3bd5e1b3b4a67bf0a16619c631848bdf",
+      "translations": {
+        "zh-Hant": {
+          "title": "紐時：美超微是輝達最老盟友　如今疑成晶片走私中國後門",
+          "summary_bullets": [
+            "紐時：美超微是輝達最老盟友 如今疑成晶片走私中國後門",
+            "（中央社紐約24日綜合外電報導）美國「紐約時報」報導，AI晶片巨擘輝達長期合作夥伴美超微電腦員工涉嫌利用職務之便，協助中國買家取得美國出口管制的輝達晶片，約兩年間涉及伺服器與受管制晶片交易規模達25億美元。",
+            "據報美國與臺灣有關當局追查發現，部分大型晶片走私網路涉及美超微員工，涉嫌利用接觸輝達技術的機會將美國禁止出口中國的晶片供應中國買家。"
+          ],
+          "source_hash": "d4190ff4afef01fef63097c42e1c1a6c3bd5e1b3b4a67bf0a16619c631848bdf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "N: U.S.S.A. is now suspected of smuggling the Chinese back door with a chip.",
+          "summary_bullets": [
+            "N: U.S.S.A. is now suspected of smuggling the Chinese back door with a chip.",
+            "The New York Times reported that the Al-Chips, a long-standing partner of U.S. micro-computer employees, were suspected of using their jobs to assist Chinese buyers in obtaining U.S. export controls for about two years, involving a 2.5 billion dollar transaction between servers and controlled chip.",
+            "The authorities in the United States and Taiwan have reportedly traced some of the large-scale chip smuggling networks involving United States micro-workers, suspected of using the Hilda technology to supply Chinese buyers with the United States-prohibited exports of Chinese chips."
+          ],
+          "source_hash": "d4190ff4afef01fef63097c42e1c1a6c3bd5e1b3b4a67bf0a16619c631848bdf",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.011
       }
     },
     {
@@ -3889,6 +5987,113 @@
       }
     },
     {
+      "id": 190,
+      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+      "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T00:21:25Z",
+      "fetched_at": "2026-12-25T01:12:54.156521Z",
+      "updated_at": "2026-12-25T01:12:54.156521Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "US President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.",
+        "Fears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and amphibious training exercises in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.",
+        "In an interview with Al Jazeera, Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a threat” to the US and remained open to dialogue despite Washington’s ongoing sanctions and fuel blockade against the Caribbean island."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T01:12:54.156521Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "url": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T01:12:54.156521Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cf896de1bcda6f7f26fb44bf8c946d1f543c7dabf487c87f217d9932d13b5793",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普說, Rubio對古巴的會談“很多”,",
+          "summary_bullets": [
+            "美國總統特朗普說,他的國務卿馬可·魯比奧一直在對古巴“說得太多了”,華盛頓加大了對哈瓦那的壓力並促使其政府下臺。",
+            "美國南方司令部說,其部隊將在加勒比,包括古巴附近和美國關塔那摩灣海軍基地,進行一系列海上和兩棲訓練演習。 此後幾天,人們越來越擔心美國可能對古巴採取軍事行動。",
+            "哈瓦那駐華盛頓的高階外交官利安尼斯·託雷斯·里維拉在接受半島電視臺的採訪時表示,古巴對美國“不是威脅”,儘管華盛頓對加勒比海島國持續實行制裁和燃料封鎖,古巴仍然願意進行對話。"
+          ],
+          "source_hash": "cf896de1bcda6f7f26fb44bf8c946d1f543c7dabf487c87f217d9932d13b5793",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
+          "summary_bullets": [
+            "US President Donald Trump has said his secretary of state, Marco Rubio, has been speaking to Cuba “a lot”, as Washington ramps up pressure on Havana and pushes for its government to leave power.",
+            "Fears of possible US military action against Cuba have grown in recent days after the US Southern Command said its troops would be conducting a series of maritime and amphibious training exercises in the Caribbean, including near Cuba and the US naval base at Guantanamo Bay.",
+            "In an interview with Al Jazeera, Havana’s top diplomat in Washington, Lianys Torres Rivera, said Cuba was “not a threat” to the US and remained open to dialogue despite Washington’s ongoing sanctions and fuel blockade against the Caribbean island."
+          ],
+          "source_hash": "cf896de1bcda6f7f26fb44bf8c946d1f543c7dabf487c87f217d9932d13b5793",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 189,
       "title": "日本12月東京地區核心CPI按年升3.1%　創1年半最快增速",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm",
@@ -4203,6 +6408,118 @@
       }
     },
     {
+      "id": 186,
+      "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
+      "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:18:53Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "北京",
+        "美國",
+        "中國",
+        "輝達",
+        "Nvidia",
+        "日本"
+      ],
+      "summary_bullets": [
+        "川普將簽晶片出口管制法案、北京揚言反制 美中貿易恐掀波瀾",
+        "（中央社華盛頓24日綜合外電報導）美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。",
+        "在AI晶片龍頭輝達（Nvidia）與中國的往來爆發醜聞後，美國國會通過這項法案，擬進一步強化美國對先進晶片與晶片製造設備的出口管制。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
+          "url": "https://www.cna.com.tw/news/aopl/202612250011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cb1947e7ef16e3016df461e5726c00e15615060ad9ad33b985b075482120eda0",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普將簽晶片出口管制法案、北京揚言反制　美中貿易恐掀波瀾",
+          "summary_bullets": [
+            "川普將簽晶片出口管制法案、北京揚言反制 美中貿易恐掀波瀾",
+            "（中央社華盛頓24日綜合外電報導）美國總統川普今天表態將簽署法案，以加強限制中國取得美國的先進人工智慧（AI）晶片，引來北京警告將採取反制措施。",
+            "在AI晶片龍頭輝達（Nvidia）與中國的往來爆發醜聞後，美國國會透過這項法案，擬進一步強化美國對先進晶片與晶片製造裝置的出口管制。"
+          ],
+          "source_hash": "cb1947e7ef16e3016df461e5726c00e15615060ad9ad33b985b075482120eda0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump will sign the chip export control bill, Beijing will threaten to counter the US-China trade threat.",
+          "summary_bullets": [
+            "Trump will sign the chip export control bill, Beijing will threaten to counter the US-China trade threat.",
+            "President Trump today announced that he would sign a bill to strengthen the restrictions on China’s access to the United States’ advanced artificial intelligence (AI) chip, drawing Beijing’s warning to counter-measure.",
+            "Following a scandal between Nvidia and China, the United States Congress passed the bill to further strengthen United States export controls over advanced chip and chip manufacturing equipment."
+          ],
+          "source_hash": "cb1947e7ef16e3016df461e5726c00e15615060ad9ad33b985b075482120eda0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 185,
       "title": "伯利恆平安夜湧入數千人　戰火陰霾稍退重現耶誕歡樂",
       "url": "https://www.cna.com.tw/news/aopl/202612250012.aspx",
@@ -4307,6 +6624,225 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.135
+      }
+    },
+    {
+      "id": 184,
+      "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
+      "url": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T23:31:00Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "出口管制"
+      ],
+      "entities": [
+        "美國",
+        "北京",
+        "中國"
+      ],
+      "summary_bullets": [
+        "美中貿易休戰延長半年 前白宮官員：維持戰略穩定",
+        "（中央社記者侯姿瑩華盛頓24日專電）儘管美國國會通過晶片出口管制法案及北京可能採取反制措施使美中經貿關係存有變數，美中昨天宣布，貿易休戰延長6個月。",
+        "此外，川普今天告訴國家廣播公司新聞網（NBC），他很快會將晶片出口管制法案簽署成法。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
+          "url": "https://www.cna.com.tw/news/aopl/202612250013.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7fd66b2955ff15af7660ca41b1c921c894485f201110e4d504299f0492748312",
+      "translations": {
+        "zh-Hant": {
+          "title": "美中貿易休戰延長半年　前白宮官員：維持戰略穩定",
+          "summary_bullets": [
+            "美中貿易休戰延長半年 前白宮官員：維持戰略穩定",
+            "（中央社記者侯姿瑩華盛頓24日專電）儘管美國國會透過晶片出口管制法案及北京可能採取反制措施使美中經貿關係存有變數，美中昨天宣佈，貿易休戰延長6個月。",
+            "此外，川普今天告訴國家廣播公司新聞網（NBC），他很快會將晶片出口管制法案簽署成法。"
+          ],
+          "source_hash": "7fd66b2955ff15af7660ca41b1c921c894485f201110e4d504299f0492748312",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The US-China trade truce was extended for six months by a former White House official: maintaining strategic stability",
+          "summary_bullets": [
+            "The US-China trade truce was extended for six months by a former White House official: maintaining strategic stability",
+            "Despite the adoption by the United States Congress of the Crystal Export Control Act and the possible counter-measures in Beijing to make US-China trade and economic relations variable, the United States and China announced yesterday that the trade truce would be extended for six months.",
+            "In addition, Trump told the NBC that he would soon sign into law the Act on Export Control of Crystals."
+          ],
+          "source_hash": "7fd66b2955ff15af7660ca41b1c921c894485f201110e4d504299f0492748312",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.01
+      }
+    },
+    {
+      "id": 183,
+      "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+      "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-25T00:18:03Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "北京",
+        "輝達",
+        "NVIDIA",
+        "日本"
+      ],
+      "summary_bullets": [
+        "川普稱將簽署晶片出口管制法案 強調美中關係良好",
+        "在AI晶片龍頭輝達（NVIDIA）與中國的往來爆發醜聞後，美國國會參眾兩院本週稍早相繼通過「現代化出口管制法案」（Export Controls Modernization Act）。",
+        "這套法案包含一系列措施，將加強對先進AI晶片的管制，並施壓美國盟邦配合美方對晶片製造設備的出口管制。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+          "url": "https://www.cna.com.tw/news/aopl/202612250014.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c6f8d61e12daf944e4084eb9152effb87c56048b187af2ab2478abb6cd1605d5",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普稱將簽署晶片出口管制法案　強調美中關係良好",
+          "summary_bullets": [
+            "川普稱將簽署晶片出口管制法案 強調美中關係良好",
+            "在AI晶片龍頭輝達（NVIDIA）與中國的往來爆發醜聞後，美國國會參眾兩院本週稍早相繼透過「現代化出口管制法案」（Export Controls Modernization Act）。",
+            "這套法案包含一系列措施，將加強對先進AI晶片的管制，並施壓美國盟邦配合美方對晶片製造裝置的出口管制。"
+          ],
+          "source_hash": "c6f8d61e12daf944e4084eb9152effb87c56048b187af2ab2478abb6cd1605d5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump says he's signing the chip export control bill, emphasizing good US-China relations.",
+          "summary_bullets": [
+            "Trump says he's signing the chip export control bill, emphasizing good US-China relations.",
+            "Following a scandal between the AI Crystal Leader, NVIDIA, and China, the Congress passed the Modern Export Control Act (Export Controls Model Act) earlier this week.",
+            "The package contains a series of measures that will strengthen controls on advanced AI chips and pressure the United States allies to cooperate with United States export controls on chip manufacturing equipment."
+          ],
+          "source_hash": "c6f8d61e12daf944e4084eb9152effb87c56048b187af2ab2478abb6cd1605d5",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.01
       }
     },
     {
@@ -4947,6 +7483,237 @@
       }
     },
     {
+      "id": 176,
+      "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+      "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T20:56:02Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
+        "Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.",
+        "Ukrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "url": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7e6d0a242a778b176e585ac1fe1283db6017db92b76f61420168b513e2d4349a",
+      "translations": {
+        "zh-Hant": {
+          "title": "\"我們處於不斷的戰鬥戒備狀態\":隨著停火的開始,烏克蘭前線附近的聖誕令人不快",
+          "summary_bullets": [
+            "烏克蘭第68空中機動旅計程車兵在烏克蘭東北部城市蘇米市外的森林中, 被電腦所感動, 並掃描牆上屏障,",
+            "任何向烏克蘭陣地的移動可被解釋為敵對和違反停火。",
+            "烏克蘭和幾位歐洲領導人呼籲延長停火,在聖誕節之間實現\"全面持續\"的停戰."
+          ],
+          "source_hash": "7e6d0a242a778b176e585ac1fe1283db6017db92b76f61420168b513e2d4349a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+          "summary_bullets": [
+            "In a cramped but tidy underground bunker in the forest outside the north-eastern Ukrainian city of Sumy, soldiers of the country's 68th Airmobile Brigade are hunched over computers and scanning wall-mounted screens for any ceasefire violations.",
+            "Any move towards Ukrainian positions may be interpreted as hostile and a breach of the ceasefire.",
+            "Ukrainian and several European leaders have called for the ceasefires to be extended into a \"full and continuous\" truce between the Christmases."
+          ],
+          "source_hash": "7e6d0a242a778b176e585ac1fe1283db6017db92b76f61420168b513e2d4349a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 15.4,
+        "recency": 0.01
+      }
+    },
+    {
+      "id": 175,
+      "title": "Stocks rise on US-China trade truce in light trading",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882777-20261225.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T22:48:06Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "科技股"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "Hong Kong",
+        "Shanghai",
+        "Beijing",
+        "European Union",
+        "Nvidia",
+        "Jensen Huang",
+        "Donald Trump",
+        "Israel",
+        "Iran",
+        "India"
+      ],
+      "summary_bullets": [
+        "Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.",
+        "Wall Street opened higher and stayed in positive territory throughout a sleepy holiday-shortened session.",
+        "The S&P 500 rose 0.7 percent, to 7,431, the Dow rose 0.9 percent to 50,539, while the Nasdaq rose 0.6 percent, to 25,187."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882777-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Stocks rise on US-China trade truce in light trading",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882777-20261225.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "EU",
+        "IL",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0453fb67cf7c5bf4f0205793d0f3d95696bf73e38f54e74abb213532fa103833",
+      "translations": {
+        "zh-Hant": {
+          "title": "美中在輕貿易中貿易休戰的股票上升",
+          "summary_bullets": [
+            "全球股票在平安夜交易中於星期四上升,",
+            "華爾街開高點,在節假日縮短期間一直停留在正區。",
+            "S&P500上升了0.7%,達到7 431,道人上升了0.9%,達到50 539,而納斯達克人上升了0.6%,達到25 187。"
+          ],
+          "source_hash": "0453fb67cf7c5bf4f0205793d0f3d95696bf73e38f54e74abb213532fa103833",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Stocks rise on US-China trade truce in light trading",
+          "summary_bullets": [
+            "Global stocks rose on Thursday in thin Christmas Eve trading, buoyed by the extension of the trade truce between the United States and China despite tensions over chip exports.",
+            "Wall Street opened higher and stayed in positive territory throughout a sleepy holiday-shortened session.",
+            "The S&P 500 rose 0.7 percent, to 7,431, the Dow rose 0.9 percent to 50,539, while the Nasdaq rose 0.6 percent, to 25,187."
+          ],
+          "source_hash": "0453fb67cf7c5bf4f0205793d0f3d95696bf73e38f54e74abb213532fa103833",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 174,
       "title": "道指高收432點　晶片股多數下跌",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1882781-20261225.htm",
@@ -5478,6 +8245,120 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.019
+      }
+    },
+    {
+      "id": 169,
+      "title": "港股ADR與本港收市比較個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-24T22:32:49Z",
+      "fetched_at": "2026-12-25T00:47:17.102267Z",
+      "updated_at": "2026-12-25T00:47:17.102267Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "中概科技"
+      ],
+      "entities": [
+        "美國",
+        "滙控",
+        "友邦",
+        "小米",
+        "美團"
+      ],
+      "summary_bullets": [
+        "港股美國預託證券（ADR）與本港收市比較個別發展。",
+        "金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。",
+        "至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "0005.HK",
+        "1299.HK",
+        "1810.HK",
+        "3690.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "港股ADR與本港收市比較個別發展",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882788-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T00:47:17.102267Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6e91e8ebe39faa5520ffa6a7c7b44682083a6e6c215d0a692e9cd16035ae6064",
+      "translations": {
+        "zh-Hant": {
+          "title": "港股ADR與本港收市比較個別發展",
+          "summary_bullets": [
+            "港股美國預託證券（ADR）與本港收市比較個別發展。",
+            "金融股方面，滙控ADR較本港收市跌約0.4%，友邦則升約0.5%。",
+            "至於科技股，小米ADR較本港收市跌約0.6%，美團升逾0.1%。"
+          ],
+          "source_hash": "6e91e8ebe39faa5520ffa6a7c7b44682083a6e6c215d0a692e9cd16035ae6064",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Individual development of the Hong Kong Unit ADR and the local market",
+          "summary_bullets": [
+            "The Hong Kong shares of the United States pre-paid securities (ADR) have developed on a more individual basis than the local market.",
+            "In the financial unit, the remittance control ADR fell by about 0.4 per cent compared to the local market, while the friendly countries rose by about 0.5 per cent.",
+            "With regard to the Technology Unit, MiADR fell by about 0.6 per cent compared to the Hong Kong market and the United States Mission rose by more than 0.1 per cent."
+          ],
+          "source_hash": "6e91e8ebe39faa5520ffa6a7c7b44682083a6e6c215d0a692e9cd16035ae6064",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.01
       }
     },
     {
@@ -8927,6 +11808,233 @@
       }
     },
     {
+      "id": 136,
+      "title": "US says trade truce with China extended until July",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882661-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T22:35:08Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "South Korea",
+        "Xi Jinping",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10, 2027, the Trump administration announced on Wednesday.",
+        "Through the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China’s rare earth products that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+        "After rounds of negotiations by their respective trade teams, leaders of the two countries met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882661-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US says trade truce with China extended until July",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882661-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4ce8cbd7cf518427b510ce43bf8f7d47582cf8be1b72cd82d281a98cffa5f833",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國說與中國的貿易休戰期延長至7月",
+          "summary_bullets": [
+            "美中同意再次延長貿易休戰,凍結關稅水平至2027年7月10日,特朗普政府星期三宣佈.",
+            "雙方透過停戰,同意對對方保持低關稅,放寬出口限制,如對中國稀土產品等對電動車輛,戰鬥機,導彈等產品製造至關重要的產品實行出口限制.",
+            "經過各自貿易團隊的幾輪談判,兩國領導人於2025年末在韓國釜山開會,同意為期一年的貿易休戰,停火期已經延長至1月10日一次."
+          ],
+          "source_hash": "4ce8cbd7cf518427b510ce43bf8f7d47582cf8be1b72cd82d281a98cffa5f833",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US says trade truce with China extended until July",
+          "summary_bullets": [
+            "The United States and China have agreed to another extension of a trade truce, freezing tariff levels through July 10, 2027, the Trump administration announced on Wednesday.",
+            "Through the truce, the two sides have agreed to keep tariff rates low on each other and ease export restrictions, such as on China’s rare earth products that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
+            "After rounds of negotiations by their respective trade teams, leaders of the two countries met in Busan, South Korea, in late 2025 and agreed to a one-year trade truce, which was already extended once to January 10."
+          ],
+          "source_hash": "4ce8cbd7cf518427b510ce43bf8f7d47582cf8be1b72cd82d281a98cffa5f833",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 19.4,
+        "recency": 0.007
+      }
+    },
+    {
+      "id": 135,
+      "title": "US stocks rise, stoking 'Santa Claus rally' hopes",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-23T22:48:23Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "Nvidia",
+        "Federal Reserve",
+        "Broadcom",
+        "Apple",
+        "Meta",
+        "Alphabet"
+      ],
+      "summary_bullets": [
+        "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year.",
+        "Tech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff.",
+        "On Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "NVDA",
+        "AVGO",
+        "AAPL",
+        "META",
+        "GOOGL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US stocks rise, stoking 'Santa Claus rally' hopes",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882656-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6d4cee432019c41b694762869153d1ac8d7fd32dce91af98bab1e76882109cc9",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國股票上升, 敲響'聖誕老人集會'的希望",
+          "summary_bullets": [
+            "華爾街的主要指數在星期三以Nvidia為首的晶片製造商增益為動力而告終,但市場卻十分混亂,因為最新的通貨膨脹讀數進一步打賭美聯儲明年將進一步收緊貨幣政策。",
+            "科技股500股在上屆會議的首當其衝銷量之後,上升了1.4%。",
+            "週二,華爾街在四場集會後倒塌,這場集會標誌著自2025年4月以來S&P 500最大的這樣的收益."
+          ],
+          "source_hash": "6d4cee432019c41b694762869153d1ac8d7fd32dce91af98bab1e76882109cc9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US stocks rise, stoking 'Santa Claus rally' hopes",
+          "summary_bullets": [
+            "Wall Street's main indexes ended higher on Wednesday, fuelled by gains in chipmakers led by Nvidia, but the market was choppy as the latest inflation reading reinforced bets that the US Federal Reserve will tighten monetary policy further next year.",
+            "Tech stocks on the S&P 500 rose 1.4 percent after bearing the brunt of the previous session's selloff.",
+            "On Tuesday, Wall Street fell after a four-session rally that had marked the S&P 500's biggest such gain since April 2025."
+          ],
+          "source_hash": "6d4cee432019c41b694762869153d1ac8d7fd32dce91af98bab1e76882109cc9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.007
+      }
+    },
+    {
       "id": 134,
       "title": "US Fed's preferred inflation gauge remains elevated",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1882637-20261224.htm",
@@ -9032,6 +12140,340 @@
         "convergence": 0.0,
         "velocity": 4.0,
         "recency": 0.016
+      }
+    },
+    {
+      "id": 133,
+      "title": "HK stocks inch lower amid extension of trade truce",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882687-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T02:44:16Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "China",
+        "Hong Kong",
+        "Shanghai",
+        "Shenzhen",
+        "United States",
+        "Beijing",
+        "Nvidia",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses.",
+        "In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading.",
+        "Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利空",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882687-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "HK stocks inch lower amid extension of trade truce",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882687-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c73e3ba43dfa4c8111f7d492e6a785968494e433e7d30e8092701513e8928881",
+      "translations": {
+        "zh-Hant": {
+          "title": "貿易休戰期間,香港的庫存減少1英寸",
+          "summary_bullets": [
+            "亞洲股票在平安夜與美中貿易休戰的延長混為一談,而美國為回應而粘滯的通貨膨脹和利率上漲的賭注則使美元在四年來每年急劇上升,並有債券護理損失。",
+            "在香港,基準的杭生指數開始交易,當日下跌81分,即0.36%,為22,512分,但縮小了早期交易中的損失,在早期交易的某一階段下降16分。",
+            "在華爾街的一夜之間, 晶片製造者Nvidia的股權增長了4.4%, 指數上升, 科技500增長0.8%, 納斯達克上升1.1%。"
+          ],
+          "source_hash": "c73e3ba43dfa4c8111f7d492e6a785968494e433e7d30e8092701513e8928881",
+          "is_machine": true
+        },
+        "en": {
+          "title": "HK stocks inch lower amid extension of trade truce",
+          "summary_bullets": [
+            "Asian stocks were mixed on Christmas Eve with the extension of a US-China trade truce, while sticky US inflation and bets on interest rate hikes in response held the dollar on track for its sharpest annual rise in four years and had bonds nursing losses.",
+            "In Hong Kong, the benchmark Hang Seng Index started trading for the day down 81 points, or 0.36 percent, at 22,512 but trimmed its losses in early trading to be down 16 points at one stage in early trading.",
+            "Overnight on Wall Street a 4.4 percent gain in chipmaker Nvidia shares led indexes higher, with the S&P 500 up 0.8 percent, and the Nasdaq climbing 1.1 percent."
+          ],
+          "source_hash": "c73e3ba43dfa4c8111f7d492e6a785968494e433e7d30e8092701513e8928881",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.007
+      }
+    },
+    {
+      "id": 132,
+      "title": "Beijing confirms China-US trade truce extension",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T04:57:25Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Beijing",
+        "China",
+        "United States"
+      ],
+      "summary_bullets": [
+        "China and the United States have agreed to extend their trade truce by six months to July 2027.",
+        "The Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10.",
+        "The trade truce was due to expire on January 10."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Beijing confirms China-US trade truce extension",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882707-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "28fd6442dc86111dc7f6e0705d4fdda8298cb3de87c05748bdafba5d27f23457",
+      "translations": {
+        "zh-Hant": {
+          "title": "北京確認中美貿易停戰延期",
+          "summary_bullets": [
+            "中美雙方同意延長貿易休戰六個月至2027年7月.",
+            "商務部星期四表示,吉隆坡經貿安排將延長至7月10日.",
+            "貿易休戰定於1月10日結束。"
+          ],
+          "source_hash": "28fd6442dc86111dc7f6e0705d4fdda8298cb3de87c05748bdafba5d27f23457",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Beijing confirms China-US trade truce extension",
+          "summary_bullets": [
+            "China and the United States have agreed to extend their trade truce by six months to July 2027.",
+            "The Commerce Ministry said on Thursday that the Kuala Lumpur economic and trade arrangement will be extended to July 10.",
+            "The trade truce was due to expire on January 10."
+          ],
+          "source_hash": "28fd6442dc86111dc7f6e0705d4fdda8298cb3de87c05748bdafba5d27f23457",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.007
+      }
+    },
+    {
+      "id": 131,
+      "title": "Cheer for HK, mainland markets after truce extension",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T08:57:40Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "Hong Kong",
+        "China",
+        "Shanghai",
+        "Shenzhen",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies.",
+        "In Hong Kong, the benchmark Hang Seng Index ended a half-day session up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion.",
+        "In Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cheer for HK, mainland markets after truce extension",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1882731-20261224.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3c73d63e2ba68cea3cae06d934a6d330781c423d532528d277bf02b9528c2ea0",
+      "translations": {
+        "zh-Hant": {
+          "title": "休戰延期後為香港大陸市場歡呼",
+          "summary_bullets": [
+            "內地和香港股本在星期四結束較高,作為中美貿易休戰的延伸,緩解了世界兩個最大經濟體之間的一些緊張關係.",
+            "在香港,基準杭生指數結束半日課,以22697元的營業額934億港元,升至103分,即0.46%.",
+            "在首爾,科斯皮人攀升了近23分,即0.44%,達5,246分,使得這周的增益達到1.86%,因為指數重量級晶片製造商三星電子公司上升了1.6%,並追蹤了美國科技股份的集會。"
+          ],
+          "source_hash": "3c73d63e2ba68cea3cae06d934a6d330781c423d532528d277bf02b9528c2ea0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cheer for HK, mainland markets after truce extension",
+          "summary_bullets": [
+            "Mainland and Hong Kong stocks ended higher on Thursday as an extension of the trade truce between China and the US eased some tensions between the world's two largest economies.",
+            "In Hong Kong, the benchmark Hang Seng Index ended a half-day session up 103 points, or 0.46 percent, at 22,697 on turnover of HK$93.4 billion.",
+            "In Seoul, the Kospi climbed almost 23 points, or 0.44 percent, up to 5,246, putting its gains for the week at 1.86 percent, as index heavyweight chipmaker Samsung Electronics rose 1.6 percent, and tracking a rally in US tech shares."
+          ],
+          "source_hash": "3c73d63e2ba68cea3cae06d934a6d330781c423d532528d277bf02b9528c2ea0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.007
       }
     },
     {
@@ -9241,6 +12683,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 128,
+      "title": "本港二手樓價升逾0.2%　連升兩星期",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882730-20261224.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-24T09:58:29Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "反映本港二手樓價走勢的中原城市領先指數（CCL）最新報158.07點，按周升0.21%，連升兩星期，指數反映美國聯儲局及本港銀行本月加息前一星期的市況。",
+        "大型屋苑和中小型單位樓價按周都升約0.2%，大型單位升近0.3%。",
+        "中原地產表示，買家在加息後轉趨審慎觀望，放緩入市步伐，二手樓市持續拉鋸，加上聖誕節日氣氛濃厚，成交稀疏，短期樓價下調方向未變，預計短期內有機會再跌近2%。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882730-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "本港二手樓價升逾0.2%　連升兩星期",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882730-20261224.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "56185d87afa609f8cec8c6930834aa2b65d60365fc9f3f79c4a3fe3e5938aeed",
+      "translations": {
+        "zh-Hant": {
+          "title": "本港二手樓價升逾0.2%　連升兩星期",
+          "summary_bullets": [
+            "反映本港二手樓價走勢的中原城市領先指數（CCL）最新報158.07點，按周升0.21%，連升兩星期，指數反映美國聯儲局及本港銀行本月加息前一星期的市況。",
+            "大型屋苑和中小型單位樓價按周都升約0.2%，大型單位升近0.3%。",
+            "中原地產表示，買家在加息後轉趨審慎觀望，放緩入市步伐，二手樓市持續拉鋸，加上聖誕節日氣氛濃厚，成交稀疏，短期樓價下調方向未變，預計短期內有機會再跌近2%。"
+          ],
+          "source_hash": "56185d87afa609f8cec8c6930834aa2b65d60365fc9f3f79c4a3fe3e5938aeed",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The price of the second-hand building in Hong Kong rose by more than 0.2% for two weeks.",
+          "summary_bullets": [
+            "The latest report of the China City Lead Index (CCL), which reflects the movement of second-hand building prices, points 158.07, which rises by 0.21 per cent per week and by two weeks in a row, reflects the market situation of the United States Federal Reserve and the Bank of Hong Kong a week before the month ' s increase in interest rates.",
+            "The prices of large housing units and small and medium-sized units rose by about 0.2 per cent per week and by almost 0.3 per cent per week.",
+            "According to China's original properties, buyers are moving towards cautious observation after interest rate hikes, slowing down market entry, continuing sawing in the secondary-floor city, combined with a rich Christmas climate and a weak trade, with short-term price shifts that are expected to fall by nearly 2 per cent in the short term."
+          ],
+          "source_hash": "56185d87afa609f8cec8c6930834aa2b65d60365fc9f3f79c4a3fe3e5938aeed",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.007
       }
     },
     {
@@ -14832,6 +18379,128 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.131
+      }
+    },
+    {
+      "id": 75,
+      "title": "美國擴大晶片出口管制　輝達中國業務添變數",
+      "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-24T10:06:18Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "美國",
+        "輝達",
+        "中國",
+        "Nvidia",
+        "英國",
+        "阿里巴巴",
+        "騰訊",
+        "百度",
+        "香港",
+        "新加坡",
+        "北京",
+        "台積電",
+        "高通",
+        "Qualcomm"
+      ],
+      "summary_bullets": [
+        "美國擴大晶片出口管制 輝達中國業務添變數",
+        "獨立中國科技分析師趙波（Poe Zhao）指出：「輝達在中國的業務正從出口管制下的走鋼索，轉向結構性萎縮…隨著美國加強對遠端算力的規範，加上輝達在華府壓力下縮減合規晶片供應，這些管道正逐漸關閉。",
+        "在美國加強限制中國企業遠端取得算力後，華府要求向馬來西亞、新加坡、泰國、印尼及巴西出口先進AI晶片，必須取得政府許可，以防止中國企業透過海外資料中心取得受管制晶片。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國擴大晶片出口管制　輝達中國業務添變數",
+          "url": "https://www.cna.com.tw/news/aopl/202612240286.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "UK",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a59dfe97f5a01f7513215d7861a84f6d61f74d5d6d36099dcb053b4ea39e59f4",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國擴大晶片出口管制　輝達中國業務添變數",
+          "summary_bullets": [
+            "美國擴大晶片出口管制 輝達中國業務添變數",
+            "獨立中國科技分析師趙波（Poe Zhao）指出：「輝達在中國的業務正從出口管制下的走鋼索，轉向結構性萎縮…隨著美國加強對遠端算力的規範，加上輝達在華府壓力下縮減合規晶片供應，這些管道正逐漸關閉。",
+            "在美國加強限制中國企業遠端取得算力後，華府要求向馬來西亞、新加坡、泰國、印尼及巴西出口先進AI晶片，必須取得政府許可，以防止中國企業透過海外資料中心取得受管制晶片。"
+          ],
+          "source_hash": "a59dfe97f5a01f7513215d7861a84f6d61f74d5d6d36099dcb053b4ea39e59f4",
+          "is_machine": false
+        },
+        "en": {
+          "title": "United States extension of the chip export controls.",
+          "summary_bullets": [
+            "United States extension of the chip export controls.",
+            "According to Poe Zhao, an independent Chinese tech analyst, “Phuida’s operations in China are moving away from steel lines under export controls to structural contractions ... These pipelines are gradually closing down as the United States strengthens its regulation of far-reaching computing power, together with a reduction in the supply of compliance chips under pressure from Washington D.C.",
+            "After the United States intensified its efforts to restrict the ability of Chinese firms to reach far-reaching numbers, Washington demanded that advanced AI chips be exported to Malaysia, Singapore, Thailand, Indonesia and Brazil, and that government permission be obtained to prevent Chinese enterprises from gaining access to controlled ones through overseas reference centres."
+          ],
+          "source_hash": "a59dfe97f5a01f7513215d7861a84f6d61f74d5d6d36099dcb053b4ea39e59f4",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.007
       }
     },
     {
@@ -20755,6 +24424,118 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.217
+      }
+    },
+    {
+      "id": 16,
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T14:25:11Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "China",
+        "Donald Trump",
+        "Beijing",
+        "Xi Jinping",
+        "White House",
+        "South Korea"
+      ],
+      "summary_bullets": [
+        "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+        "The existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.",
+        "The president has long argued that tariffs would address trade imbalances between the US and its economic partners."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US and China agree to extend trade truce by six months",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e04c34d85d343ef170f8931f444bc5025f24649e75d33bf60e56bf3afc45f6f8",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國和中國同意將貿易停戰延長六個月",
+          "summary_bullets": [
+            "美中同意延長貿易休戰六個月 財政部長斯科特·貝森特和貿易代表傑米森·格里爾星期三宣佈.",
+            "現有的貿易休戰令雙方面臨高昂關稅威脅而暫停,這一停火定於1月10日到期。",
+            "總統長期認為,關稅將解決美國及其經濟夥伴之間的貿易不平衡問題。"
+          ],
+          "source_hash": "e04c34d85d343ef170f8931f444bc5025f24649e75d33bf60e56bf3afc45f6f8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US and China agree to extend trade truce by six months",
+          "summary_bullets": [
+            "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+            "The existing trade truce, which put a pause to steep tariffs threatened between the sides, was set to expire on 10 January.",
+            "The president has long argued that tariffs would address trade imbalances between the US and its economic partners."
+          ],
+          "source_hash": "e04c34d85d343ef170f8931f444bc5025f24649e75d33bf60e56bf3afc45f6f8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 17.1,
+        "recency": 0.007
       }
     },
     {
