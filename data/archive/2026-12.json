@@ -1,7 +1,428 @@
 {
   "month": "2026-12",
-  "total": 185,
+  "total": 203,
   "items": [
+    {
+      "id": 262,
+      "title": "Europe’s far right says it is saving Christmas; but from whom?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T15:11:51Z",
+      "fetched_at": "2026-12-25T20:11:19.280465Z",
+      "updated_at": "2026-12-25T20:11:19.280465Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Catherine Connolly",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "Tommy Robinson, the combative Luton-born far-right anti-Islam activist, has been on a mission in recent weeks: to “put Christ back into Christmas”.",
+        "On social media, he lambasted Irish President Catherine Connolly, who he said “harps on about ‘refugees'” in her Christmas message and did not mention Jesus, calling it the “absolute suicide of a nation”.",
+        "In Germany, the far-right Alternative for Germany (AfD) took the issue to the Bundestag, the lower house of parliament."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Europe’s far right says it is saving Christmas; but from whom?",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/25/europes-far-right-says-it-is-saving-christmas-but-from-whom?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "500382b57f8ad65ab2adf7581d49c53e4a236325bffa55064130e236613ef125",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲的極右翼說,這是在拯救聖誕節;但從誰那裡?",
+          "summary_bullets": [
+            "Tommy Robinson, 戰鬥家Luton出生的極右反伊斯蘭活動家, 最近幾週一直執行一個任務:“把基督放回聖誕節”。",
+            "在社交媒體上,他痛斥愛爾蘭總統凱瑟琳·康諾利(Catherine Connolly),他在聖誕賀詞中說“關於`難民'的怨恨,沒有提及耶穌,稱之為“一個國家的絕對自殺”。",
+            "在德國,極右翼的德國選擇(AfD)將這個問題提交聯邦議院,即議會的下議院."
+          ],
+          "source_hash": "500382b57f8ad65ab2adf7581d49c53e4a236325bffa55064130e236613ef125",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Europe’s far right says it is saving Christmas; but from whom?",
+          "summary_bullets": [
+            "Tommy Robinson, the combative Luton-born far-right anti-Islam activist, has been on a mission in recent weeks: to “put Christ back into Christmas”.",
+            "On social media, he lambasted Irish President Catherine Connolly, who he said “harps on about ‘refugees'” in her Christmas message and did not mention Jesus, calling it the “absolute suicide of a nation”.",
+            "In Germany, the far-right Alternative for Germany (AfD) took the issue to the Bundestag, the lower house of parliament."
+          ],
+          "source_hash": "500382b57f8ad65ab2adf7581d49c53e4a236325bffa55064130e236613ef125",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 257,
+      "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+      "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T18:23:08Z",
+      "fetched_at": "2026-12-25T20:11:19.280465Z",
+      "updated_at": "2026-12-25T20:11:19.280465Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The Al Jazeera Media Network says it “strongly condemns” a decision by authorities in Pakistan to close its bureau in Islamabad, describing it in a statement as “a serious escalation that undermines press freedom and the independence of journalism”.",
+        "A letter from Pakistan’s Ministry of Information and Broadcasting said the government had “serious concern” over coverage of a recent attack on a mining facility in Balochistan that resulted in the deaths of three foreign nationals and five Pakistani workers.",
+        "“This seems to be very unfortunate but another step in a series of measures that the government is taking to restrict media freedoms … local media is already facing quite a very constrained environment."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+          "url": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "721ab0ec93d03551d2109cb379b71736f0066b3d39abdda25d63480fa6da8163",
+      "translations": {
+        "zh-Hant": {
+          "title": "半島電視臺「強烈譴責」巴基斯坦關閉伊斯蘭堡局,",
+          "summary_bullets": [
+            "半島媒體網說,它“強烈譴責”巴基斯坦當局關閉伊斯蘭堡局的決定,在一份宣告中將其描述為“嚴重升級,破壞新聞自由和新聞獨立”。",
+            "巴基斯坦新聞和廣播部的一封信說,政府對最近俾路支省一個採礦設施遭到襲擊的報道表示 \" 嚴重關切 \" ,這次襲擊造成3名外國國民和5名巴基斯坦工人死亡。",
+            "“這似乎非常不幸,但政府正採取一系列措施限制媒體自由,其中又邁出了一步......當地媒體已經面臨一個非常受限的環境。"
+          ],
+          "source_hash": "721ab0ec93d03551d2109cb379b71736f0066b3d39abdda25d63480fa6da8163",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Al Jazeera ‘strongly condemns’ Pakistan move to close its Islamabad bureau",
+          "summary_bullets": [
+            "The Al Jazeera Media Network says it “strongly condemns” a decision by authorities in Pakistan to close its bureau in Islamabad, describing it in a statement as “a serious escalation that undermines press freedom and the independence of journalism”.",
+            "A letter from Pakistan’s Ministry of Information and Broadcasting said the government had “serious concern” over coverage of a recent attack on a mining facility in Balochistan that resulted in the deaths of three foreign nationals and five Pakistani workers.",
+            "“This seems to be very unfortunate but another step in a series of measures that the government is taking to restrict media freedoms … local media is already facing quite a very constrained environment."
+          ],
+          "source_hash": "721ab0ec93d03551d2109cb379b71736f0066b3d39abdda25d63480fa6da8163",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 256,
+      "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T18:45:31Z",
+      "fetched_at": "2026-12-25T20:11:19.280465Z",
+      "updated_at": "2026-12-25T20:11:19.280465Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Gaza"
+      ],
+      "summary_bullets": [
+        "Israeli attacks hit Gaza on Christmas Eve, including an air strike on a residential building next to the Holy Family Church.",
+        "Meanwhile, a 74-year-old Palestinian woman and her granddaughter were allegedly assaulted inside an Israeli military base, while another woman told Al Jazeera she was beaten during a raid on her home.",
+        "Al Jazeera’s Reem Takieddine has more."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/jerusalem-daily-74-year-old-palestinian-woman-assaulted-at-israeli-base?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T20:11:19.280465Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5cb7478048c3bed54cd0cf04eef4fb63f04ab417472cdd8673476ac319c144d3",
+      "translations": {
+        "zh-Hant": {
+          "title": "《耶路撒冷日報》:74歲的巴勒斯坦婦女在以色列基地受到攻擊",
+          "summary_bullets": [
+            "以色列的襲擊襲擊了平安夜的加沙,包括空襲聖家教堂旁邊的一座住宅樓.",
+            "與此同時,一名74歲的巴勒斯坦婦女及其孫女據稱在以色列軍事基地內遭到襲擊,另一名婦女告訴半島電視臺,她在襲擊家中時遭到毆打。",
+            "半島電視臺的Reem Takieddine也有更多。"
+          ],
+          "source_hash": "5cb7478048c3bed54cd0cf04eef4fb63f04ab417472cdd8673476ac319c144d3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Jerusalem Daily: 74-year-old Palestinian woman assaulted at Israeli base",
+          "summary_bullets": [
+            "Israeli attacks hit Gaza on Christmas Eve, including an air strike on a residential building next to the Holy Family Church.",
+            "Meanwhile, a 74-year-old Palestinian woman and her granddaughter were allegedly assaulted inside an Israeli military base, while another woman told Al Jazeera she was beaten during a raid on her home.",
+            "Al Jazeera’s Reem Takieddine has more."
+          ],
+          "source_hash": "5cb7478048c3bed54cd0cf04eef4fb63f04ab417472cdd8673476ac319c144d3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 253,
+      "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+      "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T16:09:00Z",
+      "fetched_at": "2026-12-25T20:11:19.280465Z",
+      "updated_at": "2026-12-25T20:11:19.280465Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Gaza",
+        "Israel",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".",
+        "A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.",
+        "On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: \"It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine.\""
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T20:11:19.280465Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T20:11:19.280465Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "127d0bd27f2c54bab8ae4ad24ab3134307295942d0d58980445b6dcd93d0a374",
+      "translations": {
+        "zh-Hant": {
+          "title": "教宗利奧在聖誕節祝福中為烏克蘭、加沙和蘇丹的兒童祈禱",
+          "summary_bullets": [
+            "教宗利奧十四在梵蒂岡每年的聖誕節祝福日中強調了加沙,烏克蘭和蘇丹兒童的苦難,他說基督誕生的資訊是\"喚醒召喚\",以\"與人類一起行動\".",
+            "俄羅斯和烏克蘭之間的48小時聖誕節停火將於週五21:01格林尼治標準時到期,雙方表示儘管相互指責多次違反停火,但停火仍在維持.",
+            "在聯合國形容這場衝突為世界最大人道主義危機的蘇丹問題上,教宗說:蘇丹兒童經歷的黑暗和飢餓,這個國家受到一場似乎無休止的戰爭和人道主義危機的蹂躪,使數百萬人沒有食物或藥品."
+          ],
+          "source_hash": "127d0bd27f2c54bab8ae4ad24ab3134307295942d0d58980445b6dcd93d0a374",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Pope Leo prays for children in Ukraine, Gaza and Sudan in Christmas blessing",
+          "summary_bullets": [
+            "Pope Leo XIV has highlighted the suffering of children in Gaza, Ukraine and Sudan in his annual Christmas Day blessing at the Vatican, saying the message of Christ's birth is a \"wake-up call\" to \"act with humanity\".",
+            "A 48-hour Christmas ceasefire between Russia and Ukraine is due to expire at 21:01 GMT on Friday, with both sides saying the truce is holding despite mutual accusations of numerous violations.",
+            "On Sudan, which the UN has described the conflict as the world's largest humanitarian crisis, the Pope said: \"It is the darkness and hunger experienced by the children of Sudan, a country ravaged by a seemingly endless war and a humanitarian crisis that has left millions of people without food or medicine.\""
+          ],
+          "source_hash": "127d0bd27f2c54bab8ae4ad24ab3134307295942d0d58980445b6dcd93d0a374",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
     {
       "id": 248,
       "title": "NNPC Starts Up First Pipeline to Carry Gas to Abuja",
@@ -835,6 +1256,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.042
+      }
+    },
+    {
+      "id": 232,
+      "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:17:31Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Dhaka, Bangladesh – Three Russian engineers have died within 10 days this month while working at Bangladesh’s first nuclear plant.",
+        "Police say at least 51 Russians associated with the $13bn project have died since construction began in 2017 – most of them aged between 35 and 60.",
+        "The deaths have raised questions about living conditions and healthcare for thousands of Russian nationals working at the 2,400 megawatt nuclear power plant, which is being built with Russian technical and financial assistance."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bf31679b528cde1abbec9c2aa943812b0dd553cdff7c236eb520b59a0758138c",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄國工人在孟加拉核電廠死亡背後有何原因?",
+          "summary_bullets": [
+            "孟加拉國達卡 — — 本月有三名俄羅斯工程師在孟加拉國第一核電站工作時在10天內死亡。",
+            "警方稱,自2017年開工建設以來,至少有51名與13bn專案有關的俄羅斯人喪生,其中大部分年齡在35至60歲之間.",
+            "這些死亡事件使人們對在2 400兆瓦核電站工作的數千名俄羅斯國民的生活條件和保健產生疑問,該電站是在俄羅斯的技術和財政援助下建造的。"
+          ],
+          "source_hash": "bf31679b528cde1abbec9c2aa943812b0dd553cdff7c236eb520b59a0758138c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+          "summary_bullets": [
+            "Dhaka, Bangladesh – Three Russian engineers have died within 10 days this month while working at Bangladesh’s first nuclear plant.",
+            "Police say at least 51 Russians associated with the $13bn project have died since construction began in 2017 – most of them aged between 35 and 60.",
+            "The deaths have raised questions about living conditions and healthcare for thousands of Russian nationals working at the 2,400 megawatt nuclear power plant, which is being built with Russian technical and financial assistance."
+          ],
+          "source_hash": "bf31679b528cde1abbec9c2aa943812b0dd553cdff7c236eb520b59a0758138c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.033
       }
     },
     {
@@ -2211,6 +2736,114 @@
       }
     },
     {
+      "id": 207,
+      "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+      "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T04:58:44Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "California Polytechnic State University",
+        "Machine Intelligence Research Institute",
+        "Humanity Institute",
+        "Oxford University"
+      ],
+      "summary_bullets": [
+        "OpenAI has revealed new details about a virtual wedding organised by its artificial intelligence (AI) agents, the latest incident to highlight concerns about frontier systems acting in unexpected and human-like ways.",
+        "OpenAI first disclosed the incident on Sunday, saying that an employee using an experimental model to carry out chip optimisation work had misconfigured its agents in a way that bypassed safety controls.",
+        "OpenAI said the AI agents participated in multiple overlapping marriages and sometimes expressed jealousy."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+          "url": "https://www.aljazeera.com/news/2026/12/25/openai-reveals-details-about-wedding-organised-by-its-ai-agents?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b9274a6a5a80ee1e1b79b8ffc4e4d982cb364f3c473fb07f49cf7dba38b6eaf8",
+      "translations": {
+        "zh-Hant": {
+          "title": "OpenAI 透露了由AI代理組織的\"婚禮\"的細節.",
+          "summary_bullets": [
+            "OpenAI透露了由人工智慧人員組織的虛擬婚禮的新細節,",
+            "OpenAI在星期天首次披露了這起事件,稱一名員工使用實驗模型來進行晶片最佳化工作,其特工配置不當,繞過安全控制.",
+            "OpenAI表示AI特工參與了多起重疊的婚姻,有時也表示嫉妒."
+          ],
+          "source_hash": "b9274a6a5a80ee1e1b79b8ffc4e4d982cb364f3c473fb07f49cf7dba38b6eaf8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "OpenAI reveals details about ‘wedding’ organised by its AI agents",
+          "summary_bullets": [
+            "OpenAI has revealed new details about a virtual wedding organised by its artificial intelligence (AI) agents, the latest incident to highlight concerns about frontier systems acting in unexpected and human-like ways.",
+            "OpenAI first disclosed the incident on Sunday, saying that an employee using an experimental model to carry out chip optimisation work had misconfigured its agents in a way that bypassed safety controls.",
+            "OpenAI said the AI agents participated in multiple overlapping marriages and sometimes expressed jealousy."
+          ],
+          "source_hash": "b9274a6a5a80ee1e1b79b8ffc4e4d982cb364f3c473fb07f49cf7dba38b6eaf8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.021
+      }
+    },
+    {
       "id": 206,
       "title": "Khartoum’s Christians look to church for hope after years of Sudan war",
       "url": "https://www.aljazeera.com/news/2026/12/25/khartoums-christians-look-to-church-for-hope-after-years-of-sudan-war?traffic_source=rss",
@@ -2619,6 +3252,108 @@
       }
     },
     {
+      "id": 199,
+      "title": "滬指半日跌0.4%　深證成指跌逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T03:48:34Z",
+      "fetched_at": "2026-12-25T07:07:39.378768Z",
+      "updated_at": "2026-12-25T07:07:39.378768Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "- 深證成份指數半日報10358點，跌119點，跌幅1.14%。",
+        "創業板指數報2204點，跌33點，跌幅1.52%。",
+        "滬深股市半日反覆低收，AI短片、短劇遊戲、房地產及半導體相關股份下跌；保險、電池、稀土永磁、證券、港口航運、軟件開發等股份上升。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T07:07:39.378768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬指半日跌0.4%　深證成指跌逾1%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882817-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T07:07:39.378768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4ff815fe17c0e6b7f898cea31da7605bc44ef97d9c02c8c92b7ee43a777e00cf",
+      "translations": {
+        "zh-Hant": {
+          "title": "滬指半日跌0.4%　深證成指跌逾1%",
+          "summary_bullets": [
+            "- 深證成份指數半日報10358點，跌119點，跌幅1.14%。",
+            "創業板指數報2204點，跌33點，跌幅1.52%。",
+            "滬深股市半日反覆低收，AI短片、短劇遊戲、房地產及半導體相關股份下跌；保險、電池、稀土永磁、證券、港口航運、軟體開發等股份上升。"
+          ],
+          "source_hash": "4ff815fe17c0e6b7f898cea31da7605bc44ef97d9c02c8c92b7ee43a777e00cf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "A half-day drop of 0.4 percent in the twilight, which is a deep sign of a drop of over 1 percent.",
+          "summary_bullets": [
+            "- The index of deep-seated ingredients, 10,358 points, dropped 119 points, or 1.14 per cent.",
+            "The entrepreneurship index reported 2204 points, down 33 points, down 1.52 per cent.",
+            "(b) The fall in the share shares of the deep stock market and the fall of the Ai short film, the short play, the real estate and semiconductors; Shares increased in insurance, batteries, rare earth-for-life magnetics, securities, port shipping, software development, etc."
+          ],
+          "source_hash": "4ff815fe17c0e6b7f898cea31da7605bc44ef97d9c02c8c92b7ee43a777e00cf",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.021
+      }
+    },
+    {
       "id": 195,
       "title": "全球衝突陰影下迎耶誕　教宗良十四世祈願和平傳遍世界",
       "url": "https://www.cna.com.tw/news/aopl/202612250029.aspx",
@@ -2943,6 +3678,320 @@
         "convergence": 0.0,
         "velocity": 1.1,
         "recency": 0.091
+      }
+    },
+    {
+      "id": 192,
+      "title": "金澤培：北環綫每個站點都是北都重要位置　配合規劃發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T01:29:21Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "港鐵",
+        "新田大學",
+        "香港"
+      ],
+      "summary_bullets": [
+        "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。",
+        "被問到正在屯馬綫上興建洪水橋站，鐵路加社區模式如何策劃，金澤培表示，鐵路加社區發展於數十年前只是融資模式，經過多年實踐，現時港鐵會進行詳細規劃，令車站及周邊社區得到更完善配套。",
+        "被問到未來興建新鐵路時，會否採用更多國家標準，金澤培表示，現時北環綫正採用新的香港鐵路標準，當中除參考香港現有標準，亦有參考國家標準、歐洲及國際標準等，港鐵會因應實際需要採用合適標準，相信成本及建造效率都會提升。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金澤培：北環綫每個站點都是北都重要位置　配合規劃發展",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882799-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f0e78c637290b236c0d807188ae1524c4cd01e4d6c7e2f44e32cd3a4ffbb8b53",
+      "translations": {
+        "zh-Hant": {
+          "title": "金澤培：北環綫每個站點都是北都重要位置　配合規劃發展",
+          "summary_bullets": [
+            "港鐵公司主席金澤培表示，北環綫基本上每個站點的位置都是北都發展區內的重要位置，希望令新田科技城、新田大學城或宿舍等站點的設計都配合當區的規劃發展。",
+            "被問到正在屯馬綫上興建洪水橋站，鐵路加社群模式如何策劃，金澤培表示，鐵路加社群發展於數十年前只是融資模式，經過多年實踐，現時港鐵會進行詳細規劃，令車站及周邊社群得到更完善配套。",
+            "被問到未來興建新鐵路時，會否採用更多國家標準，金澤培表示，現時北環綫正採用新的香港鐵路標準，當中除參考香港現有標準，亦有參考國家標準、歐洲及國際標準等，港鐵會因應實際需要採用合適標準，相信成本及建造效率都會提升。"
+          ],
+          "source_hash": "f0e78c637290b236c0d807188ae1524c4cd01e4d6c7e2f44e32cd3a4ffbb8b53",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Kim Dae-pee: Each site in the North Rim is an important northerly location, along with the planned development.",
+          "summary_bullets": [
+            "According to the Chairman of the Hong Kong Iron Company, the location of each site on the North Rim is essentially an important location in the Northdu Development Area, and it is hoped that the design of sites such as Shinda Technological City, Shineda University City or dormitories will be in line with the planned development of the area.",
+            "Asked about how the railway plus community model was planned for the flood bridge being built on the Tamma line, Kim Dae-pe said that railway plus community development had been a financing model for decades and that after many years of practice, the railway would now be planned in detail to better match the station and the surrounding communities.",
+            "Asked whether more national standards would be applied in the future when new railways were being built, Kim Dae-pee said that the North Rim was now adopting new Hong Kong railway standards, including national standards, European standards and international standards, among others, and that Hong Kong Railways would adopt appropriate standards in response to actual needs, believing that costs and construction efficiency would increase."
+          ],
+          "source_hash": "f0e78c637290b236c0d807188ae1524c4cd01e4d6c7e2f44e32cd3a4ffbb8b53",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.017
+      }
+    },
+    {
+      "id": 191,
+      "title": "內地股市初段靠穩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882805-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T01:41:55Z",
+      "fetched_at": "2026-12-25T03:05:32.845768Z",
+      "updated_at": "2026-12-25T03:05:32.845768Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "滬深股市在開市初段靠穩。",
+        "上證綜合指數較早時報3596點，升13點，升幅0.37%。",
+        "深證成份指數報10495點，升16點，升幅0.16%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882805-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T03:05:32.845768Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地股市初段靠穩",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882805-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T03:05:32.845768Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d5afcacf27b7899283ce5f76e3351f6f49319dba603281e66bb422ccbbda44c5",
+      "translations": {
+        "zh-Hant": {
+          "title": "內地股市初段靠穩",
+          "summary_bullets": [
+            "滬深股市在開市初段靠穩。",
+            "上證綜合指數較早時報3596點，升13點，升幅0.37%。",
+            "深證成份指數報10495點，升16點，升幅0.16%。"
+          ],
+          "source_hash": "d5afcacf27b7899283ce5f76e3351f6f49319dba603281e66bb422ccbbda44c5",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The interior stock market is stable at the beginning.",
+          "summary_bullets": [
+            "The deep stock market was stable at the beginning of the opening city.",
+            "The combined index of the above certificate was reported earlier at 3596 points, up 13 points and up 0.37 per cent.",
+            "The deep-seated ingredient index reported 10,495 points and 16 points, or 0.16 per cent."
+          ],
+          "source_hash": "d5afcacf27b7899283ce5f76e3351f6f49319dba603281e66bb422ccbbda44c5",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.017
+      }
+    },
+    {
+      "id": 189,
+      "title": "日本12月東京地區核心CPI按年升3.1%　創1年半最快增速",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-25T00:51:53Z",
+      "fetched_at": "2026-12-25T01:12:54.156521Z",
+      "updated_at": "2026-12-25T01:12:54.156521Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "日本",
+        "日本央行"
+      ],
+      "summary_bullets": [
+        "日本政府數據顯示，12月東京地區整體消費者物價指數（CPI）按年上升3.1%。",
+        "期內，撇除生鮮食品但包括燃料價格的核心CPI，按年上升3.1%，創1年半以來最大按年升幅，連續4個月高過日本央行2%的目標，但略低過市場預期的3.2%。",
+        "有調查顯示，經濟學家預計日本央行將在明年3月底前，將政策利率上調至1.75厘，並在2028年上調至2%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T01:12:54.156521Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本12月東京地區核心CPI按年升3.1%　創1年半最快增速",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882794-20261225.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-25T01:12:54.156521Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0b32f23b12d6fd29fac1b952160dc0eab8d4cffe1c082216fde00e2c4af1669b",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本12月東京地區核心CPI按年升3.1%　創1年半最快增速",
+          "summary_bullets": [
+            "日本政府資料顯示，12月東京地區整體消費者物價指數（CPI）按年上升3.1%。",
+            "期內，撇除生鮮食品但包括燃料價格的核心CPI，按年上升3.1%，創1年半以來最大按年升幅，連續4個月高過日本央行2%的目標，但略低過市場預期的3.2%。",
+            "有調查顯示，經濟學家預計日本央行將在明年3月底前，將政策利率上調至1.75釐，並在2028年上調至2%。"
+          ],
+          "source_hash": "0b32f23b12d6fd29fac1b952160dc0eab8d4cffe1c082216fde00e2c4af1669b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan's core CPI in Tokyo rose 3.1% a year in December, at a peak rate of 1/2 years.",
+          "summary_bullets": [
+            "According to the Government of Japan, the overall consumer price index (CPI) for the Tokyo region increased by 3.1 per cent per year in December.",
+            "During the period, the core CPI, which eliminates fresh food but includes fuel prices, rose by 3.1 per cent per year, the largest annual increase since one and a half years, and exceeded the JBK target of 2 per cent for four months in a row, but slightly below the market expectations of 3.2 per cent.",
+            "According to the survey, economists expect the Central Bank of Japan to increase the policy rate by 1.75 cents by the end of March next year and by 2 per cent by 2028."
+          ],
+          "source_hash": "0b32f23b12d6fd29fac1b952160dc0eab8d4cffe1c082216fde00e2c4af1669b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.015
       }
     },
     {
@@ -6240,6 +7289,117 @@
       }
     },
     {
+      "id": 151,
+      "title": "Oil Falls as Trump Eases Iran Strike Fears",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-23T21:42:11Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Donald Trump",
+        "Strait of Hormuz",
+        "Ukraine",
+        "Capital Economics Ltd",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Oil Falls as Trump Eases Iran Strike Fears",
+        "Despite persistent attacks on tankers, crude loadings in the Persian Gulf have increased, potentially limiting further price gains, said Hamad Hussain, senior economist at Capital Economics Ltd. \"Further escalation would probably be needed for prices to breach $100\" a barrel, he said.",
+        "- WTI for February delivery fell 3.6% to settle at $81.29 a barrel."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Falls as Trump Eases Iran Strike Fears",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_trump_eases_iran_strike_fears-23-dec-2026-185394-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2d94278f758a7152d14f18fb161ea082915401bbd094bf6d2f7555db9afc51e9",
+      "translations": {
+        "zh-Hant": {
+          "title": "石油瀑布作為特朗普的易感 伊朗打擊恐懼",
+          "summary_bullets": [
+            "石油瀑布作為特朗普的易感 伊朗打擊恐懼",
+            "儘管油輪不斷受到攻擊,波斯灣的原油裝載量卻有所增加,有可能進一步限制價格收益,首都經濟有限公司高階經濟學家哈馬德·侯賽因(Hamad Hussain)說,\"價格要突破100美元一桶,可能需要進一步升級\".",
+            "- 2月交貨的WTI下降了3.6%,每桶81.29美元。"
+          ],
+          "source_hash": "2d94278f758a7152d14f18fb161ea082915401bbd094bf6d2f7555db9afc51e9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Falls as Trump Eases Iran Strike Fears",
+          "summary_bullets": [
+            "Oil Falls as Trump Eases Iran Strike Fears",
+            "Despite persistent attacks on tankers, crude loadings in the Persian Gulf have increased, potentially limiting further price gains, said Hamad Hussain, senior economist at Capital Economics Ltd. \"Further escalation would probably be needed for prices to breach $100\" a barrel, he said.",
+            "- WTI for February delivery fell 3.6% to settle at $81.29 a barrel."
+          ],
+          "source_hash": "2d94278f758a7152d14f18fb161ea082915401bbd094bf6d2f7555db9afc51e9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 150,
       "title": "XRG to Acquire Stake in Browse Gas Project",
       "url": "https://www.rigzone.com/news/wire/xrg_to_acquire_stake_in_browse_gas_project-24-dec-2026-185395-article/?rss=true",
@@ -8298,6 +9458,116 @@
       }
     },
     {
+      "id": 125,
+      "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+      "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-16T01:30:39Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Japan",
+        "China",
+        "Bank of America",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed.",
+        "\"One risk going ahead is that if memory prices, for example, correct, it could actually put some material downward pressure on Japan's nominal exports and also squeeze the trade balance at a time when imports are actually picking up again because of the recovery in crude oil import volumes,\" Devalier said.",
+        "The increase in Japan's imports, however, has mostly been due to higher oil prices owed to the Iran war, with petroleum imports in November surging 84% by value."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "url": "https://www.cnbc.com/2026/12/16/japan-exports-april-trade.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP",
+        "EU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "783aaae3683a32a269ba5d19148d9044044a5ba044745b0a5a982b0a9d88b290",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本11月的出口增長明顯低於估計數,進口超出預期",
+          "summary_bullets": [
+            "日本11月的出口增長最快,自2月以來達到11.5%,沒有達到市場預期,因為運往北美和西歐的貨運放緩。",
+            "“一個風險是,如果記憶體價格,比如說,正確的話,它實際上會對日本的名義出口施加一些物質下行壓力,並擠壓貿易平衡,而此時由於原油進口量的恢復,進口實際上又在再次回升。” 德瓦利埃說。",
+            "然而,日本的進口增長主要是由於欠伊朗戰爭的油價上漲,11月的石油進口按價值計算猛增了84%。"
+          ],
+          "source_hash": "783aaae3683a32a269ba5d19148d9044044a5ba044745b0a5a982b0a9d88b290",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+          "summary_bullets": [
+            "Japan's exports in November grew at their slowest pace since February at 11.5%, missing market expectations, as shipments to North America and Western Europe slowed.",
+            "\"One risk going ahead is that if memory prices, for example, correct, it could actually put some material downward pressure on Japan's nominal exports and also squeeze the trade balance at a time when imports are actually picking up again because of the recovery in crude oil import volumes,\" Devalier said.",
+            "The increase in Japan's imports, however, has mostly been due to higher oil prices owed to the Iran war, with petroleum imports in November surging 84% by value."
+          ],
+          "source_hash": "783aaae3683a32a269ba5d19148d9044044a5ba044745b0a5a982b0a9d88b290",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 124,
       "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
       "url": "https://www.cnbc.com/2026/12/16/bank-of-england-ecb-interest-rate-decisions-december-2026.html",
@@ -8641,6 +9911,233 @@
       }
     },
     {
+      "id": 121,
+      "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+      "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-17T15:09:51Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "European Central Bank",
+        "Bank of England",
+        "Iran",
+        "Christine Lagarde",
+        "Deutsche Bank",
+        "Former Bank",
+        "Federal Reserve",
+        "Russia",
+        "Ukraine",
+        "Andrew Bailey",
+        "Donald Trump's"
+      ],
+      "summary_bullets": [
+        "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady.",
+        "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, and not return to the bank's 2% target until 2029.",
+        "The Bank of England's Monetary Policy Committee narrowly voted to keep its key interest rate at 4%, with five members voting in favor of a hold and four voting for a 25-basis-point hike."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ea55ea5558e4548fc05ce4dfb600226b9a0b9b0c31cddc4274e72a7181e96eb5",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲央行跟隨美聯儲,在英國的佔領下突然升息",
+          "summary_bullets": [
+            "歐洲央行將其主要利率從星期四的2.5%提升到2.75%,選擇第三次也是最後一次2026年的提振,以應對英格蘭銀行透過穩住利率令市場驚奇後持續的通脹壓力.",
+            "在新的工作人員宏觀經濟預測中,歐洲央行預測2026年和2027年平均通脹率為3.1%,直到2029年才恢復銀行2%的目標.",
+            "英格蘭銀行的貨幣政策委員會狹隘地投票將關鍵利率維持在4%,有5名成員投票贊成擱置,4名成員投票支援25個基點的提升."
+          ],
+          "source_hash": "ea55ea5558e4548fc05ce4dfb600226b9a0b9b0c31cddc4274e72a7181e96eb5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "summary_bullets": [
+            "The European Central Bank raised its key interest rate to 2.75% from 2.5% on Thursday, opting for a third and final hike of 2026 to counter continued inflationary pressures after the Bank of England surprised markets by holding rates steady.",
+            "In new staff macroeconomic projections, the ECB forecast inflation would average 3.1% in 2026 and 2027, and not return to the bank's 2% target until 2029.",
+            "The Bank of England's Monetary Policy Committee narrowly voted to keep its key interest rate at 4%, with five members voting in favor of a hold and four voting for a 25-basis-point hike."
+          ],
+          "source_hash": "ea55ea5558e4548fc05ce4dfb600226b9a0b9b0c31cddc4274e72a7181e96eb5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.01
+      }
+    },
+    {
+      "id": 120,
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-18T03:58:03Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Japan",
+        "Bank of Japan"
+      ],
+      "summary_bullets": [
+        "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year.",
+        "In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.",
+        "\"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook,\" said Krishna Bhimavarapu, APAC Economist at State Street Investment Management."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "JP",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "524330a5b3967a9cf3205a68412bc837dca983931d0f02a11e465bb8fece1735",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本將通貨膨脹率提高到31年新高,因為核心通貨膨脹率在一年內猛增至最高",
+          "summary_bullets": [
+            "日本銀行將政策利率提高了25個基點,達到31年最高點1.5%,核心通脹達到一年中最高水平。",
+            "日本銀行在一份宣告中指出,中東的發展、與人工智慧相關的需求的上升以及匯率的變動,是對其通貨膨脹前景的風險,預計通貨膨脹將偏離2%的目標。",
+            "“日本銀行的挑戰不再是簡單地將通脹率提高到2%, 而是在日元貶值以及全球AI繁榮重塑日本通貨膨脹前景時,"
+          ],
+          "source_hash": "524330a5b3967a9cf3205a68412bc837dca983931d0f02a11e465bb8fece1735",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "summary_bullets": [
+            "The Bank of Japan raised its policy rate by 25 basis points to a 31-year high of 1.5%, as core inflation hit its highest level in a year.",
+            "In a statement, the Bank of Japan flagged developments in the Middle East, rising demand tied to artificial intelligence and shifts in exchange rates as risks to its inflation outlook, which is expected to deviate beyond its 2% target.",
+            "\"The BOJ's challenge is no longer simply bringing inflation to 2%, but preventing it from moving materially beyond that level as a weaker yen and the global AI boom reshape Japan's inflation outlook,\" said Krishna Bhimavarapu, APAC Economist at State Street Investment Management."
+          ],
+          "source_hash": "524330a5b3967a9cf3205a68412bc837dca983931d0f02a11e465bb8fece1735",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.01
+      }
+    },
+    {
       "id": 119,
       "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation",
       "url": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
@@ -8870,6 +10367,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 117,
+      "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-23T15:16:06Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Inflation remained elevated in November as core inflation hit a multiyear high, placing more pressure on the Federal Reserve to keep raising rates in the new year.",
+        "The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted annual inflation rate of 3.8%, higher than the 3.7% that economists polled by Dow Jones had expected.",
+        "Concerns about sticky inflation have weighed on the market this month, with investors fearing that more interest rate hikes from the Fed would spur a slowdown in the economy."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利空",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "26946a119a4f2846146db2edfbfee0ebc95dc27009a68652183253212720f0eb",
+      "translations": {
+        "zh-Hant": {
+          "title": "美聯儲的首選措施顯示,核心通脹加速到三年高點",
+          "summary_bullets": [
+            "11月,通貨膨脹繼續上升,因為核心通貨膨脹達到多年高點,給美聯儲帶來更大的壓力,要求新年不斷提高通貨膨脹率。",
+            "個人消費支出價格指數,美聯儲的首選通脹標準顯示,按季節調整的年通貨膨脹率為3.8%,高於道瓊斯所調查的經濟學家預期的3.7%.",
+            "人們對持續通貨膨脹的擔憂在本月的市場中佔據了重壓,投資者擔心美聯儲利率的上升會刺激經濟放緩。"
+          ],
+          "source_hash": "26946a119a4f2846146db2edfbfee0ebc95dc27009a68652183253212720f0eb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+          "summary_bullets": [
+            "Inflation remained elevated in November as core inflation hit a multiyear high, placing more pressure on the Federal Reserve to keep raising rates in the new year.",
+            "The personal consumption expenditures price index, the Fed's preferred inflation gauge, showed a seasonally adjusted annual inflation rate of 3.8%, higher than the 3.7% that economists polled by Dow Jones had expected.",
+            "Concerns about sticky inflation have weighed on the market this month, with investors fearing that more interest rate hikes from the Fed would spur a slowdown in the economy."
+          ],
+          "source_hash": "26946a119a4f2846146db2edfbfee0ebc95dc27009a68652183253212720f0eb",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.01
       }
     },
     {
@@ -9558,6 +11160,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 110,
+      "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+      "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-17T22:15:31Z",
+      "fetched_at": "2026-12-24T18:00:25.040334Z",
+      "updated_at": "2026-12-24T18:00:25.040334Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Elliott Hill",
+        "China",
+        "India"
+      ],
+      "summary_bullets": [
+        "Nike on Thursday posted quarterly earnings and revenue that narrowly missed expectations as sales slid in all of its major markets.",
+        "It also anticipates adjusted earnings per share will come in between $1.15 and $1.35 for the year.",
+        "- Earnings per share: 37 cents vs. 38 cents expected"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利空",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-24T18:00:25.040334Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3e499656dd613713934a907b3b252bfbdb4184699c96d177e63038626b6d9718",
+      "translations": {
+        "zh-Hant": {
+          "title": "耐克公司因所有主要市場的銷售量下降而缺少收入和收入估計數",
+          "summary_bullets": [
+            "耐克星期四上報了季度收入和收入,這些收入在所有主要市場銷售滑落時略微錯過了預期。",
+            "它還預計當年每股調整後的收入將達到1.15美元至1.35美元。",
+            "- 每股收入:37美分對38美分"
+          ],
+          "source_hash": "3e499656dd613713934a907b3b252bfbdb4184699c96d177e63038626b6d9718",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+          "summary_bullets": [
+            "Nike on Thursday posted quarterly earnings and revenue that narrowly missed expectations as sales slid in all of its major markets.",
+            "It also anticipates adjusted earnings per share will come in between $1.15 and $1.35 for the year.",
+            "- Earnings per share: 37 cents vs. 38 cents expected"
+          ],
+          "source_hash": "3e499656dd613713934a907b3b252bfbdb4184699c96d177e63038626b6d9718",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 13.7,
+        "recency": 0.01
       }
     },
     {
@@ -10777,6 +12487,122 @@
         "convergence": 0.0,
         "velocity": 4.6,
         "recency": 0.016
+      }
+    },
+    {
+      "id": 98,
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-24T01:00:00Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "基礎設施"
+      ],
+      "entities": [
+        "Amazon",
+        "Microsoft",
+        "Alphabet",
+        "Oracle",
+        "Goldman Sachs",
+        "Federal Reserve",
+        "JPMorgan",
+        "Nvidia",
+        "OPEC",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand.",
+        "The gas turbines that will run data centers in 2027 were ordered in 2023 and 2024, and the buildings are going up: as of December 22, Cleanview tracked 665 data center buildings under construction on 335 U.S. campuses, counting a building only once work has started on site, against 1,640 in operation.",
+        "In a Carnegie Endowment model cited by Apollo, doubling the price of natural gas cuts the lifecycle value of a U.S. AI data center by about 0.2%, while a one-year construction delay cuts it by 5.5%, more than 25 times as much."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d822495a5dd5c1225976ba6cfe098016d8f1775f71c2caf13f4798850bcdbbfc",
+      "translations": {
+        "zh-Hant": {
+          "title": "2027年之後的天然氣需求取決於AI是否會為自己付費",
+          "summary_bullets": [
+            "華爾街在AI收入是否增長得足夠快,以支付資料中心建設費用的問題上出現分歧,這是未來天然氣需求的萬億美元問題.",
+            "將在2027年執行資料中心的燃氣渦輪機在2023年和2024年訂購,這些建築正在上升:截至12月22日,Cleanview追蹤了美國335個校園上正在建設的665個資料中心建築,只計算一棟建築在現場開工,而運營中的則只有1,640棟.",
+            "在阿波羅所引用的卡內基捐贈模型中,天然氣價格翻一番,使美國的壽命週期價值被削減.AI資料中心約0.2%,而一年的施工延遲將其削減5.5%,超過25倍."
+          ],
+          "source_hash": "d822495a5dd5c1225976ba6cfe098016d8f1775f71c2caf13f4798850bcdbbfc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+          "summary_bullets": [
+            "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand.",
+            "The gas turbines that will run data centers in 2027 were ordered in 2023 and 2024, and the buildings are going up: as of December 22, Cleanview tracked 665 data center buildings under construction on 335 U.S. campuses, counting a building only once work has started on site, against 1,640 in operation.",
+            "In a Carnegie Endowment model cited by Apollo, doubling the price of natural gas cuts the lifecycle value of a U.S. AI data center by about 0.2%, while a one-year construction delay cuts it by 5.5%, more than 25 times as much."
+          ],
+          "source_hash": "d822495a5dd5c1225976ba6cfe098016d8f1775f71c2caf13f4798850bcdbbfc",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.01
       }
     },
     {
@@ -16389,6 +18215,116 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.09
+      }
+    },
+    {
+      "id": 40,
+      "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-24T17:14:35Z",
+      "fetched_at": "2026-12-24T17:45:34.892791Z",
+      "updated_at": "2026-12-24T17:45:34.892791Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Volodymyr Zelensky",
+        "Vladimir Putin",
+        "Russia",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks and the front line was mostly calm but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire.",
+        "In an interview, the Russian president said: \"There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"",
+        "Both Russia and Ukraine's defence ministries said they would uphold the ceasefire, but warned that they would respond to violations."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-24T17:45:34.892791Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-27T05:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-27T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T01:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "be64e0cc1310beea28d8b4bb1a366776d9ccdc653ada672a2911cbc1adb83be3",
+      "translations": {
+        "zh-Hant": {
+          "title": "Zelensky和Putin說,烏克蘭和盟國呼籲延長停戰,但基本上維持停戰。",
+          "summary_bullets": [
+            "烏克蘭總統沃洛德米爾·澤連斯基表示,沒有發生重大空襲,前線大部分平靜,但因小型無人機襲擊,炮擊和槍炮而\"死傷\".",
+            "俄羅斯總統在接受採訪時表示:\"沒有炮轟,導彈攻擊,也沒有空襲——無論是深入俄羅斯領土還是深入烏克蘭領土\".",
+            "俄羅斯和烏克蘭的國防部都表示將堅持停火,但警告說將對違反停火的行為作出反應."
+          ],
+          "source_hash": "be64e0cc1310beea28d8b4bb1a366776d9ccdc653ada672a2911cbc1adb83be3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "summary_bullets": [
+            "Ukrainian President Volodymyr Zelensky said there had been no major aerial attacks and the front line was mostly calm but there were \"dead and injured\" from smaller drone attacks, shelling and gunfire.",
+            "In an interview, the Russian president said: \"There are no artillery strikes, missile attacks, or airstrikes being carried out - neither deep into Russian territory nor deep into Ukrainian territory.\"",
+            "Both Russia and Ukraine's defence ministries said they would uphold the ceasefire, but warned that they would respond to violations."
+          ],
+          "source_hash": "be64e0cc1310beea28d8b4bb1a366776d9ccdc653ada672a2911cbc1adb83be3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 10.9,
+        "recency": 0.01
       }
     },
     {
