@@ -1,7 +1,392 @@
 {
   "month": "2026-12",
-  "total": 415,
+  "total": 444,
   "items": [
+    {
+      "id": 491,
+      "title": "日本文科大臣涉政治獻金爭議請辭　高階惠美子接任",
+      "url": "https://www.cna.com.tw/news/aopl/202612280096.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:14:56Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社記者戴雅真東京28日專電）日本文部科學大臣關芳弘因涉及政治募款餐會爭議，今天向首相高市早苗遞交辭呈，成為上任僅約3個月便去職的閣員。",
+        "每日新聞、時事通信社報導，關芳弘上午在文部科學省接受媒體採訪時表示，考量自身的政治募款餐會問題不應影響國會議程，加上下年度預算案已獲內閣會議通過，政策推動也告一段落，因此昨天決定辭職。",
+        "關芳弘表示，希望避免相關爭議影響明年例行國會的審議，但仍強調，「即使到現在，我依然認為沒有違反法令」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280096.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本文科大臣涉政治獻金爭議請辭　高階惠美子接任",
+          "url": "https://www.cna.com.tw/news/aopl/202612280096.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d109e659fc4a38382eeed4c274cde0d86aa87071192bd84b03a15362e689233d",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.111
+      }
+    },
+    {
+      "id": 488,
+      "title": "泰柬關係緩和將會談　泰國外長：解決邊境爭端需時間",
+      "url": "https://www.cna.com.tw/news/aopl/202612280107.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:40:21Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社記者李宗憲曼谷28日專電）泰國與柬埔寨邊境衝突後續和平進程受關注，泰國總理阿努廷表示，中國提議舉行三方會談，討論如何化解衝突，但他不認為短期內兩國邊境會重新開放。",
+        "曼谷郵報（Bangkok Post）今天報導，泰國副總理兼外交部長希哈薩（Sihasak Phuangketkeow）表示，泰國和柬埔寨都展現緩和緊張局勢的意願，但解決陸地和海上邊界爭端仍需時間。",
+        "此前，泰國總理阿努廷（Anutin Charnvirakul）26日在每週電視談話節目中表示，中國提議在桂林舉行「瀾滄江—湄公河合作」期間，舉行中泰柬三方會談，希望相關各方討論如何解決衝突，永久停止使用武力。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280107.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "泰柬關係緩和將會談　泰國外長：解決邊境爭端需時間",
+          "url": "https://www.cna.com.tw/news/aopl/202612280107.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6bbbc7a94343490be5b6aa2a6ed256eed4ad40042af9c1c07ef7475ae94901b5",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.111
+      }
+    },
+    {
+      "id": 487,
+      "title": "新加坡航空、酷航2027年起禁止逾100Wh行動電源上機",
+      "url": "https://www.cna.com.tw/news/aopl/202612280114.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:57:37Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "新加坡",
+        "Singapore"
+      ],
+      "summary_bullets": [
+        "新加坡航空（Singapore Airlines）今天在臉書發文表示，新航與酷航（Scoot）將於2027年1月1日起，依循國際航空運輸協會（IATA）更新的行動電源攜帶準則。",
+        "新航指出，旅客最多可攜帶2個行動電源登機，並且有責任在登機前自行處理任何超出數量的行動電源；同時禁止旅客帶超過100瓦時（Wh）行動電源登機。",
+        "根據規定，行動電源必須置於隨身行李中，不得託運，並應放置於容易取用的位置，例如前方座椅置物袋內或前方座椅下方，勿將行動電源存放於頭頂置物櫃中；行動電源在貨艙內有可能故障、過熱及熱失控。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "新加坡航空、酷航2027年起禁止逾100Wh行動電源上機",
+          "url": "https://www.cna.com.tw/news/aopl/202612280114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8dc6968a144abc2ca099aaf215e3120ebaa721173fb23bec48ca8e83471dcac8",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.111
+      }
+    },
+    {
+      "id": 483,
+      "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:31:39Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Residents flee flooded homes in Paraguay as river rises to a record level",
+        "Residents in Paraguay’s capital, Asuncion, are fleeing their submerged homes and seeking higher ground after El Nino-linked heavy rainfall pushed the Paraguay River to surpass its highest record level from 1983.",
+        "More than 40,000 people are taking refuge in emergency shelters."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Residents flee flooded homes in Paraguay as river rises to a record level",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/residents-flee-flooded-homes-in-paraguay-as-river-rises-to-a-record-level?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "94680b1598618a451192b08a00ad4a6224364d1498a809692c740fe82db76149",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.111
+      }
+    },
+    {
+      "id": 482,
+      "title": "2026 was the year of protest; 2027 can be the year of solutions",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:52:20Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "France",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "We are living through an age of protest and young people are at its heart.",
+        "In 2024, sustained student-led unrest overthrew Bangladeshi Prime Minister Sheikh Hasina.",
+        "The demands we hear from young protesters consistently point towards the first part of an answer: higher taxation for the wealthy, less money for the military, increased investment in public services and meaningful action on the climate."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "2026 was the year of protest; 2027 can be the year of solutions",
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/2026-was-the-year-of-protest-2027-can-be-the-year-of-solutions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7dca709193c1fde4869c3919c11de47bcf5d2f199577aca5fa4ae409757d7e60",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.111
+      }
+    },
     {
       "id": 481,
       "title": "Glimmer of hope for Manchester United amid fan protests",
@@ -229,6 +614,413 @@
       }
     },
     {
+      "id": 462,
+      "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
+      "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T22:12:45Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "川普改口拒簽晶片管制法案 稱傷美中關係與美農民",
+        "美國參、眾兩院上週先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等3大配套。",
+        "AI監督法案將川普政府禁止向中國、伊朗、古巴及北韓等對手國出口最先進AI晶片的措施法制化，並賦予國會審查及否決特定出口許可的權力；MATCH法案禁止向「對手國家」境內的企業銷售晶片製造設備，並要求美國盟友一同配合；晶片安全法案則要求加裝安全機制，以偵測晶片是否遭非法轉運。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
+          "url": "https://www.cna.com.tw/news/aopl/202612280009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "71ac0bcdaf8798af180241b5597bbfeb005960802953d15281609c7a8e670672",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普改口拒簽晶片管制法案　稱傷美中關係與美農民",
+          "summary_bullets": [
+            "川普改口拒簽晶片管制法案 稱傷美中關係與美農民",
+            "美國參、眾兩院上週先後透過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等3大配套。",
+            "AI監督法案將川普政府禁止向中國、伊朗、古巴及北韓等對手國出口最先進AI晶片的措施法制化，並賦予國會審查及否決特定出口許可的權力；MATCH法案禁止向「對手國家」境內的企業銷售晶片製造裝置，並要求美國盟友一同配合；晶片安全法案則要求加裝安全機制，以偵測晶片是否遭非法轉運。"
+          ],
+          "source_hash": "71ac0bcdaf8798af180241b5597bbfeb005960802953d15281609c7a8e670672",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.073
+      }
+    },
+    {
+      "id": 461,
+      "title": "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+      "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T23:56:55Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "輝達",
+        "Nvidia",
+        "北京"
+      ],
+      "summary_bullets": [
+        "川普不簽署也不否決 AI晶片管制法案仍將於1/2生效",
+        "但他補充說，他將允許「現代化出口管制法案」（Export Controls Modernization Act）在未經他簽署的情況下生效。",
+        "法案將限制川普政府核准對中國出口先進AI晶片的權限，並促使美國盟友限制晶片製造設備出口。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+          "url": "https://www.cna.com.tw/news/aopl/202612280012.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "115d92452d517de196d66e764ea8197a256cca4fadb747d693aabea21699287b",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普不簽署也不否決　AI晶片管制法案仍將於1/2生效",
+          "summary_bullets": [
+            "川普不簽署也不否決 AI晶片管制法案仍將於1/2生效",
+            "但他補充說，他將允許「現代化出口管制法案」（Export Controls Modernization Act）在未經他簽署的情況下生效。",
+            "法案將限制川普政府核准對中國出口先進AI晶片的許可權，並促使美國盟友限制晶片製造裝置出口。"
+          ],
+          "source_hash": "115d92452d517de196d66e764ea8197a256cca4fadb747d693aabea21699287b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump won't sign or reject the AC bill, but it's still coming into effect in 1/2.",
+          "summary_bullets": [
+            "Trump won't sign or reject the AC bill, but it's still coming into effect in 1/2.",
+            "He added, however, that he would allow the Modern Export Controls Act to enter into force without his signature.",
+            "The bill will limit the authority of the Trump Government to approve the export of advanced AI chips to China and will prompt United States allies to restrict the export of chip-making equipment."
+          ],
+          "source_hash": "115d92452d517de196d66e764ea8197a256cca4fadb747d693aabea21699287b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.073
+      }
+    },
+    {
+      "id": 458,
+      "title": "美國反對中國在台灣以東海域「執法」　批北京刻意脅迫",
+      "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T01:18:19Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "航運咽喉"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "台灣",
+        "北京",
+        "上海",
+        "台海"
+      ],
+      "summary_bullets": [
+        "美國國務院今天回覆中央社記者表示，反對中國在台灣以東海域所謂的「海上執法行動」，並批評，北京的行為是刻意脅迫與破壞穩定。",
+        "台灣外交部也譴責中方公然違反國際公約，在台灣已經和平管轄並有效和平執法超過70年的海域，騷擾船隻航行自由，破壞區域安全及穩定。",
+        "外交部表示，台灣將持續與理念相近國家密切合作，堅定維護以規則為基礎的國際秩序，並確保台海及印太區域的和平、穩定與繁榮。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國反對中國在台灣以東海域「執法」　批北京刻意脅迫",
+          "url": "https://www.cna.com.tw/news/aipl/202612280023.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a54e6fa13a0c5f87220d5b53e639e9bbc300d604f55775ae879ca0d157a5b04c",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國反對中國在臺灣以東海域「執法」　批北京刻意脅迫",
+          "summary_bullets": [
+            "美國國務院今天回覆中央社記者表示，反對中國在臺灣以東海域所謂的「海上執法行動」，並批評，北京的行為是刻意脅迫與破壞穩定。",
+            "臺灣外交部也譴責中方公然違反國際公約，在臺灣已經和平管轄並有效和平執法超過70年的海域，騷擾船隻航行自由，破壞區域安全及穩定。",
+            "外交部表示，臺灣將持續與理念相近國家密切合作，堅定維護以規則為基礎的國際秩序，並確保臺海及印太區域的和平、穩定與繁榮。"
+          ],
+          "source_hash": "a54e6fa13a0c5f87220d5b53e639e9bbc300d604f55775ae879ca0d157a5b04c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The United States opposes China's \"law enforcement\" in the waters east of Taiwan.",
+          "summary_bullets": [
+            "The United States State Department responded to Central News today that it opposes China's so-called “sea law enforcement” in the sea east of Taiwan and criticizes Beijing for its deliberate coercion and destabilization.",
+            "The Ministry of Foreign Affairs of Taiwan also condemns China ' s flagrant violation of international conventions, its harassment of the freedom of navigation of vessels and its destabilization of regional security and stability in maritime areas over 70 years of peaceful and effective law enforcement over Taiwan.",
+            "The Ministry of Foreign Affairs stated that Taiwan will continue to work closely with like-minded countries to firmly uphold a rule-based international order and to ensure peace, stability and prosperity in the Taiwan Strait and the Indo-Pacific region."
+          ],
+          "source_hash": "a54e6fa13a0c5f87220d5b53e639e9bbc300d604f55775ae879ca0d157a5b04c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.073
+      }
+    },
+    {
+      "id": 457,
+      "title": "化學教授變身塞爾維亞總統　賽契奇矢言改變國家價值觀",
+      "url": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T01:21:21Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "身為貝爾格勒大學",
+        "Belgrade University",
+        "他大多數時間都待在貝爾格勒大學"
+      ],
+      "summary_bullets": [
+        "法新社報導，現年65歲的賽契奇身材高大、作風低調，幾乎總是身穿西裝、搭配色彩鮮豔的領帶，並戴著招牌帽子。",
+        "他在大選結果出爐後的首場演說中表示：「我們希望塞爾維亞成為一個讓其他國家欽羨的國家，因為這裡的公民能自由選擇並更換政府。",
+        "當學生名單在國會贏得多數席次時，他們選舉當晚在總部推派賽契奇宣布勝選，這個巴爾幹國家各地隨即掀起慶祝熱潮。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "化學教授變身塞爾維亞總統　賽契奇矢言改變國家價值觀",
+          "url": "https://www.cna.com.tw/news/aopl/202612280024.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "43fd5e2e57639ebec001648fcb59364d19c33cfab29646fa278df55abfbec11e",
+      "translations": {
+        "zh-Hant": {
+          "title": "化學教授變身塞爾維亞總統　賽契奇矢言改變國家價值觀",
+          "summary_bullets": [
+            "法新社報導，現年65歲的賽契奇身材高大、作風低調，幾乎總是身穿西裝、搭配色彩鮮豔的領帶，並戴著招牌帽子。",
+            "他在大選結果出爐後的首場演說中表示：「我們希望塞爾維亞成為一個讓其他國家欽羨的國家，因為這裡的公民能自由選擇並更換政府。",
+            "當學生名單在國會贏得多數席次時，他們選舉當晚在總部推派賽契奇宣佈勝選，這個巴爾幹國家各地隨即掀起慶祝熱潮。"
+          ],
+          "source_hash": "43fd5e2e57639ebec001648fcb59364d19c33cfab29646fa278df55abfbec11e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Chemical professor turned Serbian president, Sečić vowed to change the values of the country.",
+          "summary_bullets": [
+            "According to Agence France Presse (AFP), the 65-year-old Saicchi is now a tall, low-profile person, almost always wearing a suit, a colourful tie and a brand name hat.",
+            "In his inaugural speech after the election results, he said: \"We want Serbia to be a country that makes other countries envious, because citizens here can freely choose and change government.",
+            "When the student list won the majority in Congress, they announced their victory at Headquarters the night of the election, and the celebrations began throughout the Balkans."
+          ],
+          "source_hash": "43fd5e2e57639ebec001648fcb59364d19c33cfab29646fa278df55abfbec11e",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.073
+      }
+    },
+    {
       "id": 456,
       "title": "Arsenal draw at relegation-threated Crystal Palace as Disasi levels late",
       "url": "https://www.aljazeera.com/sports/2026/12/27/arsenal-draw-at-relegation-threated-crystal-palace-as-disasi-levels-late?traffic_source=rss",
@@ -323,6 +1115,204 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.099
+      }
+    },
+    {
+      "id": 455,
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T23:11:19Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Daniel Noboa"
+      ],
+      "summary_bullets": [
+        "A shipwreck off the coast of Ecuador has killed at least six people, according to a statement from local emergency services, as the South American country contends with heavy rainfall and severe storms.",
+        "On Sunday, Ecuador’s Integrated Security Services, known as ECU 911, announced it had launched a “coordinated emergency response” to address the capsizing.",
+        "In recent weeks, Ecuador’s President Daniel Noboa has pledged to activate a “contingency grant” to help at least 57,000 families affected by the storms."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+          "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0d489f638c75e481760596c16a573c5f4854d9f74586bf2edcfa6a3c5edd4fe3",
+      "translations": {
+        "zh-Hant": {
+          "title": "厄瓜多船隻事故在埃爾尼諾燃料風暴期間至少造成6人死亡",
+          "summary_bullets": [
+            "當地緊急救援部門表示, 厄瓜多沿岸有一艘沉船遇難, 造成至少六人死亡,",
+            "星期天,厄瓜多綜合安全域性(簡稱ECU 911)宣佈,它啟動了 \" 協調的應急反應 \" ,以解決封頂問題。",
+            "最近幾周,厄瓜多總統丹尼爾·諾沃亞(Daniel Noboa)承諾啟動“應急贈款”,以幫助至少57 000個受風暴影響的家庭。"
+          ],
+          "source_hash": "0d489f638c75e481760596c16a573c5f4854d9f74586bf2edcfa6a3c5edd4fe3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+          "summary_bullets": [
+            "A shipwreck off the coast of Ecuador has killed at least six people, according to a statement from local emergency services, as the South American country contends with heavy rainfall and severe storms.",
+            "On Sunday, Ecuador’s Integrated Security Services, known as ECU 911, announced it had launched a “coordinated emergency response” to address the capsizing.",
+            "In recent weeks, Ecuador’s President Daniel Noboa has pledged to activate a “contingency grant” to help at least 57,000 families affected by the storms."
+          ],
+          "source_hash": "0d489f638c75e481760596c16a573c5f4854d9f74586bf2edcfa6a3c5edd4fe3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.073
+      }
+    },
+    {
+      "id": 454,
+      "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+      "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T23:30:10Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "A police officer has been shot dead, and another was injured in riots in Bangladesh ahead of the anticipated return of former Prime Minister Sheikh Hasina from exile in India on Monday.",
+        "West Bengal Chief Minister Suvendu Adhikari promised to ensure full security for the “highly respected” leader, saying the state’s police chief had received instructions from federal officials.",
+        "“Ensuring her security and treating her with due respect until she reaches the zero point at the ‌border will be the responsibility of the state police and administration,” Adhikari told reporters."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+          "url": "https://www.aljazeera.com/news/2026/12/27/deadly-riots-rock-bangladesh-ahead-of-sheikh-hasinas-anticipated-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "81202e540e6191b7f5e6246602fdb4798bb430058781064a35d6d34ffc8d8006",
+      "translations": {
+        "zh-Hant": {
+          "title": "在謝赫·哈西娜預計返回之前,致命的騷亂震撼了孟加拉國。",
+          "summary_bullets": [
+            "一名警察被槍殺,另一名警察在孟加拉國暴亂中被打傷,而前總理謝赫·哈西娜預計於星期一從流亡印度返回。",
+            "西孟加拉邦首席部長蘇文杜·阿迪卡里(Suvendu Adhikari)承諾確保\"受人尊敬的\"領導人的充分安全,說該州警察局長已經接到聯邦官員的指示.",
+            "Adhikari告訴記者說, “確保她的安全並給予她應有的尊重,直到她到達邊境零點為止,"
+          ],
+          "source_hash": "81202e540e6191b7f5e6246602fdb4798bb430058781064a35d6d34ffc8d8006",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Deadly riots rock Bangladesh ahead of Sheikh Hasina’s anticipated return",
+          "summary_bullets": [
+            "A police officer has been shot dead, and another was injured in riots in Bangladesh ahead of the anticipated return of former Prime Minister Sheikh Hasina from exile in India on Monday.",
+            "West Bengal Chief Minister Suvendu Adhikari promised to ensure full security for the “highly respected” leader, saying the state’s police chief had received instructions from federal officials.",
+            "“Ensuring her security and treating her with due respect until she reaches the zero point at the ‌border will be the responsibility of the state police and administration,” Adhikari told reporters."
+          ],
+          "source_hash": "81202e540e6191b7f5e6246602fdb4798bb430058781064a35d6d34ffc8d8006",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.073
       }
     },
     {
@@ -617,6 +1607,304 @@
       }
     },
     {
+      "id": 444,
+      "title": "憂美對古巴動武　加勒比海共同體表態願斡旋",
+      "url": "https://www.cna.com.tw/news/aopl/202612280003.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T17:20:27Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "法新社報導，由區域內23個國家地區組成的加勒比海共同體表示，他們「隨時準備好」以對話協調者的身分與美、古政府接觸，以免雙方爆發衝突。",
+        "加勒比海共同體在一份聲明指出，他們的目標是推動「具建設性的外交進程，以緩和緊張局勢、避免軍事對抗、緩解人道主義危機，並創造有利於古巴逐步實現經濟、社會與政治正常化的條件」。",
+        "總統川普24日表示，他將於未來幾週內決定是否發動軍事行動。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "憂美對古巴動武　加勒比海共同體表態願斡旋",
+          "url": "https://www.cna.com.tw/news/aopl/202612280003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "70a53979454aba2492373d33c601a449340633800bc6a7707b83d4c84d277a94",
+      "translations": {
+        "zh-Hant": {
+          "title": "憂美對古巴動武　加勒比海共同體表態願斡旋",
+          "summary_bullets": [
+            "法新社報導，由區域內23個國家地區組成的加勒比海共同體表示，他們「隨時準備好」以對話協調者的身分與美、古政府接觸，以免雙方爆發衝突。",
+            "加勒比海共同體在一份宣告指出，他們的目標是推動「具建設性的外交程序，以緩和緊張局勢、避免軍事對抗、緩解人道主義危機，並創造有利於古巴逐步實現經濟、社會與政治正常化的條件」。",
+            "總統川普24日表示，他將於未來幾週內決定是否發動軍事行動。"
+          ],
+          "source_hash": "70a53979454aba2492373d33c601a449340633800bc6a7707b83d4c84d277a94",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Caribbean Community offers its good offices to the United States of America in its military operations against Cuba.",
+          "summary_bullets": [
+            "According to Agence France Presse, the Caribbean Community, comprising 23 countries in the region, has stated that they are \"ready\" to engage with the American and ancient governments as interlocutors in order to avoid a conflict between the two sides.",
+            "In a statement, the Caribbean Community stated that its objective was to promote a \"constructive diplomatic process aimed at reducing tensions, avoiding military confrontation, alleviating the humanitarian crisis and creating conditions conducive to the progressive economic, social and political normalization of Cuba\".",
+            "President Trump indicated on 24 December that he would decide whether to launch a military operation in the coming weeks."
+          ],
+          "source_hash": "70a53979454aba2492373d33c601a449340633800bc6a7707b83d4c84d277a94",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 443,
+      "title": "川普宣布將下令　全面禁止美國匯款至索馬利亞",
+      "url": "https://www.cna.com.tw/news/aopl/202612280004.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T18:26:30Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "川普宣布將下令 全面禁止美國匯款至索馬利亞",
+        "（中央社華盛頓27日綜合外電報導）美國總統川普今天發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。",
+        "路透社報導，川普在社群媒體寫道：「為阻止這些詐騙犯並保護美國國家安全，我正指示我的政府全面禁止這類從美國匯往索馬利亞的資金移轉，即所謂匯款（remittances）。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普宣布將下令　全面禁止美國匯款至索馬利亞",
+          "url": "https://www.cna.com.tw/news/aopl/202612280004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dab5dcdff74d177f3cdd967be67cd386d2e792c8146761822d5ad71cbfaea02b",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普宣佈將下令　全面禁止美國匯款至索馬利亞",
+          "summary_bullets": [
+            "川普宣佈將下令 全面禁止美國匯款至索馬利亞",
+            "（中央社華盛頓27日綜合外電報導）美國總統川普今天發文表示將頒布一道行政命令，禁止從美國匯款至索馬利亞。",
+            "路透社報導，川普在社群媒體寫道：「為阻止這些詐騙犯並保護美國國家安全，我正指示我的政府全面禁止這類從美國匯往索馬利亞的資金移轉，即所謂匯款（remittances）。"
+          ],
+          "source_hash": "dab5dcdff74d177f3cdd967be67cd386d2e792c8146761822d5ad71cbfaea02b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump announced that he would order a complete ban on U.S. money transfers to Somalia.",
+          "summary_bullets": [
+            "Trump announced that he would order a complete ban on U.S. money transfers to Somalia.",
+            "United States President Trump today wrote an executive order prohibiting the transfer of money from the United States to Somalia.",
+            "Reuters reports that Trump wrote in social media that “in order to stop these fraudsters and protect the national security of the United States, I am instructing my Government to prohibit all such transfers from the United States to Somalia, the so-called remittance (remittances)."
+          ],
+          "source_hash": "dab5dcdff74d177f3cdd967be67cd386d2e792c8146761822d5ad71cbfaea02b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 442,
+      "title": "擔憂政治與AI不確定性　美國民眾增加買槍囤糧",
+      "url": "https://www.cna.com.tw/news/aopl/202612280006.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T20:08:36Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "擔憂政治與AI不確定性 美國民眾增加買槍囤糧",
+        "槍枝銷售激增反映出美國人對2027年的憂慮，包括對華府政局可能動盪，以及AI進步恐超出人類控制範圍。",
+        "在NSSF針對305家槍枝零售商的調查裡，近半數業者認為「政治氛圍」是推升買氣的主因。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280006.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "擔憂政治與AI不確定性　美國民眾增加買槍囤糧",
+          "url": "https://www.cna.com.tw/news/aopl/202612280006.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ea52e4275337e90558c0c7e62f04d1e557a9adf795e8f48c8199874a146da4c7",
+      "translations": {
+        "zh-Hant": {
+          "title": "擔憂政治與AI不確定性　美國民眾增加買槍囤糧",
+          "summary_bullets": [
+            "擔憂政治與AI不確定性 美國民眾增加買槍囤糧",
+            "槍枝銷售激增反映出美國人對2027年的憂慮，包括對華府政局可能動盪，以及AI進步恐超出人類控制範圍。",
+            "在NSSF針對305家槍枝零售商的調查裡，近半數業者認為「政治氛圍」是推升買氣的主因。"
+          ],
+          "source_hash": "ea52e4275337e90558c0c7e62f04d1e557a9adf795e8f48c8199874a146da4c7",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The American people are buying more guns and food.",
+          "summary_bullets": [
+            "The American people are buying more guns and food.",
+            "The surge in gun sales reflects Americans' concerns about 2027, including the potential for political instability in Washington, D.C., and the threat of AI progress beyond human control.",
+            "In a survey of 305 gun retailers conducted by NSSF, nearly half of the industry considered the \"political climate\" to be the main reason for the increase in the price of the gas."
+          ],
+          "source_hash": "ea52e4275337e90558c0c7e62f04d1e557a9adf795e8f48c8199874a146da4c7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 441,
       "title": "塞爾維亞總統大選　學生運動宣布自家候選人高票當選",
       "url": "https://www.cna.com.tw/news/aopl/202612280007.aspx",
@@ -714,6 +2002,106 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 440,
+      "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
+      "url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T21:17:42Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。",
+        "美國總統川普在訪問中指出，未來幾週內會決定是否對古巴採取軍事行動，但多位國會議員表示反對。",
+        "國會未授權對古巴採取軍事行動，在國安威脅與現狀上也未接獲通知出現變化，此刻採取任何行動都是非法及不智的」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
+          "url": "https://www.cna.com.tw/news/aopl/202612280008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "53028ec1cda16f690c0c8ede7c14d86ff233564c5812df105ce88faa4e1568ab",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普政府考慮對古巴動武　民主黨議員齊聲反對",
+          "summary_bullets": [
+            "多位民主黨籍國會領袖及部分共和黨籍議員齊聲反對，認為美國不應再發動另一場戰爭。",
+            "美國總統川普在訪問中指出，未來幾週內會決定是否對古巴採取軍事行動，但多位國會議員表示反對。",
+            "國會未授權對古巴採取軍事行動，在國安威脅與現狀上也未接獲通知出現變化，此刻採取任何行動都是非法及不智的」。"
+          ],
+          "source_hash": "53028ec1cda16f690c0c8ede7c14d86ff233564c5812df105ce88faa4e1568ab",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The government of Trump is considering a war against Cuba.",
+          "summary_bullets": [
+            "Several Democratic Congress leaders and some Republican parliamentarians have joined the opposition to the idea that the United States should no longer wage another war.",
+            "During his visit, President Trump stated that in the coming weeks, a decision would be taken on whether or not to carry out military operations against Cuba, but several members of Congress expressed opposition.",
+            "No military action against Cuba has been authorized by Congress, and no change has been notified on the threats to national security or the status quo, and any action taken at this time is illegal and unwise”."
+          ],
+          "source_hash": "53028ec1cda16f690c0c8ede7c14d86ff233564c5812df105ce88faa4e1568ab",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.058
       }
     },
     {
@@ -1205,6 +2593,103 @@
       }
     },
     {
+      "id": 429,
+      "title": "Record rush to court before no-fault evictions ended",
+      "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T08:03:38Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Landlords made a record number of court claims to evict tenants without giving a reason ahead of the final deadline for no-fault evictions, figures show.",
+        "A couple ordered to leave the Brent home they have rented from the Church of England for seven years told of how their lives had been left \"in limbo\".",
+        "It was followed by Newham with 327, Brent with 310, Barnet with 307 and Ealing with 249."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Record rush to court before no-fault evictions ended",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "41b7955b4123723702c750df570263e3825820f1e0978b2666df67661b419233",
+      "translations": {
+        "zh-Hant": {
+          "title": "在無過錯的驅逐結束之前,法庭記錄的匆忙",
+          "summary_bullets": [
+            "房東們提出數以所計的法院要求驅逐房客,但沒有在無過失驅逐的最後期限之前說明理由,這些數字顯示。",
+            "有一對夫婦被命令離開從英國教會租來七年的布倫特家,被告知他們的生活是如何被\"束手無策\"地留下的.",
+            "隨後由紐漢姆以327為主,布倫特以310為主,巴內特以307為主,而以249為主."
+          ],
+          "source_hash": "41b7955b4123723702c750df570263e3825820f1e0978b2666df67661b419233",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Record rush to court before no-fault evictions ended",
+          "summary_bullets": [
+            "Landlords made a record number of court claims to evict tenants without giving a reason ahead of the final deadline for no-fault evictions, figures show.",
+            "A couple ordered to leave the Brent home they have rented from the Church of England for seven years told of how their lives had been left \"in limbo\".",
+            "It was followed by Newham with 327, Brent with 310, Barnet with 307 and Ealing with 249."
+          ],
+          "source_hash": "41b7955b4123723702c750df570263e3825820f1e0978b2666df67661b419233",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 428,
       "title": "布拉格鐘樓辦特展　揭開共產秘密警察監視西方外交官",
       "url": "https://www.cna.com.tw/news/aopl/202612270156.aspx",
@@ -1299,6 +2784,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.062
+      }
+    },
+    {
+      "id": 427,
+      "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
+      "url": "https://www.cna.com.tw/news/aopl/202612270159.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T12:08:34Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "輝達",
+        "英國",
+        "Nvidia",
+        "中國",
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社倫敦27日綜合外電報導）英國「星期日泰晤士報」披露，跨國組織犯罪集團「基納罕集團」據稱已滲透科技巨擘輝達（Nvidia）在中東的供應鏈，以取得其先進人工智慧（AI）晶片，輝達正在調查當中。",
+        "根據星期日泰晤士報（Sunday Times），輝達已收到相關證據，指基納罕集團（Kinahan Cartel）出資賄賂輝達一名高階員工，藉此換取該公司高效能晶片的出貨。",
+        "輝達在亞洲的供應鏈已被控存在漏洞，導致價值數以十億計美元的晶片被走私至中國，美國官員已對此展開調查。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270159.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
+          "url": "https://www.cna.com.tw/news/aopl/202612270159.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UK",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7213cec64fbf882da2388ea378e9694db4b5da6d9ab42eb2c6537fdf8902d125",
+      "translations": {
+        "zh-Hant": {
+          "title": "英媒：輝達中東供應鏈疑遭滲透　犯罪集團行賄員工換晶片",
+          "summary_bullets": [
+            "（中央社倫敦27日綜合外電報導）英國「星期日泰晤士報」披露，跨國組織犯罪集團「基納罕集團」據稱已滲透科技巨擘輝達（Nvidia）在中東的供應鏈，以取得其先進人工智慧（AI）晶片，輝達正在調查當中。",
+            "根據星期日泰晤士報（Sunday Times），輝達已收到相關證據，指基納罕集團（Kinahan Cartel）出資賄賂輝達一名高階員工，藉此換取該公司高效能晶片的出貨。",
+            "輝達在亞洲的供應鏈已被控存在漏洞，導致價值數以十億計美元的晶片被走私至中國，美國官員已對此展開調查。"
+          ],
+          "source_hash": "7213cec64fbf882da2388ea378e9694db4b5da6d9ab42eb2c6537fdf8902d125",
+          "is_machine": false
+        },
+        "en": {
+          "title": "British media: Faida's supply chain in the Middle East is suspected of being infiltrated.",
+          "summary_bullets": [
+            "The British \"Sunday Times\" revealed that the transnational criminal group \"Kinahan Group\" had allegedly infiltrated the supply chain of Nvidia in the Middle East to obtain its advanced artificial intelligence (AI) chip, which was under investigation.",
+            "According to Sunday Times, Faita has received evidence that Kinahan Cartel has paid a bribe to a high-ranking employee in exchange for the company ' s efficient chip delivery.",
+            "The supply chain in Asia has been accused of loopholes that have led to the smuggling of billions of United States dollars worth of chip to China, which has been investigated by United States officials."
+          ],
+          "source_hash": "7213cec64fbf882da2388ea378e9694db4b5da6d9ab42eb2c6537fdf8902d125",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.046
       }
     },
     {
@@ -1399,6 +2991,720 @@
       }
     },
     {
+      "id": 425,
+      "title": "以色列新政府連日打擊真主黨　擊斃參謀長後再空襲黎巴嫩",
+      "url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T13:07:45Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "以色列",
+        "伊朗",
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社貝魯特27日綜合外電報導）安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織「真主黨」的重要據點。",
+        "以色列新任國防部長李柏曼（Avigdor Lieberman）在空襲後表示，以色列將在所有戰線採取行動，防止敵人恢復元氣、重建實力，再度威脅以色列。",
+        "而黎巴嫩政府禁止真主黨軍事活動的決定，已引發真主黨連續數週的抗議，包括在黎巴嫩主要機場外發起真主黨迄今持續時間最長的靜坐。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "以色列新政府連日打擊真主黨　擊斃參謀長後再空襲黎巴嫩",
+          "url": "https://www.cna.com.tw/news/aopl/202612270163.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4f6c35811e450d0136deacbc5f04f46b17650f0592fe3ec5d0329f3dd5d56472",
+      "translations": {
+        "zh-Hant": {
+          "title": "以色列新政府連日打擊真主黨　擊斃參謀長後再空襲黎巴嫩",
+          "summary_bullets": [
+            "（中央社貝魯特27日綜合外電報導）安全官員與目擊者告訴路透社，以色列今天對黎巴嫩東部貝卡地區發動一連串空襲，當地是黎巴嫩政軍組織「真主黨」的重要據點。",
+            "以色列新任國防部長李柏曼（Avigdor Lieberman）在空襲後表示，以色列將在所有戰線採取行動，防止敵人恢復元氣、重建實力，再度威脅以色列。",
+            "而黎巴嫩政府禁止真主黨軍事活動的決定，已引發真主黨連續數週的抗議，包括在黎巴嫩主要機場外發起真主黨迄今持續時間最長的靜坐。"
+          ],
+          "source_hash": "4f6c35811e450d0136deacbc5f04f46b17650f0592fe3ec5d0329f3dd5d56472",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The new Israeli Government attacked Hezbollah on a daily basis and then attacked Lebanon after killing the Chief of Staff.",
+          "summary_bullets": [
+            "Security officials and eyewitnesses told Reuters that Israel today launched a series of air strikes in the Bekaa area in eastern Lebanon, which is an important stronghold of the Lebanese political organization Hizbullah.",
+            "Following the air strike, Israel ' s new Defence Minister, Avigdor Lieberman, stated that Israel would act on all fronts to prevent the enemy from regaining its strength, rebuilding its strength and once again threatening Israel.",
+            "The decision of the Government of Lebanon to ban Hizbullah's military activities has triggered weeks of protests by Hizbullah, including the launching of Hizbullah's longest-standing sit-in outside Lebanon's main airport."
+          ],
+          "source_hash": "4f6c35811e450d0136deacbc5f04f46b17650f0592fe3ec5d0329f3dd5d56472",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 424,
+      "title": "禁慶祝耶誕和新年遭美官員批影響觀光　馬爾地夫撤銷禁令",
+      "url": "https://www.cna.com.tw/news/aopl/202612270164.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T13:08:47Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國",
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社馬爾地夫首都瑪萊27日綜合外電報導）以伊斯蘭教為國教的馬爾地夫，近日宣布禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
+        "法新社報導，馬爾地夫是印度洋上的低窪島國，由1192座小珊瑚島與環礁組成，也是南亞頂級奢華旅遊勝地之一，觀光業是該國重要收入來源。",
+        "該部門昨天表示，這份通告是在「部長交接期間發出，並未經過必要的核准流程及既定跨部會協商程序」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270164.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "禁慶祝耶誕和新年遭美官員批影響觀光　馬爾地夫撤銷禁令",
+          "url": "https://www.cna.com.tw/news/aopl/202612270164.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0b87088ed742a23d603a0a9e117b8b3c36422bf1ab8e7724f8791bf112449687",
+      "translations": {
+        "zh-Hant": {
+          "title": "禁慶祝耶誕和新年遭美官員批影響觀光　馬爾地夫撤銷禁令",
+          "summary_bullets": [
+            "（中央社馬爾地夫首都瑪萊27日綜合外電報導）以伊斯蘭教為國教的馬爾地夫，近日宣佈禁止慶祝耶誕節與新年，遭美國官員批評此舉將會影響當地觀光後，現已撤銷這道禁令。",
+            "法新社報導，馬爾地夫是印度洋上的低窪島國，由1192座小珊瑚島與環礁組成，也是南亞頂級奢華旅遊勝地之一，觀光業是該國重要收入來源。",
+            "該部門昨天表示，這份通告是在「部長交接期間發出，並未經過必要的核準流程及既定跨部會協商程式」。"
+          ],
+          "source_hash": "0b87088ed742a23d603a0a9e117b8b3c36422bf1ab8e7724f8791bf112449687",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The celebration of Christmas and New Year's anniversary was heavily influenced by American officials.",
+          "summary_bullets": [
+            "The ban on the celebration of Christmas and the New Year, recently announced by the Mardiff State of Malé, the capital of the Central Agency, on the 27th of Mardill, has been lifted following criticism by United States officials that it would affect local tourists.",
+            "Agence France Presse reported that Mardiv is a low-lying island country in the Indian Ocean, consisting of 1,192 small atolls and atolls, and is one of the top luxury tourist attractions in South Asia, where tourism is an important source of income.",
+            "The Department indicated yesterday that the circular was issued “during the transfer of the Minister, without the necessary approval process and the established inter-ministerial consultation process”."
+          ],
+          "source_hash": "0b87088ed742a23d603a0a9e117b8b3c36422bf1ab8e7724f8791bf112449687",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 423,
+      "title": "真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果",
+      "url": "https://www.cna.com.tw/news/aopl/202612270169.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T14:29:03Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "以色列",
+        "美國"
+      ],
+      "summary_bullets": [
+        "真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果",
+        "獲美國支持的黎巴嫩總統奧恩（Joseph Aoun）表示，週末這些空襲構成「危險的情勢升高，公然侵犯黎巴嫩主權與領土完整」，也再次違反國際協議與承諾。",
+        "以軍發表聲明說，已對真主黨在黎巴嫩貝卡（Beqaa）地區使用的「1處軍事據點內設施」和1處「武器儲存設施」發動打擊。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270169.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果",
+          "url": "https://www.cna.com.tw/news/aopl/202612270169.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4fe73610a1ebb5602ed82d472a2b7d5033fd84b5f4452708cefdca04a1dabd5e",
+      "translations": {
+        "zh-Hant": {
+          "title": "真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果",
+          "summary_bullets": [
+            "真主黨：參謀長身亡為黎巴嫩和中東帶來危險後果",
+            "獲美國支援的黎巴嫩總統奧恩（Joseph Aoun）表示，週末這些空襲構成「危險的情勢升高，公然侵犯黎巴嫩主權與領土完整」，也再次違反國際協議與承諾。",
+            "以軍發表宣告說，已對真主黨在黎巴嫩貝卡（Beqaa）地區使用的「1處軍事據點內設施」和1處「武器儲存設施」發動打擊。"
+          ],
+          "source_hash": "4fe73610a1ebb5602ed82d472a2b7d5033fd84b5f4452708cefdca04a1dabd5e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hizbollah: The death of the Chief of Staff has dangerous consequences for Lebanon and the Middle East",
+          "summary_bullets": [
+            "Hizbollah: The death of the Chief of Staff has dangerous consequences for Lebanon and the Middle East",
+            "According to United States-backed Lebanese President Joseph Aoun, these air strikes over the weekend constituted a \"dangerous escalation of the situation, a flagrant violation of Lebanese sovereignty and territorial integrity\" and a further violation of international agreements and commitments.",
+            "Israeli forces have issued statements stating that they have launched strikes against “an insider of a military position” and “weapons storage facility” used by Hizbullah in the area of the Lebanese Bekaa (Beqaa)."
+          ],
+          "source_hash": "4fe73610a1ebb5602ed82d472a2b7d5033fd84b5f4452708cefdca04a1dabd5e",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 422,
+      "title": "以色列央行總裁請辭　稱留任至2027年3月以利交接",
+      "url": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T15:29:15Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "以色列",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "以色列央行總裁請辭 稱留任至2027年3月以利交接",
+        "（中央社耶路撒冷27日綜合外電報導）以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）今天宣布請辭，表示將留任至2027年3月，使政府有時間任命繼任者並確保業務順利交接。",
+        "雅隆敦促他的繼任者維持央行獨立性與誠信，呼籲政府維持財政紀律和促進經濟成長。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "以色列央行總裁請辭　稱留任至2027年3月以利交接",
+          "url": "https://www.cna.com.tw/news/aopl/202612270173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b41cdae8d7dc3029d16bde08e65db165cc48b05e048c76894a12687c2004cc01",
+      "translations": {
+        "zh-Hant": {
+          "title": "以色列央行總裁請辭　稱留任至2027年3月以利交接",
+          "summary_bullets": [
+            "以色列央行總裁請辭 稱留任至2027年3月以利交接",
+            "（中央社耶路撒冷27日綜合外電報導）以色列銀行（Bank of Israel，央行）總裁雅隆（Amir Yaron）今天宣佈請辭，表示將留任至2027年3月，使政府有時間任命繼任者並確保業務順利交接。",
+            "雅隆敦促他的繼任者維持央行獨立性與誠信，呼籲政府維持財政紀律和促進經濟成長。"
+          ],
+          "source_hash": "b41cdae8d7dc3029d16bde08e65db165cc48b05e048c76894a12687c2004cc01",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The president of the Israeli Central Bank resigned, said he would remain in office until March 2027 for the benefit of the exchange.",
+          "summary_bullets": [
+            "The president of the Israeli Central Bank resigned, said he would remain in office until March 2027 for the benefit of the exchange.",
+            "Amir Yaron, President of the Bank of Israel, Central Bank, announced his resignation today, stating that he would remain in office until March 2027, giving the Government time to appoint a successor and ensure a smooth handover of business.",
+            "Yalon urged his successor to maintain the independence and integrity of the central bank and called on the Government to maintain fiscal discipline and promote economic growth."
+          ],
+          "source_hash": "b41cdae8d7dc3029d16bde08e65db165cc48b05e048c76894a12687c2004cc01",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 420,
+      "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
+      "url": "https://www.cna.com.tw/news/aopl/202612280002.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T16:53:25Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "伊朗",
+        "中國",
+        "美國",
+        "以色列"
+      ],
+      "summary_bullets": [
+        "紐時：美軍機密報告揭伊朗戰爭失誤 不改恐難贏中國",
+        "（中央社華盛頓27日綜合外電報導）美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，直言若不解決這些問題，在面對中國等實力更強大對手時恐陷極度劣勢。",
+        "這份之前未揭露報告的嚴厲評估，與美國總統川普及國防部長赫格塞斯（Pete Hegseth）極力將戰爭描繪成「完美戰役」的說法形成強烈對比。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
+          "url": "https://www.cna.com.tw/news/aopl/202612280002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3129d6bbf979ac6e69594be6cc425232fd640599f7ca43d7037119d5ed0d19c0",
+      "translations": {
+        "zh-Hant": {
+          "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
+          "summary_bullets": [
+            "紐時：美軍機密報告揭伊朗戰爭失誤 不改恐難贏中國",
+            "（中央社華盛頓27日綜合外電報導）美國空軍委外的一項機密研究指出，美軍於伊朗戰爭初期在作戰規劃、目標鎖定及通聯方面有連串嚴重失誤，直言若不解決這些問題，在面對中國等實力更強大對手時恐陷極度劣勢。",
+            "這份之前未揭露報告的嚴厲評估，與美國總統川普及國防部長赫格塞斯（Pete Hegseth）極力將戰爭描繪成「完美戰役」的說法形成強烈對比。"
+          ],
+          "source_hash": "3129d6bbf979ac6e69594be6cc425232fd640599f7ca43d7037119d5ed0d19c0",
+          "is_machine": false
+        },
+        "en": {
+          "title": "New times: US military classified reports reveal that Iran's war was wrong and that it's not going to be easy to win China.",
+          "summary_bullets": [
+            "New times: US military classified reports reveal that Iran's war was wrong and that it's not going to be easy to win China.",
+            "A confidential study outside the United States Air Force has pointed to a series of serious operational failures in planning, targeting, and connectivity in the early stages of the Iranian war, and, if these problems are not addressed, the US is afraid of being left at a high disadvantage in the face of stronger rivals like China.",
+            "The harsh assessment, which was not previously revealed, contrasts strongly with the statement made by US President Khaikawa’s Secretary of Defense Pete Hegseth that war is being portrayed as a “perfect battle”."
+          ],
+          "source_hash": "3129d6bbf979ac6e69594be6cc425232fd640599f7ca43d7037119d5ed0d19c0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 419,
+      "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T15:06:02Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+        "At least 27 seafarers have been killed since the US-Israeli war on Iran began.",
+        "Along Oman’s coastline, authorities are tracking oil spills and pollution from damaged ships."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sailors-killed-and-oil-spills-mount-as-iran-war-engulfs-hormuz?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "17d8dd3d6c6548e550460785e2e62801fb7ad1f4aa9dbd77b33d0bd8a7a93ad4",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊朗戰爭席捲霍爾木茲,海員喪生,石油溢位不斷上升",
+          "summary_bullets": [
+            "伊朗戰爭席捲霍爾木茲,海員喪生,石油溢位不斷上升",
+            "自美以伊戰爭開始以來,至少有27名海員遇難.",
+            "阿曼當局正在沿海岸線追蹤被損壞船隻造成的石油溢漏和汙染。"
+          ],
+          "source_hash": "17d8dd3d6c6548e550460785e2e62801fb7ad1f4aa9dbd77b33d0bd8a7a93ad4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+          "summary_bullets": [
+            "Sailors killed and oil spills mount as Iran war engulfs Hormuz",
+            "At least 27 seafarers have been killed since the US-Israeli war on Iran began.",
+            "Along Oman’s coastline, authorities are tracking oil spills and pollution from damaged ships."
+          ],
+          "source_hash": "17d8dd3d6c6548e550460785e2e62801fb7ad1f4aa9dbd77b33d0bd8a7a93ad4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.046
+      }
+    },
+    {
+      "id": 418,
+      "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+      "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T15:21:37Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "France"
+      ],
+      "summary_bullets": [
+        "A crowd crush has killed at least 21 people and left 31 injured ahead of French rapper Tiakola’s concert in Cameroon’s capital, Yaounde, the president’s office said in a statement on Sunday.",
+        "Authorities have launched an investigation into the incident and taken emergency measures to assist victims.",
+        "Speaking at an overnight news conference, Minister of Territorial Administration Paul Atanga Nji confirmed that the crush occurred at the stadium entrance but did not provide an official casualty figure at the time."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0e99818e370c503feceafc4ae7f3e05c1252c29abc7bcd597ca109c384fdb599",
+      "translations": {
+        "zh-Hant": {
+          "title": "在喀麥隆的說唱歌手提亞科拉演唱會前,",
+          "summary_bullets": [
+            "總統辦公室在星期日的宣告中表示, 一場人群粉碎至少造成21人死亡, 31人受傷,",
+            "當局已對這一事件展開調查,並採取緊急措施援助受害者。",
+            "領土管理部長Paul Atanga Nji在一夜之間的新聞釋出會上表示,粉碎髮生在體育場入口處,但沒有提供當時的官方傷亡數字。"
+          ],
+          "source_hash": "0e99818e370c503feceafc4ae7f3e05c1252c29abc7bcd597ca109c384fdb599",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Crowd crush kills at least 21 before rapper Tiakola’s concert in Cameroon",
+          "summary_bullets": [
+            "A crowd crush has killed at least 21 people and left 31 injured ahead of French rapper Tiakola’s concert in Cameroon’s capital, Yaounde, the president’s office said in a statement on Sunday.",
+            "Authorities have launched an investigation into the incident and taken emergency measures to assist victims.",
+            "Speaking at an overnight news conference, Minister of Territorial Administration Paul Atanga Nji confirmed that the crush occurred at the stadium entrance but did not provide an official casualty figure at the time."
+          ],
+          "source_hash": "0e99818e370c503feceafc4ae7f3e05c1252c29abc7bcd597ca109c384fdb599",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.046
+      }
+    },
+    {
       "id": 417,
       "title": "‘US pressure on Cuba is causing enormous mental health crisis’",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss",
@@ -1493,6 +3799,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.062
+      }
+    },
+    {
+      "id": 415,
+      "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+      "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T17:00:00Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Vladimir Putin",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+        "Russian President Vladimir Putin is counting on the fact that time is on his side in the war on Ukraine, but if Europe can unite and support Kyiv for one more year, “we’ll see the results,” argues Estonian Foreign Minister Margus Tsahkna.",
+        "As US President Donald Trump pushes European nations to take the lead on support for Ukraine if they choose, Tsahkna tells host Steve Clemons that “this brutal pressure on Europe was needed”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+          "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f0fd746c84bb1192c55ace4e1596e931c605e82466dc8e581a6a94ad69941e87",
+      "translations": {
+        "zh-Hant": {
+          "title": "愛沙尼亞FM Tsahkna:`普丁像青蛙一樣沸騰的歐洲'",
+          "summary_bullets": [
+            "愛沙尼亞外長馬爾古斯·察赫克納(Margus Tsahkna)表示, 歐洲在全力支援烏克蘭對抗俄羅斯問題上,",
+            "俄羅斯總統普京在烏克蘭戰爭中指望著時間的到來,但如果歐洲能夠團結和支援基輔再過一年,愛沙尼亞外長馬爾古斯·察赫克納(Margus Tsahkna)則認為“我們會看到結果 ” 。",
+            "美國總統特朗普(Donald Trump)敦促歐洲國家在支援烏克蘭方面起帶頭作用,"
+          ],
+          "source_hash": "f0fd746c84bb1192c55ace4e1596e931c605e82466dc8e581a6a94ad69941e87",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
+          "summary_bullets": [
+            "Estonian Foreign Minister Margus Tsahkna says Europe ‘can’t crack now’ on full support for Ukraine against Russia.",
+            "Russian President Vladimir Putin is counting on the fact that time is on his side in the war on Ukraine, but if Europe can unite and support Kyiv for one more year, “we’ll see the results,” argues Estonian Foreign Minister Margus Tsahkna.",
+            "As US President Donald Trump pushes European nations to take the lead on support for Ukraine if they choose, Tsahkna tells host Steve Clemons that “this brutal pressure on Europe was needed”."
+          ],
+          "source_hash": "f0fd746c84bb1192c55ace4e1596e931c605e82466dc8e581a6a94ad69941e87",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.046
       }
     },
     {
@@ -2278,6 +4689,110 @@
       }
     },
     {
+      "id": 404,
+      "title": "以色列換總理　埃及學者：加薩問題是兩國關係改善關鍵",
+      "url": "https://www.cna.com.tw/news/aopl/202612270120.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T09:01:07Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "以色列",
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "以色列換總理 埃及學者：加薩問題是兩國關係改善關鍵",
+        "綜合外媒報導，以色列議會於12月10日正式批准由前參謀總長暨中間派「正直黨」（Yashar）領袖艾森科特（Gadi Eisenkot）組建第38屆聯合政府，正式結束前總理尼坦雅胡（Benjamin Netanyahu）19年執政。",
+        "且艾森科特政府雖接受川普提出的加薩和平計畫，但仍保留在外交協商無法達成目標時採取軍事行動的選項。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270120.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "以色列換總理　埃及學者：加薩問題是兩國關係改善關鍵",
+          "url": "https://www.cna.com.tw/news/aopl/202612270120.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f358b05b5d7c67b26d54d2b4a27c58626d74b5ad45ffd59e226ee10b57904d7d",
+      "translations": {
+        "zh-Hant": {
+          "title": "以色列換總理　埃及學者：加薩問題是兩國關係改善關鍵",
+          "summary_bullets": [
+            "以色列換總理 埃及學者：加薩問題是兩國關係改善關鍵",
+            "綜合外媒報導，以色列議會於12月10日正式批准由前參謀總長暨中間派「正直黨」（Yashar）領袖艾森科特（Gadi Eisenkot）組建第38屆聯合政府，正式結束前總理尼坦雅胡（Benjamin Netanyahu）19年執政。",
+            "且艾森科特政府雖接受川普提出的加薩和平計畫，但仍保留在外交協商無法達成目標時採取軍事行動的選項。"
+          ],
+          "source_hash": "f358b05b5d7c67b26d54d2b4a27c58626d74b5ad45ffd59e226ee10b57904d7d",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Israel for Prime Minister, Egyptian scholar: Gaza is the key to improving relations between the two countries",
+          "summary_bullets": [
+            "Israel for Prime Minister, Egyptian scholar: Gaza is the key to improving relations between the two countries",
+            "Comprehensive media reports that on December 10, the Knesset officially approved the formation of the 38th coalition government by former Chief of Staff and middle-wing leader of the Yashar Party, Gadi Eisenkot, which will be in power for 19 years before the official end of Prime Minister Benjamin Netanyahu.",
+            "And while the Eisencott Government accepts the Gaza peace plan proposed by Trump, it retains the option of military action in the event that diplomatic negotiations fail to achieve their objectives."
+          ],
+          "source_hash": "f358b05b5d7c67b26d54d2b4a27c58626d74b5ad45ffd59e226ee10b57904d7d",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 403,
       "title": "尼泊爾東部傳出直升機墜毀　警方尋獲4具罹難者遺體",
       "url": "https://www.cna.com.tw/news/aopl/202612270138.aspx",
@@ -2957,6 +5472,105 @@
       }
     },
     {
+      "id": 396,
+      "title": "韓國中學生加入抗議最高法院院長彈劾案 2000多人走上街頭",
+      "url": "https://www.cna.com.tw/news/aopl/202612270155.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T11:18:25Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "引發大學"
+      ],
+      "summary_bullets": [
+        "（中央社首爾27日綜合外電報導）韓國國會本月通過最高法院院長彈劾案、引發大學生抗議浪潮後，今天又有中學生舉行示威遊行，主辦單位表示有2000多名學生不畏嚴寒走上街頭，如此年輕學子公開抗議規模罕見。",
+        "韓聯社報導，韓國國會10日通過對最高法院院長曹喜大的彈劾案，是韓國史上首次有現任最高法院院長遭到彈劾。",
+        "事由有6項，包括2024年12月在時任總統尹錫悅發動短命戒嚴期間，他未能做出適當應對。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270155.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓國中學生加入抗議最高法院院長彈劾案 2000多人走上街頭",
+          "url": "https://www.cna.com.tw/news/aopl/202612270155.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "deeb371e4bdab3157e4aa4300df6a143c3a244978851007edcb2429027f8ebdc",
+      "translations": {
+        "zh-Hant": {
+          "title": "韓國中學生加入抗議最高法院院長彈劾案 2000多人走上街頭",
+          "summary_bullets": [
+            "（中央社首爾27日綜合外電報導）韓國國會本月透過最高法院院長彈劾案、引發大學生抗議浪潮後，今天又有中學生舉行示威遊行，主辦單位表示有2000多名學生不畏嚴寒走上街頭，如此年輕學子公開抗議規模罕見。",
+            "韓聯社報導，韓國國會10日透過對最高法院院長曹喜大的彈劾案，是韓國史上首次有現任最高法院院長遭到彈劾。",
+            "事由有6項，包括2024年12月在時任總統尹錫悅發動短命戒嚴期間，他未能做出適當應對。"
+          ],
+          "source_hash": "deeb371e4bdab3157e4aa4300df6a143c3a244978851007edcb2429027f8ebdc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "South Korean secondary school students joined in protesting the impeachment of the President of the Supreme Court.",
+          "summary_bullets": [
+            "After the recent impeachment by the President of the Supreme Court, which triggered a wave of protests by university students, the Korean Congress today staged a demonstration by secondary school students, who said that more than 2,000 students had gone to the streets fearlessly, and that public protests by such young students were rare.",
+            "The Korean Federation reported that the 10th impeachment by the Korean Congress of the President of the Supreme Court, Cao Xie-tae, was the first time in Korean history that the current President of the Supreme Court had been impeached.",
+            "Six cases, including that of December 2024, during the short-term siege imposed by then President Yoon Seong-hye, failed to respond adequately."
+          ],
+          "source_hash": "deeb371e4bdab3157e4aa4300df6a143c3a244978851007edcb2429027f8ebdc",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 395,
       "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
       "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
@@ -3539,6 +6153,112 @@
         "convergence": 0.0,
         "velocity": 13.7,
         "recency": 0.044
+      }
+    },
+    {
+      "id": 389,
+      "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+      "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T11:11:06Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "United States",
+        "Israel",
+        "Masoud Pezeshkian",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The year 2026 was one of turmoil for people across Iran as antigovernment protests, war and internet shutdowns hit the population and the economy hard.",
+        "Speaking to US media personality Tucker Carlson in Doha, Qatar, on December 6, Iranian Foreign Minister Abbas Araghchi dared anyone to publish a single victim’s name that is not featured on the government’s list.",
+        "On February 28 as negotiations were being conducted with Iran, US President Donald Trump and Israeli Prime Minister Benjamin Netanyahu ordered air attacks on Tehran and areas across the country."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+          "url": "https://www.aljazeera.com/news/2026/12/27/you-think-things-cant-get-worse-irans-civilians-endure-tumultuous-year?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bc164750e1f2192d666fdd72bc843a2a8378a888242193f4b719e00968d038b1",
+      "translations": {
+        "zh-Hant": {
+          "title": "”你認為事情不會變糟:伊朗平民忍受動盪的一年。",
+          "summary_bullets": [
+            "2026年是伊朗各地民眾動盪的一年,",
+            "伊朗外長阿巴斯·阿拉赫奇(Abbas Araghchi)於12月6日在卡達多哈與美國媒體人物塔克·卡爾森(Tucker Carlson)談話,",
+            "2月28日,在與伊朗進行談判時,美國總統唐納德·特朗普和以色列總理本雅明·內塔尼亞胡下令空襲德黑蘭和全國各地地區."
+          ],
+          "source_hash": "bc164750e1f2192d666fdd72bc843a2a8378a888242193f4b719e00968d038b1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "‘You think things can’t get worse’: Iran’s civilians endure tumultuous year",
+          "summary_bullets": [
+            "The year 2026 was one of turmoil for people across Iran as antigovernment protests, war and internet shutdowns hit the population and the economy hard.",
+            "Speaking to US media personality Tucker Carlson in Doha, Qatar, on December 6, Iranian Foreign Minister Abbas Araghchi dared anyone to publish a single victim’s name that is not featured on the government’s list.",
+            "On February 28 as negotiations were being conducted with Iran, US President Donald Trump and Israeli Prime Minister Benjamin Netanyahu ordered air attacks on Tehran and areas across the country."
+          ],
+          "source_hash": "bc164750e1f2192d666fdd72bc843a2a8378a888242193f4b719e00968d038b1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.033
       }
     },
     {
@@ -6703,6 +9423,110 @@
         "convergence": 0.0,
         "velocity": 8.6,
         "recency": 0.022
+      }
+    },
+    {
+      "id": 356,
+      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T21:38:10Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Israel",
+        "Iran",
+        "Gaza"
+      ],
+      "summary_bullets": [
+        "The Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.",
+        "The Israel Defense Forces (IDF) believes Bilal Abu Issa, the Iran-backed Shia Islamist group's chief of staff, was killed, according to Israeli media reports.",
+        "A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9d272194a1c8cb8038bde9f8ebdec96175b08811456e95d8eed879a508037055",
+      "translations": {
+        "zh-Hant": {
+          "title": "以色列說,真主黨的最高軍事指揮官在空襲中遭到攻擊。",
+          "summary_bullets": [
+            "以色列軍方稱,在貝魯特以南的空襲中,它以真主黨最高軍事指揮官為目標.",
+            "以色列國防軍認為伊朗支援的什葉派伊斯蘭團體參謀長比拉勒·阿布·伊薩(Bilal Abu Issa)被殺死,據以色列媒體報道.",
+            "2024年11月達成停火協議,但今年3月戰火恢復,真主黨向以色列發射火箭彈,以報復在美以美戰爭開始之際以色列襲擊伊朗時殺害伊朗最高領導人的事件."
+          ],
+          "source_hash": "9d272194a1c8cb8038bde9f8ebdec96175b08811456e95d8eed879a508037055",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+          "summary_bullets": [
+            "The Israeli military says it has targeted Hezbollah's top military commander in an air strike south of Beirut.",
+            "The Israel Defense Forces (IDF) believes Bilal Abu Issa, the Iran-backed Shia Islamist group's chief of staff, was killed, according to Israeli media reports.",
+            "A ceasefire was agreed in November 2024, but fighting resumed in March this year when Hezbollah launched rockets into Israel in retaliation for the killing of Iran's supreme leader in an Israeli strike at the start of the US-Israeli war against Iran."
+          ],
+          "source_hash": "9d272194a1c8cb8038bde9f8ebdec96175b08811456e95d8eed879a508037055",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.017
       }
     },
     {
