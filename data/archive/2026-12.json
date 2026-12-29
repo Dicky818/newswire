@@ -1,7 +1,572 @@
 {
   "month": "2026-12",
-  "total": 286,
+  "total": 320,
   "items": [
+    {
+      "id": 385,
+      "title": "仿效阿根廷電鋸模式　哥倫比亞總統大砍40%官僚",
+      "url": "https://www.cna.com.tw/news/aopl/202612270037.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T02:46:05Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "哈維里亞納大學",
+        "Javeriana University"
+      ],
+      "summary_bullets": [
+        "（中央社波哥大26日綜合外電報導）哥倫比亞總統艾思普雷雅為因應不斷擴大的財政赤字，下令縮減40%政府編制，預定2027年6月前達標。",
+        "法新社報導，哥倫比亞右派總統艾思普雷雅（Abelardo de la Espriella）競選時主張大幅縮減政府規模，靈感來自同為拉丁美洲右派領袖的阿根廷總統米雷伊（Javier Milei）。",
+        "哥倫比亞國會已為此通過一項法案，除提高稅收外，並授予總統為期6個月的臨時權力以大幅刪減支出。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "仿效阿根廷電鋸模式　哥倫比亞總統大砍40%官僚",
+          "url": "https://www.cna.com.tw/news/aopl/202612270037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5cc5629f4aead63db1fb783cb7a716a62ab9de29fc9303a4b59b8b79b9d585f9",
+      "translations": {
+        "zh-Hant": {
+          "title": "仿效阿根廷電鋸模式　哥倫比亞總統大砍40%官僚",
+          "summary_bullets": [
+            "（中央社波哥大26日綜合外電報導）哥倫比亞總統艾思普雷雅為因應不斷擴大的財政赤字，下令縮減40%政府編制，預定2027年6月前達標。",
+            "法新社報導，哥倫比亞右派總統艾思普雷雅（Abelardo de la Espriella）競選時主張大幅縮減政府規模，靈感來自同為拉丁美洲右派領袖的阿根廷總統米雷伊（Javier Milei）。",
+            "哥倫比亞國會已為此透過一項法案，除提高稅收外，並授予總統為期6個月的臨時權力以大幅刪減支出。"
+          ],
+          "source_hash": "5cc5629f4aead63db1fb783cb7a716a62ab9de29fc9303a4b59b8b79b9d585f9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Following the Argentine chainsaw model, the president of Colombia cut down 40% of the bureaucracy.",
+          "summary_bullets": [
+            "In response to the widening fiscal deficit, President Athepreya of Colombia ordered a 40 per cent reduction in the Government ' s staffing, which was scheduled to be achieved by June 2027.",
+            "Agence France Presse (AFP) reported that Colombian right-wing President Abelardo de la Espriella, in his campaign, advocated a substantial reduction in the size of the Government, inspired by President Javier Milei of Argentina, who is also a Latin American right-wing leader.",
+            "The Congress of Colombia has adopted a bill to that end, which, in addition to raising tax revenues, grants the President temporary authority for a period of six months to significantly reduce spending."
+          ],
+          "source_hash": "5cc5629f4aead63db1fb783cb7a716a62ab9de29fc9303a4b59b8b79b9d585f9",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 381,
+      "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+      "url": "https://www.cna.com.tw/news/aopl/202612270060.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T03:34:54Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "真主黨支持者封路抗議 貝魯特機場上午暫停航班起降",
+        "（中央社貝魯特27日綜合外電報導）黎巴嫩貝魯特機場當局今天宣布，上午將暫停航班起降，原因是真主黨（Hezbollah）支持者封鎖通往機場的道路，使持續數週的反政府抗議進一步升級。",
+        "法新社報導，這波抗議行動源於黎巴嫩當局12月1日決定將查獲的半噸真主黨爆裂物移送專門審理國家安全犯罪的特別法庭，引發真主黨支持者連日封路，部分抗議甚至升級為暴力衝突。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270060.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+          "url": "https://www.cna.com.tw/news/aopl/202612270060.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4a0504b5b5f9ba55271667571efb12de7341bcb46c197957908cd9d5ecbf567c",
+      "translations": {
+        "zh-Hant": {
+          "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
+          "summary_bullets": [
+            "真主黨支持者封路抗議 貝魯特機場上午暫停航班起降",
+            "（中央社貝魯特27日綜合外電報導）黎巴嫩貝魯特機場當局今天宣佈，上午將暫停航班起降，原因是真主黨（Hezbollah）支持者封鎖通往機場的道路，使持續數週的反政府抗議進一步升級。",
+            "法新社報導，這波抗議行動源於黎巴嫩當局12月1日決定將查獲的半噸真主黨爆裂物移送專門審理國家安全犯罪的特別法庭，引發真主黨支持者連日封路，部分抗議甚至升級為暴力衝突。"
+          ],
+          "source_hash": "4a0504b5b5f9ba55271667571efb12de7341bcb46c197957908cd9d5ecbf567c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hezbollah supporters blocked the road and protested the suspension of flights at Beirut airport in the morning.",
+          "summary_bullets": [
+            "Hezbollah supporters blocked the road and protested the suspension of flights at Beirut airport in the morning.",
+            "The Lebanese Beirut airport authorities announced today that they would suspend flights in the morning because Hizbullah (Hezbollah) supporters blocked the road to the airport, further escalating anti-Government protests that lasted for several weeks.",
+            "Agence France Presse reported that the wave of protests had resulted from the Lebanese authorities ' decision on 1 December to transfer half a ton of Hizbullah explosives seized to a special court dedicated to national security crimes, which had triggered daily closures by Hizbullah supporters and even escalated into violent clashes."
+          ],
+          "source_hash": "4a0504b5b5f9ba55271667571efb12de7341bcb46c197957908cd9d5ecbf567c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 378,
+      "title": "聖嬰現象加劇巴西熱浪　聖保羅高溫再創紀錄",
+      "url": "https://www.cna.com.tw/news/aopl/202612270071.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T04:10:17Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "National Institute"
+      ],
+      "summary_bullets": [
+        "（中央社聖保羅26日綜合外電報導）與聖嬰現象相關的熱浪正在影響巴西數千萬民眾，聖保羅（Sao Paulo）今天氣溫飆升至攝氏37.2度，創下今年以來最高紀錄。",
+        "法新社報導，民防部門指出，聖保羅氣溫今天達到攝氏37.2度，打破12月22日與24日接連創下的年度高溫紀錄。",
+        "這座擁有1200萬人口的拉丁美洲城市昨天氣溫達到攝氏36.6度，度過有紀錄以來最炎熱的耶誕節。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270071.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "聖嬰現象加劇巴西熱浪　聖保羅高溫再創紀錄",
+          "url": "https://www.cna.com.tw/news/aopl/202612270071.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b8bb8d1c463f1b65c7d865af1dea92cd12135e74c618f696372f872540ab7c98",
+      "translations": {
+        "zh-Hant": {
+          "title": "聖嬰現象加劇巴西熱浪　聖保羅高溫再創紀錄",
+          "summary_bullets": [
+            "（中央社聖保羅26日綜合外電報導）與聖嬰現象相關的熱浪正在影響巴西數千萬民眾，聖保羅（Sao Paulo）今天氣溫飆升至攝氏37.2度，創下今年以來最高紀錄。",
+            "法新社報導，民防部門指出，聖保羅氣溫今天達到攝氏37.2度，打破12月22日與24日接連創下的年度高溫紀錄。",
+            "這座擁有1200萬人口的拉丁美洲城市昨天氣溫達到攝氏36.6度，度過有紀錄以來最炎熱的耶誕節。"
+          ],
+          "source_hash": "b8bb8d1c463f1b65c7d865af1dea92cd12135e74c618f696372f872540ab7c98",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The phenomenon of the Holy Baby is exacerbating the heat in Brazil, and the heat in São Paulo is on record.",
+          "summary_bullets": [
+            "The heat wave associated with the phenomenon of the Holy Baby is affecting tens of millions of Brazilians, and Sao Paulo today has skyrocketed to 37.2 degrees Celsius, the highest rate recorded since this year.",
+            "Agence France Presse (AFP) reported that the Civil Defence Department had indicated that the temperature in São Paulo today reached 37.2 degrees Celsius, breaking the annual high temperature record that was set on 22 and 24 December.",
+            "This Latin American city, with a population of 12 million, had a temperature of 36.6 degrees Celsius yesterday, with the hottest Christmas in its history."
+          ],
+          "source_hash": "b8bb8d1c463f1b65c7d865af1dea92cd12135e74c618f696372f872540ab7c98",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 372,
+      "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T03:55:34Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Serbians are heading to the polls to elect a new president in a vote overshadowed by deadly explosions at a munitions factory, as a student-led movement seeks to consolidate its parliamentary victory in October.",
+        "More than 6.4 million people are eligible to vote in Sunday’s snap presidential election, with about 8,300 polling stations scheduled to open at 7am (06:00 GMT) and close at 8pm (19:00 GMT).",
+        "Saicic is backed by the Student List movement, which secured 140 of the 250 seats in parliament in the October 25 elections."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e516d46dba99274dcbc8d4b12786153f83bec52604cf142c08aaf82461550bb6",
+      "translations": {
+        "zh-Hant": {
+          "title": "塞爾維亞在致命工廠爆炸的陰影下,領導總統選舉",
+          "summary_bullets": [
+            "塞爾維亞人正前往投票站, 投票選出一位新總統, 由學生領導的運動試圖鞏固議會10月的勝利。",
+            "超過640萬人有資格參加星期天的快速總統選舉, 約8300個投票站定於早上7點(格林尼治平時6點)開放,",
+            "賽契克得到了學生名單運動的支援,在10月25日的選舉中,學生名單運動在250個議會席位中獲得了140個席位."
+          ],
+          "source_hash": "e516d46dba99274dcbc8d4b12786153f83bec52604cf142c08aaf82461550bb6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+          "summary_bullets": [
+            "Serbians are heading to the polls to elect a new president in a vote overshadowed by deadly explosions at a munitions factory, as a student-led movement seeks to consolidate its parliamentary victory in October.",
+            "More than 6.4 million people are eligible to vote in Sunday’s snap presidential election, with about 8,300 polling stations scheduled to open at 7am (06:00 GMT) and close at 8pm (19:00 GMT).",
+            "Saicic is backed by the Student List movement, which secured 140 of the 250 seats in parliament in the October 25 elections."
+          ],
+          "source_hash": "e516d46dba99274dcbc8d4b12786153f83bec52604cf142c08aaf82461550bb6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 367,
+      "title": "加拿大羅傑斯通訊爆資安事件　部分用戶個資恐遭存取",
+      "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T20:18:56Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Rogers Communications Inc"
+      ],
+      "summary_bullets": [
+        "（中央社渥太華26日綜合外電報導）加拿大電信業巨頭羅傑斯通訊公司（Rogers Communications Inc.）今天表示，公司發現一起資安事件，部分網路與電視用戶的個資可能遭到存取。",
+        "路透社報導，羅傑斯通訊發言人透過電子郵件聲明指出，第三方可能已存取用戶姓名、地址、電郵信箱、電話號碼及帳號等資料。",
+        "羅傑斯通訊表示，公司已立即確保平台安全，並針對第三方未經授權存取一事展開調查。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "加拿大羅傑斯通訊爆資安事件　部分用戶個資恐遭存取",
+          "url": "https://www.cna.com.tw/news/aopl/202612270008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "73cda1e85db862a5a9920a7227a8c9c58df9ce4f494a7733de32aea9acbb2ff1",
+      "translations": {
+        "zh-Hant": {
+          "title": "加拿大羅傑斯通訊爆資安事件　部分使用者個資恐遭存取",
+          "summary_bullets": [
+            "（中央社渥太華26日綜合外電報導）加拿大電信業巨頭羅傑斯通訊公司（Rogers Communications Inc.）今天表示，公司發現一起資安事件，部分網路與電視使用者的個資可能遭到存取。",
+            "路透社報導，羅傑斯通訊發言人透過電子郵件宣告指出，第三方可能已存取使用者姓名、地址、電郵信箱、電話號碼及帳號等資料。",
+            "羅傑斯通訊表示，公司已立即確保平臺安全，並針對第三方未經授權存取一事展開調查。"
+          ],
+          "source_hash": "73cda1e85db862a5a9920a7227a8c9c58df9ce4f494a7733de32aea9acbb2ff1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Some of the users of the Canadian communication bomb are afraid of being accessed.",
+          "summary_bullets": [
+            "Today, Rogers Communications Inc., a Canadian telecommunications giant, said that the company had discovered an incident of financial security and that some of the Internet and television users might have access to funds.",
+            "Reuters reported that Rogers Communications Spokesperson through e-mail statements indicated that third parties may have access to user names, addresses, e-mail boxes, telephone numbers and account numbers.",
+            "Rogers newsletter indicated that the company had immediately secured the platform and investigated unauthorized access by third parties."
+          ],
+          "source_hash": "73cda1e85db862a5a9920a7227a8c9c58df9ce4f494a7733de32aea9acbb2ff1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.054
+      }
+    },
+    {
+      "id": 355,
+      "title": "The Hidden Cost of the World’s Nuclear Revival",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-26T20:00:00Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "United Kingdom",
+        "Mitie Ltd",
+        "France"
+      ],
+      "summary_bullets": [
+        "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security.",
+        "In September, the U.K. government announced the launch of a £3.6 billion framework, known as Project and Asset Care Execution (PACE), to deliver asset care and asset creation activities at Sellafield, the country’s largest nuclear decommissioning site.",
+        "The government launched PACE to boost value for money by standardising approaches and developing a scalable decommissioning model."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The Hidden Cost of the World’s Nuclear Revival",
+          "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fe471a3a1f478fac6bce2f14d06198e333615caf84ad798b016621ed23e51735",
+      "translations": {
+        "zh-Hant": {
+          "title": "世界核覆興的隱蔽代價",
+          "summary_bullets": [
+            "全世界正在出現核覆興,因為各國政府希望使其能源組合多樣化,並減少對化石燃料的依賴,以加強能源安全。",
+            "9月,英國政府宣佈推出36億英鎊的框架,稱為\"專案和資產關懷執行\"(PACE),以在該國最大的核退役地點塞拉菲爾德提供資產關懷和資產創造活動.",
+            "政府啟動了PACE,透過標準化辦法和開發可擴充套件退役模式,提高資金效益。"
+          ],
+          "source_hash": "fe471a3a1f478fac6bce2f14d06198e333615caf84ad798b016621ed23e51735",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Hidden Cost of the World’s Nuclear Revival",
+          "summary_bullets": [
+            "A nuclear renaissance is taking place worldwide, as governments look to diversify their energy mixes and reduce reliance on fossil fuels to boost energy security.",
+            "In September, the U.K. government announced the launch of a £3.6 billion framework, known as Project and Asset Care Execution (PACE), to deliver asset care and asset creation activities at Sellafield, the country’s largest nuclear decommissioning site.",
+            "The government launched PACE to boost value for money by standardising approaches and developing a scalable decommissioning model."
+          ],
+          "source_hash": "fe471a3a1f478fac6bce2f14d06198e333615caf84ad798b016621ed23e51735",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.044
+      }
+    },
     {
       "id": 352,
       "title": "基輔數千棟公寓斷暖　澤倫斯基示警俄軍跨年前恐大規模攻擊",
@@ -395,6 +960,101 @@
       }
     },
     {
+      "id": 333,
+      "title": "孟加拉前總理哈希納返國前　上萬支持者大舉集結聲援",
+      "url": "https://www.cna.com.tw/news/aopl/202612260166.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T12:57:58Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "聯合國",
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社孟加拉耶紹26日綜合外電報導）在孟加拉前總理哈希納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，哈希納的上萬名支持者今天上街聲援她，部分人士投擲汽油彈。",
+        "聯合國估計，這場鎮壓造成約1400人喪生。",
+        "哈希納今天指出，自己將返國，與人民站在一起。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260166.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "孟加拉前總理哈希納返國前　上萬支持者大舉集結聲援",
+          "url": "https://www.cna.com.tw/news/aopl/202612260166.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cd0078e7aa148dfbb18790424cd36ca8f3a1427c0f9cff4f7f8c2f6a117bb40d",
+      "translations": {
+        "zh-Hant": {
+          "title": "孟加拉前總理雜湊納返國前　上萬支持者大舉集結聲援",
+          "summary_bullets": [
+            "（中央社孟加拉耶紹26日綜合外電報導）在孟加拉前總理雜湊納（Sheikh Hasina）即將結束流亡返國之際，當地警方表示，雜湊納的上萬名支持者今天上街聲援她，部分人士投擲汽油彈。",
+            "聯合國估計，這場鎮壓造成約1400人喪生。",
+            "雜湊納今天指出，自己將返國，與人民站在一起。"
+          ],
+          "source_hash": "cd0078e7aa148dfbb18790424cd36ca8f3a1427c0f9cff4f7f8c2f6a117bb40d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tens of thousands of supporters gathered in solidarity before Bangladesh's former Prime Minister Hashina returned.",
+          "summary_bullets": [
+            "As Bangladesh's former Prime Minister Sheikh Hasina was about to return to exile, local police indicated that tens of thousands of supporters of Hasina were out in the streets today in solidarity with her and that some of them had thrown petrol bombs.",
+            "The United Nations estimates that this crackdown resulted in the death of some 1,400 people.",
+            "Hashina stated today that he will return home and stand with the people."
+          ],
+          "source_hash": "cd0078e7aa148dfbb18790424cd36ca8f3a1427c0f9cff4f7f8c2f6a117bb40d",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.036
+      }
+    },
+    {
       "id": 330,
       "title": "South African fitness influencer Sbahle Mpisane found stabbed to death",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/south-african-fitness-influencer-sbahle-mpisane-found-stabbed-to-death?traffic_source=rss",
@@ -785,6 +1445,198 @@
       }
     },
     {
+      "id": 323,
+      "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+      "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T00:02:20Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Netflix",
+        "Witwatersrand's Wits Institute"
+      ],
+      "summary_bullets": [
+        "In Netflix's Love is Blind South Africa, contestants are asked to fall in love and get engaged without seeing each other first.",
+        "But while love might be blind, it is not free.",
+        "When he said did not want to take part in lobola negotiations, he sparked a debate about one of the country's most established marriage customs."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+          "url": "https://www.bbc.co.uk/news/articles/c6grrygj2ndwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f8e744b8f599e301f9ce24457908c3a6eaa738cfa61c3373c21bc2d9aa395c32",
+      "translations": {
+        "zh-Hant": {
+          "title": "愛情是南非盲從引發關於支付聘禮的爭論",
+          "summary_bullets": [
+            "在\"Netflix's Love is Blind South Africa\"中,參賽者被要求戀愛並訂婚而無需先相見.",
+            "但是雖然愛可能是盲目的,但它不是自由的。",
+            "他表示不想參加洛博拉談判,引發了一場關於該國最已確立的婚姻習俗之一的辯論."
+          ],
+          "source_hash": "f8e744b8f599e301f9ce24457908c3a6eaa738cfa61c3373c21bc2d9aa395c32",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Love Is Blind South Africa fuels debate over paying bride prices",
+          "summary_bullets": [
+            "In Netflix's Love is Blind South Africa, contestants are asked to fall in love and get engaged without seeing each other first.",
+            "But while love might be blind, it is not free.",
+            "When he said did not want to take part in lobola negotiations, he sparked a debate about one of the country's most established marriage customs."
+          ],
+          "source_hash": "f8e744b8f599e301f9ce24457908c3a6eaa738cfa61c3373c21bc2d9aa395c32",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.036
+      }
+    },
+    {
+      "id": 321,
+      "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+      "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T16:48:08Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Alexander Stubb",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile.",
+        "Defence minister Antti Hakkanen said Finland took the \"suspected territorial violation seriously and an investigation has been initiated immediately\".",
+        "Nato Secretary General Mark Rutte said it was \"yet another dangerous incident\" caused by Russia's invasion of Ukraine."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e297c0e58b5304bb5b6ac46d733a13bf996ccedc578db81cfc9324ecd5a6cfdf",
+      "translations": {
+        "zh-Hant": {
+          "title": "芬蘭指責俄羅斯在擊落可疑導彈數天後,又侵犯了領空。",
+          "summary_bullets": [
+            "芬蘭指控一架俄羅斯軍用飛機侵犯其領空,就在宣佈該星期早些時候被擊落的物體很可能是俄羅斯導彈數小時後。",
+            "國防部長安蒂·哈克寧(Antti Hakkanen)表示芬蘭對\"疑似侵犯領土行為嚴肅對待,並立即展開調查\".",
+            "納託總書記馬克·魯特(Mark Rutte)表示,這是由俄羅斯入侵烏克蘭所引發的\"還是另一起危險事件\"."
+          ],
+          "source_hash": "e297c0e58b5304bb5b6ac46d733a13bf996ccedc578db81cfc9324ecd5a6cfdf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+          "summary_bullets": [
+            "Finland has accused a Russian military plane of violating its airspace, just hours after announcing that an object shot down earlier in the week was most likely a Russian missile.",
+            "Defence minister Antti Hakkanen said Finland took the \"suspected territorial violation seriously and an investigation has been initiated immediately\".",
+            "Nato Secretary General Mark Rutte said it was \"yet another dangerous incident\" caused by Russia's invasion of Ukraine."
+          ],
+          "source_hash": "e297c0e58b5304bb5b6ac46d733a13bf996ccedc578db81cfc9324ecd5a6cfdf",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.036
+      }
+    },
+    {
       "id": 320,
       "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
       "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo",
@@ -981,6 +1833,103 @@
       }
     },
     {
+      "id": 317,
+      "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+      "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-26T11:00:00Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Joe Biden",
+        "White House"
+      ],
+      "summary_bullets": [
+        "Trump Signs Farm Policy Package in Biofuel Boost",
+        "President Donald Trump signed into law a significant farm policy package that will allow for higher ethanol gasoline to be sold year-round, hailing a bipartisan compromise before Democrats take power in Congress in the new year.",
+        "Voters ultimately handed Republicans widespread losses, particularly in key farm states, after the war and Trump's tariff agenda increased diesel and fertilizer prices, leaving many farmers to struggle."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+          "url": "https://www.rigzone.com/news/wire/trump_signs_farm_policy_package_in_biofuel_boost-26-dec-2026-185403-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6b9b301b0bea19f8138f516a5b2287d557afc4b3a4fc2dc18b98a6eabe97e3af",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普在生物燃料促進中籤下農場一攬子政策",
+          "summary_bullets": [
+            "特朗普在生物燃料促進中籤下農場一攬子政策",
+            "唐納德·特朗普總統將一項重要的農業政策一攬子計劃簽署為法律,允許高乙醇汽油全年銷售,在民主黨新年在國會掌權之前,歡呼兩黨妥協.",
+            "選民最終給共和黨帶來了廣泛的損失,特別是在關鍵農地州,戰後特朗普的關稅計劃提高了柴油和化肥的價格,使許多農民不得不掙扎."
+          ],
+          "source_hash": "6b9b301b0bea19f8138f516a5b2287d557afc4b3a4fc2dc18b98a6eabe97e3af",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump Signs Farm Policy Package in Biofuel Boost",
+          "summary_bullets": [
+            "Trump Signs Farm Policy Package in Biofuel Boost",
+            "President Donald Trump signed into law a significant farm policy package that will allow for higher ethanol gasoline to be sold year-round, hailing a bipartisan compromise before Democrats take power in Congress in the new year.",
+            "Voters ultimately handed Republicans widespread losses, particularly in key farm states, after the war and Trump's tariff agenda increased diesel and fertilizer prices, leaving many farmers to struggle."
+          ],
+          "source_hash": "6b9b301b0bea19f8138f516a5b2287d557afc4b3a4fc2dc18b98a6eabe97e3af",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.026
+      }
+    },
+    {
       "id": 316,
       "title": "東京京成電鐵出軌釀5傷　事故第4天全線通車",
       "url": "https://www.cna.com.tw/news/aopl/202612260080.aspx",
@@ -1077,6 +2026,192 @@
         "convergence": 0.0,
         "velocity": 2.9,
         "recency": 0.039
+      }
+    },
+    {
+      "id": 315,
+      "title": "查德軍方：博科聖地攻擊造成官兵56死145傷",
+      "url": "https://www.cna.com.tw/news/aopl/202612260081.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T07:12:52Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "查德軍方：博科聖地攻擊造成官兵56死145傷",
+        "（中央社查德恩加米那26日綜合外電報導）查德軍方在深夜聲明中表示，博科聖地（Boko Haram）武裝分子發動攻擊，造成56名查德官兵喪生、145人受傷。",
+        "路透社報導，這是這個以奈及利亞為基地的聖戰組織近期發動死傷最慘重的跨境攻擊之一。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260081.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "查德軍方：博科聖地攻擊造成官兵56死145傷",
+          "url": "https://www.cna.com.tw/news/aopl/202612260081.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9d93a9572d91d598148a0428ad941d29989d0892165301b1c07cf664c8edd49f",
+      "translations": {
+        "zh-Hant": {
+          "title": "查德軍方：博科聖地攻擊造成官兵56死145傷",
+          "summary_bullets": [
+            "查德軍方：博科聖地攻擊造成官兵56死145傷",
+            "（中央社查德恩加米那26日綜合外電報導）查德軍方在深夜宣告中表示，博科聖地（Boko Haram）武裝分子發動攻擊，造成56名查德官兵喪生、145人受傷。",
+            "路透社報導，這是這個以奈及利亞為基地的聖戰組織近期發動死傷最慘重的跨境攻擊之一。"
+          ],
+          "source_hash": "9d93a9572d91d598148a0428ad941d29989d0892165301b1c07cf664c8edd49f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Chad military: 56 dead and 145 wounded in the Boko Haram attack",
+          "summary_bullets": [
+            "Chad military: 56 dead and 145 wounded in the Boko Haram attack",
+            "In a late-night statement, the Chad military indicated that the Boko Haram armed elements had attacked, killing 56 Chad officers and 145 others.",
+            "Reuters reports that this is one of the most deadly cross-border attacks in recent times by a jihadist group based in Nigeria."
+          ],
+          "source_hash": "9d93a9572d91d598148a0428ad941d29989d0892165301b1c07cf664c8edd49f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 314,
+      "title": "印度非法煤礦爆炸釀8死　兩週內第2起礦災",
+      "url": "https://www.cna.com.tw/news/aopl/202612260082.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T07:18:55Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社新德里26日綜合外電報導）印度媒體今天報導，印度東北部一座非法煤礦發生爆炸，造成至少8名礦工死亡，這是印度兩週來第2起礦災。",
+        "法新社報導，這起煤礦爆炸發生於24日，地點位於梅加拉雅邦（Meghalaya）東賈恩提亞縣（East Jaintia）一座俗稱「鼠洞」的煤礦。",
+        "此前，西孟加拉邦（West Bengal）一座國營煤礦13日發生爆炸，造成42名工人喪生。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "印度非法煤礦爆炸釀8死　兩週內第2起礦災",
+          "url": "https://www.cna.com.tw/news/aopl/202612260082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e045a94d470709e4eef2c4b59f3bb248720506a93dfecc821c63059e81b1c0a8",
+      "translations": {
+        "zh-Hant": {
+          "title": "印度非法煤礦爆炸釀8死　兩週內第2起礦災",
+          "summary_bullets": [
+            "（中央社新德里26日綜合外電報導）印度媒體今天報導，印度東北部一座非法煤礦發生爆炸，造成至少8名礦工死亡，這是印度兩週來第2起礦災。",
+            "法新社報導，這起煤礦爆炸發生於24日，地點位於梅加拉雅邦（Meghalaya）東賈恩提亞縣（East Jaintia）一座俗稱「鼠洞」的煤礦。",
+            "此前，西孟加拉邦（West Bengal）一座國營煤礦13日發生爆炸，造成42名工人喪生。"
+          ],
+          "source_hash": "e045a94d470709e4eef2c4b59f3bb248720506a93dfecc821c63059e81b1c0a8",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Indian illegal coal mine exploded eight years ago, the second mine in two weeks.",
+          "summary_bullets": [
+            "The Indian media today reported that at least eight miners died as a result of an explosion in an illegal coal mine in north-eastern India, the second mine in India in two weeks.",
+            "According to Agence France Presse, this mine exploded on 24th, in East Jaintia, in Meghalaya, a coal mine known as the Rat Hole.",
+            "This followed an explosion in a State coal mine in West Bengal on 13 days, which claimed the lives of 42 workers."
+          ],
+          "source_hash": "e045a94d470709e4eef2c4b59f3bb248720506a93dfecc821c63059e81b1c0a8",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
       }
     },
     {
@@ -1472,6 +2607,190 @@
       }
     },
     {
+      "id": 307,
+      "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
+      "url": "https://www.cna.com.tw/news/aopl/202612260133.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T10:38:47Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社利馬25日綜合外電報導）秘魯東南部近日發生與聖嬰現象（El Niño）相關的土石流災害，當地一位官員今天表示，死亡總數已經增加到73人，而且還有數十人下落不明。",
+        "法新社報導，這場土石流發生於21日晚間，地點在秘魯普諾大區（Puno）聖加萬（San Gaban）附近一條公路上，災害導致多台車輛被壓毀、翻覆或遭掩埋。",
+        "聖加萬當地官員艾士可瓦（Antonio Escobar）透過電話告訴法新社，已有73人喪命；民防當局昨天公布的死亡數為61人。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260133.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
+          "url": "https://www.cna.com.tw/news/aopl/202612260133.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "aae6a91c0adcfb8a621fd2c42aa476ccc83d84f0ac1c6beb1dc3c41e096fbc83",
+      "translations": {
+        "zh-Hant": {
+          "title": "秘魯東南部豪雨釀土石流災情　死亡數增至73人",
+          "summary_bullets": [
+            "（中央社利馬25日綜合外電報導）秘魯東南部近日發生與聖嬰現象（El Niño）相關的土石流災害，當地一位官員今天表示，死亡總數已經增加到73人，而且還有數十人下落不明。",
+            "法新社報導，這場土石流發生於21日晚間，地點在秘魯普諾大區（Puno）聖加萬（San Gaban）附近一條公路上，災害導致多臺車輛被壓毀、翻覆或遭掩埋。",
+            "聖加萬當地官員艾士可瓦（Antonio Escobar）透過電話告訴法新社，已有73人喪命；民防當局昨天公佈的死亡數為61人。"
+          ],
+          "source_hash": "aae6a91c0adcfb8a621fd2c42aa476ccc83d84f0ac1c6beb1dc3c41e096fbc83",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The number of deaths increased to 73 in south-eastern Peru, where heavy rains and landslides caused by the earth.",
+          "summary_bullets": [
+            "In the south-east of Peru, where the recent earth-crash disaster associated with El Niño was associated with the El Niño phenomenon, a local official today indicated that the total number of deaths had increased to 73, and dozens of others were unaccounted for.",
+            "Agence France Presse reported that the earthfall took place on the night of the 21st, on a road near San Gaban in the Puno region of Peru, and that a number of vehicles had been destroyed, turned over or buried as a result of the disaster.",
+            "The local official in Saint-Gavan, Antonio Escobar, told Agence France-Presse by telephone that 73 people had died; The civil defence authorities announced 61 deaths yesterday."
+          ],
+          "source_hash": "aae6a91c0adcfb8a621fd2c42aa476ccc83d84f0ac1c6beb1dc3c41e096fbc83",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 306,
+      "title": "At least 14 people killed in retirement home fire in southern Brazil",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T07:30:35Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "At least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil, local authorities said.",
+        "The Santa Catarina Military Fire Department said it responded to a Christmas Day fire in the town of Porto Belo at 7:24pm local time (22:24 GMT) on Friday.",
+        "Firefighters entered the building with caution as “some areas still pose risks and are in an unsafe condition”, Porto Belo’s municipal government said in a statement."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 14 people killed in retirement home fire in southern Brazil",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5b350cfeb7305a6d6fad3c18d0b68209372963f2ff97b4adac1f1aa6414422cb",
+      "translations": {
+        "zh-Hant": {
+          "title": "在巴西南部,至少有14人死於退休家庭火災",
+          "summary_bullets": [
+            "據當地政府稱,在巴西南部聖卡塔琳娜州一家養老院發生火災,造成至少14人死亡,8人受傷。",
+            "聖卡塔琳娜軍事消防部門表示,它回應了當地時間(格林尼治平時22:24)下午7:24在貝洛港鎮發生的聖誕節火災.",
+            "Porto Belo的市政府在一份宣告中說,“有些地區仍然構成危險,而且情況不安全,因此,消防員謹慎地進入大樓。"
+          ],
+          "source_hash": "5b350cfeb7305a6d6fad3c18d0b68209372963f2ff97b4adac1f1aa6414422cb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "At least 14 people killed in retirement home fire in southern Brazil",
+          "summary_bullets": [
+            "At least 14 people have been killed and eight others injured in a fire at a retirement home in the state of Santa Catarina, in southern Brazil, local authorities said.",
+            "The Santa Catarina Military Fire Department said it responded to a Christmas Day fire in the town of Porto Belo at 7:24pm local time (22:24 GMT) on Friday.",
+            "Firefighters entered the building with caution as “some areas still pose risks and are in an unsafe condition”, Porto Belo’s municipal government said in a statement."
+          ],
+          "source_hash": "5b350cfeb7305a6d6fad3c18d0b68209372963f2ff97b4adac1f1aa6414422cb",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
       "id": 305,
       "title": "Sudan says Ethiopian ‘aggression’ through RSF is a ‘declaration of war’",
       "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of?traffic_source=rss",
@@ -1567,6 +2886,480 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.039
+      }
+    },
+    {
+      "id": 304,
+      "title": "Chad says 56 soldiers killed in Boko Haram attack",
+      "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T09:08:28Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "At least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.",
+        "The military said the attack happened on Thursday near the border with Niger and fighting lasted nearly five hours.",
+        "It was one of the deadliest recent cross-border attacks by the Nigeria-based armed group."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a10a60e202689c5f3b3d823db0b88c5cceab405c069fa4d62f5c271744447533",
+      "translations": {
+        "zh-Hant": {
+          "title": "查德說,56名士兵在博科聖地的襲擊中被擊斃",
+          "summary_bullets": [
+            "至少56名查德士兵在查德湖地區被博科聖地戰士所襲擊而喪生,",
+            "軍方說,這次襲擊是星期四在與尼日接壤的邊界附近發生的,戰鬥持續了近5個小時.",
+            "這是以奈及利亞為基地的武裝團體最近最致命的跨界襲擊之一。"
+          ],
+          "source_hash": "a10a60e202689c5f3b3d823db0b88c5cceab405c069fa4d62f5c271744447533",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Chad says 56 soldiers killed in Boko Haram attack",
+          "summary_bullets": [
+            "At least 56 Chadian soldiers have been killed in an attack by Boko Haram fighters in the Lake Chad region, Chad’s army says.",
+            "The military said the attack happened on Thursday near the border with Niger and fighting lasted nearly five hours.",
+            "It was one of the deadliest recent cross-border attacks by the Nigeria-based armed group."
+          ],
+          "source_hash": "a10a60e202689c5f3b3d823db0b88c5cceab405c069fa4d62f5c271744447533",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 301,
+      "title": "China says US must ‘stop threatening Cuba’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T10:24:52Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "China says US must ‘stop threatening Cuba’",
+        "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+        "Beijing says any ‘use of force’ against the island nation could bring unpredictable consequences for the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China says US must ‘stop threatening Cuba’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0558d2dc4405111c669b8fd314a21da82124e780245faa81594ef15554b0a100",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國說,美國必須“停止威脅古巴”",
+          "summary_bullets": [
+            "中國說,美國必須“停止威脅古巴”",
+            "中國外交部譴責美國對古巴的威脅.",
+            "北京說,對島國使用任何 \" 武力 \" 都會給美國帶來無法預料的後果。"
+          ],
+          "source_hash": "0558d2dc4405111c669b8fd314a21da82124e780245faa81594ef15554b0a100",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China says US must ‘stop threatening Cuba’",
+          "summary_bullets": [
+            "China says US must ‘stop threatening Cuba’",
+            "China’s foreign ministry has condemned threats by the United States towards Cuba.",
+            "Beijing says any ‘use of force’ against the island nation could bring unpredictable consequences for the US."
+          ],
+          "source_hash": "0558d2dc4405111c669b8fd314a21da82124e780245faa81594ef15554b0a100",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.7,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 300,
+      "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+      "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T10:25:09Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Thousands of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, are demonstrating ahead of her promised return from exile in India on Monday.",
+        "The Awami League said late on Friday that Hasina, 79, will attempt to return to Bangladesh through a land border on Monday, possibly ending her more than two years in exile despite facing a death sentence in the country.",
+        "Hundreds of armed guards are also patrolling the Petrapole-Benapole border crossing, the busiest between Bangladesh and India, from where Hasina said she plans to enter the country."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2dce5cfd48d7bdb07b598d44991796ec7a71ae8594c0ee7271443ef840d34c41",
+      "translations": {
+        "zh-Hant": {
+          "title": "孟加拉數千人抗議推翻哈西娜總理,",
+          "summary_bullets": [
+            "數以千計的孟加拉國被推翻的總理謝赫·哈西娜(Sheikh Hasina)的支持者正在她承諾星期一從流亡印度回國之前舉行示威。",
+            "人民聯盟星期五下旬表示,79歲的哈西娜將試圖於星期一透過陸地邊界返回孟加拉國,儘管她在該國面臨死刑判決,但可能結束了她兩年多的流亡。",
+            "數百名武裝警衛也在佩特拉波勒-貝納波勒過境點巡邏,這是孟加拉國和印度之間最繁忙的過境點,Hasina說她計劃進入該國。"
+          ],
+          "source_hash": "2dce5cfd48d7bdb07b598d44991796ec7a71ae8594c0ee7271443ef840d34c41",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+          "summary_bullets": [
+            "Thousands of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, are demonstrating ahead of her promised return from exile in India on Monday.",
+            "The Awami League said late on Friday that Hasina, 79, will attempt to return to Bangladesh through a land border on Monday, possibly ending her more than two years in exile despite facing a death sentence in the country.",
+            "Hundreds of armed guards are also patrolling the Petrapole-Benapole border crossing, the busiest between Bangladesh and India, from where Hasina said she plans to enter the country."
+          ],
+          "source_hash": "2dce5cfd48d7bdb07b598d44991796ec7a71ae8594c0ee7271443ef840d34c41",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 299,
+      "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+      "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T10:31:39Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "World Bank",
+        "European Union",
+        "Russia",
+        "China"
+      ],
+      "summary_bullets": [
+        "Karashalan, Kazakhstan – The village elders remember when the Aral Sea was just a short walk away from their homes in this corner of southwestern Kazakhstan.",
+        "Last year, the Kazakh government announced the launch of the second restoration phase of the dam project in collaboration with the World Bank, according to local media reports.",
+        "It was then that the World Bank and Kazakh government committed to reconstruct the Kokaral Dam."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+          "url": "https://www.aljazeera.com/features/2026/12/26/the-fish-almost-disappeared-at-the-aral-seas-edge-a-fight-for-survival?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6f3402a63f92a35b249f7d827009fa967a0293ad5069478c7546fadbc7974b5e",
+      "translations": {
+        "zh-Hant": {
+          "title": "\" 魚幾乎消失 \" :在鹹海的邊緣,為生存而鬥爭",
+          "summary_bullets": [
+            "哈薩克卡拉沙蘭 — — 村長們記得,鹹海就在哈薩克西南部這個角落離家出走一陣子。",
+            "去年,哈薩克政府宣佈,根據當地媒體報道,將與世界銀行合作,啟動水壩專案的第二階段修復工作。",
+            "當時世界銀行和哈薩克政府承諾重建克卡拉爾大壩."
+          ],
+          "source_hash": "6f3402a63f92a35b249f7d827009fa967a0293ad5069478c7546fadbc7974b5e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
+          "summary_bullets": [
+            "Karashalan, Kazakhstan – The village elders remember when the Aral Sea was just a short walk away from their homes in this corner of southwestern Kazakhstan.",
+            "Last year, the Kazakh government announced the launch of the second restoration phase of the dam project in collaboration with the World Bank, according to local media reports.",
+            "It was then that the World Bank and Kazakh government committed to reconstruct the Kokaral Dam."
+          ],
+          "source_hash": "6f3402a63f92a35b249f7d827009fa967a0293ad5069478c7546fadbc7974b5e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 7.4,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 298,
+      "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+      "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T05:23:39Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "At least 14 people have been killed in a fire at a retirement home in southern Brazil, local officials have said.",
+        "The local government confirmed that 14 people had been killed, in a statement on social media.",
+        "The government of Santa Catarina pledged a forensic investigation, and said it was working \"quickly to give answers to families\", in the town of about 32,000, AFP reported."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cd290e3ab46a299d34422584df087c473f3f8dfb7347ea4077d8f8dcfae40065",
+      "translations": {
+        "zh-Hant": {
+          "title": "在巴西南部,至少有14名老人死於退休家庭火災",
+          "summary_bullets": [
+            "當地官員說,巴西南部一家養老院發生火災,至少14人被炸死.",
+            "當地政府在社交媒體上發表宣告,確認有14人被害.",
+            "Santa Catarina政府承諾進行法醫調查,並說它正在\"迅速為家庭提供答案\",在大約32,000個城鎮,AFP報道."
+          ],
+          "source_hash": "cd290e3ab46a299d34422584df087c473f3f8dfb7347ea4077d8f8dcfae40065",
+          "is_machine": true
+        },
+        "en": {
+          "title": "At least 14 elderly killed in retirement home fire in southern Brazil",
+          "summary_bullets": [
+            "At least 14 people have been killed in a fire at a retirement home in southern Brazil, local officials have said.",
+            "The local government confirmed that 14 people had been killed, in a statement on social media.",
+            "The government of Santa Catarina pledged a forensic investigation, and said it was working \"quickly to give answers to families\", in the town of about 32,000, AFP reported."
+          ],
+          "source_hash": "cd290e3ab46a299d34422584df087c473f3f8dfb7347ea4077d8f8dcfae40065",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
       }
     },
     {
@@ -1960,6 +3753,779 @@
       }
     },
     {
+      "id": 293,
+      "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+      "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T08:34:20Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "France",
+        "Emmanuel Macron"
+      ],
+      "summary_bullets": [
+        "Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
+        "Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.",
+        "Diplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1c06b0358ea8422658e90faf44e932b62f07614043452976d0f2543ec3f2dfe9",
+      "translations": {
+        "zh-Hant": {
+          "title": "軍隊說,博克聖地在尼日邊境附近殺死了56名查德士兵。",
+          "summary_bullets": [
+            "據該國軍隊稱,博科聖地組織最近對查德湖地區發動的跨界襲擊已造成56名查德士兵死亡並有100多人受傷。",
+            "其由軍方領導的政府說,它希望重點保護境內石油設施和其他安全利益.",
+            "查德於2024年結束與法國的軍事夥伴關係,此後兩國的外交關係已經改善,但最近兩國在修訂協定後有所改進。"
+          ],
+          "source_hash": "1c06b0358ea8422658e90faf44e932b62f07614043452976d0f2543ec3f2dfe9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "summary_bullets": [
+            "Boko Haram has killed 56 Chadian soldiers and injured more than 100 others in the militant group's latest cross-border attacks in the Lake Chad area, according to the country's army.",
+            "Its military-led government said it wanted to focus on protecting oil facilities and other security interests within its borders.",
+            "Diplomatic ties between the two countries had soured since Chad ended its military partnership with France in 2024, but recently saw some improvements after they revised their agreement."
+          ],
+          "source_hash": "1c06b0358ea8422658e90faf44e932b62f07614043452976d0f2543ec3f2dfe9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 292,
+      "title": "主管員工兩樣情　研究揭多數Z世代批AI反增工作難度",
+      "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T00:44:15Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "美國",
+        "英國",
+        "法國",
+        "德國",
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社記者侯姿瑩華盛頓25日專電）人工智慧（AI）工具使用越來越普及，一項全球研究顯示，儘管Z世代以精通科技聞名，但在使用AI的企業中，58%的Z世代第一線員工計劃離職；高達73%的Z世代表示，AI讓工作更困難，然而，逾9成主管卻認為AI讓員工工作更輕鬆。",
+        "AI熱潮來襲，人力資源與勞動力管理軟體公司UKG和Workplace Intelligence共同進行一項全球研究發現，在使用AI的企業中，58%的Z世代第一線員工計劃離職，主因是他們認為這項技術讓工作情況惡化，同時，86%認為雇主沒有正確使用AI。",
+        "美媒「國會山莊報」（The Hill）報導，Workplace Intelligence管理合夥人施瓦貝爾（Dan Schawbel）談及這份數據表示，「在所有世代中，我原本預期Z世代會全面擁抱職場中的AI」。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "主管員工兩樣情　研究揭多數Z世代批AI反增工作難度",
+          "url": "https://www.cna.com.tw/news/aopl/202612260010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5ff2b3e750362eaffe04f4b83f9dfb0057bf7aaf1d1e6511f8ecbef552aabf99",
+      "translations": {
+        "zh-Hant": {
+          "title": "主管員工兩樣情　研究揭多數Z世代批AI反增工作難度",
+          "summary_bullets": [
+            "（中央社記者侯姿瑩華盛頓25日專電）人工智慧（AI）工具使用越來越普及，一項全球研究顯示，儘管Z世代以精通科技聞名，但在使用AI的企業中，58%的Z世代第一線員工計劃離職；高達73%的Z世代表示，AI讓工作更困難，然而，逾9成主管卻認為AI讓員工工作更輕鬆。",
+            "AI熱潮來襲，人力資源與勞動力管理軟體公司UKG和Workplace Intelligence共同進行一項全球研究發現，在使用AI的企業中，58%的Z世代第一線員工計劃離職，主因是他們認為這項技術讓工作情況惡化，同時，86%認為僱主沒有正確使用AI。",
+            "美媒「國會山莊報」（The Hill）報導，Workplace Intelligence管理合夥人施瓦貝爾（Dan Schawbel）談及這份資料表示，「在所有世代中，我原本預期Z世代會全面擁抱職場中的AI」。"
+          ],
+          "source_hash": "5ff2b3e750362eaffe04f4b83f9dfb0057bf7aaf1d1e6511f8ecbef552aabf99",
+          "is_machine": true
+        },
+        "en": {
+          "title": "It's the same for the supervisor, and the study reveals that most of the Z generation's A.I. is making it difficult.",
+          "summary_bullets": [
+            "The use of the AI tool is becoming more widespread, with a global study showing that, despite the fact that Z was known for its scientific know-how, 58 per cent of Z generation first-line employees in businesses using AI were scheduled to leave; As many as 73 per cent of the Z generation indicated that AI made work more difficult, yet over 90 per cent of managers believed that AI made work easier for staff.",
+            "In the wake of the AI boom, a global study conducted by Human Resources, together with the Labour Management Software, UKG and Worldplace Industries, found that 58 per cent of the Z generation first-line employees in businesses using AI were scheduled to leave their jobs because they believed that the technology had worsened the job situation, while 86 per cent believed that the employer had not used AI correctly.",
+            "According to The Hill of the United States, the managing partner of the WorldInteligence, Dan Schawbel, spoke of the data as saying, \"In all generations, I had expected the Z generation to embrace AI fully in the workplace.\""
+          ],
+          "source_hash": "5ff2b3e750362eaffe04f4b83f9dfb0057bf7aaf1d1e6511f8ecbef552aabf99",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 291,
+      "title": "川普耶誕發文宣揚治安政績　淡化期中選舉慘敗",
+      "url": "https://www.cna.com.tw/news/aopl/202612260012.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T01:10:20Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "「國會山莊報」（The Hill）報導，川普在「真實社群」（Truth Social）發文寫道：「祝大家耶誕快樂，除了那些無緣無故搶劫、謀殺並殺害無辜民眾的人，他們在某種程度上大腦混亂、神智不清又有病。",
+        "川普痛批紐約、芝加哥及洛杉磯等民主黨執政城市，聲稱政府可以「迅速、有效且輕鬆地解決」任何犯罪問題，並舉華府的行動為例。",
+        "川普將犯罪率下降歸功於政府的邊境封閉政策，聲稱這讓「變態和野蠻人」離開，否則就得面臨被驅逐的風險。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260012.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普耶誕發文宣揚治安政績　淡化期中選舉慘敗",
+          "url": "https://www.cna.com.tw/news/aopl/202612260012.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dd3ac8309a6dabc5279cfc8c6d210646ef3b64d550d07cba15851022c2c943ed",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普耶誕發文宣揚治安政績　淡化期中選舉慘敗",
+          "summary_bullets": [
+            "「國會山莊報」（The Hill）報導，川普在「真實社群」（Truth Social）發文寫道：「祝大家耶誕快樂，除了那些無緣無故搶劫、謀殺並殺害無辜民眾的人，他們在某種程度上大腦混亂、神智不清又有病。",
+            "川普痛批紐約、芝加哥及洛杉磯等民主黨執政城市，聲稱政府可以「迅速、有效且輕鬆地解決」任何犯罪問題，並舉華府的行動為例。",
+            "川普將犯罪率下降歸功於政府的邊境封閉政策，聲稱這讓「變態和野蠻人」離開，否則就得面臨被驅逐的風險。"
+          ],
+          "source_hash": "dd3ac8309a6dabc5279cfc8c6d210646ef3b64d550d07cba15851022c2c943ed",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Trumpy's post is a story about the security performance of the mid-term election, which was a bad one.",
+          "summary_bullets": [
+            "According to The Hill, Trump wrote in his \"Truth Social\" post, \"Happy Christmas, except for those who rob, murder and kill innocent people for no reason, who are in some way confused, demented and ill.\"",
+            "Trump, apprehensive for the ruling cities of New York, Chicago and Los Angeles, claims that the government can “promptly, effectively and easily solve” any crime, citing as an example the actions of Washington.",
+            "Trump attributed the decline in crime rates to the Government's policy of border closures, claiming that it allowed the “pathists and savages” to leave, or risk deportation."
+          ],
+          "source_hash": "dd3ac8309a6dabc5279cfc8c6d210646ef3b64d550d07cba15851022c2c943ed",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 290,
+      "title": "美國軍事干預疑慮升高　千里達及托巴哥撤駐古巴外交人員",
+      "url": "https://www.cna.com.tw/news/aopl/202612260013.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T01:13:22Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "美國",
+        "Amery Browne"
+      ],
+      "summary_bullets": [
+        "（中央社千里達西班牙港25日綜合外電報導）千里達及托巴哥政府表示，隨著外界對美國可能對古巴採取軍事干預的憂慮升高，政府將撤回駐哈瓦那的外交人員。",
+        "千里達及托巴哥總理波薩德-比塞薩（Kamla Persad-Bissessar）一直是美國川普政府的堅定支持者。",
+        "千里達及托巴哥前外交部長、現為主要反對黨參議員的布朗（Dr. Amery Browne）博士表示，撤回駐古巴外交人員的決定，反映出政府全面放棄在加勒比海地區的和平與外交事務上，扮演任何有意義或正面的角色。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260013.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國軍事干預疑慮升高　千里達及托巴哥撤駐古巴外交人員",
+          "url": "https://www.cna.com.tw/news/aopl/202612260013.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "970b0bbd510b619e6f6a1c7f451cb97f420364a1d5f63571c615f9a579b5a0c0",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國軍事幹預疑慮升高　千里達及託巴哥撤駐古巴外交人員",
+          "summary_bullets": [
+            "（中央社千里達西班牙港25日綜合外電報導）千里達及託巴哥政府表示，隨著外界對美國可能對古巴採取軍事幹預的憂慮升高，政府將撤回駐哈瓦那的外交人員。",
+            "千里達及託巴哥總理波薩德-比塞薩（Kamla Persad-Bissessar）一直是美國川普政府的堅定支持者。",
+            "千里達及託巴哥前外交部長、現為主要反對黨參議員的布朗（Dr. Amery Browne）博士表示，撤回駐古巴外交人員的決定，反映出政府全面放棄在加勒比海地區的和平與外交事務上，扮演任何有意義或正面的角色。"
+          ],
+          "source_hash": "970b0bbd510b619e6f6a1c7f451cb97f420364a1d5f63571c615f9a579b5a0c0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The United States military intervention raised doubts that Trinidad and Tobago would withdraw its diplomatic personnel from Cuba.",
+          "summary_bullets": [
+            "The Government of Trinidad and Tobago has indicated that it will withdraw its diplomatic personnel in Havana, as outside concerns about possible military intervention by the United States against Cuba have increased.",
+            "The Prime Minister of Trinidad and Tobago, Kamla Persad-Bissesar, has been a strong supporter of the Government of the United States of America.",
+            "Dr. Brown, former Minister for Foreign Affairs of Trinidad and Tobago and currently the main opposition senator, is a member of the opposition. Dr. Amery Browne said that the decision to withdraw diplomatic personnel from Cuba reflected the Government ' s total abandonment of any meaningful or positive role in peace and foreign affairs in the Caribbean."
+          ],
+          "source_hash": "970b0bbd510b619e6f6a1c7f451cb97f420364a1d5f63571c615f9a579b5a0c0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 289,
+      "title": "芬蘭稱擊落物很可能是俄巡弋飛彈　再傳俄軍機侵領空",
+      "url": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T01:29:26Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "European Commission",
+        "英國",
+        "NATO",
+        "法國",
+        "德國"
+      ],
+      "summary_bullets": [
+        "芬蘭稱擊落物很可能是俄巡弋飛彈 再傳俄軍機侵領空",
+        "芬蘭外交部長瓦爾托寧（Elina Valtonen）表示已召見俄羅斯大使，要求俄方就23日這起嚴重且不尋常的侵犯芬蘭領空事件提出說明。",
+        "德國外交部長瓦德福（Johann Wadephul）在社群媒體表示，芬蘭與北約「保持警戒，隨時準備應對」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "芬蘭稱擊落物很可能是俄巡弋飛彈　再傳俄軍機侵領空",
+          "url": "https://www.cna.com.tw/news/aopl/202612260015.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8181a63733cfa8806f1bf12b6e0e33cd341a704e8c77c8110b6ecdf1377a9470",
+      "translations": {
+        "zh-Hant": {
+          "title": "芬蘭稱擊落物很可能是俄巡弋飛彈　再傳俄軍機侵領空",
+          "summary_bullets": [
+            "芬蘭稱擊落物很可能是俄巡弋飛彈 再傳俄軍機侵領空",
+            "芬蘭外交部長瓦爾託寧（Elina Valtonen）表示已召見俄羅斯大使，要求俄方就23日這起嚴重且不尋常的侵犯芬蘭領空事件提出說明。",
+            "德國外交部長瓦德福（Johann Wadephul）在社群媒體表示，芬蘭與北約「保持警戒，隨時準備應對」。"
+          ],
+          "source_hash": "8181a63733cfa8806f1bf12b6e0e33cd341a704e8c77c8110b6ecdf1377a9470",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Finland claims that the shot down was probably a Russian patrol missile, and that the Russian aircraft violated our airspace.",
+          "summary_bullets": [
+            "Finland claims that the shot down was probably a Russian patrol missile, and that the Russian aircraft violated our airspace.",
+            "The Minister for Foreign Affairs of Finland, Elina Valtonen, indicated that he had summoned the Russian Ambassador to ask the Russian side to provide clarification on the serious and unusual violation of Finnish airspace on 23 March.",
+            "In social media, German Foreign Minister Johann Wadephul said that Finland and NATO \"are on alert and ready to respond.\""
+          ],
+          "source_hash": "8181a63733cfa8806f1bf12b6e0e33cd341a704e8c77c8110b6ecdf1377a9470",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 288,
+      "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+      "url": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T02:39:44Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社基輔26日綜合外電報導）烏克蘭當局表示，25日晚間，為期2天的耶誕節停火結束1個多小時後，俄羅斯就向烏克蘭首都基輔發射彈道飛彈，25日深夜至26日凌晨當地傳出多次爆炸聲。",
+        "這項由美國斡旋的停火協議，是俄烏雙方在假期期間安排的3次為期兩天停火中的首次，另兩次預定於跨年夜及明年1月7日東正教耶誕節期間實施。",
+        "基輔及其盟友曾呼籲「全面、持續停火」，但莫斯科拒絕延長協議。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+          "url": "https://www.cna.com.tw/news/aopl/202612260023.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d8680d7e4adea102e4e97abbfdde12ba30a947a3707d16b4f249b1a2d04ac101",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄烏耶誕停火結束逾1小時後　俄羅斯發射飛彈攻擊基輔",
+          "summary_bullets": [
+            "（中央社基輔26日綜合外電報導）烏克蘭當局表示，25日晚間，為期2天的耶誕節停火結束1個多小時後，俄羅斯就向烏克蘭首都基輔發射彈道飛彈，25日深夜至26日凌晨當地傳出多次爆炸聲。",
+            "這項由美國斡旋的停火協議，是俄烏雙方在假期期間安排的3次為期兩天停火中的首次，另兩次預定於跨年夜及明年1月7日東正教耶誕節期間實施。",
+            "基輔及其盟友曾呼籲「全面、持續停火」，但莫斯科拒絕延長協議。"
+          ],
+          "source_hash": "d8680d7e4adea102e4e97abbfdde12ba30a947a3707d16b4f249b1a2d04ac101",
+          "is_machine": false
+        },
+        "en": {
+          "title": "More than an hour after the end of the Soviet ceasefire, Russia launched a missile attack on Kiev.",
+          "summary_bullets": [
+            "According to the authorities of Ukraine, more than one hour after the end of the two-day Christmas ceasefire in the evening of 25 days, Russian ballistic missiles were fired at the capital of Ukraine, Kiev, and a number of explosions were heard on the ground between the night of 25 and the morning of 26 days.",
+            "This ceasefire, brokered by the United States, was the first of three two-day ceasefires arranged by the Russian and Russian sides during the holiday period, and the other two are scheduled for the New Year's Eve and the Orthodox Christmas Festival on 7 January next year.",
+            "Kyiv and its allies have called for a “full and sustained ceasefire” but Moscow has refused to extend the agreement."
+          ],
+          "source_hash": "d8680d7e4adea102e4e97abbfdde12ba30a947a3707d16b4f249b1a2d04ac101",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 286,
+      "title": "美海軍軍艦耶誕現蹤古巴外海　軍事打擊疑慮升溫",
+      "url": "https://www.cna.com.tw/news/aopl/202612260047.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T04:14:36Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "船隻追蹤數據顯示，這艘美國軍艦當時正從福倫丹號（MS Volendam）郵輪旁邊駛過，影片正是從這艘郵輪上拍攝的。",
+        "這艘軍艦現蹤之際，華府與哈瓦那之間的緊張關係持續升高，有關美國可能發動攻擊的傳聞，讓古巴民眾在耶誕節前夕感到不安。",
+        "古巴政府則以更新防禦計畫、加強軍事準備，以因應美國可能的攻擊。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260047.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美海軍軍艦耶誕現蹤古巴外海　軍事打擊疑慮升溫",
+          "url": "https://www.cna.com.tw/news/aopl/202612260047.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8c7c2f2f4536063d65e6fcb3c71961e4b701bbe692a884680d35de6cb763a5cd",
+      "translations": {
+        "zh-Hant": {
+          "title": "美海軍軍艦耶誕現蹤古巴外海　軍事打擊疑慮升溫",
+          "summary_bullets": [
+            "船隻追蹤資料顯示，這艘美國軍艦當時正從福倫丹號（MS Volendam）郵輪旁邊駛過，影片正是從這艘郵輪上拍攝的。",
+            "這艘軍艦現蹤之際，華府與哈瓦那之間的緊張關係持續升高，有關美國可能發動攻擊的傳聞，讓古巴民眾在耶誕節前夕感到不安。",
+            "古巴政府則以更新防禦計畫、加強軍事準備，以因應美國可能的攻擊。"
+          ],
+          "source_hash": "8c7c2f2f4536063d65e6fcb3c71961e4b701bbe692a884680d35de6cb763a5cd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "United States naval ships are out of Cuba.",
+          "summary_bullets": [
+            "The vessel tracking data show that the United States warship was passing by the cruise ship MS Volendam, from which the film was taken.",
+            "As the warship is present, tensions between Washington and Havana continue to rise, and rumours of possible attacks by the United States have disturbed the Cuban population on the eve of Christmas.",
+            "For its part, the Cuban Government has updated its defence plan and strengthened its military preparedness in response to possible attacks by the United States."
+          ],
+          "source_hash": "8c7c2f2f4536063d65e6fcb3c71961e4b701bbe692a884680d35de6cb763a5cd",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 284,
+      "title": "US warship spotted off Cuban coast as fears of strike grow",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T02:38:16Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "A United States Navy ship has been spotted off the coast of Cuba, as tensions between the US and the embattled island nation continue to mount.",
+        "On Thursday, Trinidad and Tobago announced it was pulling its diplomatic personnel out of Cuba as concerns about a US strike mounted.",
+        "US President Donald Trump said on Thursday that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "078b510f8a5273f89b64a477649122768b6a891d227952d89b4127a2adc5f8f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國軍艦在古巴海岸外發現 害怕攻擊的恐懼感不斷增長",
+          "summary_bullets": [
+            "隨著美國和受困島嶼國家之間的緊張關係繼續加劇,在古巴海岸外發現了一艘美國海軍艦隻。",
+            "千里達及托巴哥星期四宣佈,由於美國發動襲擊,該國正在將其外交人員撤出古巴。",
+            "美國總統唐納德·特朗普星期四表示,他會在“下幾周”決定是否有必要對古巴發動軍事行動,同時堅持以共產主義為首的島嶼不能有任何威脅美國的進攻性武器."
+          ],
+          "source_hash": "078b510f8a5273f89b64a477649122768b6a891d227952d89b4127a2adc5f8f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US warship spotted off Cuban coast as fears of strike grow",
+          "summary_bullets": [
+            "A United States Navy ship has been spotted off the coast of Cuba, as tensions between the US and the embattled island nation continue to mount.",
+            "On Thursday, Trinidad and Tobago announced it was pulling its diplomatic personnel out of Cuba as concerns about a US strike mounted.",
+            "US President Donald Trump said on Thursday that he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary, while insisting the communist-led island cannot have any offensive weapons that threaten the US."
+          ],
+          "source_hash": "078b510f8a5273f89b64a477649122768b6a891d227952d89b4127a2adc5f8f6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.018
+      }
+    },
+    {
       "id": 282,
       "title": "17 dead in Ecuador after El Nino-linked floods and landslides",
       "url": "https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss",
@@ -2163,6 +4729,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.05
+      }
+    },
+    {
+      "id": 280,
+      "title": "MahamaCares: After US aid cuts, Ghana looks within",
+      "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T03:54:11Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "United States",
+        "John Mahama",
+        "Barack Obama",
+        "Aurum Institute",
+        "United Kingdom"
+      ],
+      "summary_bullets": [
+        "Accra, Ghana – Reverend John Azumah feared the worst when he heard the news that the United States was cutting aid.",
+        "Azumah was unsure whether the medicine supplied to the government with USAID support would still be available when he and the children made their routine trip to the hospital.",
+        "“No sooner had we prayed than the president of Ghana announced that the minister of finance should get some funding,” Azumah said on a recent weekday, sitting in front of the storied orphanage building painted in shades of blue like a giant cloud."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "MahamaCares: After US aid cuts, Ghana looks within",
+          "url": "https://www.aljazeera.com/news/2026/12/26/mahamacares-after-us-aid-cuts-ghana-looks-within?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "07d385d03fb482c9fa686eca279dbf9a91c483960a1c63383a4838dcaad55dc2",
+      "translations": {
+        "zh-Hant": {
+          "title": "馬哈馬卡雷斯:美國削減援助後,迦納將目光投向國內。",
+          "summary_bullets": [
+            "迦納阿克拉 – 約翰·阿祖馬牧師聽到美國削減援助的訊息後,最擔心的是.",
+            "Azumah不確定在美援署支助下向政府提供的藥品在他和孩子們到醫院進行例行旅行時是否仍然可用。",
+            "Azumah在最近一個工作日裡說, “我們祈禱之前,迦納總統就宣佈財政部長應該獲得一些資金,”Azumah坐在像巨雲一樣被塗成藍色的遮陽的孤兒院大樓前。"
+          ],
+          "source_hash": "07d385d03fb482c9fa686eca279dbf9a91c483960a1c63383a4838dcaad55dc2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "MahamaCares: After US aid cuts, Ghana looks within",
+          "summary_bullets": [
+            "Accra, Ghana – Reverend John Azumah feared the worst when he heard the news that the United States was cutting aid.",
+            "Azumah was unsure whether the medicine supplied to the government with USAID support would still be available when he and the children made their routine trip to the hospital.",
+            "“No sooner had we prayed than the president of Ghana announced that the minister of finance should get some funding,” Azumah said on a recent weekday, sitting in front of the storied orphanage building painted in shades of blue like a giant cloud."
+          ],
+          "source_hash": "07d385d03fb482c9fa686eca279dbf9a91c483960a1c63383a4838dcaad55dc2",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.018
       }
     },
     {
@@ -2793,6 +5458,209 @@
       }
     },
     {
+      "id": 273,
+      "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T20:18:38Z",
+      "fetched_at": "2026-12-25T23:58:24.700313Z",
+      "updated_at": "2026-12-25T23:58:24.700313Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+        "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities, but residents in Kyiv say they remain wary as the ceasefire is due to end.",
+        "Along the front line, reported violations and civilian injuries underline the uncertainty."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T23:58:24.700313Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/ukrainians-fear-renewed-attacks-as-christmas-ceasefire-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T23:58:24.700313Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c2011b89728e6b9b73650b6da51b34ddc5df9ed4ce0ce0037d6ad78c04ee2838",
+      "translations": {
+        "zh-Hant": {
+          "title": "烏克蘭人擔心聖誕節停火結束後會再次遭到襲擊",
+          "summary_bullets": [
+            "烏克蘭人擔心聖誕節停火結束後會再次遭到襲擊",
+            "但基輔居民表示, 停火即將結束,",
+            "在前線,據報發生的侵犯事件和平民受傷事件突出表明了不確定性。"
+          ],
+          "source_hash": "c2011b89728e6b9b73650b6da51b34ddc5df9ed4ce0ce0037d6ad78c04ee2838",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+          "summary_bullets": [
+            "Ukrainians fear renewed attacks as Christmas ceasefire ends",
+            "Christmas brought a brief US-brokered pause in fighting in Ukraine’s major cities, but residents in Kyiv say they remain wary as the ceasefire is due to end.",
+            "Along the front line, reported violations and civilian injuries underline the uncertainty."
+          ],
+          "source_hash": "c2011b89728e6b9b73650b6da51b34ddc5df9ed4ce0ce0037d6ad78c04ee2838",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.013
+      }
+    },
+    {
+      "id": 272,
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T22:13:39Z",
+      "fetched_at": "2026-12-25T23:58:24.700313Z",
+      "updated_at": "2026-12-25T23:58:24.700313Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "基礎設施"
+      ],
+      "entities": [
+        "Iran",
+        "Donald Trump",
+        "Google",
+        "Microsoft",
+        "Oracle",
+        "Israel",
+        "Nvidia",
+        "Saudi Arabia",
+        "Amazon",
+        "France"
+      ],
+      "summary_bullets": [
+        "Iran’s Islamic Revolutionary Guard Corps (IRGC) has warned US officials that renewed military action in the new year could trigger retaliation against the country’s artificial intelligence (AI) infrastructure.",
+        "In an address directed at the US public on Friday, the IRGC’s spokesman, Hossein Mohebbi, warned that air strikes on the country could have disastrous consequences for the US’s AI investments in the region.",
+        "Although deterrence has had a limited effect on the outcome of the war, AI has become increasingly central to the US economy and offers Iran a clear, fixed target to strike, one that requires uninterrupted power, cooling and a host of communications infrastructure."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T23:58:24.700313Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T23:58:24.700313Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IL",
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b2baae84e081f741955f7219735548d0849b7be984f4ef345b2493e08b898247",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊朗威脅美國AI基礎設施 如果戰爭恢復。關乎什麼?",
+          "summary_bullets": [
+            "伊朗伊斯蘭革命衛隊(IRGC)警告美國官員,在新年重新採取軍事行動可能會引發對該國人工智慧基礎設施的報復.",
+            "伊斯蘭革命衛隊發言人Hossein Mohebbi星期五針對美國公眾發表的講話警告說,空襲該國可能對美國對該地區的AI投資產生災難性後果。",
+            "雖然威懾對戰爭結果的影響有限,但AI已日益成為美國經濟的核心,為伊朗提供了明確,固定的打擊目標,需要不間斷的動力,冷卻和大量通訊基礎設施."
+          ],
+          "source_hash": "b2baae84e081f741955f7219735548d0849b7be984f4ef345b2493e08b898247",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+          "summary_bullets": [
+            "Iran’s Islamic Revolutionary Guard Corps (IRGC) has warned US officials that renewed military action in the new year could trigger retaliation against the country’s artificial intelligence (AI) infrastructure.",
+            "In an address directed at the US public on Friday, the IRGC’s spokesman, Hossein Mohebbi, warned that air strikes on the country could have disastrous consequences for the US’s AI investments in the region.",
+            "Although deterrence has had a limited effect on the outcome of the war, AI has become increasingly central to the US economy and offers Iran a clear, fixed target to strike, one that requires uninterrupted power, cooling and a host of communications infrastructure."
+          ],
+          "source_hash": "b2baae84e081f741955f7219735548d0849b7be984f4ef345b2493e08b898247",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.013
+      }
+    },
+    {
       "id": 271,
       "title": "Brazil swelters on Christmas Day as Rio hits its highest heat alert",
       "url": "https://www.aljazeera.com/news/2026/12/25/brazil-swelters-on-christmas-day-as-rio-hits-its-highest-heat-alert?traffic_source=rss",
@@ -2891,6 +5759,104 @@
         "convergence": 0.0,
         "velocity": 6.3,
         "recency": 0.02
+      }
+    },
+    {
+      "id": 270,
+      "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T23:21:36Z",
+      "fetched_at": "2026-12-25T23:58:24.700313Z",
+      "updated_at": "2026-12-25T23:58:24.700313Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Alexander Stubb"
+      ],
+      "summary_bullets": [
+        "Russia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.",
+        "Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.",
+        "Earlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T23:58:24.700313Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T23:58:24.700313Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "100f9e03dc355879d3cc005245ebda39a8b114d63072f445fc240a78a0b95317",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯在聖誕節停火期滿後向基輔發射導彈攻擊",
+          "summary_bullets": [
+            "烏克蘭當局說,在他們之間為期兩天的聖誕節停火於星期五晚上到期後,俄羅斯向烏克蘭發射了一枚彈道導彈。",
+            "在停戰期滿前不久,芬蘭國防部表示,一架俄羅斯軍用飛機涉嫌侵犯該國領空.",
+            "星期五早些時候,芬蘭總統亞歷山大·斯圖布說,一個極有可能是俄羅斯導彈的無人駕駛飛行器在12月23日侵犯芬蘭領空後被擊落。"
+          ],
+          "source_hash": "100f9e03dc355879d3cc005245ebda39a8b114d63072f445fc240a78a0b95317",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+          "summary_bullets": [
+            "Russia launched a ballistic missile attack on Ukraine a little over an hour after a two-day Christmas ceasefire between them expired on Friday night, Ukrainian authorities said.",
+            "Shortly before the truce expired, the Finnish defence ministry said a Russian military aircraft was suspected of violating the country's airspace.",
+            "Earlier on Friday, Finnish President Alexander Stubb said an unmanned flying object that was most likely a Russian missile had been shot down after violating his country's airspace on 23 December."
+          ],
+          "source_hash": "100f9e03dc355879d3cc005245ebda39a8b114d63072f445fc240a78a0b95317",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.013
       }
     },
     {
@@ -6811,6 +9777,105 @@
       }
     },
     {
+      "id": 231,
+      "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+      "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T11:32:57Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Gaza",
+        "United States",
+        "Israel",
+        "West Bank"
+      ],
+      "summary_bullets": [
+        "Palestinian Christians have gathered at the Holy Family Church – Gaza City’s only Catholic parish – as they mark their fourth Christmas under Israeli attacks, destruction and displacement.",
+        "Despite a United States-brokered ceasefire that has been in place for more than a year, near-daily Israeli attacks continue to kill and wound Palestinians, while the majority of the Strip still bears the scars of the ongoing genocide.",
+        "“This church is not only a church where Palestinian Christians celebrate Christmas or pray, but it’s also a refuge for at least 300 Christians who were not able to go back to their houses despite the ceasefire,” she said."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+          "url": "https://www.aljazeera.com/news/2026/12/25/we-pray-to-stop-war-gazas-christians-mark-christmas-amid-uncertainty?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "043c6c28ddd87645c5a840a09609cc46b6d143dfd8edcb76f9bd456093ceb449",
+      "translations": {
+        "zh-Hant": {
+          "title": "「我們祈禱停止戰爭」:加沙基督徒在不確定的情況下過聖誕節。",
+          "summary_bullets": [
+            "巴勒斯坦基督徒聚集在加沙城唯一的天主教教區神聖家庭教堂,",
+            "儘管美國調停停火已經實施一年多,但以色列幾乎每天的襲擊繼續造成巴勒斯坦人傷亡,而加沙地帶的大部分地區仍然留下了正在進行的種族滅絕的傷痕。",
+            "這座教堂不僅是巴勒斯坦基督徒慶祝聖誕節或祈禱的教堂, 也是至少300名基督徒的避難所,"
+          ],
+          "source_hash": "043c6c28ddd87645c5a840a09609cc46b6d143dfd8edcb76f9bd456093ceb449",
+          "is_machine": true
+        },
+        "en": {
+          "title": "‘We pray to stop war’: Gaza’s Christians mark Christmas amid uncertainty",
+          "summary_bullets": [
+            "Palestinian Christians have gathered at the Holy Family Church – Gaza City’s only Catholic parish – as they mark their fourth Christmas under Israeli attacks, destruction and displacement.",
+            "Despite a United States-brokered ceasefire that has been in place for more than a year, near-daily Israeli attacks continue to kill and wound Palestinians, while the majority of the Strip still bears the scars of the ongoing genocide.",
+            "“This church is not only a church where Palestinian Christians celebrate Christmas or pray, but it’s also a refuge for at least 300 Christians who were not able to go back to their houses despite the ceasefire,” she said."
+          ],
+          "source_hash": "043c6c28ddd87645c5a840a09609cc46b6d143dfd8edcb76f9bd456093ceb449",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.008
+      }
+    },
+    {
       "id": 230,
       "title": "Gaza’s widows: Between motherhood, trauma and endless responsibilities",
       "url": "https://www.aljazeera.com/features/2026/12/25/gazas-widows-between-motherhood-trauma-and-endless-responsibilities?traffic_source=rss",
@@ -7015,6 +10080,104 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 228,
+      "title": "Russia says ceasefire holding as both sides report thousands of violations",
+      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-25T13:23:27Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelenskyy"
+      ],
+      "summary_bullets": [
+        "Attacks between Russia and Ukraine have caused casualties on both sides, yet Moscow says a Christmas ceasefire is still holding despite violations.",
+        "The Ukrainian military’s General Staff reported 101 combat clashes over 24 hours and said Russian forces also deployed 4,033 kamikaze drones and conducted 655 shelling attacks against Ukrainian positions and settlements.",
+        "Ukrainian President Volodymyr Zelenskyy had yet to comment publicly on the ceasefire on Friday."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia says ceasefire holding as both sides report thousands of violations",
+          "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "593f5bb3f4a3e673fdc00874fd989611f41c64b7a9d6abac42d81ce68f2b2281",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄國說,雙方都報告有數千起違反停火事件,",
+          "summary_bullets": [
+            "俄羅斯和烏克蘭之間的襲擊給雙方造成了傷亡,然而莫斯科說,儘管存在違反停火的情況,但聖誕節停火仍然在維持之中.",
+            "烏克蘭軍方總參謀部報道了超過24小時的101場戰鬥衝突,並稱俄軍還部署了4,033架kamikaze無人機,並對烏克蘭陣地和定居點進行了655次炮擊襲擊.",
+            "烏克蘭總統沃洛季米爾·澤連斯基尚未在星期五公開評論停火。"
+          ],
+          "source_hash": "593f5bb3f4a3e673fdc00874fd989611f41c64b7a9d6abac42d81ce68f2b2281",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia says ceasefire holding as both sides report thousands of violations",
+          "summary_bullets": [
+            "Attacks between Russia and Ukraine have caused casualties on both sides, yet Moscow says a Christmas ceasefire is still holding despite violations.",
+            "The Ukrainian military’s General Staff reported 101 combat clashes over 24 hours and said Russian forces also deployed 4,033 kamikaze drones and conducted 655 shelling attacks against Ukrainian positions and settlements.",
+            "Ukrainian President Volodymyr Zelenskyy had yet to comment publicly on the ceasefire on Friday."
+          ],
+          "source_hash": "593f5bb3f4a3e673fdc00874fd989611f41c64b7a9d6abac42d81ce68f2b2281",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.008
       }
     },
     {
@@ -7323,6 +10486,112 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 224,
+      "title": "China warns of global economic chaos over US chip law",
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-25T14:01:20Z",
+      "fetched_at": "2026-12-25T14:42:38.414265Z",
+      "updated_at": "2026-12-25T14:42:38.414265Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "China",
+        "Nvidia",
+        "Beijing",
+        "Taiwan",
+        "Tufts University",
+        "European Union",
+        "Japan",
+        "ASML"
+      ],
+      "summary_bullets": [
+        "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+        "Late on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.",
+        "The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China warns of global economic chaos over US chip law",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-25T14:42:38.414265Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "JP",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T08:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "be46018a40a852233d5e54f85533266927b24bede79baead0955e613015cb0e7",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國警告美國晶片法引發全球經濟混亂",
+          "summary_bullets": [
+            "中國警告說,美國對晶片出口的新控制如果成為法律,將導致\"國際供應鏈的巨大幹擾和混亂\".",
+            "星期四晚些時候,特朗普總統在國會於本週早些時候透過立法後表示\"我會簽署\".",
+            "中國宣告中所用語言的強度令人懷疑,世界兩個最大經濟體本週早些時候宣佈的貿易戰爭休戰延期."
+          ],
+          "source_hash": "be46018a40a852233d5e54f85533266927b24bede79baead0955e613015cb0e7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China warns of global economic chaos over US chip law",
+          "summary_bullets": [
+            "China has warned that new US controls on chip exports will lead to \"massive disruption and chaos in international supply chains\" if they become law.",
+            "Late on Thursday, President Trump said \"I'll sign it\" after Congress passed the legislation earlier in the week.",
+            "The strength of the language used in the Chinese statement calls into question the extension to the trade war truce that the world's two biggest economies announced earlier this week."
+          ],
+          "source_hash": "be46018a40a852233d5e54f85533266927b24bede79baead0955e613015cb0e7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.008
       }
     },
     {
