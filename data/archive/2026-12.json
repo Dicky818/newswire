@@ -1,7 +1,843 @@
 {
   "month": "2026-12",
-  "total": 320,
+  "total": 362,
   "items": [
+    {
+      "id": 408,
+      "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+      "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T14:00:47Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Rail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.",
+        "National Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.",
+        "The problems have been caused by a mixture of staffing shortages, engineering works and industrial action."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2894f675b4404a7411d9a5b8132de5a7c5bfa7dfbc74e113831d451c5a7f88e3",
+      "translations": {
+        "zh-Hant": {
+          "title": "英國部分地區的鐵路乘客敦促不要因為中斷和\"極其繁忙\"的服務而出行.",
+          "summary_bullets": [
+            "鐵路旅客被要求在週日不要去英格蘭北部旅行,預計會有\"嚴重干擾\".",
+            "國家鐵路和倫敦東北鐵路(LNER)已釋出警告,警告該地區和進入蘇格蘭的線路\"極其繁忙\"的服務.",
+            "造成這些問題的原因包括人員短缺、工程和工業行動等。"
+          ],
+          "source_hash": "2894f675b4404a7411d9a5b8132de5a7c5bfa7dfbc74e113831d451c5a7f88e3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "summary_bullets": [
+            "Rail passengers have been asked not to travel in northern England on Sunday with \"severe disruption\" expected.",
+            "National Rail and London North Eastern Railway (LNER) have issued advisories warning of \"extremely busy\" services in the region and routes into Scotland.",
+            "The problems have been caused by a mixture of staffing shortages, engineering works and industrial action."
+          ],
+          "source_hash": "2894f675b4404a7411d9a5b8132de5a7c5bfa7dfbc74e113831d451c5a7f88e3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.097
+      }
+    },
+    {
+      "id": 405,
+      "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+      "url": "https://www.cna.com.tw/news/aopl/202612270117.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T08:40:00Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "一名前來觀光的大學"
+      ],
+      "summary_bullets": [
+        "（中央社東京27日綜合外電報導）日本北海道今天有25個地點觀測到12月觀測史上最低氣溫，其中陸別町測得攝氏零下32.1度。",
+        "到訪的遊客表示，「與其說寒冷，感覺到的是疼痛。",
+        "日本放送協會（NHK）報導，日本氣象廳表示，強烈寒流今天上午流入北海道上空，受到寒流影響，氣溫驟降。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270117.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+          "url": "https://www.cna.com.tw/news/aopl/202612270117.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b4bf54f1834be65b00745ca9d0ca7de9615b3ac064d5f450e7285f79d815865d",
+      "translations": {
+        "zh-Hant": {
+          "title": "北海道陸別町下探-32度　遊客鼻毛凍得硬邦邦",
+          "summary_bullets": [
+            "（中央社東京27日綜合外電報導）日本北海道今天有25個地點觀測到12月觀測史上最低氣溫，其中陸別町測得攝氏零下32.1度。",
+            "到訪的遊客表示，「與其說寒冷，感覺到的是疼痛。",
+            "日本放送協會（NHK）報導，日本氣象廳表示，強烈寒流今天上午流入北海道上空，受到寒流影響，氣溫驟降。"
+          ],
+          "source_hash": "b4bf54f1834be65b00745ca9d0ca7de9615b3ac064d5f450e7285f79d815865d",
+          "is_machine": false
+        },
+        "en": {
+          "title": "North Sea Road, submissive, 32 degrees. Tourists' noses are freezing.",
+          "summary_bullets": [
+            "Today, Hokkaido, Japan, has observed the lowest temperature in December, with 32.1 degrees Celsius measured in Lubechi.",
+            "The visitors said, “Not so cold as to feel pain.",
+            "According to the Japan Senders Association (NHK), the Japan Meteorological Agency indicated that the strong cold flow had been flowing over Hokkaido this morning, affected by the cold and the temperature had dropped sharply."
+          ],
+          "source_hash": "b4bf54f1834be65b00745ca9d0ca7de9615b3ac064d5f450e7285f79d815865d",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 403,
+      "title": "尼泊爾東部傳出直升機墜毀　警方尋獲4具罹難者遺體",
+      "url": "https://www.cna.com.tw/news/aopl/202612270138.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T09:48:47Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社加德滿都27日綜合外電報導）尼泊爾警方表示，1架直升機今天在尼泊爾東部墜毀，機上包含飛行員在內的4人全數罹難。",
+        "尼泊爾飛安紀錄欠佳，過去數十年陸續發生多起小型飛機與直升機墜毀事故，造成人員喪生。",
+        "尼泊爾多拉卡區（Dolakha）官員阿雅爾（Ramesh Aryal）表示，西姆里克航空（Simrik Air）1架直升機原訂飛往區內1座水力發電廠，卻在比古村（Bigu）墜毀。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270138.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "尼泊爾東部傳出直升機墜毀　警方尋獲4具罹難者遺體",
+          "url": "https://www.cna.com.tw/news/aopl/202612270138.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "79bf29b7782c55354150b9e25765f40b1bdb1c83ca0c2a74f54b46c9985b70b2",
+      "translations": {
+        "zh-Hant": {
+          "title": "尼泊爾東部傳出直升機墜毀　警方尋獲4具罹難者遺體",
+          "summary_bullets": [
+            "（中央社加德滿都27日綜合外電報導）尼泊爾警方表示，1架直升機今天在尼泊爾東部墜毀，機上包含飛行員在內的4人全數罹難。",
+            "尼泊爾飛安紀錄欠佳，過去數十年陸續發生多起小型飛機與直升機墜毀事故，造成人員喪生。",
+            "尼泊爾多拉卡區（Dolakha）官員阿雅爾（Ramesh Aryal）表示，西姆裡克航空（Simrik Air）1架直升機原訂飛往區內1座水力發電廠，卻在比古村（Bigu）墜毀。"
+          ],
+          "source_hash": "79bf29b7782c55354150b9e25765f40b1bdb1c83ca0c2a74f54b46c9985b70b2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "There was a helicopter crash in eastern Nepal, and the police recovered the remains of four of the victims.",
+          "summary_bullets": [
+            "According to the Nepal Police, a helicopter crashed today in eastern Nepal and all four people, including the pilots, were killed on board.",
+            "Nepal has a poor record of flying, with several small aircraft and helicopter crashes over the past decades, resulting in loss of life.",
+            "An official from Dolakha district, Nepal, Ramesh Aryal, stated that a helicopter from Simrik Air, which had been scheduled to fly to a hydroelectric power plant in the area, crashed in Bigu village."
+          ],
+          "source_hash": "79bf29b7782c55354150b9e25765f40b1bdb1c83ca0c2a74f54b46c9985b70b2",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 402,
+      "title": "巫統主席見過馬來西亞國家元首後　同意續留安華政府",
+      "url": "https://www.cna.com.tw/news/aopl/202612270139.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T09:49:50Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社吉隆坡27日綜合外電報導）馬來西亞具影響力政治聯盟「國民陣線」領導人暨聯盟主要政黨巫統主席阿末扎希今天表示，他與國家元首蘇丹伊布拉欣會面後，同意繼續留在首相安華的團結政府。",
+        "但其後伊布拉欣（Ibrahim）為確保國內政局穩定，諭令所有正副部長留任，包括來自國陣的內閣成員。",
+        "儘管安華表示，他的政府持續在國會「掌握穩固多數」；但巫統要求安華解散國會提前大選，以取得新的民意授權。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270139.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "巫統主席見過馬來西亞國家元首後　同意續留安華政府",
+          "url": "https://www.cna.com.tw/news/aopl/202612270139.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "912c16c077614a0261952bd287f1a9e826baf0912ee6a211523b4c0dbc68841e",
+      "translations": {
+        "zh-Hant": {
+          "title": "巫統主席見過馬來西亞國家元首後　同意續留安華政府",
+          "summary_bullets": [
+            "（中央社吉隆坡27日綜合外電報導）馬來西亞具影響力政治聯盟「國民陣線」領導人暨聯盟主要政黨巫統主席阿末扎希今天表示，他與國家元首蘇丹伊布拉欣會面後，同意繼續留在首相安華的團結政府。",
+            "但其後伊布拉欣（Ibrahim）為確保國內政局穩定，諭令所有正副部長留任，包括來自國陣的內閣成員。",
+            "儘管安華表示，他的政府持續在國會「掌握穩固多數」；但巫統要求安華解散國會提前大選，以取得新的民意授權。"
+          ],
+          "source_hash": "912c16c077614a0261952bd287f1a9e826baf0912ee6a211523b4c0dbc68841e",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The chairman of the witch rule has agreed to continue the Anhua government after meeting with the Malaysian Head of State.",
+          "summary_bullets": [
+            "The leader of Malaysia’s influential political coalition, the National Front, and the leader of the Alliance’s main political party, the Occupant, Ammozahi, said today that he had agreed to remain in Prime Minister Anhua’s unity government after meeting with the head of State, Ibrahimi, Sudan.",
+            "However, in order to ensure political stability in the country, Ibrahim ordered all full-time deputy ministers to remain in office, including members of the Cabinet from the PFDJ.",
+            "Although Anwar said that his government continued to have a “strong majority” in Congress, However, the witches demanded that Anwar dissolve Congress in order to obtain a new popular mandate."
+          ],
+          "source_hash": "912c16c077614a0261952bd287f1a9e826baf0912ee6a211523b4c0dbc68841e",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 400,
+      "title": "日本皇宮儀衛隊首見女性　將在賀年活動亮相",
+      "url": "https://www.cna.com.tw/news/aopl/202612270142.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T09:55:56Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社東京27日綜合外電報導）日本皇宮（皇居）正門前與宮殿舉行儀式期間，均會配置身穿禮服執勤的儀衛人員，如今女性也首度加入儀衛隊的行列。",
+        "她們預計於明年1月2日皇宮開放民眾賀年的活動中首度亮相。",
+        "共同社今天報導，負責日本皇宮維安的皇宮警察，先前決定檢討自1969年以來僅限男性擔任儀衛的規定。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270142.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本皇宮儀衛隊首見女性　將在賀年活動亮相",
+          "url": "https://www.cna.com.tw/news/aopl/202612270142.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5e6997e54032f40cc31fc48af9c9257c53d58a27deb70f693096c7747df0327c",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本皇宮儀衛隊首見女性　將在賀年活動亮相",
+          "summary_bullets": [
+            "（中央社東京27日綜合外電報導）日本皇宮（皇居）正門前與宮殿舉行儀式期間，均會配置身穿禮服執勤的儀衛人員，如今女性也首度加入儀衛隊的行列。",
+            "她們預計於明年1月2日皇宮開放民眾賀年的活動中首度亮相。",
+            "共同社今天報導，負責日本皇宮維安的皇宮警察，先前決定檢討自1969年以來僅限男性擔任儀衛的規定。"
+          ],
+          "source_hash": "5e6997e54032f40cc31fc48af9c9257c53d58a27deb70f693096c7747df0327c",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Japanese Imperial Guards are meeting with women who will be on the show for the year.",
+          "summary_bullets": [
+            "During the ceremony in front of the main entrance of the Japanese palace (the palace) and during which the palace was held, the ceremonial guards in their ceremonial duty were deployed, and for the first time, women have joined the guard.",
+            "They are expected to be the first to see the opening of the Year on 2 January next year.",
+            "The Society reported today that the palace police, who were responsible for security at the Japanese palace, had previously decided to review the requirement that men should serve only as security guards since 1969."
+          ],
+          "source_hash": "5e6997e54032f40cc31fc48af9c9257c53d58a27deb70f693096c7747df0327c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 399,
+      "title": "德國駐捷克使館曾收留數千名東德難民　打開通往西方之路",
+      "url": "https://www.cna.com.tw/news/aopl/202612270145.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T10:10:03Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "德國"
+      ],
+      "summary_bullets": [
+        "（中央社記者劉郁葶布拉格27日專電）德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。",
+        "位於捷克首都布拉格小城區（Malá Strana）的洛布科維茨宮（Lobkowicz Palace）為德國駐捷克大使館，在近代歐洲外交史上佔有舉足輕重的地位。",
+        "隨著捷克斯洛伐克、東德與西德政府對難民危機日益憂心，西德外交部長根舍（Hans-Dietrich Genscher）在9月30日當天進行最後協商，隨後登上大使館的陽台宣布：「我們來到這裡，是要通知各位，今天你們將獲准離境前往……」"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270145.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "德國駐捷克使館曾收留數千名東德難民　打開通往西方之路",
+          "url": "https://www.cna.com.tw/news/aopl/202612270145.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "355889d5879fc57f36f918aebfc2d8dbf9a014a9639afab75924eb8729eae47d",
+      "translations": {
+        "zh-Hant": {
+          "title": "德國駐捷克使館曾收留數千名東德難民　開啟通往西方之路",
+          "summary_bullets": [
+            "（中央社記者劉鬱葶布拉格27日專電）德國駐捷克大使館座落在數百年歷史的巴洛克建築內，不僅是德捷外交與文化交流樞紐，1989年更因收留大批尋求庇護的東德民眾，一度形同難民營。",
+            "位於捷克首都布拉格小城區（Malá Strana）的洛布科維茨宮（Lobkowicz Palace）為德國駐捷克大使館，在近代歐洲外交史上佔有舉足輕重的地位。",
+            "隨著捷克斯洛伐克、東德與西德政府對難民危機日益憂心，西德外交部長根舍（Hans-Dietrich Genscher）在9月30日當天進行最後協商，隨後登上大使館的陽臺宣佈：「我們來到這裡，是要通知各位，今天你們將獲準離境前往……」"
+          ],
+          "source_hash": "355889d5879fc57f36f918aebfc2d8dbf9a014a9639afab75924eb8729eae47d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The German Embassy in the Czech Republic has taken thousands of East German refugees and opened the way to the West.",
+          "summary_bullets": [
+            "The German Embassy in the Czech Republic is located in the centuries-old Barlock building, not only as a hub for diplomatic and cultural exchanges, but also in 1989 as a result of the presence of large numbers of East German asylum-seekers, once a refugee camp.",
+            "The Lobkowicz Palace, located in the small city of Malá Strana, Czech capital, is the German Embassy in the Czech Republic and has taken a prominent place in recent European diplomatic history.",
+            "As the governments of Czechoslovakia, East Germany and the West Germany became increasingly concerned about the refugee crisis, Foreign Minister Hans-Dietrich Genscher held final consultations on the day of September 30, and then, on the balcony of the Embassy, announced: \"We are here to inform you that you will be permitted to leave for today...\""
+          ],
+          "source_hash": "355889d5879fc57f36f918aebfc2d8dbf9a014a9639afab75924eb8729eae47d",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 395,
+      "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T08:54:58Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Las Vegas has taken another major step towards becoming one of the world’s biggest sporting destinations after being awarded an NBA expansion franchise.",
+        "The league’s Board of Governors unanimously approved a $13bn bid for the team, which is set to tip off in the 2029-30 season.",
+        "The bid includes a $10.5bn expansion fee and approximately $2.5bn to build a new state-of-the-art arena."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/las-vegas-nba-expansion-franchise-basketball?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a0c753735e94a4c903e055d150486e05f2acbe8b14313ea6fd7038b8ce32c200",
+      "translations": {
+        "zh-Hant": {
+          "title": "拉斯維加斯繼續透過NBA擴張特許經營進行體育改造.",
+          "summary_bullets": [
+            "拉斯維加斯在獲得NBA擴充套件特許證後,又邁出了又一大步,成為世界最大的體育目的地之一。",
+            "聯賽理事會一致批准了球隊13bn的出價,該出價將在2029-30賽季開始傾斜.",
+            "投標包括10.5bn的擴建費和約2.5bn用於建設新的最先進的競技場."
+          ],
+          "source_hash": "a0c753735e94a4c903e055d150486e05f2acbe8b14313ea6fd7038b8ce32c200",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Las Vegas continues sporting transformation with NBA expansion franchise",
+          "summary_bullets": [
+            "Las Vegas has taken another major step towards becoming one of the world’s biggest sporting destinations after being awarded an NBA expansion franchise.",
+            "The league’s Board of Governors unanimously approved a $13bn bid for the team, which is set to tip off in the 2029-30 season.",
+            "The bid includes a $10.5bn expansion fee and approximately $2.5bn to build a new state-of-the-art arena."
+          ],
+          "source_hash": "a0c753735e94a4c903e055d150486e05f2acbe8b14313ea6fd7038b8ce32c200",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 394,
+      "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+      "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T08:56:23Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Manchester City manager Enzo Maresca says goalkeeper Gianluigi Donnarumma may need to be taken out of the firing line after another high-profile error in his side’s 2-1 victory over Newcastle United in the Premier League.",
+        "The Italian inexplicably threw the ball straight to Newcastle’s Jacob Murphy in the 41st minute on Saturday and watched in horror as the ball was chipped back over his head into the net.",
+        "It was Donnarumma’s sixth mistake leading directly to a goal in all competitions this season."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+          "url": "https://www.aljazeera.com/sports/2026/12/27/city-boss-maresca-concedes-error-prone-keeper-donnarumma-may-need-rest?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b343fc069530b6ea87867cc3b5573091d76266c8cbd72b3c401efc2a668d33b0",
+      "translations": {
+        "zh-Hant": {
+          "title": "市長Maresca承認,",
+          "summary_bullets": [
+            "曼徹斯特市經理Enzo Maresca表示,守門員Gianluigi Donnarumma在主帥聯盟2比1戰勝紐卡斯爾聯的另一個引人注目的失誤後,可能需要被帶出射擊線.",
+            "義大利人無法解釋星期六第41分鐘將球直接扔到紐卡斯爾的雅各布·墨菲,",
+            "這是唐娜魯瑪的第六次失誤,直接導致本賽季所有比賽中都有一個進球."
+          ],
+          "source_hash": "b343fc069530b6ea87867cc3b5573091d76266c8cbd72b3c401efc2a668d33b0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "City boss Maresca concedes error-prone keeper Donnarumma may need ‘rest’",
+          "summary_bullets": [
+            "Manchester City manager Enzo Maresca says goalkeeper Gianluigi Donnarumma may need to be taken out of the firing line after another high-profile error in his side’s 2-1 victory over Newcastle United in the Premier League.",
+            "The Italian inexplicably threw the ball straight to Newcastle’s Jacob Murphy in the 41st minute on Saturday and watched in horror as the ball was chipped back over his head into the net.",
+            "It was Donnarumma’s sixth mistake leading directly to a goal in all competitions this season."
+          ],
+          "source_hash": "b343fc069530b6ea87867cc3b5573091d76266c8cbd72b3c401efc2a668d33b0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 391,
+      "title": "Cuba approves homegrown Alzheimer’s drug",
+      "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T10:14:17Z",
+      "fetched_at": "2026-12-27T11:44:37.464740Z",
+      "updated_at": "2026-12-27T11:44:37.464740Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Cuba’s medicines regulator has granted definitive registration to NeuralCIM, a treatment for mild to moderate Alzheimer’s disease developed by Havana’s Center of Molecular Immunology (CIM).",
+        "Despite decades of US sanctions, Cuba has built a biotechnology industry with an international reach.",
+        "Havana has also sent thousands of medical workers abroad, a programme that earns it billions of dollars a year and serves as a diplomatic tool."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cuba approves homegrown Alzheimer’s drug",
+          "url": "https://www.aljazeera.com/news/2026/12/27/cuba-approves-homegrown-alzheimers-drug?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T11:44:37.464740Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0b4738fa1c83c5fc80497851d509f474cb870818477cc4f35f4a6584a567802c",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴批准阿茲海默症的藥",
+          "summary_bullets": [
+            "古巴的藥品管制部門已對神經病登記,這是哈瓦那分子免疫中心(CIM)研製的輕度至中度阿爾茨海默病的治療方法。",
+            "儘管受到美國幾十年的制裁,古巴仍建立了具有國際影響力的生物技術產業。",
+            "哈瓦那還向國外派遣了數千名醫務工作者,該方案每年賺取數十億美元,併成為外交工具。"
+          ],
+          "source_hash": "0b4738fa1c83c5fc80497851d509f474cb870818477cc4f35f4a6584a567802c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cuba approves homegrown Alzheimer’s drug",
+          "summary_bullets": [
+            "Cuba’s medicines regulator has granted definitive registration to NeuralCIM, a treatment for mild to moderate Alzheimer’s disease developed by Havana’s Center of Molecular Immunology (CIM).",
+            "Despite decades of US sanctions, Cuba has built a biotechnology industry with an international reach.",
+            "Havana has also sent thousands of medical workers abroad, a programme that earns it billions of dollars a year and serves as a diplomatic tool."
+          ],
+          "source_hash": "0b4738fa1c83c5fc80497851d509f474cb870818477cc4f35f4a6584a567802c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
     {
       "id": 385,
       "title": "仿效阿根廷電鋸模式　哥倫比亞總統大砍40%官僚",
@@ -98,6 +934,100 @@
       }
     },
     {
+      "id": 382,
+      "title": "大雪衝擊日本陸空交通　打亂大阪、北海道航班",
+      "url": "https://www.cna.com.tw/news/aopl/202612270045.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T03:14:22Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社東京27日綜合外電報導）受到強烈冬季氣壓分布影響，日本多地26日降下大雪，氣象廳首度針對鳥取縣米子地區發布改版後的大雪防災快訊。",
+        "「讀賣新聞」報導，氣象廳預測日本今天仍會持續遭遇大雪，並影響日本民眾歲末返鄉。",
+        "氣象廳表示，鳥取縣大山町昨天下午觀測到6小時降下40公分的雪。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "大雪衝擊日本陸空交通　打亂大阪、北海道航班",
+          "url": "https://www.cna.com.tw/news/aopl/202612270045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1abd996ecf63bc560509fb01ce5b336f3d21cbb8cec673329cabcdbe3413eb3e",
+      "translations": {
+        "zh-Hant": {
+          "title": "大雪衝擊日本陸空交通　打亂大阪、北海道航班",
+          "summary_bullets": [
+            "（中央社東京27日綜合外電報導）受到強烈冬季氣壓分佈影響，日本多地26日降下大雪，氣象廳首度針對鳥取縣米子地區發布改版後的大雪防災快訊。",
+            "「讀賣新聞」報導，氣象廳預測日本今天仍會持續遭遇大雪，並影響日本民眾歲末返鄉。",
+            "氣象廳表示，鳥取縣大山町昨天下午觀測到6小時降下40公分的雪。"
+          ],
+          "source_hash": "1abd996ecf63bc560509fb01ce5b336f3d21cbb8cec673329cabcdbe3413eb3e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The snow hit Japan's air, land and sea traffic, disrupted Osaka, Hokkaido.",
+          "summary_bullets": [
+            "(Central Tokyo 27 Consolidated Extraelectrical Report) affected by strong winter air pressure distributions, snow fell in Japan on 26 days in many places, and the Meteosat Department first released a modified version of the Great Snow Disaster Prevention Alert for the rice district of the bird-picking county.",
+            "According to News Read and Sell, the Meteorological Department predicts that Japan will continue to experience snow today and will affect the return of Japanese people at the end of the year.",
+            "According to the Department of Meteorology, the snow fell by 40 centimetres in 6 hours was observed yesterday afternoon by the bird-hundreds of the county."
+          ],
+          "source_hash": "1abd996ecf63bc560509fb01ce5b336f3d21cbb8cec673329cabcdbe3413eb3e",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
       "id": 381,
       "title": "真主黨支持者封路抗議  貝魯特機場上午暫停航班起降",
       "url": "https://www.cna.com.tw/news/aopl/202612270060.aspx",
@@ -187,6 +1117,100 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 380,
+      "title": "歲末惡火殃及北海道6棟民宅　2死多人失聯",
+      "url": "https://www.cna.com.tw/news/aopl/202612270064.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T03:47:02Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社東京27日綜合外電報導）日本北海道岩內町共6棟住宅今晨發生火災，消防單位指出，有5人失聯。",
+        "而相關人員已經在現場尋獲2具遺體。",
+        "大火在事發約8小時後幾乎已經熄滅。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270064.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "歲末惡火殃及北海道6棟民宅　2死多人失聯",
+          "url": "https://www.cna.com.tw/news/aopl/202612270064.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "859ab14b5b02d16ff9924c1cecbc212bcc9a073dee6cf3533dea5417cb043672",
+      "translations": {
+        "zh-Hant": {
+          "title": "歲末惡火殃及北海道6棟民宅　2死多人失聯",
+          "summary_bullets": [
+            "（中央社東京27日綜合外電報導）日本北海道巖內町共6棟住宅今晨發生火災，消防單位指出，有5人失聯。",
+            "而相關人員已經在現場尋獲2具遺體。",
+            "大火在事發約8小時後幾乎已經熄滅。"
+          ],
+          "source_hash": "859ab14b5b02d16ff9924c1cecbc212bcc9a073dee6cf3533dea5417cb043672",
+          "is_machine": true
+        },
+        "en": {
+          "title": "At the end of the year, six homes were destroyed in Hokkaido.",
+          "summary_bullets": [
+            "A total of six houses in Ichiyama, Hokkaido, Japan, were hit by fire this morning, and the fire department indicated that five people had lost their connection.",
+            "Two bodies have been recovered at the site.",
+            "Almost eight hours after the incident, the fire has been extinguished."
+          ],
+          "source_hash": "859ab14b5b02d16ff9924c1cecbc212bcc9a073dee6cf3533dea5417cb043672",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
       }
     },
     {
@@ -281,6 +1305,198 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 375,
+      "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+      "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T01:53:44Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Joseph Aoun"
+      ],
+      "summary_bullets": [
+        "Lebanese aviation authorities have announced a six-hour suspension of flights at Beirut’s international airport after Hezbollah supporters staged their longest sit-in yet outside the facility, preventing passengers and airline staff from reaching the terminal.",
+        "Hezbollah has organised demonstrations since December 1, when the Lebanese government decided to refer a case involving the seizure of half a tonne of explosives belonging to the group to the Judicial Council, Lebanon’s highest court for national security cases.",
+        "It has also demanded that the government reverse a March decision banning the group’s military and security activities."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+          "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f32ced2b3bef258601937ce0e2b718882d1675d068b0dc1a03a3cd381aaa3790",
+      "translations": {
+        "zh-Hant": {
+          "title": "貝魯特機場暫停航班 真主黨階段最長的靜坐時間",
+          "summary_bullets": [
+            "黎巴嫩航空當局宣佈,真主黨支持者在設施外進行最長的靜坐後,暫停貝魯特國際機場的飛行,暫停飛行6小時,使乘客和航空公司工作人員無法抵達航站樓。",
+            "黎巴嫩政府決定將一起涉及沒收該團體的半噸炸藥的案件提交黎巴嫩國家安全案件最高法庭司法委員會。",
+            "政府也要求政府撤銷3月禁止該團體軍事和安全活動的決定。"
+          ],
+          "source_hash": "f32ced2b3bef258601937ce0e2b718882d1675d068b0dc1a03a3cd381aaa3790",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+          "summary_bullets": [
+            "Lebanese aviation authorities have announced a six-hour suspension of flights at Beirut’s international airport after Hezbollah supporters staged their longest sit-in yet outside the facility, preventing passengers and airline staff from reaching the terminal.",
+            "Hezbollah has organised demonstrations since December 1, when the Lebanese government decided to refer a case involving the seizure of half a tonne of explosives belonging to the group to the Judicial Council, Lebanon’s highest court for national security cases.",
+            "It has also demanded that the government reverse a March decision banning the group’s military and security activities."
+          ],
+          "source_hash": "f32ced2b3bef258601937ce0e2b718882d1675d068b0dc1a03a3cd381aaa3790",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.0,
+        "recency": 0.047
+      }
+    },
+    {
+      "id": 374,
+      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+      "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T02:30:37Z",
+      "fetched_at": "2026-12-27T05:08:05.967649Z",
+      "updated_at": "2026-12-27T05:08:05.967649Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Red Sea",
+        "Somalia-based Adkeysi Institute"
+      ],
+      "summary_bullets": [
+        "Nairobi, Kenya – Sudan’s army and the paramilitary Rapid Support Forces (RSF) clashed near the al-Qallabat border crossing in eastern Sudan’s Gadarif state on December 25, intensifying fears that Sudan’s war could spread beyond its borders.",
+        "For Khartoum, retaliatory military action across the border could turn accusations into a direct conflict between the two countries.",
+        "A government in Khartoum aligned with the Sudanese military is generally viewed in Egypt as more compatible with its security interests."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+          "url": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T05:08:05.967649Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f6de9a448c2a800feb8e2145aa4fdf3810374032b0bd435a50da0efc38550f61",
+      "translations": {
+        "zh-Hant": {
+          "title": "蘇丹東部戰線是否會引發更廣泛的區域衝突?",
+          "summary_bullets": [
+            "肯亞內羅畢 — — 蘇丹軍隊和準軍事快速支援部隊(RSF)於12月25日在蘇丹東部加達裡夫州的al-Qallabat過境點附近發生衝突,加劇了對蘇丹戰爭可能蔓延到境外的擔憂.",
+            "對喀土穆來說,越界報復性軍事行動可能把指控變成兩國之間的直接衝突。",
+            "在埃及,喀土穆與蘇丹軍隊結盟的政府一般認為更符合其安全利益。"
+          ],
+          "source_hash": "f6de9a448c2a800feb8e2145aa4fdf3810374032b0bd435a50da0efc38550f61",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+          "summary_bullets": [
+            "Nairobi, Kenya – Sudan’s army and the paramilitary Rapid Support Forces (RSF) clashed near the al-Qallabat border crossing in eastern Sudan’s Gadarif state on December 25, intensifying fears that Sudan’s war could spread beyond its borders.",
+            "For Khartoum, retaliatory military action across the border could turn accusations into a direct conflict between the two countries.",
+            "A government in Khartoum aligned with the Sudanese military is generally viewed in Egypt as more compatible with its security interests."
+          ],
+          "source_hash": "f6de9a448c2a800feb8e2145aa4fdf3810374032b0bd435a50da0efc38550f61",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
       }
     },
     {
@@ -471,6 +1687,584 @@
       }
     },
     {
+      "id": 366,
+      "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲准",
+      "url": "https://www.cna.com.tw/news/aopl/202612270009.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T21:33:59Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國",
+        "中國",
+        "北京",
+        "上海",
+        "香港",
+        "專研中國電影與社會的南加州大學",
+        "加州大學"
+      ],
+      "summary_bullets": [
+        "（中央社紐約26日綜合外電報導）描繪美國獨立建國歷程的百老匯熱門音樂劇「漢密爾頓」正在全球巡演，然而其製作人指出，原定在北京、上海及香港舉行的演出都將無法如期登場，原因是當地政府尚未核發許可。",
+        "中國政府也沒有回應紐時的置評請求。",
+        "專研中國電影與社會的南加州大學（University of Southern California）政治學教授駱思典（Stanley Rosen）指出，中國政府不作解釋的情況並不少見，每當中國封殺文化作品，通常是因為當局擔憂作品內容或相關人士的言行。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲准",
+          "url": "https://www.cna.com.tw/news/aopl/202612270009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8b70d43c0164e163c18dab0cee6008ee51d08c97477fcecccceb827f50f0105c",
+      "translations": {
+        "zh-Hant": {
+          "title": "音樂劇「漢密爾頓」搬演美國建國史　紐時：中國巡演未獲準",
+          "summary_bullets": [
+            "（中央社紐約26日綜合外電報導）描繪美國獨立建國歷程的百老匯熱門音樂劇「漢密爾頓」正在全球巡演，然而其製作人指出，原定在北京、上海及香港舉行的演出都將無法如期登場，原因是當地政府尚未核發許可。",
+            "中國政府也沒有回應紐時的置評請求。",
+            "專研中國電影與社會的南加州大學（University of Southern California）政治學教授駱思典（Stanley Rosen）指出，中國政府不作解釋的情況並不少見，每當中國封殺文化作品，通常是因為當局擔憂作品內容或相關人士的言行。"
+          ],
+          "source_hash": "8b70d43c0164e163c18dab0cee6008ee51d08c97477fcecccceb827f50f0105c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "\"Hammilton\" moved to the history of nationhood.",
+          "summary_bullets": [
+            "The Broadway hot show, Hamilton, depicting America's independent nation-building journey, is on the global tour, yet its producers point out that the performances scheduled for Beijing, Shanghai and Hong Kong will not be on schedule because the local government has not yet granted permission.",
+            "The Chinese Government has also failed to respond to New York's request for comments.",
+            "According to Stanley Rosen, a professor of political science at the University of Southern California, specializing in Chinese film and society, it is not uncommon for the Chinese Government to do so without explanation, and whenever a cultural work is blocked in China, it is usually because the authorities are concerned about the content of the work or about the actions of the people concerned."
+          ],
+          "source_hash": "8b70d43c0164e163c18dab0cee6008ee51d08c97477fcecccceb827f50f0105c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 16.0,
+        "recency": 0.035
+      }
+    },
+    {
+      "id": 364,
+      "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+      "url": "https://www.cna.com.tw/news/aopl/202612270011.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T22:14:04Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "德國"
+      ],
+      "summary_bullets": [
+        "（中央社利雅德26日綜合外電報導）沙烏地阿拉伯當局表示，葉門叛軍「青年運動」發射的一枚飛彈遭攔截後，其墜落殘骸今天在沙國首都利雅德造成2名婦女喪生、24人受傷。",
+        "法新社報導，沙烏地民防單位透過聲明指出：「這起事件造成2名婦女死亡，其中1人為埃及籍，另1人為敘利亞籍，另有24人受傷，其中包括8名沙烏地公民。",
+        "埃及外交部譴責這起針對利雅德的攻擊，並表示全力聲援沙烏地阿拉伯。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+          "url": "https://www.cna.com.tw/news/aopl/202612270011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c9c89001e813b78a0a8b0581784cdca57f83d6cee971c9afba7d69f745c1d3e8",
+      "translations": {
+        "zh-Hant": {
+          "title": "青年運動飛彈殘骸墜落沙烏地首都　釀2死24傷",
+          "summary_bullets": [
+            "（中央社利雅德26日綜合外電報導）沙烏地阿拉伯當局表示，葉門叛軍「青年運動」發射的一枚飛彈遭攔截後，其墜落殘骸今天在沙國首都利雅德造成2名婦女喪生、24人受傷。",
+            "法新社報導，沙烏地民防單位透過宣告指出：「這起事件造成2名婦女死亡，其中1人為埃及籍，另1人為敘利亞籍，另有24人受傷，其中包括8名沙烏地公民。",
+            "埃及外交部譴責這起針對利雅德的攻擊，並表示全力聲援沙烏地阿拉伯。"
+          ],
+          "source_hash": "c9c89001e813b78a0a8b0581784cdca57f83d6cee971c9afba7d69f745c1d3e8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The remnants of the youth movement have fallen to Saudi capital, causing 2 deaths and 24 injuries.",
+          "summary_bullets": [
+            "The Saudi Arab authorities stated that after the interception of a missile launched by the Yemen rebel Youth Movement, the wreckage today killed 2 women and injured 24 in Riyadh, the capital of Saudi Arabia.",
+            "According to Agence France Presse, the Saudi Civil Defence Unit (CDF) has issued a statement stating: “This incident resulted in the death of two women, one of whom was Egyptian and the other of Syrian nationality, and the wounding of 24 others, including eight Saudi citizens.",
+            "The Egyptian Ministry of Foreign Affairs condemns this attack against Riyadh and expresses its full solidarity with Saudi Arabia."
+          ],
+          "source_hash": "c9c89001e813b78a0a8b0581784cdca57f83d6cee971c9afba7d69f745c1d3e8",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.035
+      }
+    },
+    {
+      "id": 362,
+      "title": "Poland and Finland report new Russian military airspace violations",
+      "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T21:25:48Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "NATO",
+        "Alexander Stubb",
+        "Volodymyr Zelenskyy"
+      ],
+      "summary_bullets": [
+        "Poland’s military says a Russian drone has crossed into the country’s airspace.",
+        "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
+        "“We take the suspected territorial violation seriously and an investigation has been initiated immediately,” Defence Minister Antti Hakkanen said in a statement."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "url": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "72e41fe5d9a419e7d2cc4e0fa5cb91d76dcaee8856acfca66635265ae2f76b9e",
+      "translations": {
+        "zh-Hant": {
+          "title": "波蘭和芬蘭報告了俄羅斯新的軍事領空侵犯事件",
+          "summary_bullets": [
+            "波蘭軍方稱一架俄羅斯無人機已進入該國領空.",
+            "波蘭總理唐納德·塔斯克星期六在X日表示,他與國防部長和內政部長有聯絡.",
+            "國防部長Anti Hakkanen在一份宣告中說,“我們認真對待涉嫌侵犯領土的行為,並立即開始調查。”"
+          ],
+          "source_hash": "72e41fe5d9a419e7d2cc4e0fa5cb91d76dcaee8856acfca66635265ae2f76b9e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Poland and Finland report new Russian military airspace violations",
+          "summary_bullets": [
+            "Poland’s military says a Russian drone has crossed into the country’s airspace.",
+            "Poland’s Prime Minister Donald Tusk said on X on Saturday that he was in contact with his defence and interior ministers.",
+            "“We take the suspected territorial violation seriously and an investigation has been initiated immediately,” Defence Minister Antti Hakkanen said in a statement."
+          ],
+          "source_hash": "72e41fe5d9a419e7d2cc4e0fa5cb91d76dcaee8856acfca66635265ae2f76b9e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.035
+      }
+    },
+    {
+      "id": 361,
+      "title": "Who are Manchester United’s top five January transfer window targets?",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T22:19:57Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "France",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "Manchester United head into the most important transfer window in their history in January, with the threat of relegation from the Premier League hanging over a club that was once the biggest in the world.",
+        "The joint record 20-time English top-flight winners are bottom of the table, and manager Mauricio Pochettino has said anyone who comes into the club must be a “warrior”.",
+        "A striker, a centre-back and a left-back are at the top of United’s wish list to reinforce under-resourced positions in the squad while also strengthening their first-choice lineup."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Who are Manchester United’s top five January transfer window targets?",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/who-are-manchester-uniteds-top-five-january-transfer-window-targets?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7d6c0c482e0be18a4f9d89a4f0be2f2aaf3a1886c83f2348d54379787139d380",
+      "translations": {
+        "zh-Hant": {
+          "title": "曼徹斯特曼聯在1月5日的轉移視窗目標中排名前五位的是誰?",
+          "summary_bullets": [
+            "曼徹斯特曼聯的頭部進入了他們歷史上最重要的轉會視窗 1月,來自總理聯賽的退位威脅懸在了曾經是世界最大俱樂部的身上.",
+            "聯合紀錄20次英國最高飛行優勝者排名墊底,經理毛裡西奧·波切蒂諾曾表示,任何進入俱樂部的人都必須是\"勇士\".",
+            "一名罷工者、一名中後衛和一名左後衛在聯軍的希望名單中名列前茅,他們希望加強本隊資源不足的職位,同時也加強他們的第一選擇陣容。"
+          ],
+          "source_hash": "7d6c0c482e0be18a4f9d89a4f0be2f2aaf3a1886c83f2348d54379787139d380",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Who are Manchester United’s top five January transfer window targets?",
+          "summary_bullets": [
+            "Manchester United head into the most important transfer window in their history in January, with the threat of relegation from the Premier League hanging over a club that was once the biggest in the world.",
+            "The joint record 20-time English top-flight winners are bottom of the table, and manager Mauricio Pochettino has said anyone who comes into the club must be a “warrior”.",
+            "A striker, a centre-back and a left-back are at the top of United’s wish list to reinforce under-resourced positions in the squad while also strengthening their first-choice lineup."
+          ],
+          "source_hash": "7d6c0c482e0be18a4f9d89a4f0be2f2aaf3a1886c83f2348d54379787139d380",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.035
+      }
+    },
+    {
+      "id": 359,
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T23:25:44Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Erling Haaland’s opener and Jeremy Doku’s stunning strike secured City’s first away league win since October.",
+        "In between, Jacob Murphy had brought Newcastle level after being gifted possession by Donnarumma, putting the Italian’s status as first choice in further jeopardy.",
+        "But City are expected to face swinging sanctions, including a severe points penalty, unless they overturn the independent commission’s guilty verdict."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+          "url": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "be6bb0cbfcb30baf5c53884ceacddf845aa6e2e3ccde10e31d6b26cf668d103b",
+      "translations": {
+        "zh-Hant": {
+          "title": "曼城戰勝紐卡斯爾 儘管唐娜魯瑪嚎叫, 而布萊頓再次獲勝",
+          "summary_bullets": [
+            "Jeremy Doku的驚人罷工確保了市內自10月以來的首次遠征聯賽勝利。",
+            "雅各墨菲在被唐納倫瑪擁有後, 將紐卡斯爾級別帶給義大利人,",
+            "除非他們推翻獨立委員會的有罪判決,"
+          ],
+          "source_hash": "be6bb0cbfcb30baf5c53884ceacddf845aa6e2e3ccde10e31d6b26cf668d103b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+          "summary_bullets": [
+            "Erling Haaland’s opener and Jeremy Doku’s stunning strike secured City’s first away league win since October.",
+            "In between, Jacob Murphy had brought Newcastle level after being gifted possession by Donnarumma, putting the Italian’s status as first choice in further jeopardy.",
+            "But City are expected to face swinging sanctions, including a severe points penalty, unless they overturn the independent commission’s guilty verdict."
+          ],
+          "source_hash": "be6bb0cbfcb30baf5c53884ceacddf845aa6e2e3ccde10e31d6b26cf668d103b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.035
+      }
+    },
+    {
+      "id": 358,
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T23:26:07Z",
+      "fetched_at": "2026-12-27T00:00:10.247061Z",
+      "updated_at": "2026-12-27T00:00:10.247061Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Israeli police have arrested protesters after thousands of people rallied in Tel Aviv against Prime Minister Gadi Eisenkot’s new government on Saturday, a week after a similar protest turned violent.",
+        "Police deployed more than 2,000 officers as the crowd gathered on Saturday evening at the call of former Prime Minister Benjamin Netanyahu, who now leads the opposition.",
+        "The prime minister will convene a special National Security Council meeting on violence and incitement on Sunday, two days after he said he would restore regular security briefings for Netanyahu as opposition leader."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "url": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T00:00:10.247061Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8939a14596142ecef129c33d8bf9941304a4fefd8042eb9356d81d849faf7697",
+      "translations": {
+        "zh-Hant": {
+          "title": "內塔尼亞胡在特拉維夫舉行數千次反對以色列新政府的集會",
+          "summary_bullets": [
+            "以色列警方在特拉維夫聚集數千人反對總理加迪·艾森科特(Gadi Eisenkot)的新政府後,",
+            "當群眾在前總理本雅明·內塔尼亞胡的號召下聚集時,警察部署了2 000多名警察,他現在領導反對派。",
+            "總理將在星期天召開國家安全委員會關於暴力和煽動問題的特別會議,兩天後,他表示將恢復定期向內塔尼亞胡作為反對派領導人作安全通報。"
+          ],
+          "source_hash": "8939a14596142ecef129c33d8bf9941304a4fefd8042eb9356d81d849faf7697",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+          "summary_bullets": [
+            "Israeli police have arrested protesters after thousands of people rallied in Tel Aviv against Prime Minister Gadi Eisenkot’s new government on Saturday, a week after a similar protest turned violent.",
+            "Police deployed more than 2,000 officers as the crowd gathered on Saturday evening at the call of former Prime Minister Benjamin Netanyahu, who now leads the opposition.",
+            "The prime minister will convene a special National Security Council meeting on violence and incitement on Sunday, two days after he said he would restore regular security briefings for Netanyahu as opposition leader."
+          ],
+          "source_hash": "8939a14596142ecef129c33d8bf9941304a4fefd8042eb9356d81d849faf7697",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.035
+      }
+    },
+    {
       "id": 355,
       "title": "The Hidden Cost of the World’s Nuclear Revival",
       "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
@@ -565,6 +2359,197 @@
         "convergence": 0.0,
         "velocity": 6.3,
         "recency": 0.044
+      }
+    },
+    {
+      "id": 354,
+      "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
+      "url": "https://www.cna.com.tw/news/aopl/202612270002.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T16:58:40Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "高通",
+        "世界銀行",
+        "World Bank"
+      ],
+      "summary_bullets": [
+        "（中央社阿布加26日綜合外電報導）奈及利亞東北部包奇州州長與警方今天表示，當地發生踩踏事件，造成至少20名婦女死亡；這是奈國近日發放耶誕節食物期間發生的第2起踩踏意外。",
+        "美聯社報導，這起踩踏事件發生在包奇州（Bauchi）政府大樓，當時民眾正聚集該處領取食物。",
+        "警方發言人哈比（Nafui Habib）指出，民眾進入州政府大樓的過程中，部分參與者強行突破大門，在洶湧的人潮中跌倒，並遭到其他人踩踏。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
+          "url": "https://www.cna.com.tw/news/aopl/202612270002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8581f6adc2e5c66e1537f7393ba5c02d320d3a5a2c5a299aefe1d03b27c8f67f",
+      "translations": {
+        "zh-Hant": {
+          "title": "奈及利亞耶誕節食物發放再傳踩踏　至少20名婦女喪生",
+          "summary_bullets": [
+            "（中央社阿布加26日綜合外電報導）奈及利亞東北部包奇州州長與警方今天表示，當地發生踩踏事件，造成至少20名婦女死亡；這是奈國近日發放耶誕節食物期間發生的第2起踩踏意外。",
+            "美聯社報導，這起踩踏事件發生在包奇州（Bauchi）政府大樓，當時民眾正聚集該處領取食物。",
+            "警方發言人哈比（Nafui Habib）指出，民眾進入州政府大樓的過程中，部分參與者強行突破大門，在洶湧的人潮中跌倒，並遭到其他人踩踏。"
+          ],
+          "source_hash": "8581f6adc2e5c66e1537f7393ba5c02d320d3a5a2c5a299aefe1d03b27c8f67f",
+          "is_machine": false
+        },
+        "en": {
+          "title": "At least 20 women died.",
+          "summary_bullets": [
+            "(Central Agency Abuga ' s Consolidated Extraterrestrial Report, 26) The Governor of North-East Nigeria and the police today stated that there had been a trampling incident that had resulted in the death of at least 20 women; This was the second time that Nigeria had stepped in the recent distribution of Christmas food.",
+            "The Associated Press reported that the trampling had taken place in the government building in Bouchi, where people were gathering to collect food.",
+            "Police spokesman Nafui Habib stated that, as people entered the State Government building, some of the participants had broken through the gates, fell in the midst of a surge of people and were trampled by others."
+          ],
+          "source_hash": "8581f6adc2e5c66e1537f7393ba5c02d320d3a5a2c5a299aefe1d03b27c8f67f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.029
+      }
+    },
+    {
+      "id": 353,
+      "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州",
+      "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T17:55:43Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社邁阿密26日綜合外電報導）美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於昨天與今天陸續飛抵佛羅里達州。",
+        "坎貝爾堡是今年1月執行抓捕委內瑞拉時任總統馬杜洛（Nicolas Maduro）任務的直升機部隊駐地。",
+        "福斯新聞（Fox News）昨天報導，川普（Donald Trump）正考慮是否對古巴祭出新的軍事與經濟打擊措施。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅里達州",
+          "url": "https://www.cna.com.tw/news/aopl/202612270003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "42cc97c944d2befc9e9162587941afe1566aeda7b6f1e4b7598e249f92bfb9b7",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普考慮對古巴動武　美媒：美軍10多架空中加油機抵佛羅裡達州",
+          "summary_bullets": [
+            "（中央社邁阿密26日綜合外電報導）美國總統川普權衡是否對古巴採取軍事行動之際，美國媒體根據開源航班追蹤資料指出，10多架美國空軍空中加油機於昨天與今天陸續飛抵佛羅裡達州。",
+            "坎貝爾堡是今年1月執行抓捕委內瑞拉時任總統馬杜洛（Nicolas Maduro）任務的直升機部隊駐地。",
+            "福斯新聞（Fox News）昨天報導，川普（Donald Trump）正考慮是否對古巴祭出新的軍事與經濟打擊措施。"
+          ],
+          "source_hash": "42cc97c944d2befc9e9162587941afe1566aeda7b6f1e4b7598e249f92bfb9b7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump's thinking of using force against Cuba. American media: more than 10 U.S. air refuelling aircraft arriving in Florida.",
+          "summary_bullets": [
+            "As President Trump weighed the military action against Cuba, the United States media, based on information from open-source flight tracking, pointed out that more than 10 United States Air Force air refuelling aircraft had arrived in Florida yesterday and today.",
+            "Campbell was the helicopter troop site in January of this year on the mission to capture the then President of Venezuela, Nicolas Maduro.",
+            "According to Fox News yesterday, Donald Trump is considering whether to sacrifice new military and economic measures against Cuba."
+          ],
+          "source_hash": "42cc97c944d2befc9e9162587941afe1566aeda7b6f1e4b7598e249f92bfb9b7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 16.6,
+        "recency": 0.029
       }
     },
     {
@@ -666,6 +2651,101 @@
       }
     },
     {
+      "id": 351,
+      "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
+      "url": "https://www.cna.com.tw/news/aopl/202612270005.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T18:48:48Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "路透社報導，伊朗支持的真主黨已持續抗議數週，試圖迫使黎巴嫩政府撤回禁止其進行軍事活動的決定。",
+        "真主黨在平安夜與耶誕節暫停抗議，隨後於今天重啟示威，並在機場外堆起沙堤。",
+        "無論是剛抵達貝魯特（Beirut）或準備搭機離境的旅客，都被迫翻越土堆進出。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
+          "url": "https://www.cna.com.tw/news/aopl/202612270005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e6bb239aa431f20e06914dce2cc78266aef0b53220ad29992103d3c474ccb1f9",
+      "translations": {
+        "zh-Hant": {
+          "title": "真主黨黎巴嫩首都機場外抗議　堆沙堤阻礙旅客進出",
+          "summary_bullets": [
+            "路透社報導，伊朗支援的真主黨已持續抗議數週，試圖迫使黎巴嫩政府撤回禁止其進行軍事活動的決定。",
+            "真主黨在平安夜與耶誕節暫停抗議，隨後於今天重啟示威，並在機場外堆起沙堤。",
+            "無論是剛抵達貝魯特（Beirut）或準備搭機離境的旅客，都被迫翻越土堆進出。"
+          ],
+          "source_hash": "e6bb239aa431f20e06914dce2cc78266aef0b53220ad29992103d3c474ccb1f9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hizbullah protests outside Lebanon Capital Airport, piles of sandwalls blocking passengers' access.",
+          "summary_bullets": [
+            "Reuters reported that the Iranian-backed Hizbullah had been protesting for weeks in an attempt to force the Government of Lebanon to reverse its decision to ban it from carrying out military activities.",
+            "Hizbollah suspended protests on Christmas Eve, followed by a renewed demonstration today and the building of sandwalls outside the airport.",
+            "Passengers who have just arrived in Beirut (Beirut) or are preparing to leave by air have been forced to cross over the earth."
+          ],
+          "source_hash": "e6bb239aa431f20e06914dce2cc78266aef0b53220ad29992103d3c474ccb1f9",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.029
+      }
+    },
+    {
       "id": 350,
       "title": "南蘇丹軍用直升機墜毀　機上15人全數罹難",
       "url": "https://www.cna.com.tw/news/aopl/202612270006.aspx",
@@ -760,6 +2840,386 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.067
+      }
+    },
+    {
+      "id": 345,
+      "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+      "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T19:31:34Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Pedro Alliana",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "The office of Paraguay’s president has announced the preventive evacuation of the town of Alberdi, where storms linked to the weather phenomenon El Nino are causing the Paraguay River to rise.",
+        "“I know how difficult it is for many families to leave their homes, but I URGE YOU IN THE STRONGEST TERMS,” Paraguayan President Pedro Alliana wrote on X Saturday.",
+        "“The ultimate goal is a complete evacuation,” General Manuel Rodriguez, the military official overseeing the evacuation, told AFP."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f44f5e43a963b25f66b49ecf164bee33cb13059a88f4359118aa4b95c76081b5",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴拉圭宣佈在預期的厄爾尼諾洪災前撤離城鎮。",
+          "summary_bullets": [
+            "巴拉圭總統府宣佈對阿爾貝迪鎮進行預防性疏散,",
+            "巴拉圭總統佩德羅·阿利亞納(Pedro Alliana)在第十個星期六寫道:“我知道許多家庭離家有多難,",
+            "“最終目標是徹底撤離”,監督撤離的軍官Manuel Rodriguez將軍告訴菲律賓武裝部隊。"
+          ],
+          "source_hash": "f44f5e43a963b25f66b49ecf164bee33cb13059a88f4359118aa4b95c76081b5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Paraguay announces evacuation of town before anticipated El Nino flooding",
+          "summary_bullets": [
+            "The office of Paraguay’s president has announced the preventive evacuation of the town of Alberdi, where storms linked to the weather phenomenon El Nino are causing the Paraguay River to rise.",
+            "“I know how difficult it is for many families to leave their homes, but I URGE YOU IN THE STRONGEST TERMS,” Paraguayan President Pedro Alliana wrote on X Saturday.",
+            "“The ultimate goal is a complete evacuation,” General Manuel Rodriguez, the military official overseeing the evacuation, told AFP."
+          ],
+          "source_hash": "f44f5e43a963b25f66b49ecf164bee33cb13059a88f4359118aa4b95c76081b5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.029
+      }
+    },
+    {
+      "id": 344,
+      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+      "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T18:18:43Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police said.",
+        "The president of the Christian Association of Nigeria (CAN) in northern Nigeria, Rev John Hayab, told the BBC many people had arrived early, but some struggled to get to the front of the crowd.",
+        "He said the gift distribution was an annual tradition in the state, with the government inviting people to collect presents after Christmas."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "71640efef0104be42fb7cbcfd00992a9dfa5c8caeda3e584003d5dfd7d320c41",
+      "translations": {
+        "zh-Hant": {
+          "title": "奈及利亞有21人等待食物和聖誕禮物,",
+          "summary_bullets": [
+            "警方表示, 在奈及利亞北部Bauchi州的州政府大樓, 至少有21人死亡,",
+            "奈及利亞北部的奈及利亞基督教協會(CAN)主席Rev John Hayab告訴BBC許多人早到,但有些人為到達人群的前面而掙扎.",
+            "他說,禮物的分發是州內每年的傳統,政府邀請人們在聖誕節後收集禮物."
+          ],
+          "source_hash": "71640efef0104be42fb7cbcfd00992a9dfa5c8caeda3e584003d5dfd7d320c41",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+          "summary_bullets": [
+            "At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria's northern Bauchi state, police said.",
+            "The president of the Christian Association of Nigeria (CAN) in northern Nigeria, Rev John Hayab, told the BBC many people had arrived early, but some struggled to get to the front of the crowd.",
+            "He said the gift distribution was an annual tradition in the state, with the government inviting people to collect presents after Christmas."
+          ],
+          "source_hash": "71640efef0104be42fb7cbcfd00992a9dfa5c8caeda3e584003d5dfd7d320c41",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.029
+      }
+    },
+    {
+      "id": 343,
+      "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+      "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T18:27:47Z",
+      "fetched_at": "2026-12-26T20:37:03.407900Z",
+      "updated_at": "2026-12-26T20:37:03.407900Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Israel",
+        "Joseph Aoun"
+      ],
+      "summary_bullets": [
+        "Anti-government protests by Hezbollah supporters - suspended for two days over Christmas - have resumed in Lebanon, with roads leading to Beirut airport blocked again.",
+        "The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago.",
+        "Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T20:37:03.407900Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "url": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T20:37:03.407900Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "846d0595b6071cb448a3f657952ac96acf47c6b1d9040b8d66e9a1bf68c1c025",
+      "translations": {
+        "zh-Hant": {
+          "title": "在貝魯特聖誕節暫停後,真主黨的抗議活動再次襲擊機場。",
+          "summary_bullets": [
+            "黎巴嫩恢復了真主黨支持者的反政府抗議活動,在聖誕節期間暫停兩天,通往貝魯特機場的道路再次受阻。",
+            "政府決定將沒收的半噸真主黨炸藥提交國家安全法庭,",
+            "真主黨被以色列今年和2024年對其發動的戰爭嚴重削弱,將這一舉動描繪成既存在威脅,也表明政府正在屈服於外國壓力,特別是來自美國的壓力。"
+          ],
+          "source_hash": "846d0595b6071cb448a3f657952ac96acf47c6b1d9040b8d66e9a1bf68c1c025",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
+          "summary_bullets": [
+            "Anti-government protests by Hezbollah supporters - suspended for two days over Christmas - have resumed in Lebanon, with roads leading to Beirut airport blocked again.",
+            "The standoff was triggered by the government's decision to refer the seizure of half a tonne of Hezbollah explosives to a national security court several weeks ago.",
+            "Hezbollah, which has been seriously weakened by Israel's war against it this year and in 2024, has portrayed the move as both an existential threat and a sign that the government is caving in to foreign pressure, especially from the US."
+          ],
+          "source_hash": "846d0595b6071cb448a3f657952ac96acf47c6b1d9040b8d66e9a1bf68c1c025",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.7,
+        "recency": 0.029
+      }
+    },
+    {
+      "id": 340,
+      "title": "新加坡醫療機構遭AI網攻  專家籲加快跨體系聯防",
+      "url": "https://www.cna.com.tw/news/aopl/202612260142.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T11:14:06Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "新加坡"
+      ],
+      "summary_bullets": [
+        "新加坡安微尼亞山醫院（Mount Alvernia Hospital）今天在臉書發文表示，院方正在處理資訊科技安全事件，「我們正在調查此事，並採取適當措施來應對目前的情況」。",
+        "在亞洲人工智慧協會（Asia AI Association）擔任媒體與出版主管的謝偉鏗上午告訴中央社，過去駭客要針對一家醫院發動攻擊，往往需花費不少時間情蒐、分析系統弱點以及設計釣魚信件，但生成式AI降低這些門檻。",
+        "因此在防禦端，AI最大的價值在於提升偵測及應變速度，透過行為分析及異常偵測，可識別異常大量資料存取、可疑帳號登入或非正常的系統操作，並配合自動化機制迅速限制存取或隔離受感染的系統。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260142.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "新加坡醫療機構遭AI網攻  專家籲加快跨體系聯防",
+          "url": "https://www.cna.com.tw/news/aopl/202612260142.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1c6b8e22972374c0e65ef265b8e3b527a912b9eb8946fb9d85b8e387f7517580",
+      "translations": {
+        "zh-Hant": {
+          "title": "新加坡醫療機構遭AI網攻  專家籲加快跨體系聯防",
+          "summary_bullets": [
+            "新加坡安微尼亞山醫院（Mount Alvernia Hospital）今天在臉書發文表示，院方正在處理資訊科技安全事件，「我們正在調查此事，並採取適當措施來應對目前的情況」。",
+            "在亞洲人工智慧協會（Asia AI Association）擔任媒體與出版主管的謝偉鏗上午告訴中央社，過去駭客要針對一家醫院發動攻擊，往往需花費不少時間情蒐、分析系統弱點以及設計釣魚信件，但生成式AI降低這些門檻。",
+            "因此在防禦端，AI最大的價值在於提升偵測及應變速度，透過行為分析及異常偵測，可識別異常大量資料存取、可疑帳號登入或非正常的系統操作，並配合自動化機制迅速限制存取或隔離受感染的系統。"
+          ],
+          "source_hash": "1c6b8e22972374c0e65ef265b8e3b527a912b9eb8946fb9d85b8e387f7517580",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The health care in Singapore was attacked by the AI network, and experts called for more rapid cross-system defense.",
+          "summary_bullets": [
+            "Today, the Mount Alvernia Hospital in Singapore wrote on Facebook that it was dealing with a security incident in information and communication technology, that \"we are investigating the matter and taking appropriate measures to address the current situation.\"",
+            "In the morning, the media and publishing director of the Asian AI Association told the Central Agency that, in the past, hackers had taken a lot of time to search, analyse system weaknesses and design fishing letters, but the generation AI lowered those thresholds.",
+            "At the defensive end, therefore, AI ' s greatest value lies in increasing the speed of detection and response, through behavioural analysis and abnormal detection, to identify unusual large amounts of data access, suspicious account entry or irregular system operations, and to work with automated mechanisms to rapidly restrict access to or isolation from infected systems."
+          ],
+          "source_hash": "1c6b8e22972374c0e65ef265b8e3b527a912b9eb8946fb9d85b8e387f7517580",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
       }
     },
     {
@@ -960,6 +3420,393 @@
       }
     },
     {
+      "id": 337,
+      "title": "捷克學者：半導體為台捷關係支柱  看好技術人才合作",
+      "url": "https://www.cna.com.tw/news/aopl/202612260156.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T12:13:36Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "台灣",
+        "台積電",
+        "中國",
+        "北京",
+        "許多大學",
+        "德國"
+      ],
+      "summary_bullets": [
+        "捷克學者：半導體為台捷關係支柱 看好技術人才合作",
+        "中歐亞洲研究中心學者傅賢毅受訪指出，半導體合作是台捷關係的重要支柱，儘管捷克現任政府對台政策採較保守立場，但雙方在技術、人才與產業合作仍有很多發展空間。",
+        "他認為，捷克未來應將合作重心放在人才培育、技術交流及專業技能提升，而非大型晶圓廠投資。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260156.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "捷克學者：半導體為台捷關係支柱  看好技術人才合作",
+          "url": "https://www.cna.com.tw/news/aopl/202612260156.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN",
+        "TW",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "92ece067fbea36751f68483118331cc8ceb530aa4c97034e118d5f1113e8a839",
+      "translations": {
+        "zh-Hant": {
+          "title": "捷克學者：半導體為臺捷關係支柱  看好技術人才合作",
+          "summary_bullets": [
+            "捷克學者：半導體為臺捷關係支柱 看好技術人才合作",
+            "中歐亞洲研究中心學者傅賢毅受訪指出，半導體合作是臺捷關係的重要支柱，儘管捷克現任政府對臺政策採較保守立場，但雙方在技術、人才與產業合作仍有很多發展空間。",
+            "他認為，捷克未來應將合作重心放在人才培育、技術交流及專業技能提升，而非大型晶圓廠投資。"
+          ],
+          "source_hash": "92ece067fbea36751f68483118331cc8ceb530aa4c97034e118d5f1113e8a839",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Czech scholar: Semiconductor is the tenor of the relationship, looking at technical cooperation.",
+          "summary_bullets": [
+            "Czech scholar: Semiconductor is the tenor of the relationship, looking at technical cooperation.",
+            "The Central European Asian Research Centre, a scholar, Fu Xian Yi, was interviewed to note that semi-conductor cooperation was an important pillar of the relationship and that, despite the more conservative stance of the current Czech Government, there was still much room for technical, human and industrial cooperation between the two sides.",
+            "In his view, the Czech future should focus on cooperation on talent development, technology exchange and the upgrading of professional skills, rather than investment in large-scale crystal-turner plants."
+          ],
+          "source_hash": "92ece067fbea36751f68483118331cc8ceb530aa4c97034e118d5f1113e8a839",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 336,
+      "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+      "url": "https://www.cna.com.tw/news/aopl/202612260157.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T12:13:38Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "印度"
+      ],
+      "summary_bullets": [
+        "（中央社印度斯利那加26日綜合外電報導）印度官員今天表示，印度控制的克什米爾地區發生雪崩和落石災情，造成至少7人死亡，多人受傷。",
+        "法新社報導，地方當局指出，克什米爾（Kashmir）北部圖萊爾（Tulail）地區發生雪崩，造成3人死亡，其中包括一名4歲幼童。",
+        "查摩與克什米爾行政首長阿布杜拉（Omar Abdullah）辦公室發布聲明表示，阿布杜拉對這2起事件「深感悲痛」。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260157.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+          "url": "https://www.cna.com.tw/news/aopl/202612260157.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "065bfebe3ec6543fcbc540b32cb2f9909428215d0f0b22a0d141014f818cf599",
+      "translations": {
+        "zh-Hant": {
+          "title": "印度克什米爾地區雪崩落石釀災　至少7死多人受傷",
+          "summary_bullets": [
+            "（中央社印度斯利那加26日綜合外電報導）印度官員今天表示，印度控制的克什米爾地區發生雪崩和落石災情，造成至少7人死亡，多人受傷。",
+            "法新社報導，地方當局指出，克什米爾（Kashmir）北部圖萊爾（Tulail）地區發生雪崩，造成3人死亡，其中包括一名4歲幼童。",
+            "查摩與克什米爾行政首長阿布杜拉（Omar Abdullah）辦公室發布宣告表示，阿布杜拉對這2起事件「深感悲痛」。"
+          ],
+          "source_hash": "065bfebe3ec6543fcbc540b32cb2f9909428215d0f0b22a0d141014f818cf599",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Avalanche in Kashmir, India. At least seven dead and more wounded.",
+          "summary_bullets": [
+            "Indian officials said today that an avalanche and rockfalls in Indian-controlled Kashmir had caused at least seven deaths and many injuries.",
+            "Agence France Presse (AFP) reported that local authorities had stated that an avalanche had occurred in Tulail, northern Kashmir (Kashmir), resulting in the death of three people, including a 4-year-old child.",
+            "In a statement issued by the Office of the Chief Administrative Officer of Jammu and Kashmir, Omar Abdullah stated that Abdullah was “deeply saddened” by the two incidents."
+          ],
+          "source_hash": "065bfebe3ec6543fcbc540b32cb2f9909428215d0f0b22a0d141014f818cf599",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 335,
+      "title": "捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
+      "url": "https://www.cna.com.tw/news/aopl/202612260158.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T12:26:41Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "聯合國",
+        "德國",
+        "英國"
+      ],
+      "summary_bullets": [
+        "捷克百年吹製玻璃耶誕飾品 工藝繁複經7雙手才完成",
+        "（中央社記者劉郁葶26日波尼克拉專電）色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。",
+        "擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260158.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
+          "url": "https://www.cna.com.tw/news/aopl/202612260158.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "34b2a02665a3982f8be80d1d541c29ab4acc8922bafddbad2a11775083e2453f",
+      "translations": {
+        "zh-Hant": {
+          "title": "捷克百年吹製玻璃耶誕飾品　工藝繁複經7雙手才完成",
+          "summary_bullets": [
+            "捷克百年吹製玻璃耶誕飾品 工藝繁複經7雙手才完成",
+            "（中央社記者劉鬱葶26日波尼克拉專電）色彩繽紛的玻璃珠吊飾點綴在耶誕樹上，為節慶增添濃厚氛圍。",
+            "擁有百年歷史的捷克吹製玻璃耶誕裝飾工藝，每件精美作品皆須歷經多道繁複工序，至少經過7雙手才能完成；這項傳統技藝在2020年獲聯合國教科文組織（UNESCO）列入人類非物質文化遺產名錄。"
+          ],
+          "source_hash": "34b2a02665a3982f8be80d1d541c29ab4acc8922bafddbad2a11775083e2453f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Czech 100-year-old glass-blowing Christmas ecstasy.",
+          "summary_bullets": [
+            "Czech 100-year-old glass-blowing Christmas ecstasy.",
+            "The coloured glass beads are on the Christmas tree, adding a strong atmosphere to the festival.",
+            "(a) The 100-year-old Czech glass-blowing Christmas decoration process, each of which has to go through multiple and complex processes, with at least seven hands; This traditional technique was placed in the United Nations Educational, Scientific and Cultural Organization (UNESCO) list of intangible cultural heritage of mankind in 2020."
+          ],
+          "source_hash": "34b2a02665a3982f8be80d1d541c29ab4acc8922bafddbad2a11775083e2453f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 334,
+      "title": "史瓦帝尼勇士節風雨中行軍　台灣團隊受邀參與見證邦誼",
+      "url": "https://www.cna.com.tw/news/aopl/202612260164.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T12:50:54Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "台灣",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "台灣團隊第7度受邀參加，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同，見證台史深厚邦誼。",
+        "駐史國大使館指出，勇士節象徵國家團結、文化傳承及對王室的尊崇，每年活動都吸引數萬名勇士參與，由史王帶領行軍，沿途民眾聚集歡呼，表達對國王及國家的支持與熱愛，對史國人民具有深遠的歷史與文化意義。",
+        "當天除了台灣勇士團，還有聯合國駐史瓦帝尼協調員瓦奇拉（George Wachira）也加入行軍行列。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260164.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "史瓦帝尼勇士節風雨中行軍　台灣團隊受邀參與見證邦誼",
+          "url": "https://www.cna.com.tw/news/aopl/202612260164.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e76d2cf66801351f8ab90d2993f3eee46ff1adfa9f246f12c2c7bf558cd65ac0",
+      "translations": {
+        "zh-Hant": {
+          "title": "史瓦帝尼勇士節風雨中行軍　臺灣團隊受邀參與見證邦誼",
+          "summary_bullets": [
+            "臺灣團隊第7度受邀參加，不畏低溫風雨完成行程，以實際行動展現對史國社會文化的高度尊重與認同，見證臺史深厚邦誼。",
+            "駐史國大使館指出，勇士節象徵國家團結、文化傳承及對王室的尊崇，每年活動都吸引數萬名勇士參與，由史王帶領行軍，沿途民眾聚集歡呼，表達對國王及國家的支援與熱愛，對史國人民具有深遠的歷史與文化意義。",
+            "當天除了臺灣勇士團，還有聯合國駐史瓦帝尼協調員瓦奇拉（George Wachira）也加入行軍行列。"
+          ],
+          "source_hash": "e76d2cf66801351f8ab90d2993f3eee46ff1adfa9f246f12c2c7bf558cd65ac0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The team from Taiwan was invited to witness the sorority.",
+          "summary_bullets": [
+            "The Taiwan team was invited to participate in the seventh round of the tour to demonstrate, in practical terms, the high level of respect for and recognition of the country ' s culture and culture, and to witness the great friendship of Taiwan.",
+            "The Embassy of the State of History notes that the Festival of Warriors, which symbolizes national unity, cultural heritage and the esteem of the royal family, attracts tens of thousands of warriors each year, led by the King, who gathers the people of the country to hail, express their support and love for the King and the State and have far-reaching historical and cultural significance for the people of the nation.",
+            "On that day, in addition to the Taiwan Warriors, George Wachira, the United Nations Coordinator in Swadini, joined the march."
+          ],
+          "source_hash": "e76d2cf66801351f8ab90d2993f3eee46ff1adfa9f246f12c2c7bf558cd65ac0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 333,
       "title": "孟加拉前總理哈希納返國前　上萬支持者大舉集結聲援",
       "url": "https://www.cna.com.tw/news/aopl/202612260166.aspx",
@@ -1052,6 +3899,194 @@
         "convergence": 0.0,
         "velocity": 9.7,
         "recency": 0.036
+      }
+    },
+    {
+      "id": 332,
+      "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
+      "url": "https://www.cna.com.tw/news/aopl/202612260172.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T13:48:16Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社基輔26日綜合外電報導）烏克蘭今天表示，俄烏耶誕停火結束後不久，俄羅斯便以彈道飛彈攻擊基輔，造成至少1人死亡。",
+        "烏克蘭總統澤倫斯基表示，俄方至少發射11枚彈道飛彈，其中包括北韓製飛彈。",
+        "法新社報導，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，停火結束不到1小時，俄方就發動攻擊，造成首都基輔約3000名居民寒冬中沒有暖氣供應。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260172.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
+          "url": "https://www.cna.com.tw/news/aopl/202612260172.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bb66f26f1e1de03d2e3cb56e17cfd70ee17c110a661c241711cb5a860478d7e2",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄烏耶誕停火結束　俄羅斯發射飛彈襲基輔釀1死",
+          "summary_bullets": [
+            "（中央社基輔26日綜合外電報導）烏克蘭今天表示，俄烏耶誕停火結束後不久，俄羅斯便以彈道飛彈攻擊基輔，造成至少1人死亡。",
+            "烏克蘭總統澤倫斯基表示，俄方至少發射11枚彈道飛彈，其中包括北韓製飛彈。",
+            "法新社報導，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）今天表示，停火結束不到1小時，俄方就發動攻擊，造成首都基輔約3000名居民寒冬中沒有暖氣供應。"
+          ],
+          "source_hash": "bb66f26f1e1de03d2e3cb56e17cfd70ee17c110a661c241711cb5a860478d7e2",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Soviet ceasefire ended. The Russian missile attack on Kiev killed him.",
+          "summary_bullets": [
+            "Ukraine today indicated that shortly after the end of the Soviet ceasefire, Russia attacked Kiev with ballistic missiles, resulting in the death of at least one person.",
+            "Ukrainian President Zelensky indicated that at least 11 ballistic missiles, including North Korean-made missiles, had been fired by the Russian side.",
+            "Agence France Presse reported that President Volodymyr Zelenskyy of Ukraine said today that less than one hour after the end of the ceasefire, the Russian side had launched an attack, leaving some 3,000 residents in the capital, Kyiv, without heating during the winter."
+          ],
+          "source_hash": "bb66f26f1e1de03d2e3cb56e17cfd70ee17c110a661c241711cb5a860478d7e2",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 331,
+      "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
+      "url": "https://www.cna.com.tw/news/aopl/202612260173.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T14:00:18Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "日本",
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社記者戴雅真東京26日專電）日本受到入冬以來最強冷空氣南下影響，今天從北海道至中國地方的日本海側降下大雪，重創歲末返鄉及旅遊交通，全日本國內線有204架次航班取消，北海道鐵路大範圍停駛。",
+        "北海道鐵路交通同樣受到嚴重影響，連接札幌與新千歲機場的「快速Airport」列車因除雪作業減班行駛，截至下午4時已有102班列車確定停駛。",
+        "連接札幌與旭川、網走、函館、室蘭、釧路及帶廣等地的特急列車也有54班停駛，部分列車延誤超過6小時，多條鐵路路線全天停駛。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
+          "url": "https://www.cna.com.tw/news/aopl/202612260173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "48cbaa2c067a001e72f025b6a7e27b71fe2f57b27e0bba02cf65d41244ae39c9",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本最強寒流擾亂歲末交通　逾200航班取消、北海道鐵路大亂",
+          "summary_bullets": [
+            "（中央社記者戴雅真東京26日專電）日本受到入冬以來最強冷空氣南下影響，今天從北海道至中國地方的日本海側降下大雪，重創歲末返鄉及旅遊交通，全日本國內線有204架次航班取消，北海道鐵路大範圍停駛。",
+            "北海道鐵路交通同樣受到嚴重影響，連線札幌與新千歲機場的「快速Airport」列車因除雪作業減班行駛，截至下午4時已有102班列車確定停駛。",
+            "連線札幌與旭川、網走、函館、室蘭、釧路及帶廣等地的特急列車也有54班停駛，部分列車延誤超過6小時，多條鐵路路線全天停駛。"
+          ],
+          "source_hash": "48cbaa2c067a001e72f025b6a7e27b71fe2f57b27e0bba02cf65d41244ae39c9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan's strongest cold current disrupts traffic at the end of the year.",
+          "summary_bullets": [
+            "Japan has been affected by the coldest air in the south by winter, with snow falling today from Hokkaido to China on the Japanese side of the sea, heavy damage to return home and tourist traffic, the cancellation of 204 flights on the entire national line and the suspension of a wide area of the Hokkaido railway.",
+            "The Hokkaido railway traffic has also been seriously affected, with the fast Airport train connecting Sapporo to the New Millennium airport reduced by 4 p.m. 102 trains have been scheduled to stop by 4 p.m.",
+            "There are 54 shifts in the special emergency trains that connect Sapporo to Sawakawa, the Internet, the correspondence, the Murang, the road and the wide area, some of which are delayed by more than six hours and many railway lines are shut down all day."
+          ],
+          "source_hash": "48cbaa2c067a001e72f025b6a7e27b71fe2f57b27e0bba02cf65d41244ae39c9",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.023
       }
     },
     {
@@ -1246,6 +4281,101 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.054
+      }
+    },
+    {
+      "id": 327,
+      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+      "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T15:43:43Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Bala Mohammed",
+        "Bola Tinubu"
+      ],
+      "summary_bullets": [
+        "At least 20 people have been killed and several others injured in a crowd crush at a Christmas gathering in Nigeria’s northern Bauchi State, according to the state governor.",
+        "The crush took place on Saturday at the Government House, where gifts were due to be handed out.",
+        "President Bola Tinubu, who is seeking re-election on January 16, scrapped fuel subsidies and floated the naira."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef385f712abbcc715f650eab9ae1767bbf443ead9ba37d8b9869075a14f5e19f",
+      "translations": {
+        "zh-Hant": {
+          "title": "兩天內奈及利亞第二次被聖誕節粉碎,至少20人死亡",
+          "summary_bullets": [
+            "據奈及利亞北部博奇州州長說,在一次聖誕節集會上,至少有20人被炸死,另有多人受傷。",
+            "狂歡會於星期六在政府大廈舉行,準備在政府大廈送出禮物。",
+            "總統博拉·蒂努布(Bola Tinubu)正在尋求在1月16日再次當選,他取消了燃料補貼並漂浮了奈拉."
+          ],
+          "source_hash": "ef385f712abbcc715f650eab9ae1767bbf443ead9ba37d8b9869075a14f5e19f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
+          "summary_bullets": [
+            "At least 20 people have been killed and several others injured in a crowd crush at a Christmas gathering in Nigeria’s northern Bauchi State, according to the state governor.",
+            "The crush took place on Saturday at the Government House, where gifts were due to be handed out.",
+            "President Bola Tinubu, who is seeking re-election on January 16, scrapped fuel subsidies and floated the naira."
+          ],
+          "source_hash": "ef385f712abbcc715f650eab9ae1767bbf443ead9ba37d8b9869075a14f5e19f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
       }
     },
     {
@@ -1540,6 +4670,100 @@
       }
     },
     {
+      "id": 322,
+      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+      "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-26T16:14:23Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
+        "Activists from her Awami League party, which is banned in Bangladesh, erected barricades on roads in the central Faridpur district, a stronghold of the former prime minister.",
+        "Tensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "853abd8d58e9afd0964223e8ca331c8365ad239137d85eb7519db7319cbb7142",
+      "translations": {
+        "zh-Hant": {
+          "title": "在謝赫·哈西娜計劃回國之前,孟加拉國邊境城鎮的未收復率有所增長。",
+          "summary_bullets": [
+            "數以千計的孟加拉國前總理謝赫·哈西娜的支持者封鎖了主要道路,因為動亂在她計劃星期一返回該國之前就已經加劇。",
+            "她的人民聯盟黨在孟加拉國被禁止,",
+            "在星期五宣佈她計劃透過該過境點返回後,位於同印度接壤的Benapole地區的緊張局勢已經升級。"
+          ],
+          "source_hash": "853abd8d58e9afd0964223e8ca331c8365ad239137d85eb7519db7319cbb7142",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "summary_bullets": [
+            "Thousands of supporters of ousted former Bangladeshi Prime Minister Sheikh Hasina have blocked major roads, as unrest intensifies ahead of her planned return to the country on Monday.",
+            "Activists from her Awami League party, which is banned in Bangladesh, erected barricades on roads in the central Faridpur district, a stronghold of the former prime minister.",
+            "Tensions have escalated in the Benapole area, which is on the border with India, following an announcement on Friday that she planned to return via the crossing point there."
+          ],
+          "source_hash": "853abd8d58e9afd0964223e8ca331c8365ad239137d85eb7519db7319cbb7142",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 321,
       "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo",
@@ -1830,6 +5054,98 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.054
+      }
+    },
+    {
+      "id": 318,
+      "title": "Livi Bank流動應用程式有異常活動　轉數快功能暫停服務",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-26T13:55:04Z",
+      "fetched_at": "2026-12-26T16:55:48.711112Z",
+      "updated_at": "2026-12-26T16:55:48.711112Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "- Livi Bank表示，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能。",
+        "數字銀行Livi Bank表示，昨日發現流動程式出現有限度的異常活動，目前無證據顯示有任何未經授權交易，基於網絡安全考慮，已暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。",
+        "發言人說，客戶如有查詢或需要協助，可致電客戶服務熱線2929 2998，公司就事件帶來的不便致歉。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-26T16:55:48.711112Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Livi Bank流動應用程式有異常活動　轉數快功能暫停服務",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1882941-20261226.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-26T16:55:48.711112Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ba1a16a9e8796984aa60c3c462771d7c029ca14f486a8190b66aa31acc27a636",
+      "translations": {
+        "zh-Hant": {
+          "title": "Livi Bank流動應用程式有異常活動　轉數快功能暫停服務",
+          "summary_bullets": [
+            "- Livi Bank表示，基於網路安全考慮，已暫停個人客戶流動程式的轉數快功能。",
+            "數字銀行Livi Bank表示，昨日發現流動程式出現有限度的異常活動，目前無證據顯示有任何未經授權交易，基於網路安全考慮，已暫停個人客戶流動程式的轉數快功能，以實施額外保護措施保障客戶利益，其他銀行服務不受影響。",
+            "發言人說，客戶如有查詢或需要協助，可致電客戶服務熱線2929 2998，公司就事件帶來的不便致歉。"
+          ],
+          "source_hash": "ba1a16a9e8796984aa60c3c462771d7c029ca14f486a8190b66aa31acc27a636",
+          "is_machine": true
+        },
+        "en": {
+          "title": "There's an anomaly in the Livi Bank mobile application.",
+          "summary_bullets": [
+            "- Livi Bank states that the transfer speed of the personal customer flow program has been suspended on the basis of network security considerations.",
+            "The Digital Bank Livi Bank stated that there was no evidence of any unauthorized transactions that had been detected yesterday with limited unusual activity in the mobile programme and that, based on cyber-security concerns, the transfer speed of the personal customer flow programme had been suspended to implement additional protective measures to safeguard the interests of the client, and other banking services had not been affected.",
+            "The speaker said that clients could call the customer service line 292998 for enquiries or assistance, and the company apologized for the inconvenience."
+          ],
+          "source_hash": "ba1a16a9e8796984aa60c3c462771d7c029ca14f486a8190b66aa31acc27a636",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
       }
     },
     {
@@ -2215,6 +5531,102 @@
       }
     },
     {
+      "id": 313,
+      "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+      "url": "https://www.cna.com.tw/news/aopl/202612260089.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T07:57:10Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "美國",
+        "谷歌",
+        "Google"
+      ],
+      "summary_bullets": [
+        "「華爾街日報」（The Wall Street Journal）從一批與北韓駭客行動有關的伺服器資料中，發現這些入侵事件。",
+        "他們的活動紀錄顯示，這項行動部分仰賴美國AI工具，包括谷歌（Google）的Gemini、Anthropic的Claude、OpenAI的ChatGPT及xAI的Grok。",
+        "北韓特工幾乎在其犯罪計畫的每個階段都使用AI，從誘騙受害者、撰寫惡意軟體，乃至從竊取的資料中搜尋可供牟利的內容及攻擊目標。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260089.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+          "url": "https://www.cna.com.tw/news/aopl/202612260089.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b79f8a8a024e308fcce033ca32523a58b2e70e6141430ab0966521063daff38c",
+      "translations": {
+        "zh-Hant": {
+          "title": "美媒：北韓駭客利用美國AI　竊取人臉資料、檔案及加密貨幣",
+          "summary_bullets": [
+            "「華爾街日報」（The Wall Street Journal）從一批與北韓駭客行動有關的伺服器資料中，發現這些入侵事件。",
+            "他們的活動紀錄顯示，這項行動部分仰賴美國AI工具，包括谷歌（Google）的Gemini、Anthropic的Claude、OpenAI的ChatGPT及xAI的Grok。",
+            "北韓特工幾乎在其犯罪計畫的每個階段都使用AI，從誘騙受害者、撰寫惡意軟體，乃至從竊取的資料中搜尋可供牟利的內容及攻擊目標。"
+          ],
+          "source_hash": "b79f8a8a024e308fcce033ca32523a58b2e70e6141430ab0966521063daff38c",
+          "is_machine": false
+        },
+        "en": {
+          "title": "American media: North Korean hackers use USAI to steal faces, archives and encrypted currency",
+          "summary_bullets": [
+            "The Wall Street Journal discovered these incursions from a group of servers related to North Korean hacker operations.",
+            "Their activity records show that the operation is partly dependent on American AI tools, including Gemini from Google, Claude from Anthropic, ChatGPT from OpenAI and Grok from XAI.",
+            "North Korean agents use AI at almost every stage of their criminal plan to search for profitable elements and targets from seduction of victims, from writing malicious software, and even from stolen information."
+          ],
+          "source_hash": "b79f8a8a024e308fcce033ca32523a58b2e70e6141430ab0966521063daff38c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 15.4,
+        "recency": 0.017
+      }
+    },
+    {
       "id": 312,
       "title": "北海道大雪交通亂　列車停駛、航班取消衝擊返鄉",
       "url": "https://www.cna.com.tw/news/aopl/202612260093.aspx",
@@ -2311,6 +5723,113 @@
         "convergence": 0.0,
         "velocity": 2.9,
         "recency": 0.039
+      }
+    },
+    {
+      "id": 311,
+      "title": "民調：76%菲律賓受訪民眾支持與美合作維護海域安全",
+      "url": "https://www.cna.com.tw/news/aopl/202612260114.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T09:07:05Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "航運咽喉"
+      ],
+      "entities": [
+        "美國",
+        "日本",
+        "台灣",
+        "英國",
+        "中國",
+        "印度",
+        "南海",
+        "北京"
+      ],
+      "summary_bullets": [
+        "（中央社記者林行健馬尼拉26日專電）菲律賓最新民調顯示，76%受訪民眾支持政府與美國合作維護菲律賓海域安全，69%支持與日本合作，另有19%受訪者認為應把台灣列為合作夥伴，在調查的10個國家或地區中排名第8。",
+        "這項調查是在菲中南海緊張情勢持續之際進行。",
+        "菲律賓外交部次日為此向北京提出外交抗議。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "民調：76%菲律賓受訪民眾支持與美合作維護海域安全",
+          "url": "https://www.cna.com.tw/news/aopl/202612260114.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "JP",
+        "UK",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a6cfb2d02a2b984afd6081c8d1e51ee173ab1925256573845b1fa218ad7b09ee",
+      "translations": {
+        "zh-Hant": {
+          "title": "民調：76%菲律賓受訪民眾支援與美合作維護海域安全",
+          "summary_bullets": [
+            "（中央社記者林行健馬尼拉26日專電）菲律賓最新民調顯示，76%受訪民眾支援政府與美國合作維護菲律賓海域安全，69%支援與日本合作，另有19%受訪者認為應把臺灣列為合作夥伴，在調查的10個國家或地區中排名第8。",
+            "這項調查是在菲中南海緊張情勢持續之際進行。",
+            "菲律賓外交部次日為此向北京提出外交抗議。"
+          ],
+          "source_hash": "a6cfb2d02a2b984afd6081c8d1e51ee173ab1925256573845b1fa218ad7b09ee",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Public opinion: 76 per cent of the Filipino people interviewed supported cooperation with the United States to maintain maritime security",
+          "summary_bullets": [
+            "According to the latest poll in the Philippines, 76 per cent of the respondents supported the Government ' s cooperation with the United States in maintaining maritime security in the Philippines, 69 per cent supported cooperation with Japan, and 19 per cent considered Taiwan to be a partner, ranking eighth among the 10 countries or areas surveyed.",
+            "This investigation is taking place at a time of continuing tension in the South-Central Fiji Sea.",
+            "The Philippines Foreign Ministry submitted a diplomatic protest to Beijing on the following day."
+          ],
+          "source_hash": "a6cfb2d02a2b984afd6081c8d1e51ee173ab1925256573845b1fa218ad7b09ee",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.7,
+        "recency": 0.017
       }
     },
     {
@@ -2978,6 +6497,206 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.026
+      }
+    },
+    {
+      "id": 303,
+      "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+      "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T09:35:41Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "United Nations",
+        "Beijing",
+        "China",
+        "Claudia Sheinbaum"
+      ],
+      "summary_bullets": [
+        "A United States naval warship has been spotted off Cuba, raising fears of imminent military action against the communist-governed country.",
+        "It came as US President Donald Trump issued new threats on Thursday, saying he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary.",
+        "The Cuban government has updated its defence plans and stepped up military preparations for possible US attacks."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4b3740cc38a6171e6dbe862fd60e4f05fd3597ef6a81e3f94c2490f10798bc56",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國軍艦在特朗普最近威脅古巴之後看到了:我們目前所知的情況",
+          "summary_bullets": [
+            "一艘美國海軍軍艦在古巴出海,引起人們對即將對共產主義統治國家採取軍事行動的擔憂。",
+            "美國總統特朗普星期四發出新威脅, 表示將在“下幾周”決定是否有必要對古巴發動軍事行動。",
+            "古巴政府更新了防禦計劃,並加緊了軍事準備,以備可能發生的美國襲擊."
+          ],
+          "source_hash": "4b3740cc38a6171e6dbe862fd60e4f05fd3597ef6a81e3f94c2490f10798bc56",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
+          "summary_bullets": [
+            "A United States naval warship has been spotted off Cuba, raising fears of imminent military action against the communist-governed country.",
+            "It came as US President Donald Trump issued new threats on Thursday, saying he would decide in the “next couple of weeks” whether launching military operations against Cuba was necessary.",
+            "The Cuban government has updated its defence plans and stepped up military preparations for possible US attacks."
+          ],
+          "source_hash": "4b3740cc38a6171e6dbe862fd60e4f05fd3597ef6a81e3f94c2490f10798bc56",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
+      }
+    },
+    {
+      "id": 302,
+      "title": "What’s happening along the Sudan-Ethiopia border?",
+      "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T09:48:32Z",
+      "fetched_at": "2026-12-26T11:24:52.987435Z",
+      "updated_at": "2026-12-26T11:24:52.987435Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "United Kingdom",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Sudan has accused Ethiopia of targeting its territory through the paramilitary Rapid Support Forces (RSF), describing it as a “declaration of war” and warning of a wider regional conflict.",
+        "The warning came after rival forces in Sudan’s civil war locked themselves in intense clashes near the border with Ethiopia after the Sudanese army alleged RSF fighters had crossed over from Ethiopia and launched attacks.",
+        "Ethiopia said it was concerned by the escalating conflict between the Sudanese army and the RSF along its western border, but rejected claims that recent attacks came from within the country’s borders."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What’s happening along the Sudan-Ethiopia border?",
+          "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T11:24:52.987435Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "505cb2e85c4b212f1d974e02ba51155211d605dd8212e2992b0d3e4ab9431119",
+      "translations": {
+        "zh-Hant": {
+          "title": "蘇丹-衣索比亞邊境發生什麼?",
+          "summary_bullets": [
+            "蘇丹指控衣索比亞透過準軍事的快速支援部隊攻擊其領土,稱其為“戰爭宣言”,並警告將發生更廣泛的區域衝突。",
+            "蘇丹內戰中的敵對勢力在與衣索比亞接壤的邊界附近陷入激烈衝突,蘇丹軍隊聲稱無國界記者組織戰鬥人員已經從衣索比亞越境並發動了攻擊,隨後發出警告。",
+            "衣索比亞對蘇丹軍隊和無國界記者組織之間沿其西部邊界的衝突不斷升級表示關切,但拒絕接受最近攻擊來自該國邊界內的說法。"
+          ],
+          "source_hash": "505cb2e85c4b212f1d974e02ba51155211d605dd8212e2992b0d3e4ab9431119",
+          "is_machine": true
+        },
+        "en": {
+          "title": "What’s happening along the Sudan-Ethiopia border?",
+          "summary_bullets": [
+            "Sudan has accused Ethiopia of targeting its territory through the paramilitary Rapid Support Forces (RSF), describing it as a “declaration of war” and warning of a wider regional conflict.",
+            "The warning came after rival forces in Sudan’s civil war locked themselves in intense clashes near the border with Ethiopia after the Sudanese army alleged RSF fighters had crossed over from Ethiopia and launched attacks.",
+            "Ethiopia said it was concerned by the escalating conflict between the Sudanese army and the RSF along its western border, but rejected claims that recent attacks came from within the country’s borders."
+          ],
+          "source_hash": "505cb2e85c4b212f1d974e02ba51155211d605dd8212e2992b0d3e4ab9431119",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
       }
     },
     {
@@ -4336,6 +8055,106 @@
       }
     },
     {
+      "id": 287,
+      "title": "紐時：美AI領先中國約6個月　管制新法可望再添2個月",
+      "url": "https://www.cna.com.tw/news/aopl/202612260042.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-26T03:52:25Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "中國",
+        "美國",
+        "Google",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓25日綜合外電報導）在美國國會壓倒性通過號稱史上最嚴格的AI工具出口管制法案後，專家與分析人士指出，這項新措施預計將使美國在AI領域對中國的領先優勢再拉大兩個月以上。",
+        "美國參、眾兩院本週稍早先後通過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等3大配套。",
+        "不過反對限制晶片出口的人士也主張，向中國出售晶片才是更好的策略；一些現、前任官員指出，中國已在加速研發晶片自主，而更嚴格的出口管制很可能進一步加快這項進程。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612260042.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "紐時：美AI領先中國約6個月　管制新法可望再添2個月",
+          "url": "https://www.cna.com.tw/news/aopl/202612260042.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9e4c4890fc7922357a083912dd3de97d8dc25bcebe888bf1483701b464a5a798",
+      "translations": {
+        "zh-Hant": {
+          "title": "紐時：美AI領先中國約6個月　管制新法可望再添2個月",
+          "summary_bullets": [
+            "（中央社華盛頓25日綜合外電報導）在美國國會壓倒性透過號稱史上最嚴格的AI工具出口管制法案後，專家與分析人士指出，這項新措施預計將使美國在AI領域對中國的領先優勢再拉大兩個月以上。",
+            "美國參、眾兩院本週稍早先後透過包裹形式的「現代化出口管制法案」（Export Controls Modernization Act），內容整合人工智慧監督法案（AI Overwatch Act）、硬體技術管制多邊協調法案（MATCH Act）以及晶片安全法案（Chip Security Act）等3大配套。",
+            "不過反對限制晶片出口的人士也主張，向中國出售晶片才是更好的策略；一些現、前任官員指出，中國已在加速研發晶片自主，而更嚴格的出口管制很可能進一步加快這項程序。"
+          ],
+          "source_hash": "9e4c4890fc7922357a083912dd3de97d8dc25bcebe888bf1483701b464a5a798",
+          "is_machine": true
+        },
+        "en": {
+          "title": "NEW TIME: USAA is about six months ahead of China, and the new regulation law is expected to be added for another two months.",
+          "summary_bullets": [
+            "Following the overwhelming passage of the United States Congress known as the most stringent AI tool export control bill in history, experts and analysts noted that the new measure was expected to bring the United States ' leading advantage over China in the AI arena to more than two months.",
+            "The United States Senate and House passed the Modern Export Control Act in the form of a package earlier this week, which combines the AI Overwatch Act, the MATCH Act, and the Chip Security Act.",
+            "However, those who oppose the restrictions on the export of chips argue that selling them to China would be a better strategy. A number of current and former officials noted that China was already accelerating the development of autonomy for the chip, and that stricter export controls were likely to further accelerate the process."
+          ],
+          "source_hash": "9e4c4890fc7922357a083912dd3de97d8dc25bcebe888bf1483701b464a5a798",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.012
+      }
+    },
+    {
       "id": 286,
       "title": "美海軍軍艦耶誕現蹤古巴外海　軍事打擊疑慮升溫",
       "url": "https://www.cna.com.tw/news/aopl/202612260047.aspx",
@@ -4427,6 +8246,111 @@
         "convergence": 0.0,
         "velocity": 20.0,
         "recency": 0.018
+      }
+    },
+    {
+      "id": 285,
+      "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+      "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T01:27:27Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Vladimir Putin",
+        "France",
+        "Germany",
+        "European Union",
+        "Volodymyr Zelenskyy",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Russian missiles have attacked Kyiv about an hour after a 48-hour Christmas ceasefire between Russia and Ukraine ended, according to an official.",
+        "The capital is under ballistic missile attack.",
+        "The US-brokered ceasefire began at 11:01pm on Wednesday."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a80417ef9755bd94cd8573a8453937b599a98a5f0a4e15d13891d75ecdbcd16c",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯導彈襲擊基輔 聖誕節停戰結束後,市長說",
+          "summary_bullets": [
+            "據一位官員說,俄羅斯導彈在俄羅斯和烏克蘭之間48小時的聖誕節停火結束後約一小時就襲擊了基輔。",
+            "首都受到彈道導彈襲擊.",
+            "美國調停的停火開始於星期三晚上11點01分."
+          ],
+          "source_hash": "a80417ef9755bd94cd8573a8453937b599a98a5f0a4e15d13891d75ecdbcd16c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russian missile attack hits Kyiv after Christmas truce ends, says mayor",
+          "summary_bullets": [
+            "Russian missiles have attacked Kyiv about an hour after a 48-hour Christmas ceasefire between Russia and Ukraine ended, according to an official.",
+            "The capital is under ballistic missile attack.",
+            "The US-brokered ceasefire began at 11:01pm on Wednesday."
+          ],
+          "source_hash": "a80417ef9755bd94cd8573a8453937b599a98a5f0a4e15d13891d75ecdbcd16c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.012
       }
     },
     {
@@ -4523,6 +8447,104 @@
         "convergence": 0.0,
         "velocity": 14.3,
         "recency": 0.018
+      }
+    },
+    {
+      "id": 283,
+      "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-26T03:26:31Z",
+      "fetched_at": "2026-12-26T04:56:00.753812Z",
+      "updated_at": "2026-12-26T04:56:00.753812Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Kyiv attacked by missiles as Christmas ceasefire ends",
+        "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+        "The US-brokered truce was the first of three planned holiday pauses in fighting, with similar ceasefires expected around New Year’s and Orthodox Christmas on January 7."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/kyiv-attacked-by-missiles-as-christmas-ceasefire-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-26T04:56:00.753812Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-28T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2f077c49c3b68680f633701ef90a60cc55a3e9173e28cea6c56f08ed1bfa4b87",
+      "translations": {
+        "zh-Hant": {
+          "title": "基輔在聖誕節停火結束之際遭到導彈襲擊",
+          "summary_bullets": [
+            "基輔在聖誕節停火結束之際遭到導彈襲擊",
+            "基輔在俄羅斯和烏克蘭之間48小時的聖誕節停火結束後不久就遭到導彈襲擊.",
+            "美國調停的休戰是三個計劃休戰的節日中的第一個,預計在1月7日新年和東正教聖誕節前後也會有類似的停火."
+          ],
+          "source_hash": "2f077c49c3b68680f633701ef90a60cc55a3e9173e28cea6c56f08ed1bfa4b87",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Kyiv attacked by missiles as Christmas ceasefire ends",
+          "summary_bullets": [
+            "Kyiv attacked by missiles as Christmas ceasefire ends",
+            "Kyiv came under missile attack shortly after a 48-hour Christmas ceasefire between Russia and Ukraine ended.",
+            "The US-brokered truce was the first of three planned holiday pauses in fighting, with similar ceasefires expected around New Year’s and Orthodox Christmas on January 7."
+          ],
+          "source_hash": "2f077c49c3b68680f633701ef90a60cc55a3e9173e28cea6c56f08ed1bfa4b87",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.012
       }
     },
     {
