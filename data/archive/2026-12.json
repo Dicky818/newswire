@@ -1,7 +1,413 @@
 {
   "month": "2026-12",
-  "total": 514,
+  "total": 564,
   "items": [
+    {
+      "id": 654,
+      "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+      "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-29T13:00:18Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Eli Lilly"
+      ],
+      "summary_bullets": [
+        "The year began with the US officially withdrawing from the World Health Organization.",
+        "Although the Trump administration had effectively severed ties by then, it was still a dark milestone.",
+        "The US has increasingly isolated itself from global health and withdrawn lifesaving aid around the world."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
+          "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bfde00638c01d9f233eaa976a64ccff3c4128b2db55f9f33e3b13631ad827e53",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.247
+      }
+    },
+    {
+      "id": 642,
+      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:50:54Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Gaza",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Gaza photographer: Wedding photos become reminders of life cut short",
+        "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
+        "But she says her continued work capturing love, joy and everyday Palestinian life serves as an act of resistance against Israel’s genocide."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Gaza photographer: Wedding photos become reminders of life cut short",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "756c06b06c5cb48849a40e4bd0241dba0b53d5ba40469f10df7c9c7b3cd678c1",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.247
+      }
+    },
+    {
+      "id": 633,
+      "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+      "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T11:19:52Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Pope Leo has welcomed a Chow Chow puppy named Max into the Vatican.",
+        "The six-month-old was intended as a gift for the pontiff from a donor who wished to remain anonymous, according to Vatican News, and has been taken into the care of the papal household.",
+        "The Holy See's news portal said it wanted to dispel \"several inaccurate reports\" and inauthentic photographs of Max - clarifying that the puppy was not the Pope's personal pet and did not contradict a longstanding rule against pets at the Vatican."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Pope welcomes Chow Chow puppy Max to Vatican",
+          "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a2ad4a3ff5fa7c9c77c85d9d6143d6899719828d3a32a485b5beb8cc960cd3c6",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.247
+      }
+    },
+    {
+      "id": 630,
+      "title": "Discount retailer Poundstretcher on brink of administration",
+      "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:18:28Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The discount British retailer Poundstretcher has filed a notice of intention to appoint administrators.",
+        "The company, which employs around 3,000 staff, says it made the decision \"with the full support\" of its shareholder, US investment firm Fortress Investment Group.",
+        "It comes weeks after rival discount chain Poundland was rescued in a last-minute deal by Blackburn-based property investor Salim Patel, saving 10,500 jobs."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Discount retailer Poundstretcher on brink of administration",
+          "url": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "51bbcfed8a89897de7a035b01fecddffcb0aed9bd5eb898bf4cd62b5ba044660",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.247
+      }
+    },
+    {
+      "id": 612,
+      "title": "韓薪資防衛隊盼減輕上班族負擔　擬依物價調課稅級距",
+      "url": "https://www.cna.com.tw/news/aopl/202612290204.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:06:48Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者楊啟芳首爾29日專電）韓國政府今天公布「薪資防衛隊」首波政策，研擬能讓上班族降低生活費並增加可支配所得的民生政策，包括依照每2年物價變動，定期調整所得稅課稅級距及提高伙食津貼免稅額。",
+        "林光鉉指出，總統秘書室內於11月新設立「薪資防衛隊」，今天青瓦台公布2大核心政策，第一項為依物價調升所得稅課稅級距。",
+        "林光鉉表示，政府將針對此次公布的政策，迅速提出「所得稅法」修正案等，加速推動後續措施，並透過與國會密切協商，使其能直接適用於明年的所得及發放的伙食津貼。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290204.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓薪資防衛隊盼減輕上班族負擔　擬依物價調課稅級距",
+          "url": "https://www.cna.com.tw/news/aopl/202612290204.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0a510c10e813ffd209db48ffffabaf99dedbce408bc2e57ed17a9ae7329f1600",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.157
+      }
+    },
     {
       "id": 610,
       "title": "馬來西亞再改組內閣　阿末扎希不復任副首相",
@@ -76,6 +482,112 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 607,
+      "title": "美軍空襲古巴　北韓前外交官：恐加深平壤對華府不信任",
+      "url": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:08:54Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社首爾29日綜合外電報導）一名北韓前外交官今天指出，美軍對古巴發動空襲，可能會加深北韓對華府的不信任，並使平壤對美國更加戒備。",
+        "曾任北韓駐古巴大使館政務參事的李日圭（Ri Il-gyu，音譯）接受韓聯社電訪時表示，這波空襲「將使北韓對美國更加戒備與不信任」。",
+        "他表示，這波空襲，加上美國促使委內瑞拉時任總統馬杜洛（Nicolas Maduro）下台及攻擊伊朗，可能讓北韓領導人金正恩更有理由擴充核武庫，並正當化這類舉措。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍空襲古巴　北韓前外交官：恐加深平壤對華府不信任",
+          "url": "https://www.cna.com.tw/news/aopl/202612290235.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "79fbcf880363b9383b09b1b3ef19708f5f39fd2bee4b98915dd0e7f39517e88f",
+      "translations": {
+        "zh-Hant": {
+          "title": "美軍空襲古巴　北韓前外交官：恐加深平壤對華府不信任",
+          "summary_bullets": [
+            "（中央社首爾29日綜合外電報導）一名北韓前外交官今天指出，美軍對古巴發動空襲，可能會加深北韓對華府的不信任，並使平壤對美國更加戒備。",
+            "曾任北韓駐古巴大使館政務參事的李日圭（Ri Il-gyu，音譯）接受韓聯社電訪時表示，這波空襲「將使北韓對美國更加戒備與不信任」。",
+            "他表示，這波空襲，加上美國促使委內瑞拉時任總統馬杜洛（Nicolas Maduro）下臺及攻擊伊朗，可能讓北韓領導人金正恩更有理由擴充核武庫，並正當化這類舉措。"
+          ],
+          "source_hash": "79fbcf880363b9383b09b1b3ef19708f5f39fd2bee4b98915dd0e7f39517e88f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "American airstrikes against Cuba. Former North Korean diplomat: Fear of deepening Pyongyang's mistrust of Washington.",
+          "summary_bullets": [
+            "A former North Korean diplomat today stated (Seoul 29) that the air strikes by the United States against Cuba could deepen North Korean mistrust of Washington and make Pyongyang more alert to the United States.",
+            "Ri Il-gyu, former political adviser to the Embassy of North Korea in Cuba, said on a televised visit from the Korean Federation that this wave of air strikes \"would make North Korea more vigilant and distrustful of the United States\".",
+            "He stated that the wave of air strikes, combined with the United States ' push for the removal of Venezuela ' s then President Nicolas Maduro and the attack on Iran, could give North Korean leader Kim Jong-un more reason to expand nuclear arsenals and legitimize such initiatives."
+          ],
+          "source_hash": "79fbcf880363b9383b09b1b3ef19708f5f39fd2bee4b98915dd0e7f39517e88f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.157
       }
     },
     {
@@ -383,6 +895,88 @@
       }
     },
     {
+      "id": 588,
+      "title": "Hong Kong home prices fall again, rents hit record",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T04:36:53Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Hong Kong"
+      ],
+      "summary_bullets": [
+        "Hong Kong’s private residential property prices fell for a second straight month in November, government data showed on Tuesday, while rents continued to climb to record highs.",
+        "The Rating and Valuation Department’s private residential price index fell to 315.9 last month, down more than 0.7 percent from October.",
+        "Despite the monthly decline, prices were nearly 5.8 percent higher than a year earlier and have gained 5.4 percent over the first 11 months of the year."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hong Kong home prices fall again, rents hit record",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "07c3a5d04a085c52ffdc3a31ae6035396108c3d9026f4138b5a4acf39f5ffd51",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.157
+      }
+    },
+    {
       "id": 585,
       "title": "韓國計劃擴闊稅階以紓緩民眾生活成本上升壓力",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
@@ -683,6 +1277,522 @@
       }
     },
     {
+      "id": 568,
+      "title": "美國空襲古巴  捷克外長：願以自家經驗助哈瓦那民主轉型",
+      "url": "https://www.cna.com.tw/news/aopl/202612290020.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:41:09Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "中國"
+      ],
+      "summary_bullets": [
+        "外長馬欽卡則表示，美方須說明軍事行動的合法性，若古巴未來政權轉變，捷克可分享1989年後民主建設及經濟轉型經驗，協助古巴推動民主化。",
+        "外交官指出，古巴目前情勢平靜，尚無撤離必要，若情況有變，政府將提供協助。",
+        "對於美國軍事行動涉及的國際法問題，馬欽卡表示，捷克不排斥相關討論，但認為應在聯合國平台進行。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290020.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國空襲古巴  捷克外長：願以自家經驗助哈瓦那民主轉型",
+          "url": "https://www.cna.com.tw/news/aopl/202612290020.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1cf37011016e0e8a866a7fd1ad78621876c138a6d183ba9a0a86f3e5694d81f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國空襲古巴  捷克外長：願以自家經驗助哈瓦那民主轉型",
+          "summary_bullets": [
+            "外長馬欽卡則表示，美方須說明軍事行動的合法性，若古巴未來政權轉變，捷克可分享1989年後民主建設及經濟轉型經驗，協助古巴推動民主化。",
+            "外交官指出，古巴目前情勢平靜，尚無撤離必要，若情況有變，政府將提供協助。",
+            "對於美國軍事行動涉及的國際法問題，馬欽卡表示，捷克不排斥相關討論，但認為應在聯合國平臺進行。"
+          ],
+          "source_hash": "1cf37011016e0e8a866a7fd1ad78621876c138a6d183ba9a0a86f3e5694d81f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "United States airstrikes against Cuba",
+          "summary_bullets": [
+            "Foreign Minister Machinka, for his part, said that the United States must demonstrate the legitimacy of its military operations and that, should Cuba undergo a change of regime in the future, the Czech Republic could share its experience in post-1989 democracy-building and economic transformation to assist Cuba in democratization.",
+            "Diplomats pointed out that the situation in Cuba was calm and that there was no need for withdrawal and that the Government would assist if the situation changed.",
+            "With regard to the international law aspects of United States military operations, Machinka indicated that the Czech Republic did not exclude the relevant discussions but believed that they should be conducted on United Nations platforms."
+          ],
+          "source_hash": "1cf37011016e0e8a866a7fd1ad78621876c138a6d183ba9a0a86f3e5694d81f6",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 16.6,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 565,
+      "title": "美襲古巴川普稱因應直接威脅　法律爭議解析一次看",
+      "url": "https://www.cna.com.tw/news/aopl/202612290026.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:09:22Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "美襲古巴川普稱因應直接威脅 法律爭議解析一次看",
+        "然而，歷任總統過去在未事先尋求國會批准的情況下採取軍事行動時，都曾主張自己擁有三軍統帥職權及處理外交關係事務的權限。",
+        "根據法律專家說法，兩黨總統過去都曾以符合國家利益、未受國會限制且未達戰爭程度為由，為在海外採取有限度的軍事行動辯護。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美襲古巴川普稱因應直接威脅　法律爭議解析一次看",
+          "url": "https://www.cna.com.tw/news/aopl/202612290026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8bc08b831c45af77719642f59db5ca9d1e71981402f65ed683d77324905a1d56",
+      "translations": {
+        "zh-Hant": {
+          "title": "美襲古巴川普稱因應直接威脅　法律爭議解析一次看",
+          "summary_bullets": [
+            "美襲古巴川普稱因應直接威脅 法律爭議解析一次看",
+            "然而，歷任總統過去在未事先尋求國會批准的情況下採取軍事行動時，都曾主張自己擁有三軍統帥職權及處理外交關係事務的許可權。",
+            "根據法律專家說法，兩黨總統過去都曾以符合國家利益、未受國會限制且未達戰爭程度為由，為在海外採取有限度的軍事行動辯護。"
+          ],
+          "source_hash": "8bc08b831c45af77719642f59db5ca9d1e71981402f65ed683d77324905a1d56",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The American attack on the Cuban Trump claims that the legal controversy should be resolved by direct threat.",
+          "summary_bullets": [
+            "The American attack on the Cuban Trump claims that the legal controversy should be resolved by direct threat.",
+            "In the past, however, successive Presidents, in their military actions without seeking prior approval from Congress, have claimed to have the authority of the Commander-in-Chief of the three armies and the competence to deal with foreign relations matters.",
+            "According to legal experts, both party presidents have in the past defended limited military operations abroad on the grounds that they were in the national interest, were not subject to parliamentary restrictions and were not war-deterred."
+          ],
+          "source_hash": "8bc08b831c45af77719642f59db5ca9d1e71981402f65ed683d77324905a1d56",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 564,
+      "title": "美空襲哈瓦那引反彈　歐洲多國民眾上街高喊「別碰古巴」",
+      "url": "https://www.cna.com.tw/news/aopl/202612290027.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:11:25Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "法國",
+        "France",
+        "Gaza",
+        "伊朗",
+        "英國"
+      ],
+      "summary_bullets": [
+        "美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」",
+        "（中央社巴黎28日綜合外電報導）美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士今天手持標語走上街頭，譴責美軍行動並呼籲停止對古巴的攻擊。",
+        "美國總統川普反駁稱，法國跟古巴「毫無關係」，還說馬克宏「應該把心思放在法國大革命上，因為這場革命似乎正在上演」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290027.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美空襲哈瓦那引反彈　歐洲多國民眾上街高喊「別碰古巴」",
+          "url": "https://www.cna.com.tw/news/aopl/202612290027.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4d4e7d8e86233a73f1711b8b200f9793c06a15df2f6fdb3a6cfbcedc51b754e0",
+      "translations": {
+        "zh-Hant": {
+          "title": "美空襲哈瓦那引反彈　歐洲多國民眾上街高喊「別碰古巴」",
+          "summary_bullets": [
+            "美空襲哈瓦那引反彈 歐洲多國民眾上街高喊「別碰古巴」",
+            "（中央社巴黎28日綜合外電報導）美國空襲古巴首都哈瓦那軍事設施，引發歐洲多國民眾反彈，數以千計抗議人士今天手持標語走上街頭，譴責美軍行動並呼籲停止對古巴的攻擊。",
+            "美國總統川普反駁稱，法國跟古巴「毫無關係」，還說馬克宏「應該把心思放在法國大革命上，因為這場革命似乎正在上演」。"
+          ],
+          "source_hash": "4d4e7d8e86233a73f1711b8b200f9793c06a15df2f6fdb3a6cfbcedc51b754e0",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The American air strike in Havana was a rally, and many European citizens went to the streets and shouted, \"Don't touch Cuba.\"",
+          "summary_bullets": [
+            "The American air strike in Havana was a rally, and many European citizens went to the streets and shouted, \"Don't touch Cuba.\"",
+            "United States air strikes against military installations in the Cuban capital, Havana, triggered a backlash by several European citizens, thousands of protesters today taking up the streets with their banners, condemning the actions of the United States military and calling for an end to the attacks against Cuba.",
+            "President Trump countered that France had “no connection” with Cuba and said that Mark Hon should “think about the French Revolution, which seems to be on the rise”."
+          ],
+          "source_hash": "4d4e7d8e86233a73f1711b8b200f9793c06a15df2f6fdb3a6cfbcedc51b754e0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 563,
+      "title": "捷克多家金融機構遭網攻　專家：駭客用AI、企業傳統防禦跟不上",
+      "url": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:49:36Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "網路安全專家指出，人工智慧（AI）逐漸成為駭客發動網路攻擊的工具，但不少企業仍依賴傳統資安防禦方式，難以有效因應新型態威脅。",
+        "根據捷克新聞通訊社（ČTK）報導，近日多家金融機構接連遭遇網路攻擊，如銀行與投資服務業者J&T Banka、Patria Finance和Penta Bank，部分業者因此暫停或限制服務。",
+        "Penta Bank發言人佩特科（Kateřina Petko）表示，近期銀行業網路攻擊明顯增加，該行也受到波及。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "捷克多家金融機構遭網攻　專家：駭客用AI、企業傳統防禦跟不上",
+          "url": "https://www.cna.com.tw/news/aopl/202612290032.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "08ef7fe9d2d4871ea01c30ed733f8afc96ae1354dcf531a726c666d76b4e712f",
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 562,
+      "title": "川普宣稱國安威脅　專家：古巴無人機體積小且陽春",
+      "url": "https://www.cna.com.tw/news/aopl/202612290035.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T02:06:42Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "川普宣稱國安威脅 專家：古巴無人機體積小且陽春",
+        "（中央社華盛頓28日綜合外電報導）美國總統川普為美軍打擊哈瓦那辯護，稱古巴無人機威脅國安。",
+        "古巴否認相關指控，外交部長羅德里格斯（Bruno Rodrigues）堅稱：「古巴既未取得，也未發展用以攻擊美國領土的攻擊性武器，未來也不會這麼做。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290035.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普宣稱國安威脅　專家：古巴無人機體積小且陽春",
+          "url": "https://www.cna.com.tw/news/aopl/202612290035.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bd41223dbf18a7df3d76a651caf142e4d47e1bd5d2c5b4abe904e21f5250b9ef",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普宣稱國安威脅　專家：古巴無人機體積小且陽春",
+          "summary_bullets": [
+            "川普宣稱國安威脅 專家：古巴無人機體積小且陽春",
+            "（中央社華盛頓28日綜合外電報導）美國總統川普為美軍打擊哈瓦那辯護，稱古巴無人機威脅國安。",
+            "古巴否認相關指控，外交部長羅德里格斯（Bruno Rodrigues）堅稱：「古巴既未取得，也未發展用以攻擊美國領土的攻擊性武器，未來也不會這麼做。"
+          ],
+          "source_hash": "bd41223dbf18a7df3d76a651caf142e4d47e1bd5d2c5b4abe904e21f5250b9ef",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Trump claims that he is a threat to national security.",
+          "summary_bullets": [
+            "Trump claims that he is a threat to national security.",
+            "United States President Trump defended the United States forces against Havana, claiming that Cuban drones threatened the security of the country.",
+            "Cuba denies the allegations and Foreign Minister Bruno Rodriguez maintains that “it has neither acquired nor developed offensive weapons to attack United States territory, nor will it do so in the future”."
+          ],
+          "source_hash": "bd41223dbf18a7df3d76a651caf142e4d47e1bd5d2c5b4abe904e21f5250b9ef",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.103
+      }
+    },
+    {
       "id": 561,
       "title": "澳洲南部面臨災難性野火威脅　當局籲高風險區民眾撤離",
       "url": "https://www.cna.com.tw/news/aopl/202612290037.aspx",
@@ -755,6 +1865,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.242
+      }
+    },
+    {
+      "id": 560,
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T23:01:08Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Kashim Shettima",
+        "Bola Tinubu"
+      ],
+      "summary_bullets": [
+        "Gunmen have killed at least 21 people in Nigeria’s northwestern Zamfara State over the weekend, as the country’s vice president promised to restore security during an election campaign rally.",
+        "Bala Muhammad, the Bukkuyum local government chairman, told AFP that Sunday’s raid was a revenge attack after local vigilantes repelled an earlier assault and killed about 20 bandits.",
+        "Local lawmaker Hamisu Faru told the news agency that calm had been restored in the area by Monday following the arrival of security forces."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+          "url": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "226d5831c3ec6b199ba017017111d2408c0401fc409ce968535a95f5de45d219",
+      "translations": {
+        "zh-Hant": {
+          "title": "在奈及利亞西北部的大選集會前,",
+          "summary_bullets": [
+            "奈及利亞副總統承諾在競選集會期間恢復安全,",
+            "Bukkuyum地方政府主席Bala Muhammad告訴菲律賓武裝部隊說,星期天的突襲是報復性的攻擊,因為當地民團擊退了早先的一次襲擊,殺死了大約20名土匪。",
+            "當地議員Hamisu Faru告訴新聞社,在安全部隊抵達後,到星期一,該地區恢復了平靜。"
+          ],
+          "source_hash": "226d5831c3ec6b199ba017017111d2408c0401fc409ce968535a95f5de45d219",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+          "summary_bullets": [
+            "Gunmen have killed at least 21 people in Nigeria’s northwestern Zamfara State over the weekend, as the country’s vice president promised to restore security during an election campaign rally.",
+            "Bala Muhammad, the Bukkuyum local government chairman, told AFP that Sunday’s raid was a revenge attack after local vigilantes repelled an earlier assault and killed about 20 bandits.",
+            "Local lawmaker Hamisu Faru told the news agency that calm had been restored in the area by Monday following the arrival of security forces."
+          ],
+          "source_hash": "226d5831c3ec6b199ba017017111d2408c0401fc409ce968535a95f5de45d219",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.103
       }
     },
     {
@@ -1073,6 +2288,433 @@
       }
     },
     {
+      "id": 548,
+      "title": "日韓股市初段升近1%或以上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-29T00:27:25Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "日本和韓國股市在開市初段升近1%或以上。",
+        "日經平均指數較早時報60460點，升512點，升幅0.86%。",
+        "首爾綜合指數報5198點，升59點，升幅1.16%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日韓股市初段升近1%或以上",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4344c5cff3a46381f7cdd74cc2ac641f3e6abb5cdc60adb8a13ea7e4f900ecde",
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 547,
+      "title": "恒指競價時段升168點　兩隻新股掛牌高開",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:28:20Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "港股競價時段上升，恒生指數報22552點，升168點，升幅0.75%。",
+        "兩隻新股首日掛牌，昆侖新材開市報9.2元，較招股價高約2%。",
+        "瑤芯微報52.8元，較招股價高1倍。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "恒指競價時段升168點　兩隻新股掛牌高開",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883213-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5f6e54c3fce681c60226de1e9fdf07eaba023dd9c5d0b246a643a15f6919a957",
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 546,
+      "title": "滬深股市初段窄幅上落",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-29T01:48:41Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "上證綜合指數較早時報3552點，跌1點。",
+        "深證成份指數報10282點，升7點。",
+        "創業板指數報2193點，跌不足1點。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬深股市初段窄幅上落",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883214-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6df2c6b345f996d79764d64bd31d7879efd8258c9c1880020631374bbaeabe0e",
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.103
+      }
+    },
+    {
+      "id": 544,
+      "title": "Perenco Allots Part of Onyx Gas for Trinidad and Tobago Electricity",
+      "url": "https://www.rigzone.com/news/perenco_allots_part_of_onyx_gas_for_trinidad_and_tobago_electricity-28-dec-2026-185409-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T12:00:04Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Tobago Ltd",
+        "Woodside Energy Group Ltd"
+      ],
+      "summary_bullets": [
+        "The Trinidad and Tobago subsidiary of the Perenco group has agreed binding terms with NGC to sell all production from the Onyx field to the state-owned natural gas company.",
+        "\"Our agreement with Perenco reflects NGC's proactive efforts to unlock new sources of natural gas, strengthen supply reliability and respond to the evolving needs of our downstream customers\", said NGC acting president Edmund Subryan.",
+        "Perenco said July 11, 2025 when announcing the completion of the transaction that the acquisition would raise its gross production in Trinidad and Tobago to over 500 million cubic feet of gas a day and more than 10,000 barrels of oil per day."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/perenco_allots_part_of_onyx_gas_for_trinidad_and_tobago_electricity-28-dec-2026-185409-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Perenco Allots Part of Onyx Gas for Trinidad and Tobago Electricity",
+          "url": "https://www.rigzone.com/news/perenco_allots_part_of_onyx_gas_for_trinidad_and_tobago_electricity-28-dec-2026-185409-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "26ec6f27afa0cbf7c802faeb08a900289710ff4125976c7e9d731adc89669b9c",
+      "translations": {
+        "zh-Hant": {
+          "title": "為千里達及托巴哥提供Onyx氣體部分的Perenco Allots",
+          "summary_bullets": [
+            "佩倫科集團的千里達及托巴哥子公司已與NGC商定具有約束力的條件,將Onyx油田的所有生產出售給國有天然氣公司。",
+            "\"我們與佩倫科的協議反映了NGC為解開新的天然氣來源,加強供應可靠性,以及回應下游客戶不斷變化的需求而作出的積極努力\",NGC代理總裁埃德蒙·蘇布賴恩表示.",
+            "佩倫科在2025年7月11日宣佈完成交易時表示,收購將使其在千里達及托巴哥的毛產量提高到每天超過5億立方英尺的天然氣,每天超過10,000桶的石油."
+          ],
+          "source_hash": "26ec6f27afa0cbf7c802faeb08a900289710ff4125976c7e9d731adc89669b9c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Perenco Allots Part of Onyx Gas for Trinidad and Tobago Electricity",
+          "summary_bullets": [
+            "The Trinidad and Tobago subsidiary of the Perenco group has agreed binding terms with NGC to sell all production from the Onyx field to the state-owned natural gas company.",
+            "\"Our agreement with Perenco reflects NGC's proactive efforts to unlock new sources of natural gas, strengthen supply reliability and respond to the evolving needs of our downstream customers\", said NGC acting president Edmund Subryan.",
+            "Perenco said July 11, 2025 when announcing the completion of the transaction that the acquisition would raise its gross production in Trinidad and Tobago to over 500 million cubic feet of gas a day and more than 10,000 barrels of oil per day."
+          ],
+          "source_hash": "26ec6f27afa0cbf7c802faeb08a900289710ff4125976c7e9d731adc89669b9c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 543,
+      "title": "Analysts Explain USA Natural Gas Price Drop",
+      "url": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T12:58:12Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Rigzone spoke to analysts on Monday in order to find out why the U.S. natural gas price was dropping today, with the commodity down more than eight percent at the time of writing.",
+        "“When Texans are ringing in the New Year in short sleeves, nobody’s lining up to buy natural gas,” he added.",
+        "In the meantime, even with a bit more seasonal temps in the forecast, supply of natural gas will be more than ample,” he said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Analysts Explain USA Natural Gas Price Drop",
+          "url": "https://www.rigzone.com/news/analysts_explain_usa_natural_gas_price_drop-28-dec-2026-185410-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4319b47e778f4a570201791f98a269567fd62244d93b778ddff62c7971d1499b",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 542,
       "title": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
       "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
@@ -1147,6 +2789,168 @@
         "convergence": 0.0,
         "velocity": 2.9,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 541,
+      "title": "Petroecuador Halts Output at Key Refinery",
+      "url": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:21:41Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Petroecuador suspended operations at Ecuador’s largest oil refinery on Friday and activated emergency protocol as a result of flooding from El Niño, the company said in a statement on X.",
+        "After water accumulated in various parts of the refinery in the coastal city of Esmeraldas, it paused production to avoid further damage while it conducts inspections, the state-owned company said on X.",
+        "Earlier this month, the company boosted low-octane gasoline and diesel deliveries in Quito to restore regular inventory levels after fuel thieves damaged a pipeline."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Petroecuador Halts Output at Key Refinery",
+          "url": "https://www.rigzone.com/news/wire/petroecuador_halts_output_at_key_refinery-28-dec-2026-185412-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "df99b84453ccd9330fb55a0521d549889c482e746c40f74a535e36e22694352b",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 540,
+      "title": "North America Drops More Than 60 Rigs Week on Week",
+      "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:32:47Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Exxon"
+      ],
+      "summary_bullets": [
+        "North America dropped 61 rigs week on week, according to Baker Hughes’ latest North America rotary rig count, which was released on December 23.",
+        "The total U.S. rig count of 614 comprised 601 land rigs, 12 offshore rigs, and one inland water rig, according to the count, which revealed that the total U.S. rig count is made up of 477 oil rigs, 127 gas rigs, and 10 miscellaneous rigs.",
+        "The U.S. oil and gas rig counts each rose by one week on week, and its miscellaneous rig count remained unchanged, while the U.S. directional/horizontal rig count rose by one, its vertical rig count also rose by one, and its other rig count stayed flat, the count revealed."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "North America Drops More Than 60 Rigs Week on Week",
+          "url": "https://www.rigzone.com/news/north_america_drops_more_than_60_rigs_week_on_week-28-dec-2026-185414-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b7d9df1e9cab9f35b25908f3d0b6ba39092dafd283b88e3cd80e993cba22fcbd",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.068
       }
     },
     {
@@ -1256,6 +3060,337 @@
       }
     },
     {
+      "id": 537,
+      "title": "The 10 Biggest Energy Stories of 2026",
+      "url": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "United States",
+        "OPEC",
+        "North American Electric Reliability Corporation",
+        "Meta",
+        "China"
+      ],
+      "summary_bullets": [
+        "In January, the U.S. Energy Information Administration (EIA) forecast that Brent crude oil would average $56 per barrel this year.",
+        "Despite expectations at the beginning of the year that U.S. crude oil production would decline slightly, the EIA now estimates that production will average a record 13.9 million barrels per day in 2026, up from 13.7 million barrels per day in 2025.",
+        "Based on 2025 production levels, the EIA estimates that the departure reduced OPEC’s share of global crude oil production from 35% to 31%."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The 10 Biggest Energy Stories of 2026",
+          "url": "https://oilprice.com/Energy/Energy-General/The-10-Biggest-Energy-Stories-of-2026.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "66d622c4b001609266ec3b4072c4d3a16b9e2dd965f2c61d7d8e2ef4e3fa6344",
+      "translations": {
+        "zh-Hant": {
+          "title": "2026年十大能源故事",
+          "summary_bullets": [
+            "一月, U州.能源資訊管理局(EIA)預測,布倫特原油今年平均每桶56美元.",
+            "儘管年初預計美國原油產量會略有下降,但目前環境影響評估估計,2026年平均日產量將創下1390萬桶的紀錄,而2025年的日產量將達到1370萬桶。",
+            "根據2025年的生產水平,環境影響評估估計,離開後歐佩克在全球原油產量中所佔的份額從35%降至31%。"
+          ],
+          "source_hash": "66d622c4b001609266ec3b4072c4d3a16b9e2dd965f2c61d7d8e2ef4e3fa6344",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The 10 Biggest Energy Stories of 2026",
+          "summary_bullets": [
+            "In January, the U.S. Energy Information Administration (EIA) forecast that Brent crude oil would average $56 per barrel this year.",
+            "Despite expectations at the beginning of the year that U.S. crude oil production would decline slightly, the EIA now estimates that production will average a record 13.9 million barrels per day in 2026, up from 13.7 million barrels per day in 2025.",
+            "Based on 2025 production levels, the EIA estimates that the departure reduced OPEC’s share of global crude oil production from 35% to 31%."
+          ],
+          "source_hash": "66d622c4b001609266ec3b4072c4d3a16b9e2dd965f2c61d7d8e2ef4e3fa6344",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 536,
+      "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:30:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "summary_bullets": [
+        "The U.S. has drained its emergency oil reserve to the lowest level in more than four decades, and the companies that borrowed the crude may not have to return most of it until 2028 or later.",
+        "The Strategic Petroleum Reserve (SPR) held 255.7 million barrels as of December 25, according to the Department of Energy, the lowest in weekly records dating back to 1982.",
+        "Brent was trading at $91.03 on Monday morning, with WTI at $81.29."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Oil-Reserve-Sinks-to-2557-Million-Barrels-Lowest-Since-1982.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a5a7fca72f107e6c0e7ddae283945dde61f1e7847a54280d25d3a90e1f3437fc",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國.自1982年以來,石油儲備為2.557億桶,最低值",
+          "summary_bullets": [
+            "美國將緊急石油儲備排盡到40多年來的最低水平,借原油的公司可能要到2028年或以後才能歸還大部分原油.",
+            "根據能源部的資料,截至12月25日,戰略石油儲備持有2.557億桶,是1982年每週記錄中最低的。",
+            "布倫特週一上午以91.03美元交易,WTI為81.29美元."
+          ],
+          "source_hash": "a5a7fca72f107e6c0e7ddae283945dde61f1e7847a54280d25d3a90e1f3437fc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "U.S. Oil Reserve Sinks to 255.7 Million Barrels, Lowest Since 1982",
+          "summary_bullets": [
+            "The U.S. has drained its emergency oil reserve to the lowest level in more than four decades, and the companies that borrowed the crude may not have to return most of it until 2028 or later.",
+            "The Strategic Petroleum Reserve (SPR) held 255.7 million barrels as of December 25, according to the Department of Energy, the lowest in weekly records dating back to 1982.",
+            "Brent was trading at $91.03 on Monday morning, with WTI at $81.29."
+          ],
+          "source_hash": "a5a7fca72f107e6c0e7ddae283945dde61f1e7847a54280d25d3a90e1f3437fc",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 535,
+      "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+      "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "China",
+        "Nvidia",
+        "White House",
+        "Beijing",
+        "Taiwan"
+      ],
+      "summary_bullets": [
+        "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law without signing it.",
+        "The White House began posturing on several fronts Sunday, including laying the groundwork to blame Congress, which unanimously passed the ECMA, for what could come next, including a potential acceleration of Beijing's timetable for reunification with Taiwan.",
+        "Critical material stocks first jumped last week after Reuters reported that Beijing considered further weaponizing its critical material monopoly against the West by imposing even tighter restrictions on rare-earth exports to the US, or potentially an outright ban, if the chip restrictions bill becomes law."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+          "url": "https://oilprice.com/Metals/Commodities/Rare-Earth-Stocks-Climb-as-Trump-Lets-China-Chip-Bill-Pass.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "eb41c5fc97ef29d7be1ba02c27e8605758ac839d74e3659aaba365d055bf5e2f",
+      "translations": {
+        "zh-Hant": {
+          "title": "稀有的地球股票隨著特朗普的\"讓中國晶片比爾傳\"而攀升",
+          "summary_bullets": [
+            "在特朗普總統週日表示允許\"出口管制現代化法案(ECMA)\"(又稱\"Nvidia晶片法案\")成為法律而不簽署後,西方礦工在紐約的市場前交易中所佔的股份正在上升.",
+            "白宮開始在幾個戰線上擺姿勢,包括奠定基礎,責怪一致透過ECMA的國會,因為未來可能發生的事情,包括可能加快北京與臺灣統一的時間表.",
+            "上星期路透社報導北京考慮進一步武器化對西方的關鍵物資壟斷, 對美國稀土出口實施更嚴格的限制,"
+          ],
+          "source_hash": "eb41c5fc97ef29d7be1ba02c27e8605758ac839d74e3659aaba365d055bf5e2f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Rare Earth Stocks Climb as Trump Lets China Chip Bill Pass",
+          "summary_bullets": [
+            "Shares of Western miners are moving higher in premarket trading in New York after President Trump signaled Sunday that he would allow the Export Controls Modernization Act (ECMA), otherwise known as the Nvidia chip bill, to become law without signing it.",
+            "The White House began posturing on several fronts Sunday, including laying the groundwork to blame Congress, which unanimously passed the ECMA, for what could come next, including a potential acceleration of Beijing's timetable for reunification with Taiwan.",
+            "Critical material stocks first jumped last week after Reuters reported that Beijing considered further weaponizing its critical material monopoly against the West by imposing even tighter restrictions on rare-earth exports to the US, or potentially an outright ban, if the chip restrictions bill becomes law."
+          ],
+          "source_hash": "eb41c5fc97ef29d7be1ba02c27e8605758ac839d74e3659aaba365d055bf5e2f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 534,
       "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
@@ -1357,6 +3492,121 @@
       }
     },
     {
+      "id": 533,
+      "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+      "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Iran",
+        "United States",
+        "Israel",
+        "Russia",
+        "China",
+        "OPEC"
+      ],
+      "summary_bullets": [
+        "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation.",
+        "Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diplomatic exchanges with the hard-line regime have increased over the past year and intensified further since the United States and Israel launched air strikes on Iran in February.",
+        "Waves of international sanctions on Iran over its nuclear program -- the focus of the air strikes and conflict that followed -- have choked its oil exports and driven it to the edge of financial ruin."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+          "url": "https://oilprice.com/Geopolitics/Asia/War-and-Sanctions-Are-Driving-Iran-Into-the-Arms-of-the-Taliban.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "RU",
+        "IL",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "982b404db1dc5363d4fe9b44995cf78c4f01fe90131b22773684c8237aad89ff",
+      "translations": {
+        "zh-Hant": {
+          "title": "戰爭和制裁正在驅使伊朗加入塔利班的武器",
+          "summary_bullets": [
+            "伊朗加強了與塔利班控制的阿富汗的外交接觸,擱置了長期以來因他們共同的國際孤立所驅動的務實主義的對立。",
+            "德黑蘭仍然沒有正式承認2021年8月奪回政權的塔利班政府,但其與強硬政權的外交交流在過去一年中有所增長,並且自美國和以色列2月對伊朗發動空襲後進一步強化.",
+            "伊朗的核計劃是空襲和隨後衝突的重點,國際社會對其實施的制裁浪潮使伊朗的石油出口受阻,並導致其陷入金融崩潰的邊緣。"
+          ],
+          "source_hash": "982b404db1dc5363d4fe9b44995cf78c4f01fe90131b22773684c8237aad89ff",
+          "is_machine": true
+        },
+        "en": {
+          "title": "War and Sanctions Are Driving Iran Into the Arms of the Taliban",
+          "summary_bullets": [
+            "Iran has stepped up its diplomatic engagement with Taliban-controlled Afghanistan, putting aside longstanding rivalries for pragmatism driven by their shared international isolation.",
+            "Tehran still does not officially recognize the Taliban government, which retook power in August 2021, but its diplomatic exchanges with the hard-line regime have increased over the past year and intensified further since the United States and Israel launched air strikes on Iran in February.",
+            "Waves of international sanctions on Iran over its nuclear program -- the focus of the air strikes and conflict that followed -- have choked its oil exports and driven it to the edge of financial ruin."
+          ],
+          "source_hash": "982b404db1dc5363d4fe9b44995cf78c4f01fe90131b22773684c8237aad89ff",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 532,
       "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
@@ -1429,6 +3679,119 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 531,
+      "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T18:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Saudi Arabia",
+        "Strait of Hormuz",
+        "China",
+        "Beijing",
+        "European Commission",
+        "White House"
+      ],
+      "summary_bullets": [
+        "That is, to bring U.S. expertise, technology and money to the creation or expansion of LNG capacity in a strategically important Middle Eastern country as a means of leveraging this into a potential Abraham Accords deal at some point down the line.",
+        "This is precisely what is happening in Iraq now, with momentum aided by the recent cut in gas supplies to Iraq from neighbouring Iran and a new contract secured from Excelerate Energy to support the construction of Iraq’s first LNG import terminal.",
+        "One of these is its huge oil reserves, conservatively estimated at 145 billion barrels (around 8 percent of the world’s total), although these are actually likely to be at least 215 billion barrels, according to estimates by Iraq’s Oil Ministry and reports from several respected independent oil and gas firms."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Trumps-LNG-Play-to-Pull-Iraq-Out-of-Irans-Orbit.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "687ea966ae19be4bdcd0a412513a16f27f62e0ce28401889da442037a2cbe779",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普的LNG遊戲讓伊拉克退出伊朗軌道",
+          "summary_bullets": [
+            "也就是說,將美國的專門知識、技術和資金用於在具有重要戰略意義的中東國家建立或擴大LNG能力,以此為手段,在某一下點將這項能力用於亞伯拉罕協議的潛在交易。",
+            "這正是伊拉克目前發生的情況,最近鄰國伊朗向伊拉克供應的天然氣被切斷,以及從Excellate Energy獲得支援伊拉克第一個LNG進口碼頭建造的新合同,都為這一勢頭提供了幫助。",
+            "其中之一是其龐大的石油儲備,保守估計儲量為1,450億桶(約佔世界總量的8%),儘管根據伊拉克石油部的估計和一些受尊重的獨立石油和天然氣公司的報告,這些儲量實際上可能至少為2,500億桶。"
+          ],
+          "source_hash": "687ea966ae19be4bdcd0a412513a16f27f62e0ce28401889da442037a2cbe779",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump’s LNG Play to Pull Iraq Out of Iran’s Orbit",
+          "summary_bullets": [
+            "That is, to bring U.S. expertise, technology and money to the creation or expansion of LNG capacity in a strategically important Middle Eastern country as a means of leveraging this into a potential Abraham Accords deal at some point down the line.",
+            "This is precisely what is happening in Iraq now, with momentum aided by the recent cut in gas supplies to Iraq from neighbouring Iran and a new contract secured from Excelerate Energy to support the construction of Iraq’s first LNG import terminal.",
+            "One of these is its huge oil reserves, conservatively estimated at 145 billion barrels (around 8 percent of the world’s total), although these are actually likely to be at least 215 billion barrels, according to estimates by Iraq’s Oil Ministry and reports from several respected independent oil and gas firms."
+          ],
+          "source_hash": "687ea966ae19be4bdcd0a412513a16f27f62e0ce28401889da442037a2cbe779",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
       }
     },
     {
@@ -1509,6 +3872,115 @@
       }
     },
     {
+      "id": 529,
+      "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+      "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T19:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "基礎設施"
+      ],
+      "entities": [
+        "France",
+        "OPEC",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks.",
+        "The AI boom may continue, but the era of easy money is over.",
+        "Rather than chasing overvalued hyperscalers and tech infrastructure, investors are rotating towards AI beneficiaries and eyeing Europe as the winning diversifier."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+          "url": "https://oilprice.com/Energy/Energy-General/Where-Investors-Are-Turning-in-2027-as-Easy-AI-Profits-Dry-Up.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dbf4ff0a70d7709f6d2ca95689d7b2038c650000b45936c40082edce3efb54b5",
+      "translations": {
+        "zh-Hant": {
+          "title": "投資者在2027年轉身作為易行AI 利潤乾燥",
+          "summary_bullets": [
+            "對於零售投資者來說,過去兩年來,全球對美國超大型頂級技術股票的賭注佔據了主導地位。",
+            "AI的繁榮可能繼續,但輕鬆的金錢時代已經結束.",
+            "投資者不是追尋高估的超規模者和技術基礎設施,而是轉向AI受益者,並視歐洲為成功的潛水者。"
+          ],
+          "source_hash": "dbf4ff0a70d7709f6d2ca95689d7b2038c650000b45936c40082edce3efb54b5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Where Investors Are Turning in 2027 as Easy AI Profits Dry Up",
+          "summary_bullets": [
+            "For retail investors, the past two years have been dominated by a global bet on America’s mega-cap technology stocks.",
+            "The AI boom may continue, but the era of easy money is over.",
+            "Rather than chasing overvalued hyperscalers and tech infrastructure, investors are rotating towards AI beneficiaries and eyeing Europe as the winning diversifier."
+          ],
+          "source_hash": "dbf4ff0a70d7709f6d2ca95689d7b2038c650000b45936c40082edce3efb54b5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 528,
       "title": "TV Technica: Our picks for best 2026 shows",
       "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
@@ -1583,6 +4055,88 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 527,
+      "title": "2026 was the year that AI changed security forever",
+      "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T13:00:38Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Meta"
+      ],
+      "summary_bullets": [
+        "In some cases, the AI was being hacked.",
+        "In others, AI systems assisted in vulnerability discoveries that wouldn’t have been possible otherwise.",
+        "And of course, the role of AI in security was hyped to shameful, never-before-seen levels."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "2026 was the year that AI changed security forever",
+          "url": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f7182308044bc52e063c8db03ab803142522658fd64bb2f8efe06100b9422d1",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 7.4,
+        "recency": 0.068
       }
     },
     {
@@ -1972,6 +4526,100 @@
       }
     },
     {
+      "id": 521,
+      "title": "美空襲哈瓦那軍事設施　古巴批違反國際法並與美斷交",
+      "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:48:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "伊朗",
+        "英國",
+        "法國",
+        "德國",
+        "中國",
+        "台灣"
+      ],
+      "summary_bullets": [
+        "對此，古巴政府怒批美方違反國際法，並宣布與美斷交，美國與歐盟已禁止轄下航空公司飛越古巴上空。",
+        "范斯曾表示擔憂川普政府在世界各地發動軍事打擊的決定；他最近更聲稱，與伊朗的戰爭是共和黨在期中選舉失利的重要因素。",
+        "古巴外交部長羅德里格斯（Bruno Rodriguez）在哈瓦那舉行的記者會上表示：「我謹代表古巴共和國政府，宣布與美國斷絕外交關係。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美空襲哈瓦那軍事設施　古巴批違反國際法並與美斷交",
+          "url": "https://www.cna.com.tw/news/aopl/202612280317.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "UK",
+        "EU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "12fb73aed4a7a8b4a63baff670e5a2444df745e9e842d5af763f15a714ced1b1",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 17.7,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 520,
       "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
       "url": "https://www.cna.com.tw/news/aopl/202612280320.aspx",
@@ -2124,6 +4772,369 @@
         "convergence": 0.0,
         "velocity": 6.3,
         "recency": 0.104
+      }
+    },
+    {
+      "id": 518,
+      "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+      "url": "https://www.cna.com.tw/news/aopl/202612290002.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:02:17Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "以色列",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社記者廖漢原華盛頓28日專電）美國總統川普今天舉行記者會指出，古巴擁有精密武器，威脅美國安全，在更新與強化版的「門羅主義」原則下，美國將確保在西半球不受威脅。",
+        "美軍在美東時間28日凌晨，攻擊位於古巴首都哈瓦那的軍事設施，這是1961年豬玀灣事件時隔65年後，美軍再度對古巴動武；也是今年1月對委內瑞拉採取軍事行動，2月與以色列聯手攻擊伊朗後，一年內第3度對海外動武。",
+        "總統川普（Donald Trump）28日在國務卿盧比歐（Marco Rubio）、國防部長赫格塞斯（Pete Hegseth）與參謀首長聯席會議主席凱恩（Dan Caine）陪同下，於海湖俱樂部（Mar-a-Lago）舉行記者會，說明對古巴軍事行動的原因與進展。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍攻擊古巴　川普：確保美國在西半球不受威脅",
+          "url": "https://www.cna.com.tw/news/aopl/202612290002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "adc8b3c4b9fb0622106bb03adb8b3175caf9253e02a9996460a4f9ad140e2463",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.9,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 517,
+      "title": "川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
+      "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:22:26Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "英國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "川普稱空襲哈瓦那為首階段 未設古巴政權更迭期限",
+        "（中央社華盛頓28日綜合外電報導）美國總統川普在美軍今晨攻擊古巴首都哈瓦那的軍事設施後表示，空襲是迫使古巴改變的「第一階段」，然而他並未進一步說明下一階段。",
+        "華爾街日報（WSJ）報導，川普在記者會提到有古巴裔美國人在美國邁阿密慶祝，並表示數任美國總統長期以來都面臨採取行動的呼聲。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普稱空襲哈瓦那為首階段　未設古巴政權更迭期限",
+          "url": "https://www.cna.com.tw/news/aopl/202612290004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8148352547f8f65f8691ba798af472c9567a8a5b4aab8a6526780d80f40e4170",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.9,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 516,
+      "title": "日圓貶至7月以來新低　美襲古巴引發避險潮",
+      "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:44:31Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "日本",
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社東京29日綜合外電報導）紐約外匯市場日圓匯率於日本時間今晚10時30分過後，一度來到1美元兌162.60到162.70日圓區間，是日本與美國政府今年7月聯合出手干預匯市以來的最低水準。",
+        "日本TBS電視台研判，由於美國總統川普稍早宣布已攻擊古巴的軍事設施，市場出現「買美元避險」的現象，美元兌包括日圓在內的多種貨幣走強。",
+        "選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日圓貶至7月以來新低　美襲古巴引發避險潮",
+          "url": "https://www.cna.com.tw/news/aopl/202612290006.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4d31f9f4bf07de32a4f4788509ee3aa9a9d29d4c9d56ccac59dd565b278a15c1",
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 515,
+      "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:53:12Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Gaza",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Khan Younis, Gaza Strip – Lina al-Agha’s photographs document a couple’s happiest moment: their wedding, symbolising the start of what they hope is a long life together.",
+        "In the last three years, ever since Israel’s genocidal war on Gaza began, she has seen the photographs she has taken surface online.",
+        "An October 2025 ceasefire has helped return some semblance of life to Gaza."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+          "url": "https://www.aljazeera.com/news/2026/12/28/a-happy-memory-turned-into-an-obituary-the-wedding-photos-of-gaza?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "53f8b714cd8b4e7a8f6f04e4209290ef7c1ccf2be1d9e93003d38624169c9618",
+      "translations": {
+        "zh-Hant": {
+          "title": "一個快樂的記憶變成了訃告:加沙的婚禮照片",
+          "summary_bullets": [
+            "加沙地帶的汗尤尼斯 — — 莉娜·阿加的照片記錄了一對夫婦最快樂的時刻:他們的婚禮,象徵著他們希望在一起的漫長生活的開始。",
+            "在過去三年裡, 自從以色列對加沙的種族滅絕戰爭開始以來, 她看到她在網上拍攝的照片。",
+            "2025年10月的停火幫助加沙恢復了一些生活。"
+          ],
+          "source_hash": "53f8b714cd8b4e7a8f6f04e4209290ef7c1ccf2be1d9e93003d38624169c9618",
+          "is_machine": true
+        },
+        "en": {
+          "title": "A happy memory turned into an obituary: The wedding photos of Gaza",
+          "summary_bullets": [
+            "Khan Younis, Gaza Strip – Lina al-Agha’s photographs document a couple’s happiest moment: their wedding, symbolising the start of what they hope is a long life together.",
+            "In the last three years, ever since Israel’s genocidal war on Gaza began, she has seen the photographs she has taken surface online.",
+            "An October 2025 ceasefire has helped return some semblance of life to Gaza."
+          ],
+          "source_hash": "53f8b714cd8b4e7a8f6f04e4209290ef7c1ccf2be1d9e93003d38624169c9618",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
       }
     },
     {
@@ -2437,6 +5448,119 @@
       }
     },
     {
+      "id": 510,
+      "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+      "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T18:15:48Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Volodymyr Zelenskyy",
+        "United Nations",
+        "European Union",
+        "NATO",
+        "Vladimir Putin"
+      ],
+      "summary_bullets": [
+        "Russian attacks have killed at least eight people in Ukraine, including four in the eastern Kharkiv region, regional authorities have said.",
+        "It was the first reported downing of a Russian cruise missile in a European NATO country since the war in Ukraine began nearly five years ago.",
+        "Finland, which shares a 1,340km-long (830-mile) eastern border with Russia, joined the NATO alliance in 2023 in response to Russia’s full-scale invasion of Ukraine, ending decades of neutrality that had survived the Cold War."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "af4b906f45a7bf3e4187bdc429387f0c3b40e6e6c22ff5ccab02bf69d1441dc5",
+      "translations": {
+        "zh-Hant": {
+          "title": "普京確認導彈進入芬蘭,俄羅斯在烏克蘭擊斃8人",
+          "summary_bullets": [
+            "俄羅斯的攻擊在烏克蘭至少造成8人死亡,包括東部哈爾科夫地區的4人,地區當局說.",
+            "這是自近五年前烏克蘭戰爭開始以來,第一次報道俄羅斯巡航導彈在歐洲北約國家擊落.",
+            "芬蘭與俄羅斯共有1,340公里(830英里)的東部邊界,2023年加入北約聯盟,以應對俄羅斯對烏克蘭的全面入侵,結束了冷戰中倖存下來的幾十年中立."
+          ],
+          "source_hash": "af4b906f45a7bf3e4187bdc429387f0c3b40e6e6c22ff5ccab02bf69d1441dc5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland",
+          "summary_bullets": [
+            "Russian attacks have killed at least eight people in Ukraine, including four in the eastern Kharkiv region, regional authorities have said.",
+            "It was the first reported downing of a Russian cruise missile in a European NATO country since the war in Ukraine began nearly five years ago.",
+            "Finland, which shares a 1,340km-long (830-mile) eastern border with Russia, joined the NATO alliance in 2023 in response to Russia’s full-scale invasion of Ukraine, ending decades of neutrality that had survived the Cold War."
+          ],
+          "source_hash": "af4b906f45a7bf3e4187bdc429387f0c3b40e6e6c22ff5ccab02bf69d1441dc5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.068
+      }
+    },
+    {
       "id": 509,
       "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
@@ -2584,6 +5708,994 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 507,
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T10:58:53Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.",
+        "Observers believe she is testing the authority of the current government in Dhaka, which is led by Tarique Rahman and his Bangladesh Nationalist Party, and forcing her way back into the political conversation, while exposing divisions among those who united to oust her.",
+        "Once hailed as a democracy icon, she became a divisive figure as her 15-year-rule turned increasingly repressive and her government was accused of targeting and even disappearing critics."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a7bf431b4720c8f53d811959197e569eb17ba315a6e16059a026d929eeb0d0c9",
+      "translations": {
+        "zh-Hant": {
+          "title": "Ousted PM Sheikh Hasina 發誓在返回孟加拉國的嘗試失敗後再試一次",
+          "summary_bullets": [
+            "孟加拉國總理哈西娜(Sheikh Hasina)發誓,",
+            "觀察者認為她正在考驗由塔裡克·拉赫曼和他的孟加拉國民族主義黨領導的達卡現政府的權威,並迫使她回到政治對話中,同時暴露出聯合起來趕走她的人之間的分歧.",
+            "她一度被譽為民主偶像,隨著她15年的統治變得日益鎮壓,她的政府被指責以批評者為目標甚至消失,她成為了分裂人物."
+          ],
+          "source_hash": "a7bf431b4720c8f53d811959197e569eb17ba315a6e16059a026d929eeb0d0c9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "summary_bullets": [
+            "Ousted Bangladesh prime minister Sheikh Hasina has vowed to try again after a high-stakes attempt to re-enter her country failed.",
+            "Observers believe she is testing the authority of the current government in Dhaka, which is led by Tarique Rahman and his Bangladesh Nationalist Party, and forcing her way back into the political conversation, while exposing divisions among those who united to oust her.",
+            "Once hailed as a democracy icon, she became a divisive figure as her 15-year-rule turned increasingly repressive and her government was accused of targeting and even disappearing critics."
+          ],
+          "source_hash": "a7bf431b4720c8f53d811959197e569eb17ba315a6e16059a026d929eeb0d0c9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 506,
+      "title": "HK, Kospi bear brunt of losses from US chip concerns",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883124-20261228.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T09:05:10Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指",
+        "企業財報"
+      ],
+      "entities": [
+        "Hong Kong",
+        "China",
+        "Shanghai",
+        "Shenzhen",
+        "Donald Trump",
+        "Beijing",
+        "SMIC",
+        "Topsec Technologies"
+      ],
+      "summary_bullets": [
+        "Hong Kong shares fell the most in a month on Monday while mainland stocks edged lower as chip-curb worries and slowing industrial profit growth data weighed on risk appetite.",
+        "The Hang Seng Index ended trading for the day down 313 points, or 1.4 percent, at 22,383 on turnover of HK$157.69 billion as the benchmark logged its worst day in a month.",
+        "In mainland A-shares, optical networking and telecommunication shares outperformed as data showed profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making electronics the strongest-performing sector."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": [
+        "0981.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883124-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "HK, Kospi bear brunt of losses from US chip concerns",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883124-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "140da31c2d3cbea6a7c403d3904d95f6da3fc151be7f0c9364f1f689c00d64de",
+      "translations": {
+        "zh-Hant": {
+          "title": "香港,Kospi受美國晶片公司損失的衝擊",
+          "summary_bullets": [
+            "香港股本在星期一下跌最多, 而大陸股本則因晶片-曲線擔憂和工業利潤增長放緩而減少,",
+            "Hang Seng指數在當日以21,383億港元的營業額為21,769億港元作為基準記錄了1個月內最糟糕的一天,",
+            "在大陸的A股中,光學網路和電信股的績效超過了資料顯示的1月至11月計算機、通訊裝置和其他電子產品的製造者利潤猛增了103.1%,使電子產品成為表現最強的部門。"
+          ],
+          "source_hash": "140da31c2d3cbea6a7c403d3904d95f6da3fc151be7f0c9364f1f689c00d64de",
+          "is_machine": true
+        },
+        "en": {
+          "title": "HK, Kospi bear brunt of losses from US chip concerns",
+          "summary_bullets": [
+            "Hong Kong shares fell the most in a month on Monday while mainland stocks edged lower as chip-curb worries and slowing industrial profit growth data weighed on risk appetite.",
+            "The Hang Seng Index ended trading for the day down 313 points, or 1.4 percent, at 22,383 on turnover of HK$157.69 billion as the benchmark logged its worst day in a month.",
+            "In mainland A-shares, optical networking and telecommunication shares outperformed as data showed profits at makers of computers, communication equipment and other electronics jumped 103.1 percent in January-November, making electronics the strongest-performing sector."
+          ],
+          "source_hash": "140da31c2d3cbea6a7c403d3904d95f6da3fc151be7f0c9364f1f689c00d64de",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 505,
+      "title": "AI demand drives Hong Kong's export growth",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T09:14:15Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Hong Kong",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday.",
+        "According to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase.",
+        "Imports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI demand drives Hong Kong's export growth",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883131-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e1d8e362b8c2dd72ef3424b47ffb77ed363ee11b70167a1aad488d19fd768885",
+      "translations": {
+        "zh-Hant": {
+          "title": "AI需求帶動香港出口增長.",
+          "summary_bullets": [
+            "香港的對外商品貿易在11月又創下了一年一度的強勁增長,進出口都呈上升趨勢,而政府資料則在星期一顯示。",
+            "根據人口普查和統計局的資料,出口從一年前上升到6,721億港元,比10月的65.6%增長放緩43.3%。",
+            "進口額增加了36.9%,達到7 085億港元,10月份增長了56.2%。"
+          ],
+          "source_hash": "e1d8e362b8c2dd72ef3424b47ffb77ed363ee11b70167a1aad488d19fd768885",
+          "is_machine": true
+        },
+        "en": {
+          "title": "AI demand drives Hong Kong's export growth",
+          "summary_bullets": [
+            "Hong Kong’s external merchandise trade posted another month of strong year-on-year growth in November, with both exports and imports climbing, government data showed on Monday.",
+            "According to the Census and Statistics Department, exports rose 43.3 percent from a year earlier to HK$672.1 billion, slowing from October’s 65.6 percent increase.",
+            "Imports increased 36.9 percent to HK$708.5 billion, after a 56.2 percent gain in October."
+          ],
+          "source_hash": "e1d8e362b8c2dd72ef3424b47ffb77ed363ee11b70167a1aad488d19fd768885",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 18.3,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 504,
+      "title": "外電： 多家內銀計劃明年增加網絡安全支出應對AI黑客攻擊",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883135-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T10:22:36Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "外電報道，內地多家銀行計劃明年增加網絡安全開支，防範黑客利用人工智能進行攻擊，又打算斥巨資全面升級保護敏感金融訊息的加密系統。",
+        "知情人士透露，工行、農行及建行計劃將網絡安全支出提升約10%至15%，用於升級電腦系統、加強安全控制，並擴大針對未來量子電腦攻擊的加密技術測試範圍。",
+        "據報一家大型銀行計劃將AI相關安全預算提升逾50%，因預算基數較低。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883135-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "外電： 多家內銀計劃明年增加網絡安全支出應對AI黑客攻擊",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883135-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "99a2b851beff6ef5f3c01d32254dc4801fc9bf0fd6508577c65a01136ef17457",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 503,
+      "title": "大酒店股份擬明年6月1日實行無紙化",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883142-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T10:22:39Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "香港",
+        "上海"
+      ],
+      "summary_bullets": [
+        "香港上海大酒店公布，今日接獲聯交所、香港中央結算及香港中央證券登記聯合發出的書面通知，已指定明年6月1日為公司股份須成為無紙證券市場制度下參與證券的法定截止日期。",
+        "待完成及達成所有適用要求後，公司打算將股份於該日參與無紙證券市場。",
+        "公司表示，正敲定過渡計劃，令股份成為參與證券。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883142-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "大酒店股份擬明年6月1日實行無紙化",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883142-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "67dd96fe3ff32a78fac387197ff04366ff1953658c6e7e109244c36ff126c9b8",
+      "translations": {
+        "zh-Hant": {
+          "title": "大酒店股份擬明年6月1日實行無紙化",
+          "summary_bullets": [
+            "香港上海大酒店公佈，今日接獲聯交所、香港中央結算及香港中央證券登記聯合發出的書面通知，已指定明年6月1日為公司股份須成為無紙證券市場制度下參與證券的法定截止日期。",
+            "待完成及達成所有適用要求後，公司打算將股份於該日參與無紙證券市場。",
+            "公司表示，正敲定過渡計劃，令股份成為參與證券。"
+          ],
+          "source_hash": "67dd96fe3ff32a78fac387197ff04366ff1953658c6e7e109244c36ff126c9b8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The big hotel shares are scheduled to be paperless by June 1st next year.",
+          "summary_bullets": [
+            "The Shanghai Hotel in Hong Kong has announced that it has received a written notification today from the Joint Exchange Office, the Hong Kong Central Settlement and the Hong Kong Central Securities Register that 1 June of next year has been designated as the legal deadline for participation in securities under the paperless securities market system.",
+            "Upon completion and completion of all applicable requirements, the company intends to participate in the paperless securities market on that date.",
+            "The company indicated that the transition plan was being finalized to allow equity shares to become participating securities."
+          ],
+          "source_hash": "67dd96fe3ff32a78fac387197ff04366ff1953658c6e7e109244c36ff126c9b8",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 502,
+      "title": "中信銀行（國際）料明年本港出口低雙位數增長",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883144-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T10:28:34Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸",
+        "景氣就業"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "本港11月出口按年升逾43%，進口增長近37%，升幅分別較10月收窄逾22個及19個百分點。",
+        "中信銀行（國際）首席經濟師丁孟相信，在AI上下游產業需求帶動下，本月出口仍會維持強勁增長，預料基數效應要到明年第1季末至第2季才逐步浮現，但出口額仍會維持較高水平，估計明年出口將有「低雙位數」增長。",
+        "丁孟指出，AI資本開支收縮的風險正在上升，包括部分規模較小的AI公司融資成本上升，但並非主要預測情景，尤其AI企業對數據中心建設及晶片需求依然存在，但同時要關注貿易摩擦，以及中東及古巴局勢對全球經濟的影響。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883144-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "中信銀行（國際）料明年本港出口低雙位數增長",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883144-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b47d6dd75ce351c3ee378b8bdcdf16418c55db4a6dfc80055bc7527551b9fbd7",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 501,
+      "title": "渣打：個別市場的網上及手機銀行服務曾受阻　大部分已陸續恢復",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T11:17:20Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "- 渣打表示，由於技術問題，在個別市場的部分網上及手機銀行服務於今日較早時曾短暫受阻，大部分服務已陸續恢復。",
+        "渣打香港官網發布提示，由於技術問題，部分網上及手機銀行服務暫時受到影響，表示會盡快恢復相關服務。",
+        "渣打銀行回覆本台查詢時表示，由於技術問題，在個別市場的部分網上及手機銀行服務於今日較早時曾短暫受阻，大部分服務已陸續恢復。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "渣打：個別市場的網上及手機銀行服務曾受阻　大部分已陸續恢復",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883151-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "54c8930a45d6c11dc2537cb47e96c88759030f85e1b6535b796a7e50f4cbdd66",
+      "translations": {
+        "zh-Hant": {
+          "title": "渣打：個別市場的網上及手機銀行服務曾受阻　大部分已陸續恢復",
+          "summary_bullets": [
+            "- 渣打表示，由於技術問題，在個別市場的部分網上及手機銀行服務於今日較早時曾短暫受阻，大部分服務已陸續恢復。",
+            "渣打香港官網發布提示，由於技術問題，部分網上及手機銀行服務暫時受到影響，表示會盡快恢復相關服務。",
+            "渣打銀行回覆本臺查詢時表示，由於技術問題，在個別市場的部分網上及手機銀行服務於今日較早時曾短暫受阻，大部分服務已陸續恢復。"
+          ],
+          "source_hash": "54c8930a45d6c11dc2537cb47e96c88759030f85e1b6535b796a7e50f4cbdd66",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Scum: Internet and mobile banking services in individual markets have been blocked, and most of them have been restored.",
+          "summary_bullets": [
+            "- Slag calls indicate that due to technical problems, some online and mobile banking services in individual markets were temporarily blocked earlier today, and most services have been restored.",
+            "Scum called Hong Kong officials to issue a reminder that some of the online and mobile banking services had been temporarily affected due to technical problems, indicating that they would be reinstated as soon as possible.",
+            "In response to a query from the desk, Slagt Bank indicated that due to technical problems, some online and mobile banking services in individual markets had been temporarily blocked earlier today, and most services had been restored."
+          ],
+          "source_hash": "54c8930a45d6c11dc2537cb47e96c88759030f85e1b6535b796a7e50f4cbdd66",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 500,
+      "title": "瑤芯微及昆侖新材招股錄千倍超額認購　優艾智合延遲上市計劃",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883167-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:47:44Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "上市融資"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "瑤芯微公布招股結果，香港公開發售超額認購近3370倍，每手100股，一手中籤率2%。",
+        "另外，原定本周三上市的優艾智合機器人宣布，基於當前市況，決定延遲全球發售及上市計劃，認購款項將於本周三退還。",
+        "公司又表示，仍致力於適時完成全球發售及上市。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883167-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "瑤芯微及昆侖新材招股錄千倍超額認購　優艾智合延遲上市計劃",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883167-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5454f76b572f48d8c2368843b70f5929e996ce5463ef2d1bd7f25a78f333df8e",
+      "translations": {
+        "zh-Hant": {
+          "title": "瑤芯微及昆侖新材招股錄千倍超額認購　優艾智合延遲上市計劃",
+          "summary_bullets": [
+            "瑤芯微公佈招股結果，香港公開發售超額認購近3370倍，每手100股，一手中籤率2%。",
+            "另外，原定本週三上市的優艾智合機器人宣佈，基於當前市況，決定延遲全球發售及上市計劃，認購款項將於本週三退還。",
+            "公司又表示，仍致力於適時完成全球發售及上市。"
+          ],
+          "source_hash": "5454f76b572f48d8c2368843b70f5929e996ce5463ef2d1bd7f25a78f333df8e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "We've got thousands of times oversubscribed in the core and Quinlan's new job.",
+          "summary_bullets": [
+            "The results of the micro-publication of the job offer were nearly 3370 times the oversubscribed sales in Hong Kong, with a rate of 2 per cent for each 100 units in hand.",
+            "In addition, the U. E. Ji-ho robot, which was scheduled to be listed on Wednesday this week, announced that, based on current market conditions, it had been decided to delay the global marketing and listing programme and that the subscription would be returned on Wednesday this week.",
+            "The company also indicated that it remained committed to completing global distribution and listing in due course."
+          ],
+          "source_hash": "5454f76b572f48d8c2368843b70f5929e996ce5463ef2d1bd7f25a78f333df8e",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 499,
+      "title": "納指及標指初段跌近1%或以上　市場憂慮地緣政局及AI行業前景",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883172-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:51:33Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美國對古巴發動打擊，市場憂慮地緣政局緊張，加上美國總統特朗普允許加強管制先進人工智能晶片出口的法案生效，重燃市場對AI行業的憂慮。",
+        "道瓊斯指數較早時報50357點，跌181點，跌幅0.36%。",
+        "納斯達克指數報24922點，跌264點，跌幅1.05%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883172-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "納指及標指初段跌近1%或以上　市場憂慮地緣政局及AI行業前景",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883172-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b422782e10a2bd4d6e192405c065f275525eb747a7b84a13e9a11de61df890e5",
+      "translations": {
+        "zh-Hant": {
+          "title": "納指及標指初段跌近1%或以上　市場憂慮地緣政局及AI行業前景",
+          "summary_bullets": [
+            "美國對古巴發動打擊，市場憂慮地緣政局緊張，加上美國總統特朗普允許加強管制先進人工智慧晶片出口的法案生效，重燃市場對AI行業的憂慮。",
+            "道瓊斯指數較早時報50357點，跌181點，跌幅0.36%。",
+            "納斯達克指數報24922點，跌264點，跌幅1.05%。"
+          ],
+          "source_hash": "b422782e10a2bd4d6e192405c065f275525eb747a7b84a13e9a11de61df890e5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "It means that the initial period has dropped by almost 1% or more.",
+          "summary_bullets": [
+            "The attacks by the United States against Cuba, the geopolitical tensions in the market, and the entry into force of the bill by United States President Trump allowing for the strengthening of controls on the export of advanced artificially intelligent chips have revived the market ' s concerns about the AI industry.",
+            "The Dow Jones Index dropped 181 points, or 0.36 per cent, by 50357 points earlier.",
+            "The NASDAQ index reported 24,922 points, down 264 points, down by 1.05 per cent."
+          ],
+          "source_hash": "b422782e10a2bd4d6e192405c065f275525eb747a7b84a13e9a11de61df890e5",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 498,
+      "title": "金管局貼現窗向市場投放353億港元　系統運作正常",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:18:41Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局"
+      ],
+      "summary_bullets": [
+        "金管局數據顯示，透過貼現窗運作向市場投放逾353億港元，是最少7年來最多。",
+        "金管局表示，留意到個別銀行的支付運作有延緩，影響銀行間在即時支付結算系統（RTGS）的資金流轉。",
+        "金管局又指，貼現窗是金管局其中一項常設港元流動資金安排，目的是促進銀行同業支付系統暢順運作，銀行可按運作需要使用。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金管局貼現窗向市場投放353億港元　系統運作正常",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883176-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "568e266d3e6d64b2714493230f5b18923a73b52760e1f073233facf85b88f51d",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
       }
     },
     {
@@ -2795,6 +6907,115 @@
       }
     },
     {
+      "id": 495,
+      "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:55:00Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Saudi Arabia",
+        "United States",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks.",
+        "At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Intermediate was changing hands for $81.05 per barrel, up 0.15%, with both benchmarks on track for substantial annual gains.",
+        "Brent crude alone is set for its biggest yearly gain since 2021, Bloomberg noted in a report earlier today."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Hold-Steady-as-US-Pushes-for-Direct-Talks-With-Iran.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "98c8df6a0f986203c0eb2f2bdb4f13ed3c6c62b3d333435adef1388e856b257e",
+      "translations": {
+        "zh-Hant": {
+          "title": "石油價格穩定,因為美國推動與伊朗的直接會談",
+          "summary_bullets": [
+            "路透社報導一名伊朗政府官員說美國後,副總統萬斯提議重新開始直接和談。",
+            "在編寫本報告時,布倫特原油以每桶90.75美元交易,下降0.06%,而西德克薩斯中級公司則以每桶811.05美元換手,上升0.15%,這兩個基準都有望實現可觀的年度收益。",
+            "布倫特·布呂特是2021年以來最大的年度收益,彭博社在今天早些時候的一份報告中指出了這一點。"
+          ],
+          "source_hash": "98c8df6a0f986203c0eb2f2bdb4f13ed3c6c62b3d333435adef1388e856b257e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Prices Hold Steady as US Pushes for Direct Talks With Iran",
+          "summary_bullets": [
+            "Crude oil prices were little changed on Monday following a Reuters report citing an Iranian government official as saying U.S. Vice President JD Vance had proposed restarting direct peace talks.",
+            "At the time of writing, Brent crude was trading at $90.75 per barrel, down 0.06%, while West Texas Intermediate was changing hands for $81.05 per barrel, up 0.15%, with both benchmarks on track for substantial annual gains.",
+            "Brent crude alone is set for its biggest yearly gain since 2021, Bloomberg noted in a report earlier today."
+          ],
+          "source_hash": "98c8df6a0f986203c0eb2f2bdb4f13ed3c6c62b3d333435adef1388e856b257e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 494,
       "title": "India’s LPG Imports Could Surge 30% by 2030",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
@@ -2997,6 +7218,118 @@
       }
     },
     {
+      "id": 492,
+      "title": "古特瑞斯10年任期將屆　聯合國陷分裂與領導真空",
+      "url": "https://www.cna.com.tw/news/aopl/202612280086.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T04:49:34Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "聯合國",
+        "美國",
+        "英國",
+        "中國",
+        "法國"
+      ],
+      "summary_bullets": [
+        "（中央社紐約聯合國總部27日綜合外電報導）聯合國秘書長古特瑞斯（Antonio Guterres）將於今年年底卸任，不過他上任10年後的今天，世界衝突未解、機構腐敗失能，以規則為基礎的國際秩序更是岌岌可危。",
+        "他對安理會外交契機的看法向來審慎保留，認為無論是聯合國作為一個組織，或是秘書長作為首席外交官的角色，可發揮空間都十分有限。",
+        "作為權宜之計，先前在聯合國負責管理戰略、政策與合規事務的蓋亞那外交官波拉德（Catherine Pollard）已獲任命為代理秘書長，任期至2月28日。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280086.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "古特瑞斯10年任期將屆　聯合國陷分裂與領導真空",
+          "url": "https://www.cna.com.tw/news/aopl/202612280086.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "840c539d7f737e757c6c19349ad1ecd4be44995aa96837dd9a8708c307b9dcd1",
+      "translations": {
+        "zh-Hant": {
+          "title": "古特瑞斯10年任期將屆　聯合國陷分裂與領導真空",
+          "summary_bullets": [
+            "（中央社紐約聯合國總部27日綜合外電報導）聯合國秘書長古特瑞斯（Antonio Guterres）將於今年年底卸任，不過他上任10年後的今天，世界衝突未解、機構腐敗失能，以規則為基礎的國際秩序更是岌岌可危。",
+            "他對安理會外交契機的看法向來審慎保留，認為無論是聯合國作為一個組織，或是秘書長作為首席外交官的角色，可發揮空間都十分有限。",
+            "作為權宜之計，先前在聯合國負責管理戰略、政策與合規事務的蓋亞那外交官波拉德（Catherine Pollard）已獲任命為代理秘書長，任期至2月28日。"
+          ],
+          "source_hash": "840c539d7f737e757c6c19349ad1ecd4be44995aa96837dd9a8708c307b9dcd1",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Gutierrez' 10-year tenure will plunge the United Nations into a divide and a leadership vacuum.",
+          "summary_bullets": [
+            "The Secretary-General of the United Nations, Antonio Guterres, will relinquish his post at the end of this year, but today, 10 years after his appointment, the world is in a state of unresolved conflict, institutional corruption and a rule-based international order is all the more precarious.",
+            "His view of the diplomatic opportunities of the Council had always been cautious, with limited space available for the United Nations as an organization or for the Secretary-General as the chief diplomat.",
+            "As a matter of convenience, Catherine Pollard, a former diplomat in Guyana responsible for managing strategic, policy and compliance matters at the United Nations, was appointed Acting Secretary-General until 28 February."
+          ],
+          "source_hash": "840c539d7f737e757c6c19349ad1ecd4be44995aa96837dd9a8708c307b9dcd1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 491,
       "title": "日本文科大臣涉政治獻金爭議請辭　高階惠美子接任",
       "url": "https://www.cna.com.tw/news/aopl/202612280096.aspx",
@@ -3071,6 +7404,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.111
+      }
+    },
+    {
+      "id": 490,
+      "title": "泰國央行下修2027年外籍旅客預測　觀光局力拚國際客回流",
+      "url": "https://www.cna.com.tw/news/aopl/202612280098.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:20:00Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "中國",
+        "印度",
+        "台灣"
+      ],
+      "summary_bullets": [
+        "泰國觀光局向中央社表示，將推出多項措施，盼國際旅客回流。",
+        "曼谷郵報（Bangkok Post）今天報導，泰國央行不但下修2027年外國旅客的預測，觀光收入預估也從1.6兆泰銖（約新台幣1.55兆元）降至1.5兆泰銖。",
+        "泰國央行助理總裁敦（Don Nakornthab）表示，預測下修主要反映泰國觀光產業的競爭力相較於區域競爭對手正在減弱。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280098.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "泰國央行下修2027年外籍旅客預測　觀光局力拚國際客回流",
+          "url": "https://www.cna.com.tw/news/aopl/202612280098.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN",
+        "TW",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "36d1475858d3d9681f540b688bc33e0cdc696ad51b49554655c3b58661e6cefb",
+      "translations": {
+        "zh-Hant": {
+          "title": "泰國央行下修2027年外籍旅客預測　觀光局力拚國際客迴流",
+          "summary_bullets": [
+            "泰國觀光局向中央社表示，將推出多項措施，盼國際旅客迴流。",
+            "曼谷郵報（Bangkok Post）今天報導，泰國央行不但下修2027年外國旅客的預測，觀光收入預估也從1.6兆泰銖（約新臺幣1.55兆元）降至1.5兆泰銖。",
+            "泰國央行助理總裁敦（Don Nakornthab）表示，預測下修主要反映泰國觀光產業的競爭力相較於區域競爭對手正在減弱。"
+          ],
+          "source_hash": "36d1475858d3d9681f540b688bc33e0cdc696ad51b49554655c3b58661e6cefb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Thai Central Bank is working on the 2027 foreign passenger forecast, and the Tourist Bureau is working hard on the international return.",
+          "summary_bullets": [
+            "The Thai Tourist Service has indicated to the Central Agency that it will introduce a number of measures to look forward to the return of international passengers.",
+            "The Bangkok Post reported today that not only did the Bank of Thailand repair the 2027 forecast of foreign tourists, but the estimated tourist revenues were also reduced from 1.6 trillion baht (approximately 1.55 trillion baht) to 1.5 trillion baht.",
+            "According to Don Nakornthab, Assistant President of the Central Bank of Thailand, the projected repairs mainly reflect a weakening of the competitiveness of the Thai tourism industry compared to regional competitors."
+          ],
+          "source_hash": "36d1475858d3d9681f540b688bc33e0cdc696ad51b49554655c3b58661e6cefb",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.037
       }
     },
     {
@@ -3410,6 +7851,241 @@
         "convergence": 0.0,
         "velocity": 7.4,
         "recency": 0.056
+      }
+    },
+    {
+      "id": 485,
+      "title": "海地2027年大選　選委會禁2前總統與前第一夫人參加",
+      "url": "https://www.cna.com.tw/news/aopl/202612280119.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:07:47Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社太子港27日綜合外電報導）海地臨時選舉委員會今天宣布，前總統馬德立、前臨時總統普利衛，以及遇刺身亡的前總統摩依士遺孀瑪婷，禁止參加明年7月舉行的總統大選，但3人仍有申訴幾會。",
+        "海地大選首輪投票定於2027年7月18日舉行，儘管當地街頭暴力持續且登記選民人數偏低，外界也對選舉程序的可行性存疑，但當局仍然敲定此一日期。",
+        "至於2016年至2017年擔任臨時總統、目前遭加拿大制裁的普利衛，則因警方紀錄顯示有犯罪前科或未決法律問題，參選資格亦遭駁回。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280119.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "海地2027年大選　選委會禁2前總統與前第一夫人參加",
+          "url": "https://www.cna.com.tw/news/aopl/202612280119.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "646921d15c4253b3abd018aadf7df28b4a835d2c19819f492a1b5063f17195ef",
+      "translations": {
+        "zh-Hant": {
+          "title": "海地2027年大選　選委會禁2前總統與前第一夫人參加",
+          "summary_bullets": [
+            "（中央社太子港27日綜合外電報導）海地臨時選舉委員會今天宣佈，前總統馬德立、前臨時總統普利衛，以及遇刺身亡的前總統摩依士遺孀瑪婷，禁止參加明年7月舉行的總統大選，但3人仍有申訴幾會。",
+            "海地大選首輪投票定於2027年7月18日舉行，儘管當地街頭暴力持續且登記選民人數偏低，外界也對選舉程式的可行性存疑，但當局仍然敲定此一日期。",
+            "至於2016年至2017年擔任臨時總統、目前遭加拿大制裁的普利衛，則因警方紀錄顯示有犯罪前科或未決法律問題，參選資格亦遭駁回。"
+          ],
+          "source_hash": "646921d15c4253b3abd018aadf7df28b4a835d2c19819f492a1b5063f17195ef",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Haiti 2027 general election, CEMI banned 2 former presidents from participating with the former First Lady",
+          "summary_bullets": [
+            "The Provisional Electoral Council of Haiti announced today that former President Madli, former interim President Puliwe and former President Moussy's widow, Martin, who was assassinated, were banned from participating in the presidential elections to be held next July, but that there were still a few complaints from the three.",
+            "The first round of Haitian general elections was scheduled for 18 July 2027, and the authorities finalized the date despite continuing street violence and low voter registration on the ground, as well as external doubts about the viability of the electoral process.",
+            "As for Puliwe, who was interim President from 2016 to 2017 and is currently subject to sanctions in Canada, eligibility for election was also rejected because police records indicated criminal convictions or pending legal issues."
+          ],
+          "source_hash": "646921d15c4253b3abd018aadf7df28b4a835d2c19819f492a1b5063f17195ef",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.037
+      }
+    },
+    {
+      "id": 484,
+      "title": "日經：強勢美元、利率攀升與AI疑慮　牽動2027年亞洲市場",
+      "url": "https://www.cna.com.tw/news/aopl/202612280124.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:22:58Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "美國",
+        "以色列",
+        "伊朗",
+        "法國",
+        "聯準會",
+        "MUFG Bank",
+        "新加坡",
+        "印度",
+        "台灣",
+        "日本",
+        "香港",
+        "中國",
+        "Strait of Hormuz",
+        "高盛",
+        "Goldman Sachs",
+        "摩根士丹利",
+        "Morgan Stanley"
+      ],
+      "summary_bullets": [
+        "日經亞洲（Nikkei Asia）報導，AI快速演進，暴露許多企業的資安弱點；全球財政壓力也日益沉重，通膨仍是主要隱憂，各國央行必須在抑制物價與避免經濟放緩之間取得平衡。",
+        "2026年美國聯邦準備理事會（Fed）升息，加上避險需求推升美元，亞洲貨幣普遍走貶。",
+        "三菱日聯銀行（MUFG Bank）分析師預測，亞洲貨幣整體將「溫和升值」，但各市場表現差異將明顯擴大，目前較看好韓元、新台幣、馬來西亞令吉及新加坡元，理由是這些經濟體與科技業緊密連結，且「對外財務體質穩健、資金流動情況有利」。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280124.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日經：強勢美元、利率攀升與AI疑慮　牽動2027年亞洲市場",
+          "url": "https://www.cna.com.tw/news/aopl/202612280124.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "TW",
+        "JP",
+        "EU",
+        "IL",
+        "IR",
+        "IN",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6878d22d45b27f883c15d6369ec540aec8b9e448773c062ace99f7e49afa4701",
+      "translations": {
+        "zh-Hant": {
+          "title": "日經：強勢美元、利率攀升與AI疑慮　牽動2027年亞洲市場",
+          "summary_bullets": [
+            "日經亞洲（Nikkei Asia）報導，AI快速演進，暴露許多企業的資安弱點；全球財政壓力也日益沉重，通膨仍是主要隱憂，各國央行必須在抑制物價與避免經濟放緩之間取得平衡。",
+            "2026年美國聯邦準備理事會（Fed）升息，加上避險需求推升美元，亞洲貨幣普遍走貶。",
+            "三菱日聯銀行（MUFG Bank）分析師預測，亞洲貨幣整體將「溫和升值」，但各市場表現差異將明顯擴大，目前較看好韓元、新臺幣、馬來西亞令吉及新加坡元，理由是這些經濟體與科技業緊密連結，且「對外財務體質穩健、資金流動情況有利」。"
+          ],
+          "source_hash": "6878d22d45b27f883c15d6369ec540aec8b9e448773c062ace99f7e49afa4701",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Daylight: strong dollar, rising interest rates, and AI doubt, driving the Asian market in 2027.",
+          "summary_bullets": [
+            "According to Nikkei Asia, AI is rapidly evolving, exposing the weaknesses of many businesses; Global fiscal pressures have also grown, inflation remains a major concern, and central banks must strike a balance between keeping prices down and avoiding a slowdown.",
+            "In 2026, the United States Federal Reserve Council (Fed) hiked interest rates, combined with the escalation of risk avoidance demand to the United States dollar, resulted in a general deterioration of the Asian currency.",
+            "The Union Bank (MUFG Bank) analyst predicts that the Asian currency as a whole will be “moderately appreciated,” but that the differences in market performance will increase significantly, with the South Korean Won, the New Tai money, Malaysian Yingjie and Singapore dollar now being preferred, on the grounds that these economies are closely linked to the science and technology industry and that “the external finances are sound and the financial flows are favourable.”"
+          ],
+          "source_hash": "6878d22d45b27f883c15d6369ec540aec8b9e448773c062ace99f7e49afa4701",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 18.9,
+        "recency": 0.037
       }
     },
     {
@@ -4623,6 +9299,117 @@
       }
     },
     {
+      "id": 469,
+      "title": "HK slips as Trump makes his stance known on chip curbs",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883064-20261228.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T03:10:39Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "Donald Trump",
+        "China",
+        "Hong Kong",
+        "Shanghai",
+        "Shenzhen",
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Asian stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law but without his signature.",
+        "In Hong Kong, the Hang Seng Index started trading for the day 43 points, or 0.19 percent, lower at 22,653, and its losses deepened to put the benchmark 210 points down at one stage in early trading.",
+        "Tech stocks have been hammered in the past few weeks as the bill, which passed Congress last week with no opposition, raise the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883064-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "HK slips as Trump makes his stance known on chip curbs",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883064-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "35fa37c82fbb0449d15a2d7f4d8861c54a6a658304fc6f10551e284dc1627887",
+      "translations": {
+        "zh-Hant": {
+          "title": "香港滑倒了,因為特朗普在晶片製片板上 擺出了自己的立場",
+          "summary_bullets": [
+            "亞洲股票在星期一的最後一個星期開始, 投資者情緒依然脆弱, 美國總統川普表示,",
+            "在香港,杭生指數開始交易43分,即0.19%,低於22,653分,其損失加深,將基準210分降低到早期交易的某一階段.",
+            "過去幾周來, 科技股一直被打成錘子, 上星期國會透過法案, 無人反對,"
+          ],
+          "source_hash": "35fa37c82fbb0449d15a2d7f4d8861c54a6a658304fc6f10551e284dc1627887",
+          "is_machine": true
+        },
+        "en": {
+          "title": "HK slips as Trump makes his stance known on chip curbs",
+          "summary_bullets": [
+            "Asian stocks made a tentative start to the final week of the year on Monday as investor sentiment remained fragile after US President Donald Trump said he would allow a bill meant to curb China's access to advanced AI chips to become law but without his signature.",
+            "In Hong Kong, the Hang Seng Index started trading for the day 43 points, or 0.19 percent, lower at 22,653, and its losses deepened to put the benchmark 210 points down at one stage in early trading.",
+            "Tech stocks have been hammered in the past few weeks as the bill, which passed Congress last week with no opposition, raise the prospect of tit-for-tat measures with China just as the two countries agreed a six-month extension of their tariff-capping Busan trade agreement."
+          ],
+          "source_hash": "35fa37c82fbb0449d15a2d7f4d8861c54a6a658304fc6f10551e284dc1627887",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 468,
       "title": "分析料今年新盤成交量或跌近1成　但銷售額可望創9年高位",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883094-20261228.htm",
@@ -5366,6 +10153,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.073
+      }
+    },
+    {
+      "id": 460,
+      "title": "川普稱聯準會是美國頭號敵人　危險程度更勝中俄",
+      "url": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T01:06:10Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "聯準會",
+        "美國",
+        "中國"
+      ],
+      "summary_bullets": [
+        "川普稱聯準會是美國頭號敵人 危險程度更勝中俄",
+        "（中央社紐約27日綜合外電報導）美國總統川普今天在社群平台發文，直呼聯邦準備理事會（Fed）是美國最危險的敵人，而非中國、俄羅斯或其他國家，並再度敦促這家美國中央銀行調降利率。",
+        "聯準會今年已升息兩次，最近一次是在本月稍早升息至4.25%，理由是通貨膨脹持續居高不下。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普稱聯準會是美國頭號敵人　危險程度更勝中俄",
+          "url": "https://www.cna.com.tw/news/aopl/202612280019.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "499e33195bc40d6db81764a7455b6d9aae1ce57d0614e8c04577c2401b4f531b",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普稱聯準會是美國頭號敵人　危險程度更勝中俄",
+          "summary_bullets": [
+            "川普稱聯準會是美國頭號敵人 危險程度更勝中俄",
+            "（中央社紐約27日綜合外電報導）美國總統川普今天在社群平臺發文，直呼聯邦準備理事會（Fed）是美國最危險的敵人，而非中國、俄羅斯或其他國家，並再度敦促這家美國中央銀行調降利率。",
+            "聯準會今年已升息兩次，最近一次是在本月稍早升息至4.25%，理由是通貨膨脹持續居高不下。"
+          ],
+          "source_hash": "499e33195bc40d6db81764a7455b6d9aae1ce57d0614e8c04577c2401b4f531b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump called the Fed America's number one enemy, more dangerous than China and Russia.",
+          "summary_bullets": [
+            "Trump called the Fed America's number one enemy, more dangerous than China and Russia.",
+            "President Trump today wrote on a social platform calling the Federal Reserve Council (Fed) the most dangerous enemy of the United States, not China, Russia, or other countries, and again urging the central bank of the United States to lower interest rates.",
+            "The Fed has raised interest rates twice this year, most recently to 4.25 per cent earlier this month, on the grounds that inflation continues to remain high."
+          ],
+          "source_hash": "499e33195bc40d6db81764a7455b6d9aae1ce57d0614e8c04577c2401b4f531b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 13.7,
+        "recency": 0.024
       }
     },
     {
