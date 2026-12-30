@@ -1,7 +1,537 @@
 {
   "month": "2026-12",
-  "total": 478,
+  "total": 514,
   "items": [
+    {
+      "id": 610,
+      "title": "馬來西亞再改組內閣　阿末扎希不復任副首相",
+      "url": "https://www.cna.com.tw/news/aopl/202612290209.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:17:58Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者黃自強吉隆坡29日專電）馬來西亞政壇歷經連日紛擾，首相安華今天宣布再度小幅改組內閣，先前辭職的國民陣線兼巫統主席阿末扎希將不再復任副首相，擬邀請其出任首相署部長。",
+        "其他內閣人事調整，包括外交部副部長魯卡尼斯曼（Lukanisman Awang Sauni）升任高等教育部長，接替原任部長贊比里（Zambry Abdul Kadir）；納閩國會議員蘇海里（Suhaili Abdul Rahman）出任主管聯邦直轄區事務的首相署副部長，原任首相署副部長羅思輝（Lo Su Fui）則轉任外交部副部長。",
+        "回溯這起大馬政治風波，阿末扎希21日宣布國民陣線撤回對安華政府的支持，安華當天下午宣布內閣改組，原擬由國防部長兼巫統副主席卡立諾丁（Mohamed Khaled Nordin）接任副首相，但巫統拒絕接受內閣職務，安華翌日宣布暫緩後續人事安排。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290209.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "馬來西亞再改組內閣　阿末扎希不復任副首相",
+          "url": "https://www.cna.com.tw/news/aopl/202612290209.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ea255a36fd4b13be770bf1cc2e5f5d62fb92d705c5b5fb1c58b1478648d04af1",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 603,
+      "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+      "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:05:12Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Miguel Diaz-Canel"
+      ],
+      "summary_bullets": [
+        "People have taken to the streets around the world to express solidarity with Cuba and denounce a US military attack on the island.",
+        "Many accused Washington of “imperialist aggression” and said Monday’s attack was a continuation of decades-long pressure on Cuba’s communist leadership.",
+        "In Havana, crowds rallied at Anti-Imperialist Square facing the US embassy, some holding portraits of President Miguel Diaz-Canel and late leader Fidel Castro as global voices demand respect for Cuba’s sovereignty and an end to military escalation."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Photos: Protests erupt worldwide in solidarity with Cuba against US strikes",
+          "url": "https://www.aljazeera.com/gallery/2026/12/29/photos-global-protests-erupt-against-us-strikes-in-solidarity-with-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3322c7c46469d67afdd8c12dabcd8f725dbd5b3fa92f0c392b5bc91b75566697",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 600,
+      "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+      "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:52:57Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Malaysian Prime Minister Anwar Ibrahim has ruled out bringing back Ahmad Zahid Hamidi as his deputy, but offered the leader of the Barisan Nasional (BN) coalition a cabinet post as he aims to stabilise the government after days of political turmoil.",
+        "Zahid, who is also UMNO president, has been offered a role as a minister in the Prime Minister’s Department, Anwar said.",
+        "After a royal audience on Sunday, Zahid said the order restored him as deputy prime minister and that elections should take place by June 2027."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
+          "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "aa5067be1754bfead8d5373581a8996e6fa4369b560a73e53fabb5c97596f294",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 597,
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T03:11:34Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Education Policy Institute"
+      ],
+      "summary_bullets": [
+        "The rollout of a major part of the government's plans to reform the special educational needs and disabilities (SEND) system in England is currently \"patchy\" and a \"huge postcode lottery\", the schools minister has said.",
+        "The minister said the government was \"absolutely determined\" to provide equal access to support across the country.",
+        "The government is expected to confirm its plans for wider SEND changes early in the new year, with legislation expected on introducing new Individual Support Plans (ISPs) setting out what support a child with SEND gets from their school, as well as changes to who qualifies for EHCPs."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Special educational needs reform rollout 'patchy', minister says",
+          "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f7c20b26449ec7377d603781426ae28835b9d1dfa56173cb6a8470501436d7d1",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 594,
+      "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+      "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T19:00:14Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "When Sergeant David Worcester arrived at the scene of a fatal car accident in the Australian outback, he had no inkling he would be going home with a dog named Grinch McFly.",
+        "It was 4 October, and a car had violently rolled on the outskirts of Hyden, a remote town in Western Australia.",
+        "Stuffed toys were strewn throughout the debris."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
+          "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "acdca00287be0ce6bb70e7337522d5d3eddde96900ed51f9dc1ed5a4fc3cc744",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 585,
+      "title": "韓國計劃擴闊稅階以紓緩民眾生活成本上升壓力",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T06:51:28Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "韓國總統辦公室宣布，計劃提高最低兩級個人所得稅稅率的適用收入上限，並上調餐費補貼免稅額，以紓緩生活成本上升的壓力。",
+        "政府亦打算每兩年根據通脹水平調整個人所得稅稅階，以回應外界抱怨實際收入停滯但稅務負擔卻隱性增加。",
+        "根據政府提案，適用6%邊際稅率的應課稅收入上限從1400萬韓元，提高至1500萬韓元，相當於大約11200美元；適用邊際稅率15%的應課稅收入上限，就從5000萬韓元提高至5300萬韓元。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓國計劃擴闊稅階以紓緩民眾生活成本上升壓力",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b2fbcb2ecb21fae3dfc37a89cb4d5cd40f3b4e745756bebfacb8ce6c4c24b14f",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 572,
+      "title": "Scientists turned fish cells into lasers",
+      "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T19:35:02Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Last year, we told you about the discovery that iridescent peacock feathers can emit laser light when dyed multiple times—the first example of a biolaser cavity within the animal kingdom.",
+        "As previously reported, the bright iridescent colors in things like peacock feathers and butterfly wings don’t come from pigment molecules but rather from how the materials are structured.",
+        "Also known as photonic bandgap materials, photonic crystals are “tunable,” which means they are precisely ordered in such a way as to block certain wavelengths of light while letting others through."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Scientists turned fish cells into lasers",
+          "url": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3e6ebd9434d38ebef11a6ad55350699e996557370d69b6233857231afea49e82",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.157
+      }
+    },
     {
       "id": 571,
       "title": "Trump's attempts to prop up coal aren't working",
@@ -303,6 +833,246 @@
       }
     },
     {
+      "id": 556,
+      "title": "What does the US stand to gain from attacking Cuba?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:54:56Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "Miguel Diaz-Canel",
+        "American University",
+        "Quincy Institute"
+      ],
+      "summary_bullets": [
+        "United States President Donald Trump has justified his attack on Cuba by portraying the island as a national security threat.",
+        "Early Monday morning, Trump announced on Truth Social that the US had launched air strikes on military facilities in Havana, targeting what he described as Cuba’s offensive drone and missile programme.",
+        "For Kornbluh, the irony is that Cuban-American businesses in Miami are already making money trading with Cuba and would have made more if Trump had lifted US sanctions and worked with Congress to lift the decades-long embargo."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What does the US stand to gain from attacking Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "55a0fa8261a5fc68171f4a45d9ef5c950c0f08985c659a8f5c487612719f177d",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.157
+      }
+    },
+    {
+      "id": 555,
+      "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+      "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T02:11:39Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations",
+        "Saudi Arabia",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "Thousands of people have continued to flee fighting in eastern Sudan’s Gadarif state over the past 48 hours, amid rising accusations that Ethiopia is backing the paramilitary Rapid Support Forces (RSF) in Sudan.",
+        "On Sunday, Sudan’s Security and Defence Council declared Ethiopia an “aggressor state” following a meeting in Khartoum chaired by army chief Abdel Fattah al-Burhan, the state news agency SUNA reported.",
+        "The council said it had evidence to substantiate the claim and urged action from the United Nations Security Council and the African Union."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Thousands flee Sudan border fighting as Ethiopia tensions rise",
+          "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "92d80d1b3afa2cd6e8180cfb20ada1759b56d124d4015affed871478fad58df5",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.157
+      }
+    },
+    {
+      "id": 554,
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:02:30Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "India has a Bangladesh problem again.",
+        "The ousted prime minister failed to cross the border on Monday, but managed to turn what might have been a question of extradition and accountability into a political spectacle - with India, once again, at its centre.",
+        "In the process, she argues, Hasina has managed to look politically bigger than Tarique Rahman, Bangladesh's new prime minister."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "02c9a8da0f354d816376829f717ee1f36e48948ffde1b902463d9f3946a3cb8b",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.157
+      }
+    },
+    {
       "id": 542,
       "title": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
       "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
@@ -380,6 +1150,213 @@
       }
     },
     {
+      "id": 539,
+      "title": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+      "url": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:51:14Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "Russia",
+        "European Union",
+        "Andrey Chibis",
+        "Vladimir Putin",
+        "Vladimir Putin's",
+        "China"
+      ],
+      "summary_bullets": [
+        "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+        "PJSC Gazprom has begun construction on two natural gas pipelines in Russia's north, part of a domestic expansion that comes as the European Union's total ban on Russian gas looms in 2027.",
+        "Gazprom chief executive Alexey Miller announced the start of construction at a yearend conference call, a transcript of which was published online by Gazprom."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+          "url": "https://www.rigzone.com/news/gazprom_starts_work_on_2_northern_gas_pipelines_in_domestic_expansion-28-dec-2026-185415-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c3ee98c74ab46fdf2aff4ad28f977813dc5645dbc4ec00208571e951850da3c8",
+      "translations": {
+        "zh-Hant": {
+          "title": "Gazprom 在國內擴充套件中啟動2條北方天然氣管道的工作",
+          "summary_bullets": [
+            "Gazprom 在國內擴充套件中啟動2條北方天然氣管道的工作",
+            "PJSC Gazprom已經開始在俄羅斯北部建造兩條天然氣管道,這是2027年歐盟全面禁止俄羅斯天然氣時開始的國內擴建工程的一部分。",
+            "Gazprom執行長Alexey Miller在年終會議電話中宣佈開工建設,該電話的筆錄由Gazprom線上釋出."
+          ],
+          "source_hash": "c3ee98c74ab46fdf2aff4ad28f977813dc5645dbc4ec00208571e951850da3c8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+          "summary_bullets": [
+            "Gazprom Starts Work on 2 Northern Gas Pipelines in Domestic Expansion",
+            "PJSC Gazprom has begun construction on two natural gas pipelines in Russia's north, part of a domestic expansion that comes as the European Union's total ban on Russian gas looms in 2027.",
+            "Gazprom chief executive Alexey Miller announced the start of construction at a yearend conference call, a transcript of which was published online by Gazprom."
+          ],
+          "source_hash": "c3ee98c74ab46fdf2aff4ad28f977813dc5645dbc4ec00208571e951850da3c8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.104
+      }
+    },
+    {
+      "id": 534,
+      "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:30:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "OPEC",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion.",
+        "NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early construction work, while Niger, whose territory the pipeline will also cross, has accelerated technical preparations for works on the proposed pipeline, Businessfront reports.",
+        "Construction works in Niger could begin in early 2027."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-and-Algeria-Advance-13-Billion-Trans-Saharan-Gas-Pipeline.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "RU",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "74d83362441547cc0e95f0db3ae7844a05b5ebe18b5cd96a6d96685f4330fe6e",
+      "translations": {
+        "zh-Hant": {
+          "title": "奈及利亞和阿爾及利亞預付13億美元跨撒哈拉天然氣管道",
+          "summary_bullets": [
+            "奈及利亞和阿爾及利亞的國營能源公司正在取得進展,以便在2027年就擬議的跨撒哈拉大型天然氣管道作出最後投資決定,預計耗資130億美元。",
+            "奈及利亞和阿爾及利亞的NNPC正在推進早期建築工程,而尼日的管道也將跨越其領土,加快了擬議管道工程的技術準備工作,《商業前沿報告》。",
+            "尼日的建築工程可能於2027年初開始."
+          ],
+          "source_hash": "74d83362441547cc0e95f0db3ae7844a05b5ebe18b5cd96a6d96685f4330fe6e",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Nigeria and Algeria Advance $13 Billion Trans-Saharan Gas Pipeline",
+          "summary_bullets": [
+            "The state energy firms of Nigeria and Algeria are progressing work to reach a final investment decision in 2027 on a proposed major Trans-Saharan Gas Pipeline expected to cost $13 billion.",
+            "NNPC of Nigeria and Algeria’s Sonatrach are pushing ahead with early construction work, while Niger, whose territory the pipeline will also cross, has accelerated technical preparations for works on the proposed pipeline, Businessfront reports.",
+            "Construction works in Niger could begin in early 2027."
+          ],
+          "source_hash": "74d83362441547cc0e95f0db3ae7844a05b5ebe18b5cd96a6d96685f4330fe6e",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.0,
+        "recency": 0.104
+      }
+    },
+    {
       "id": 532,
       "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
@@ -452,6 +1429,83 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 530,
+      "title": "India Adds Record Renewable Energy Capacity in 2026",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T18:30:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "India has installed a record-high renewable energy capacity in 2026, led by solar power additions, the Indian Ministry of New and Renewable Energy said in its Year-End Review 2026.",
+        "India’s total installed solar energy capacity hit 180.54 GW in November 2026, a 36% surge from the 132.85 GW solar capacity installed as of November 2025, the government figures showed.",
+        "India is comfortably on track to meet its goal to have 500 GW of non-fossil-fuel power capacity installed by 2030, after having just hit the 300 GW milestone, New and Renewable Energy Minister Pralhad Joshi said in August."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "India Adds Record Renewable Energy Capacity in 2026",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/India-Adds-Record-Renewable-Energy-Capacity-in-2026.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c52022015271f818e15a52296a3b84a3d764c560350ab847208ac4f22fdd6940",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.104
       }
     },
     {
@@ -763,6 +1817,316 @@
       }
     },
     {
+      "id": 523,
+      "title": "美攻擊古巴　哥倫比亞總統力挺：不能坐視共產獨裁政權",
+      "url": "https://www.cna.com.tw/news/aopl/202612280313.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:10:51Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社波哥大28日綜合外電報導）哥倫比亞右派總統艾思普雷雅（Abelardo de la Espriella）今天表示，哥倫比亞政府「堅定支持」美國攻擊古巴軍事設施的決定。",
+        "法新社報導，艾思普雷雅是美國總統川普的親密盟友。",
+        "美襲哈瓦那　美媒：共軍失去監控美軍動態黃金地段"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280313.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美攻擊古巴　哥倫比亞總統力挺：不能坐視共產獨裁政權",
+          "url": "https://www.cna.com.tw/news/aopl/202612280313.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7b19a9f86d665ce00613c7875825d35568180c2231e1a357392e8ccea34ba592",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.104
+      }
+    },
+    {
+      "id": 522,
+      "title": "美攻擊哈瓦那軍事設施　古巴宣布與美斷交",
+      "url": "https://www.cna.com.tw/news/aopl/202612280316.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:30:58Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美攻擊哈瓦那軍事設施 古巴宣布與美斷交",
+        "（中央社哈瓦那28日綜合外電報導）在美國攻擊古巴首都哈瓦那一處軍事設施後，古巴今天宣布與美國斷交。",
+        "古巴外交部長羅德里格斯（Bruno Rodriguez）在哈瓦那舉行的記者會上表示：「我謹代表古巴共和國政府，宣布與美國斷絕外交關係。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280316.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美攻擊哈瓦那軍事設施　古巴宣布與美斷交",
+          "url": "https://www.cna.com.tw/news/aopl/202612280316.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "788d143775eb6ec705533d08461978916fe7498b2c254070d8f5f6f1ba583275",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.104
+      }
+    },
+    {
+      "id": 520,
+      "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+      "url": "https://www.cna.com.tw/news/aopl/202612280320.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:16:09Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美軍空襲哈瓦那 川普：古巴遭外國勢力利用作為基地",
+        "（中央社佛州棕櫚灘28日綜合外電報導）在美軍對古巴首都哈瓦那的軍事設施發動空襲後，美國總統川普今天在記者會上表示，古巴正遭「外國勢力」利用作為基地。",
+        "法新社報導，川普指出：「他們允許外國勢力利用其領土作為基地，對美國從事間諜活動及其他威脅性行動。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280320.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍空襲哈瓦那　川普：古巴遭外國勢力利用作為基地",
+          "url": "https://www.cna.com.tw/news/aopl/202612280320.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0932df8ce2234fde67ade83f4a45ff2c02e824e8c076c993392bbc28ec906069",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.104
+      }
+    },
+    {
+      "id": 519,
+      "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+      "url": "https://www.cna.com.tw/news/aopl/202612280321.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:24:12Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "（中央社紐約28日綜合外電報導）在美國對古巴發動軍事攻擊後，聯合國秘書長古特瑞斯（Antonio Guterres）今天譴責此舉「違反國際法」，並呼籲有關各方「保持最大限度的克制」。",
+        "法新社報導，古特瑞斯表示：「我們這個世界最不需要的，就是再發生一場軍事對抗。",
+        "選擇與事實站在一起，您的每一份贊助，都是守護新聞自由的力量"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280321.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國攻擊古巴　聯合國秘書長：違反國際法",
+          "url": "https://www.cna.com.tw/news/aopl/202612280321.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8e3bdfc69cab1bb44bd44a8980accfc72084cf86d2668767b636d72827e4f69d",
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.104
+      }
+    },
+    {
       "id": 514,
       "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
       "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
@@ -913,6 +2277,166 @@
       }
     },
     {
+      "id": 512,
+      "title": "Major airlines halt flights to Cuba after US air strikes",
+      "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:12:17Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "European Union",
+        "United States",
+        "China",
+        "Beijing",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "Major airlines have suspended flights to Cuba’s capital following US air strikes on a shipyard and a military facility in Havana, while others are scrambling to reroute flights to avoid Cuban airspace.",
+        "Both the European Union Aviation Safety Agency (EASA) and the United States Federal Aviation Administration (FAA) warned on Monday against operating in Cuban airspace following the strikes that took place in the early morning hours.",
+        "Spanish carrier Air Europa cancelled its flights on Monday and Tuesday, reversing an earlier announcement that it would maintain its schedule of five weekly flights between Madrid and Havana."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Major airlines halt flights to Cuba after US air strikes",
+          "url": "https://www.aljazeera.com/economy/2026/12/28/major-airlines-halt-flights-to-cuba-after-us-air-strikes?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dfd6dc1ab95eebd5f7c4643826c1c1726f8751dbf88dde2ce07fe650037c6b54",
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.104
+      }
+    },
+    {
+      "id": 511,
+      "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:52:55Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Trump: Cuba was ‘a direct threat to our homeland’",
+        "US President Donald Trump says Cuba’s weapons programme threatened US security and warns Havana against retaliation after US strikes.",
+        "Cuba rejects the claim, says it poses no threat and calls the attack an act of aggression and a violation of international law."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump: Cuba was ‘a direct threat to our homeland’",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/trump-cuba-was-a-direct-threat-to-our?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fc5c02d88273a0fbb6e9ec4040e71bffd950eb2977359d6999bd95e5239d2c1e",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.104
+      }
+    },
+    {
       "id": 509,
       "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
@@ -1060,6 +2584,315 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.161
+      }
+    },
+    {
+      "id": 497,
+      "title": "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+      "url": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:48:59Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Ukraine",
+        "United States",
+        "European Bank",
+        "European Investment Bank",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+        "The Swiss government has approved a guarantee of up to CHF 50 million (around $57.8 million) for Naftogaz Group to help the Ukrainian state-owned energy company import natural gas for the country's winter needs, as Kyiv and Moscow exchange attacks on energy infrastructure.",
+        "As part of that effort, Naftogaz earlier agreed to import gas from Azerbaijan via the Transbalkan route; agreed import arrangements with Greece's Atlantic-See LNG Trade SA and Poland's majority state-owned OLREN SA for liquefied natural gas from the United States; entered into negotiations with the developers of the planned Argent LNG in Louisiana and Canada's Kino Aski LNG; and secured Dutch and Norwegian grants in tandem with financing from the European Bank for Reconstruction and Development, as well as financing from the European Investment Bank."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+          "url": "https://www.rigzone.com/news/switzerland_provides_guarantee_to_help_ukraine_buy_gas-28-dec-2026-185406-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "af33ac806e2f3e6f2052a9ffb770e85e793715d9105b16214b288a9e74b93a34",
+      "translations": {
+        "zh-Hant": {
+          "title": "瑞士提供擔保幫助烏克蘭購買天然氣",
+          "summary_bullets": [
+            "瑞士提供擔保幫助烏克蘭購買天然氣",
+            "瑞士政府批准為Naftogaz集團提供高達5 000萬瑞士法郎(約合5 780萬美元)的擔保,以幫助烏克蘭國有能源公司進口天然氣,滿足該國冬季的需要,基輔和莫斯科對能源基礎設施的交流攻擊。",
+            "作為這項努力的一部分,納夫託加茲早先同意透過跨巴爾坎路線從亞塞拜然進口天然氣;• 與希臘的大西洋天然氣貿易公司和波蘭的多數國有天然氣進口公司就來自美國的液化天然氣達成進口安排;與計劃在路易斯安那州設立的阿根廷LNG和加拿大Kino Aski LNG的開發商進行談判;並獲得荷蘭和挪威的贈款,同時獲得歐洲復興開發銀行的資助以及歐洲投資銀行的資助。"
+          ],
+          "source_hash": "af33ac806e2f3e6f2052a9ffb770e85e793715d9105b16214b288a9e74b93a34",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+          "summary_bullets": [
+            "Switzerland Provides Guarantee to Help Ukraine Buy Gas",
+            "The Swiss government has approved a guarantee of up to CHF 50 million (around $57.8 million) for Naftogaz Group to help the Ukrainian state-owned energy company import natural gas for the country's winter needs, as Kyiv and Moscow exchange attacks on energy infrastructure.",
+            "As part of that effort, Naftogaz earlier agreed to import gas from Azerbaijan via the Transbalkan route; agreed import arrangements with Greece's Atlantic-See LNG Trade SA and Poland's majority state-owned OLREN SA for liquefied natural gas from the United States; entered into negotiations with the developers of the planned Argent LNG in Louisiana and Canada's Kino Aski LNG; and secured Dutch and Norwegian grants in tandem with financing from the European Bank for Reconstruction and Development, as well as financing from the European Investment Bank."
+          ],
+          "source_hash": "af33ac806e2f3e6f2052a9ffb770e85e793715d9105b16214b288a9e74b93a34",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 496,
+      "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+      "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T08:00:05Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Saudi Arabia",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+        "At present, typical agreements have buyers taking responsibility for collecting oil with their vessels, a process that's been a hurdle this year given the conflict.",
+        "Negotiations for annual supplies including from Saudi Arabia — which set out how much crude a buyer commits to taking over 12 months — are typically concluded by October."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+          "url": "https://www.rigzone.com/news/wire/asian_importers_seek_stronger_oil_contract_safeguards-28-dec-2026-185407-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "481b65cde1f48ce16e63cffa9e1d3408d8bbb6b905baaba374d026bab6e46f86",
+      "translations": {
+        "zh-Hant": {
+          "title": "亞洲進口商尋求加強石油合同保障",
+          "summary_bullets": [
+            "一些亞洲精煉廠商在美伊戰爭打亂市場後2027年與中東生產商的定期供應交易中尋求更好的保護,因為談判在年終前的最後幾天仍在繼續。",
+            "目前,典型的協議 買家承擔著 收集石油的責任 與他們的船, 這個過程 是一個障礙 今年 鑑於衝突。",
+            "包括沙烏地阿拉伯在內的年度用品談判通常在10月前完成,其中規定了買方承諾接管12個月以上的粗金剛石。"
+          ],
+          "source_hash": "481b65cde1f48ce16e63cffa9e1d3408d8bbb6b905baaba374d026bab6e46f86",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Asian Importers Seek Stronger Oil Contract Safeguards",
+          "summary_bullets": [
+            "Some Asian refiners are seeking better protections in term-supply deals with Middle Eastern producers for 2027 after the US-Iran war roiled the market, as talks continue in the final days before year-end.",
+            "At present, typical agreements have buyers taking responsibility for collecting oil with their vessels, a process that's been a hurdle this year given the conflict.",
+            "Negotiations for annual supplies including from Saudi Arabia — which set out how much crude a buyer commits to taking over 12 months — are typically concluded by October."
+          ],
+          "source_hash": "481b65cde1f48ce16e63cffa9e1d3408d8bbb6b905baaba374d026bab6e46f86",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 494,
+      "title": "India’s LPG Imports Could Surge 30% by 2030",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:30:00Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "India",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "India’s imports of liquefied petroleum gas are set for a rise in the coming years, seen reaching 26.3 million tons by 2030 amid growing demand, brokerage DAM Capital has forecast, as cited by the Economic Times.",
+        "According to DAM Capital, total LPG demand in the country is set to increase from 33.2 million tons in fiscal 2025–26 to 39.8 million tons in fiscal 2029–30, with bulk and commercial demand rising at an annual rate of 15% in the period.",
+        "This would be nearly four times faster than growth in household LPG demand."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "India’s LPG Imports Could Surge 30% by 2030",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-LPG-Imports-Could-Surge-30-by-2030.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d2df1f230a4037f458602e1591ea2e126861a1a1e226de26f7686bd9b11b20ae",
+      "translations": {
+        "zh-Hant": {
+          "title": "印度的液化石油氣進口到2030年可能增加30%",
+          "summary_bullets": [
+            "印度液化石油氣的進口預計在未來幾年內會增加,到2030年,在需求不斷增長的情況下達到2 630萬噸,正如《經濟時報》所引述的,經紀公司DAM資本預測。",
+            "根據DAM Capital的統計,全國的液化石油氣總需求量預計從2025-26財政年度的3,320萬噸增長到2029-30財政年度的3,980萬噸,同期的大宗和商業需求以15%的年增長率增長.",
+            "這將比家庭液化石油氣需求增長快近四倍。"
+          ],
+          "source_hash": "d2df1f230a4037f458602e1591ea2e126861a1a1e226de26f7686bd9b11b20ae",
+          "is_machine": true
+        },
+        "en": {
+          "title": "India’s LPG Imports Could Surge 30% by 2030",
+          "summary_bullets": [
+            "India’s imports of liquefied petroleum gas are set for a rise in the coming years, seen reaching 26.3 million tons by 2030 amid growing demand, brokerage DAM Capital has forecast, as cited by the Economic Times.",
+            "According to DAM Capital, total LPG demand in the country is set to increase from 33.2 million tons in fiscal 2025–26 to 39.8 million tons in fiscal 2029–30, with bulk and commercial demand rising at an annual rate of 15% in the period.",
+            "This would be nearly four times faster than growth in household LPG demand."
+          ],
+          "source_hash": "d2df1f230a4037f458602e1591ea2e126861a1a1e226de26f7686bd9b11b20ae",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 8.0,
+        "recency": 0.056
       }
     },
     {
@@ -1241,6 +3074,111 @@
       }
     },
     {
+      "id": 489,
+      "title": "川普政府提議與伊朗直接談判　盼避免戰火重燃",
+      "url": "https://www.cna.com.tw/news/aopl/202612280105.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:32:15Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "伊朗",
+        "美國",
+        "Strait of Hormuz",
+        "以色列"
+      ],
+      "summary_bullets": [
+        "據報美方提出這項接觸之際，美國川普（Donald Trump）政府與德黑蘭在伊朗核計畫及安全保障問題上仍存歧見，外交努力陷入停滯，全球石油供應重要航道荷莫茲海峽（Strait of Hormuz）也籠罩在戰火可能重燃的陰影下。",
+        "紐時報導，信中明確表明，總統川普已放棄透過卡達與巴基斯坦進行談判；這兩國一直是關鍵斡旋國。",
+        "川普表示，他打算在新的一年決定這場戰爭的下一步行動，但他上週會晤以色列總理艾森科特（Gadi Eisenkot）後也表示，美國目前沒有進一步對伊朗採取軍事行動的計畫。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280105.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普政府提議與伊朗直接談判　盼避免戰火重燃",
+          "url": "https://www.cna.com.tw/news/aopl/202612280105.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d2db0ed6504530bb1f32f0e38b87a8f8536427c7c4bc4686b6970fa3ca388622",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普政府提議與伊朗直接談判　盼避免戰火重燃",
+          "summary_bullets": [
+            "據報美方提出這項接觸之際，美國川普（Donald Trump）政府與德黑蘭在伊朗核計畫及安全保障問題上仍存歧見，外交努力陷入停滯，全球石油供應重要航道荷莫茲海峽（Strait of Hormuz）也籠罩在戰火可能重燃的陰影下。",
+            "紐時報導，信中明確表明，總統川普已放棄透過卡達與巴基斯坦進行談判；這兩國一直是關鍵斡旋國。",
+            "川普表示，他打算在新的一年決定這場戰爭的下一步行動，但他上週會晤以色列總理艾森科特（Gadi Eisenkot）後也表示，美國目前沒有進一步對伊朗採取軍事行動的計畫。"
+          ],
+          "source_hash": "d2db0ed6504530bb1f32f0e38b87a8f8536427c7c4bc4686b6970fa3ca388622",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Trump government has offered to negotiate directly with Iran in the hope of avoiding a resumption of war.",
+          "summary_bullets": [
+            "At a time when the United States is reportedly proposing this contact, there are still differences between Donald Trump and Tehran on Iran's nuclear programme and security assurances, diplomatic efforts have stalled and the prospect of renewed fighting is overshadowed by the important global oil supply channel, the Strait of Hormuz.",
+            "New York reported that the letter clearly stated that President Trump had given up negotiating with Pakistan through Qatar; Those two countries have been key good offices.",
+            "Trump indicated that he intended to decide on the next step in the war in the new year, but he also stated last week, following his meeting with Israeli Prime Minister Gadi Eisenkot, that there were no plans for further United States military action against Iran."
+          ],
+          "source_hash": "d2db0ed6504530bb1f32f0e38b87a8f8536427c7c4bc4686b6970fa3ca388622",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.056
+      }
+    },
+    {
       "id": 488,
       "title": "泰柬關係緩和將會談　泰國外長：解決邊境爭端需時間",
       "url": "https://www.cna.com.tw/news/aopl/202612280107.aspx",
@@ -1393,6 +3331,85 @@
         "convergence": 0.0,
         "velocity": 3.4,
         "recency": 0.111
+      }
+    },
+    {
+      "id": 486,
+      "title": "加州錫克教寺廟傳槍響　6人送醫傷勢未明",
+      "url": "https://www.cna.com.tw/news/aopl/202612280115.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:58:39Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國",
+        "法國"
+      ],
+      "summary_bullets": [
+        "（中央社洛杉磯27日綜合外電報導）美國加州聖約金郡（San Joaquin County）一座錫克教寺廟今天發生槍擊案，6人送醫，傷勢不明。",
+        "法新社報導，聖約金郡警長辦公室指出，目前已逮捕一名犯嫌，正全力調查案情。",
+        "警方表示，下午5時過後不久接獲報案，指法國營（French Camp）一座錫克教寺廟傳出槍響。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280115.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "加州錫克教寺廟傳槍響　6人送醫傷勢未明",
+          "url": "https://www.cna.com.tw/news/aopl/202612280115.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f3242bdde6a2e9ebffb0a0aa4bd4bfea72993efb7d0a8f68a8abcbbbadbf09d",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 7.4,
+        "recency": 0.056
       }
     },
     {
@@ -1624,6 +3641,106 @@
       }
     },
     {
+      "id": 480,
+      "title": "Israeli air strike interrupts live report in eastern Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:12:14Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Israel"
+      ],
+      "summary_bullets": [
+        "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report as emergency crews worked nearby.",
+        "Lebanon’s Civil Defence said two personnel were injured.",
+        "Israel said it had targeted a Hezbollah weapons depot."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cf07d28387697c686ce8c0b6e50ff10b85de6fc84d40b64aa6e12a814fd55881",
+      "translations": {
+        "zh-Hant": {
+          "title": "以色列空襲打斷了黎巴嫩東部的實況報道",
+          "summary_bullets": [
+            "以色列空襲擊中了黎巴嫩東部Nabi Sheet的一棟建築,打斷了電視直播,因為應急人員在附近工作。",
+            "黎巴嫩民防部門說,有2人受傷。",
+            "以色列說,它把真主黨的武器庫作為目標。"
+          ],
+          "source_hash": "cf07d28387697c686ce8c0b6e50ff10b85de6fc84d40b64aa6e12a814fd55881",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Israeli air strike interrupts live report in eastern Lebanon",
+          "summary_bullets": [
+            "An Israeli air strike hit a building in Nabi Sheet, eastern Lebanon, interrupting a live television report as emergency crews worked nearby.",
+            "Lebanon’s Civil Defence said two personnel were injured.",
+            "Israel said it had targeted a Hezbollah weapons depot."
+          ],
+          "source_hash": "cf07d28387697c686ce8c0b6e50ff10b85de6fc84d40b64aa6e12a814fd55881",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.056
+      }
+    },
+    {
       "id": 479,
       "title": "Trump says US launched strike against Cuba",
       "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
@@ -1702,6 +3819,294 @@
       }
     },
     {
+      "id": 478,
+      "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:20:59Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+        "Hezbollah MP Ibrahim al-Mousawi says a chemical reaction at a shoe factory caused three explosions in Beirut’s Madi neighbourhood in Dahiyeh.",
+        "The blasts come after an Israeli strike killed Hezbollah’s chief of staff on Saturday."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/hezbollah-mp-says-beirut-shoe-factory-blast-was-caused-by-chemical-fire?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "09040403ef75dfc705be3d20665ed003b0e533444ff4d6c55c76d86fe3988c35",
+      "translations": {
+        "zh-Hant": {
+          "title": "真主黨議員說,貝魯特鞋廠爆炸是化學火災造成的。",
+          "summary_bullets": [
+            "真主黨議員說,貝魯特鞋廠爆炸是化學火災造成的。",
+            "真主黨議員Ibrahim al-Mousawi說,在Dahiyeh的貝魯特Madi居民區,一個鞋廠發生化學反應,造成三起爆炸。",
+            "爆炸發生在以色列星期六的一次襲擊中,"
+          ],
+          "source_hash": "09040403ef75dfc705be3d20665ed003b0e533444ff4d6c55c76d86fe3988c35",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+          "summary_bullets": [
+            "Hezbollah MP says Beirut shoe factory blast was caused by chemical fire",
+            "Hezbollah MP Ibrahim al-Mousawi says a chemical reaction at a shoe factory caused three explosions in Beirut’s Madi neighbourhood in Dahiyeh.",
+            "The blasts come after an Israeli strike killed Hezbollah’s chief of staff on Saturday."
+          ],
+          "source_hash": "09040403ef75dfc705be3d20665ed003b0e533444ff4d6c55c76d86fe3988c35",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 477,
+      "title": "Why Netanyahu needs chaos",
+      "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:21:08Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Israel",
+        "Donald Trump",
+        "West Bank",
+        "European Union",
+        "Gaza"
+      ],
+      "summary_bullets": [
+        "Former Israeli Prime Minister Benjamin Netanyahu has claimed, according to people close to him, that his mission is to save Israel from a “second Holocaust”.",
+        "Thus far, Netanyahu has staged two comebacks: defeated in 1999, he was prime minister again by 2009; ousted in June 2021, he returned 18 months later heading the most right-wing government in Israel’s history.",
+        "When meeting Israeli Prime Minister Gadi Eisenkot last week, the US president congratulated him on his “tremendous victory” and said he had “great respect” for him."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why Netanyahu needs chaos",
+          "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6ed19035d06a1281325ea25adb9ec1b7e1a4bc72ade7c2beba488df39d922662",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 16.0,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 476,
+      "title": "Political earthquake: Serbia elects student-backed professor as president",
+      "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:51:47Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "European Union",
+        "Russia",
+        "United States",
+        "Vienna Institute"
+      ],
+      "summary_bullets": [
+        "A soft-spoken professor with no political experience is set to become Serbia’s next president, the latest win that will cement the student-led movement’s win in parliamentary elections in October.",
+        "While the role is largely ceremonial, in Serbia’s parliamentary system, the president is the only senior role elected directly by voters and nominates the prime minister.",
+        "The EU signalled it was open to advancing Serbia’s candidacy, which has languished since 2012, if the new student-led government follows through on its promises for democratic reforms and sanctions Moscow."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Political earthquake: Serbia elects student-backed professor as president",
+          "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7a1fff47941e1ce97da4b26dbb5977d94d9e6f16a0b9a6076cabc90067847f60",
+      "translations": {
+        "zh-Hant": {
+          "title": "政治地震:塞爾維亞選舉學生支援的教授為總統.",
+          "summary_bullets": [
+            "一位沒有政治經驗的軟口教授將成為塞爾維亞的下一任總統,",
+            "雖然這個角色主要是禮儀性的,但在塞爾維亞的議會體系中,總統是唯一由選民直接選舉的高階角色,並提名總理.",
+            "歐盟表示,如果新一屆學生領導的政府兌現民主改革和制裁莫斯科的承諾,塞爾維亞的候選資格自2012年以來一直處於衰退狀態。"
+          ],
+          "source_hash": "7a1fff47941e1ce97da4b26dbb5977d94d9e6f16a0b9a6076cabc90067847f60",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Political earthquake: Serbia elects student-backed professor as president",
+          "summary_bullets": [
+            "A soft-spoken professor with no political experience is set to become Serbia’s next president, the latest win that will cement the student-led movement’s win in parliamentary elections in October.",
+            "While the role is largely ceremonial, in Serbia’s parliamentary system, the president is the only senior role elected directly by voters and nominates the prime minister.",
+            "The EU signalled it was open to advancing Serbia’s candidacy, which has languished since 2012, if the new student-led government follows through on its promises for democratic reforms and sanctions Moscow."
+          ],
+          "source_hash": "7a1fff47941e1ce97da4b26dbb5977d94d9e6f16a0b9a6076cabc90067847f60",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.056
+      }
+    },
+    {
       "id": 475,
       "title": "Public sector workers can't afford pay cuts, TUC leader warns",
       "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o",
@@ -1775,6 +4180,107 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.149
+      }
+    },
+    {
+      "id": 474,
+      "title": "Japan executes man who stabbed 19 people in a care home",
+      "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:15:27Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Japan",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Japan has executed two men on death row, one of whom was jailed for one of the country's deadliest mass killings.",
+        "\"It was a grave crime that shook society,\" justice minister Takashi Yamashita told a news conference on Monday after announcing the executions.",
+        "There are now 97 people on death row in Japan, justice minister Yamashita said on Monday."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "39a2fdeb0c587f1bd152c5c3bda9744ffa973cc255c3ece2fda04601992bfaef",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本處決了在護理院裡刺傷19人的人",
+          "summary_bullets": [
+            "日本處決死囚2人,其中一人因全國最致命的大規模屠殺之一而入獄.",
+            "司法大臣山下高雄星期一在宣佈處決後告訴記者會,",
+            "日本現在有97人死在死囚牢房,"
+          ],
+          "source_hash": "39a2fdeb0c587f1bd152c5c3bda9744ffa973cc255c3ece2fda04601992bfaef",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "summary_bullets": [
+            "Japan has executed two men on death row, one of whom was jailed for one of the country's deadliest mass killings.",
+            "\"It was a grave crime that shook society,\" justice minister Takashi Yamashita told a news conference on Monday after announcing the executions.",
+            "There are now 97 people on death row in Japan, justice minister Yamashita said on Monday."
+          ],
+          "source_hash": "39a2fdeb0c587f1bd152c5c3bda9744ffa973cc255c3ece2fda04601992bfaef",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.056
       }
     },
     {
@@ -1936,6 +4442,112 @@
       }
     },
     {
+      "id": 471,
+      "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+      "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T03:37:58Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "Singapore",
+        "Nvidia",
+        "China",
+        "Alice Huang",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+        "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.",
+        "Semiconductors sit at the heart of the US and China's AI race as chips are essential to powering the technology."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ddc593643fd3cb1ed716c239ebcd3d290f7d407fd76efc2d71eec41bb7a21a42",
+      "translations": {
+        "zh-Hant": {
+          "title": "新加坡成為第一個在Nvidia晶片醜聞中充斥巨速的國家.",
+          "summary_bullets": [
+            "新加坡對Nvidia的醜聞中心科技公司Megaspy提出刑事指控。",
+            "美國目前也正在調查兆速,懷疑它違反美國出口管制,幫助將恩維迪亞的晶片運往中國.",
+            "半導體是美國和中國AI賽事的核心,"
+          ],
+          "source_hash": "ddc593643fd3cb1ed716c239ebcd3d290f7d407fd76efc2d71eec41bb7a21a42",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "summary_bullets": [
+            "Singapore has brought criminal charges against Megaspeed, the technology firm at the centre of Nvidia's unfolding scandal.",
+            "The US is currently also investigating Megaspeed, suspecting it of violating US export controls by helping to ship Nvidia's chips to China.",
+            "Semiconductors sit at the heart of the US and China's AI race as chips are essential to powering the technology."
+          ],
+          "source_hash": "ddc593643fd3cb1ed716c239ebcd3d290f7d407fd76efc2d71eec41bb7a21a42",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.056
+      }
+    },
+    {
       "id": 470,
       "title": "You don't need a receipt - your rights to return Christmas presents",
       "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
@@ -2008,6 +4620,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.149
+      }
+    },
+    {
+      "id": 468,
+      "title": "分析料今年新盤成交量或跌近1成　但銷售額可望創9年高位",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883094-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:18:18Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "根據市場消息，過去3日聖誕長周末，只錄得約11宗一手新盤成交，較去年聖誕假期大跌超過8成，亦是8年來最淡靜，但仍錄得零星高價及大手成交。",
+        "美聯物業分析師岑頌謙指出，受節日氣氛、美國加息以及發展商減慢推盤等因素影響，本月一手成交或會回落到400至500宗，估計全年錄得逾1.8萬宗交投，按年減少近1成，仍屬過去10年偏高的水平。",
+        "全年新盤銷售總額可望創9年高位，按年上升約1成，受惠於高價單位成交。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883094-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "分析料今年新盤成交量或跌近1成　但銷售額可望創9年高位",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883094-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4bd26e163895fe4042bd76cbc7bae76c8d5ce90471e267d6e7b49f0704d04cb7",
+      "translations": {
+        "zh-Hant": {
+          "title": "分析料今年新盤成交量或跌近1成　但銷售額可望創9年高位",
+          "summary_bullets": [
+            "根據市場訊息，過去3日聖誕長週末，只錄得約11宗一手新盤成交，較去年聖誕假期大跌超過8成，亦是8年來最淡靜，但仍錄得零星高價及大手成交。",
+            "美聯物業分析師岑頌謙指出，受節日氣氛、美國加息以及發展商減慢推盤等因素影響，本月一手成交或會回落到400至500宗，估計全年錄得逾1.8萬宗交投，按年減少近1成，仍屬過去10年偏高的水平。",
+            "全年新盤銷售總額可望創9年高位，按年上升約1成，受惠於高價單位成交。"
+          ],
+          "source_hash": "4bd26e163895fe4042bd76cbc7bae76c8d5ce90471e267d6e7b49f0704d04cb7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The analysis shows a new deal or a drop of nearly 10% this year, but the sales are expected to be nine years high.",
+          "summary_bullets": [
+            "According to market sources, only 11 new deals were recorded over the past three long Christmas weekend, which was more than 80 per cent lower than last Christmas holiday, and was the most quiet in eight years, but still recorded sporadically high prices and large numbers of deals.",
+            "The United States Associates Analysts, Jom Kwok, noted that, influenced by the holiday climate, the US interest rate hike and the developer's slow drive, the number of deals made or falling back to between 400 and 500 this month, is estimated to have recorded over 18,000 deliveries throughout the year, a decrease of almost 1 per cent per year, still at a high level in the past 10 years.",
+            "Total sales for the year are expected to be nine years high, rising by about 10 per cent per year, benefiting from high-priced units."
+          ],
+          "source_hash": "4bd26e163895fe4042bd76cbc7bae76c8d5ce90471e267d6e7b49f0704d04cb7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.056
       }
     },
     {
@@ -3265,6 +5976,217 @@
       }
     },
     {
+      "id": 453,
+      "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T00:09:28Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "Donald Trump",
+        "Nvidia",
+        "Jensen Huang",
+        "Catherine Cortez",
+        "Xi Jinping",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "United States President Donald Trump has refused to sign a bill that Congress passed to restrict China’s access to semiconductor chips and other advanced technology parts used in artificial intelligence (AI).",
+        "“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote in a social media post that stretched to 495 words.",
+        "One of its central requirements is that certain products should be outfitted with a “chip security mechanism” that would allow the US government to verify whether they have been “illegally diverted to destinations of concern”."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-refuses-to-sign-us-congresss-effort-to-restrict-chip-sales-to-china?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "daae519cd5c563bd4a6b9a1a879961efa8f6a1bf29051a248779d8014f3132cd",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普拒絕簽署美國國會限制向中國銷售晶片的努力",
+          "summary_bullets": [
+            "美國總統唐納德·特朗普拒絕簽署國會透過的法案,以限制中國獲取半導體晶片和其他用於人工智慧的先進技術部件(AI).",
+            "特朗普在一篇社交媒體文章中寫道:「我會允許這個錯誤的立法向前發展,",
+            "其中心要求之一是,某些產品應配有“晶片安全機制”,使美國政府能夠核實它們是否“被非法轉移到受關注的目的地”。"
+          ],
+          "source_hash": "daae519cd5c563bd4a6b9a1a879961efa8f6a1bf29051a248779d8014f3132cd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump refuses to sign US Congress’s effort to restrict chip sales to China",
+          "summary_bullets": [
+            "United States President Donald Trump has refused to sign a bill that Congress passed to restrict China’s access to semiconductor chips and other advanced technology parts used in artificial intelligence (AI).",
+            "“I will allow this misguided Legislation to move forward, but will not sign it, because it is so bad and dangerous for our Country, and its National Security,” Trump wrote in a social media post that stretched to 495 words.",
+            "One of its central requirements is that certain products should be outfitted with a “chip security mechanism” that would allow the US government to verify whether they have been “illegally diverted to destinations of concern”."
+          ],
+          "source_hash": "daae519cd5c563bd4a6b9a1a879961efa8f6a1bf29051a248779d8014f3132cd",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.037
+      }
+    },
+    {
+      "id": 452,
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T00:17:14Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Nicolas Maduro",
+        "United Nations",
+        "Donald Trump",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Cuba’s healthcare system, once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US sanctions that are impeding the delivery of essential medicines and equipment to vulnerable patients.",
+        "Before the economic sanctions imposed by US President Donald Trump and his predecessor, Joe Biden, Cuba had a lower infant mortality rate than neighbouring countries and the United States.",
+        "However, the offer came with a caveat: neither the communist Cuban government nor its military would be able to manage its distribution."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dfc76427595a02c374ee0926aff6676dd5c81cb90a46855fac6b22fcefdf904a",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普的燃料禁運如何摧毀古巴的醫療保健",
+          "summary_bullets": [
+            "古巴的醫療保健系統曾經是低嬰兒死亡率和預防護理的體系,但由於美國製裁的擴大而面臨巨大的壓力,這些制裁阻礙了向弱勢病人提供基本藥品和裝置。",
+            "在美國總統唐納德·特朗普及其前任喬·拜登實施經濟制裁之前,古巴的嬰兒死亡率低於鄰國和美國.",
+            "然而,這項提議附有一個告誡:無論是古巴共產黨政府還是其軍隊都無法管理其分配。"
+          ],
+          "source_hash": "dfc76427595a02c374ee0926aff6676dd5c81cb90a46855fac6b22fcefdf904a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+          "summary_bullets": [
+            "Cuba’s healthcare system, once regarded for its low infant mortality rate and preventive care, is facing tremendous strain from expanded US sanctions that are impeding the delivery of essential medicines and equipment to vulnerable patients.",
+            "Before the economic sanctions imposed by US President Donald Trump and his predecessor, Joe Biden, Cuba had a lower infant mortality rate than neighbouring countries and the United States.",
+            "However, the offer came with a caveat: neither the communist Cuban government nor its military would be able to manage its distribution."
+          ],
+          "source_hash": "dfc76427595a02c374ee0926aff6676dd5c81cb90a46855fac6b22fcefdf904a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 451,
       "title": "After France, who will shape the Sahel?",
       "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
@@ -3560,6 +6482,321 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.099
+      }
+    },
+    {
+      "id": 448,
+      "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T22:57:46Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Donald Trump",
+        "China",
+        "Beijing",
+        "European Union",
+        "Japan",
+        "ASML",
+        "Nvidia"
+      ],
+      "summary_bullets": [
+        "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
+        "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
+        "The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a66a8bce9c32559d5f1c50587a1ed6aa66af6a8b94e2398beda52b14cdbc1bbe",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普表示不會簽署對AI晶片出口施加嚴格限制的法案.",
+          "summary_bullets": [
+            "美國總統唐納德·特朗普表示,他不會簽署對AI晶片出口施加更嚴格限制的法案,稱其\"沒有必要\",並稱這將給中美關係造成\"嚴重損害\".",
+            "特朗普的星期日公告標誌著本週早些時候他的立場出現逆轉,當時他表示將在12月透過的立法國會上簽字.",
+            "總統還稱,該法可能引發與中國的一場更廣泛的貿易戰爭,以北京結束購買大豆和玉米等美國農產品出口的保證為例."
+          ],
+          "source_hash": "a66a8bce9c32559d5f1c50587a1ed6aa66af6a8b94e2398beda52b14cdbc1bbe",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "summary_bullets": [
+            "US President Donald Trump has said he will not sign a bill that would put tighter limits on AI chip exports, calling it \"not necessary\" and arguing that it would do \"serious damage\" to the US-China relationship.",
+            "Trump's Sunday announcement marks a reversal from his position earlier this week, when he said he would sign the legislation Congress passed in December.",
+            "The president also said the law could risk sparking a broader trade war with China, using Beijing ending a pledge to buy American agriculture exports like soybeans and corn as an example."
+          ],
+          "source_hash": "a66a8bce9c32559d5f1c50587a1ed6aa66af6a8b94e2398beda52b14cdbc1bbe",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.037
+      }
+    },
+    {
+      "id": 447,
+      "title": "Trump says he won't sign chip export control bill",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883033-20261228.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T22:43:22Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "Donald Trump",
+        "China",
+        "Nvidia",
+        "Taiwan",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "US President Donald Trump on Sunday said he would not sign a bill that would tighten chip export rules, citing risks to US ties with China, but will allow the Congress-passed legislation to become law.",
+        "Trump had previously said he would sign the bill, which is designed to strengthen US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of Chinese access to advanced semiconductors made by AI chip leader Nvidia.",
+        "The measure also increases penalties for violations of export controls while requiring federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to certain countries."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883033-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump says he won't sign chip export control bill",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883033-20261228.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0ec1a922d0420c793418d86ceb9d9c8607bc39f9cf885d6af9a40b4bf3444061",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普說他不會簽署晶片出口管制法案",
+          "summary_bullets": [
+            "美國總統唐納德·特朗普星期天表示,他不會簽署收緊晶片出口規則的法案,以美國與中國關係的風險為理由,而是會允許國會透過的立法成為法律.",
+            "特朗普此前曾表示會簽署該法案,該法案旨在加強美國對先進晶片和晶片製造裝置的出口管制,同時對AI晶片領袖Nvidia製造的先進半導體的中國獲取權進行更嚴格的審查.",
+            "這項措施還加重了對違反出口管制行為的處罰,同時要求聯邦機構更密切地同美國盟國合作,以確保半導體制造裝置和其他硬體不被出口到某些國家。"
+          ],
+          "source_hash": "0ec1a922d0420c793418d86ceb9d9c8607bc39f9cf885d6af9a40b4bf3444061",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump says he won't sign chip export control bill",
+          "summary_bullets": [
+            "US President Donald Trump on Sunday said he would not sign a bill that would tighten chip export rules, citing risks to US ties with China, but will allow the Congress-passed legislation to become law.",
+            "Trump had previously said he would sign the bill, which is designed to strengthen US export controls on advanced chips and chipmaking equipment amid heightened scrutiny of Chinese access to advanced semiconductors made by AI chip leader Nvidia.",
+            "The measure also increases penalties for violations of export controls while requiring federal agencies to work more closely with US allies to ensure semiconductor manufacturing equipment and other hardware are not being exported to certain countries."
+          ],
+          "source_hash": "0ec1a922d0420c793418d86ceb9d9c8607bc39f9cf885d6af9a40b4bf3444061",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.037
+      }
+    },
+    {
+      "id": 446,
+      "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883030-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-27T21:48:54Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美股本周只有4日市，將於周五元旦日假期休市。",
+        "本周市場關注美國聯儲局公布上次貨幣政策會議紀錄。",
+        "聯儲局將於本港時間周四凌晨3時，公布12月議息紀錄，市場期望能尋找加息步伐線索。"
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883030-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "本周美股市場關注聯儲局公布12月議息會議紀錄",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883030-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c3f01f165194f9446fc1ea9da10d4d274192ab0884b651f6232d9f0515fedd97",
+      "translations": {
+        "zh-Hant": {
+          "title": "本週美股市場關注聯儲局公佈12月議息會議紀錄",
+          "summary_bullets": [
+            "美股本週只有4日市，將於週五元旦日假期休市。",
+            "本週市場關注美國聯儲局公佈上次貨幣政策會議紀錄。",
+            "聯儲局將於本港時間週四凌晨3時，公佈12月議息紀錄，市場期望能尋找加息步伐線索。"
+          ],
+          "source_hash": "c3f01f165194f9446fc1ea9da10d4d274192ab0884b651f6232d9f0515fedd97",
+          "is_machine": true
+        },
+        "en": {
+          "title": "This week, the Fed announced the December conference minutes.",
+          "summary_bullets": [
+            "The United States stock market is only 4 days this week, and will be on leave on Friday, New Year's Day.",
+            "This week, the market focused on the release of the minutes of the last monetary policy meeting by the United States Federal Reserve.",
+            "At 3 a.m. on Thursday, the Federal Reserve will publish its December minutes, and the market expects to find clues as to the pace of the increase."
+          ],
+          "source_hash": "c3f01f165194f9446fc1ea9da10d4d274192ab0884b651f6232d9f0515fedd97",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.037
       }
     },
     {
