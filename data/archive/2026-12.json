@@ -1,7 +1,1168 @@
 {
   "month": "2026-12",
-  "total": 444,
+  "total": 478,
   "items": [
+    {
+      "id": 571,
+      "title": "Trump's attempts to prop up coal aren't working",
+      "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T21:06:04Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Last week, the US Energy Information Administration released its latest report on the state of the US power grid.",
+        "The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like.",
+        "The added demand is being met by a mix of generating sources—though despite the Trump administration’s promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump's attempts to prop up coal aren't working",
+          "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2a4caf72d02107d28f1d0b9f491d39276ca7d37ad2783673d4eba0c0a3cfb9d1",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.242
+      }
+    },
+    {
+      "id": 569,
+      "title": "俄羅斯飛彈闖芬蘭領空遭擊落　普丁認責致歉稱故障",
+      "url": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:16:05Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "俄羅斯飛彈闖芬蘭領空遭擊落 普丁認責致歉稱故障",
+        "（中央社莫斯科28日綜合外電報導）俄羅斯總統普丁（Vladimir Putin）今天罕見就上週巡弋飛彈侵犯芬蘭領空一事認責並致歉，稱「技術故障」導致飛彈偏離航線；芬蘭總統史塔布則表示，將與盟友研議後續措施。",
+        "普丁稍早曾與芬蘭總統史塔布（Alexander Stubb）通電，討論這起發生於12月23日的飛彈事件。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "俄羅斯飛彈闖芬蘭領空遭擊落　普丁認責致歉稱故障",
+          "url": "https://www.cna.com.tw/news/aopl/202612290018.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5e74ae032a42865e64bfa018dff37769e78e9b0008b9fa64a14bf4e9df6a0e18",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.242
+      }
+    },
+    {
+      "id": 561,
+      "title": "澳洲南部面臨災難性野火威脅　當局籲高風險區民眾撤離",
+      "url": "https://www.cna.com.tw/news/aopl/202612290037.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T02:10:47Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社墨爾本29日綜合外電報導）澳洲南部大片地區今天接獲可能發生「災難性」野火的警報，氣溫飆升與強風助長在兩個州造成危險的火災條件。",
+        "法新社報導，維多利亞州（Victoria）與南澳州（South Australia）部分地區已實施全面禁火令，當局敦促位於高風險地區的民眾撤離家園。",
+        "在墨爾本以西約90分鐘車程舉行的知名音樂節Beyond the Valley表示，由於當接獲極端高溫、強風及火災風險增加的警報，已取消前兩天的活動。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "澳洲南部面臨災難性野火威脅　當局籲高風險區民眾撤離",
+          "url": "https://www.cna.com.tw/news/aopl/202612290037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6cc56da4da6965a5fc6cf39201de455bcfa616d42c389e89daf0fb5335568a3e",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.242
+      }
+    },
+    {
+      "id": 557,
+      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+      "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:56:13Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Authorities in Australia have warned that large parts of the country’s south are at risk of “catastrophic” bushfires as soaring temperatures and strong winds create dangerous conditions across two states.",
+        "Total fire bans were put in place across parts of Victoria and South Australia on Tuesday, with emergency officials urging residents in the highest-risk areas to leave their homes, according to the AFP news agency.",
+        "Officials warned that Melbourne, Australia’s second-largest city, faced “extreme” fire danger."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
+          "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "552d1e557cf9f482b7d9843de020e3fb7bec117c7c036634ca8c14c3a902dd1b",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.242
+      }
+    },
+    {
+      "id": 542,
+      "title": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
+      "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:30:52Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "The United States Department of Energy (DOE) has issued a Notice of Proposed Rulemaking that would restrict access to certain foreign-produced equipment for interconnected electricity transmission infrastructure.",
+        "The proposal would establish a framework under Title 10 of the Code of Federal Regulations, Part 964 to implement Executive Order 14421 of August 26, 2026.",
+        "Under the order, the list of equipment that could be banned for import, subject to specific findings, would include battery energy storage systems, capacitors, utility-scale and other grid-connected inverters, reactors, substation transformers, and uninterruptible power systems."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US DOE Proposes Rule Restricting Power Grid Equipment Imports",
+          "url": "https://www.rigzone.com/news/us_doe_proposes_rule_restricting_power_grid_equipment_imports-28-dec-2026-185411-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e63728e5087a7646c6cbbd4b21f0807637ecfccff582e48ed4ea9d3f2721e3d8",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 532,
+      "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:30:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Delays to connecting to the grid are stifling the UK’s push to boost heavy transport electrification as transport companies lament years of wait times for grid connections and call on the government to give truck and bus fleet operators priority status on par with other energy-intensive industries.",
+        "Stagecoach, the UK’s largest bus operator with plans to electrify its fleet, has been recently told at a depot in southern England that it would have to wait until 2029 to be able to charge more than 100 buses there, the firm’s infrastructure director Tony Cockcroft told the Financial Times in an interview published on Monday.",
+        "Until 2029, Stagecoach could only charge 11 buses at the said depot, the main reason being the insufficient grid connections and many requests from businesses, including data centers, to hook up to the grid."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Grid Constraints Threaten UK Truck and Bus Electrification Goals",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Grid-Constraints-Threaten-UK-Truck-and-Bus-Electrification-Goals.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "75ed13f8ccc0ba7e764535353cad3bea21318c56100b70a2b0a50d6b6e5dd510",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 528,
+      "title": "TV Technica: Our picks for best 2026 shows",
+      "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T12:00:05Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Netflix"
+      ],
+      "summary_bullets": [
+        "Editor’s note: Although we’ve done our best to avoid spoiling anything major, please note this list does include a few specific references to several of the listed shows that some might consider spoiler-y—and there’s one major spoiler for Daredevil: Born Again.",
+        "It was frankly a challenge to keep this year’s selection down to a manageable number, which meant a few gems—such as Netflix’s How to Get to Heaven from Belfast, Peacock’s The ‘Burbs, and BritBox’s A Woman of Substance—ended up getting edged out, albeit still worthy of honorable mention.",
+        "Also missing from this year’s list is perennial favorite Only Murders in the Building—not because the latest London-based season isn’t as wonderful as the earlier seasons but because the episodes began airing too late in December for timely inclusion."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "TV Technica: Our picks for best 2026 shows",
+          "url": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ad47222607b6f3945c1625eff4b9bb3e66f225fa5dc6cb15dee5014421032cf6",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 526,
+      "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:00:34Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Kyushu University",
+        "Japan",
+        "Max Planck Institute",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "The scene would look downright bucolic if each bird weren’t wearing a cluster of reflective markers on its head and back, as if it were about to play a small, feathery version of Gollum in The Lord of the Rings.",
+        "Pigeons, like many other species, can pay attention to what others of their kind are watching, a form of collective intelligence that can help them get out of dangerous situations.",
+        "A new study in PLOS Biology provides what may be the first quantitative, high-resolution evidence that pigeons use this behavior to figure out where a predator is."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+          "url": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "JP",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "43f5243928225e33f1b2b5c2319bdadd571cc55899000a77a2579921c11dd2b3",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 525,
+      "title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T15:13:05Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The quiet week between Christmas and New Year’s is often a good opportunity for people to catch up on things they’ve neglected during the busy year that came before.",
+        "Those in the research community who were planning on taking the opportunity may have run into a roadblock, though: Access to all the papers hosted by a major scientific publisher has been lost for five days, and there’s no indication of when it might be restored.",
+        "Springer-Nature, which hosts all the journals from (as its name implies) Nature and Springer as well as the open-access BioMed Central, has been down since December 24th."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "568ff2b53445b72b66483e4154fec6c7512a9d3e7625939f793fa73a183ec632",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 524,
+      "title": "Why zombie-ant corpses linger longer",
+      "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:05:07Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The parasitic fungi in the Cordyceps genus have infiltrated popular culture via the zombie-apocalypse video game The Last of Us (2013) and its TV adaptation, in which the fungi mutate to infect humans.",
+        "The complex relationship between the two species—and the role it plays in the broader ecosystem—is of great interest to scientists.",
+        "A new paper published in the journal PeerJ sheds more light on that relationship, finding corpses of infected ants last significantly longer than the corpses of other arthropod species."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why zombie-ant corpses linger longer",
+          "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c9be2472b621cd4c6c91c8db0b9b13bee61806883a871ec858bbe60a522ec1f1",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 514,
+      "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+      "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T16:58:49Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Beside her lies a metal pot containing sachets of therapeutic food paste, set inside a dish of water because the Rokero displacement camp in the Jebel Marra region has neither electricity nor refrigerators.",
+        "Since war broke out in Sudan between the army and the paramilitary Rapid Support Forces (RSF) in April 2023, a number of displaced women in Darfur have been forced to sell therapeutic food allocated for their malnourished children to help cover their households’ daily needs.",
+        "MSF warned that El Nino-related rainfall deficits and failed harvests are compounding years of war-driven displacement across Darfur, just as funding shortages cut humanitarian aid and delay access to World Food Programme food vouchers – conditions the Integrated Food Security Phase Classification warned in October were raising famine risks in parts of Darfur and Kordofan."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Displaced Darfur mothers sell children’s food paste to cover family needs",
+          "url": "https://www.aljazeera.com/features/2026/12/28/displaced-darfur-mothers-sell-childrens-food-paste-to-cover-family-needs?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e533deb0eb76f0a6ecac94b7def65379222677b5d02ca1653baa8eb925e50dd2",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 513,
+      "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T17:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Greece is a main gateway to Europe for asylum seekers and undocumented migrants.",
+        "The government is tightening its migration laws to make it harder to claim asylum – and it’s unapologetic about it.",
+        "Greece’s Minister for Migration and Asylum Thanos Plevris has described his approach as “hard on migration”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Greek Migration Minister makes no apologies for ‘protecting its borders’",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/28/greek-migration-minister-makes-no-apologies-for-protecting-its?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8b184cacf69c3b292326fa2a050559455c1e770843a610fbed63b0a06bc6189b",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 509,
+      "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T18:40:56Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "‘They will fight here and, if necessary, they will die here.’",
+        "Cuba’s foreign minister Bruno Rodriguez says the country’s leaders will not leave the island after a US air strike.",
+        "Havana has severed diplomatic ties with Washington and suspended migrant return flights."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘Treacherous attack’: Cuba severs diplomatic ties with US",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7051b46fc5a2d32e2dfacfe8eeffd0a3e918b25e29b5b19094d8fa5265753e1a",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 508,
+      "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+      "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T18:41:07Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Thailand’s Supreme Court has suspended 25 senators who are accused of colluding to rig the 2024 Senate election.",
+        "On Monday, the court accepted a petition from the Election Commission against 77 people, including the 25 sitting senators, barring the senators from voting or attending sessions until a final verdict is reached.",
+        "Earlier this month, Anutin survived a no-confidence vote in parliament after four days of debate, during which his government was accused of corruption and abuse of power."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Thailand’s Supreme Court suspends 25 senators in alleged vote-rigging case",
+          "url": "https://www.aljazeera.com/news/2026/12/28/thailands-supreme-court-suspends-25-senators-in-alleged-vote-rigging-case?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "52ac6286235368650d8881f93c82d920f4a4c4a86c65487d17b293e928749ea8",
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.161
+      }
+    },
+    {
+      "id": 493,
+      "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+      "url": "https://www.cna.com.tw/news/aopl/202612280082.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T04:36:26Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "新加坡",
+        "金管局"
+      ],
+      "summary_bullets": [
+        "根據新加坡馬來亞銀行官網發布聲明，12月24日該銀行偵測到部分個人客戶帳戶出現異常活動與交易。",
+        "新加坡金融管理局回覆當地媒體詢問表示，已獲悉該銀行網路安全事件，正密切跟進銀行的調查進展等措施，將繼續與銀行合作加強其服務安全性與韌性。",
+        "金管局並提醒所有金融機構採取預防措施以防類似攻擊，並建議各機構保持高度警惕。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+          "url": "https://www.cna.com.tw/news/aopl/202612280082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f64b7a79c5ddc998e5f3f9cbe8e9b32219d9c12e2dbf38bfb971b76cb9f7e4bd",
+      "translations": {
+        "zh-Hant": {
+          "title": "新加坡再傳資安事件  馬來亞銀行138客戶遭未授權轉帳",
+          "summary_bullets": [
+            "根據新加坡馬來亞銀行官網發布宣告，12月24日該銀行偵測到部分個人客戶帳戶出現異常活動與交易。",
+            "新加坡金融管理局回覆當地媒體詢問表示，已獲悉該銀行網路安全事件，正密切跟進銀行的調查進展等措施，將繼續與銀行合作加強其服務安全性與韌性。",
+            "金管局並提醒所有金融機構採取預防措施以防類似攻擊，並建議各機構保持高度警惕。"
+          ],
+          "source_hash": "f64b7a79c5ddc998e5f3f9cbe8e9b32219d9c12e2dbf38bfb971b76cb9f7e4bd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Singapore Re-Renewal of the Bank of Malaysia 138 clients were transferred without authorization.",
+          "summary_bullets": [
+            "On 24 December, according to a statement issued by the Malaysia Bank Officials Network in Singapore, the Bank detected unusual activities and transactions in some individual customer accounts.",
+            "In response to local media enquiries, the Singapore Financial Authority has indicated that it has been informed of the security incident on the bank ' s network and that it is closely following up on the progress of the bank ' s investigations and will continue to work with the bank to enhance the security and resilience of its services.",
+            "The Authority also reminded all financial institutions to take preventive measures against similar attacks and recommended that the institutions be vigilant."
+          ],
+          "source_hash": "f64b7a79c5ddc998e5f3f9cbe8e9b32219d9c12e2dbf38bfb971b76cb9f7e4bd",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
+      }
+    },
     {
       "id": 491,
       "title": "日本文科大臣涉政治獻金爭議請辭　高階惠美子接任",
@@ -463,6 +1624,84 @@
       }
     },
     {
+      "id": 479,
+      "title": "Trump says US launched strike against Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:14:26Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Miguel Diaz-Canal"
+      ],
+      "summary_bullets": [
+        "President Donald Trump says the US military has attacked Cuba, launching a strike to “eliminate” the country’s drone and missile programme.",
+        "The attack destroyed a military facility and a naval shipyard in Caribbean island nation’s capital, Havana, Trump said on his Truth Social platform on Monday, claiming that the strike was “completely successful” and “eliminated all offensive weapons”.",
+        "Cuban President Miguel Diaz-Canal had warned the US against attacking his country on Sunday, writing on X a military assault “would have no possible justification and would lack legitimacy and legality."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump says US launched strike against Cuba",
+          "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d25e4bc4d56397b7ece1414ba9509bc47bbbc95b5eb6754e0d18fccb5cc4a12a",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.087
+      }
+    },
+    {
       "id": 475,
       "title": "Public sector workers can't afford pay cuts, TUC leader warns",
       "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o",
@@ -539,6 +1778,164 @@
       }
     },
     {
+      "id": 473,
+      "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T01:13:42Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "France"
+      ],
+      "summary_bullets": [
+        "The organisers of a concert in Cameroon's capital where 21 people died in a crowd crush have been detained, authorities say.",
+        "Concertgoers were preparing to watch French rapper Tiakola perform at the Ngoa-Ekelle military stadium in the capital, Yaoundé, on Saturday evening when witnesses say the crush happened at the entrance of the venue.",
+        "\"This situation was caused by tensions between, on the one hand, the security arrangements put in place and, on the other, numerous spectators who had their entry tickets and were eager to gain access to the stadium,\" communications minister Rene Emmanuel Sadi told reporters."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "af6d6296e0dcb213e8a4af1d005e67cd9ad52d1c48ff262fecf0fd157aea5cd3",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.087
+      }
+    },
+    {
+      "id": 472,
+      "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+      "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T23:05:52Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelensky"
+      ],
+      "summary_bullets": [
+        "Ukraine's President Volodymyr Zelensky said the country has carried out its first strike inside Russia using only domestically-built cruise and ballistic missiles.",
+        "The \"important\" operation targeted the Elektrodetal plant, which supplies electronics for Russian missiles in Karachev, Bryansk, about 75 miles (120km) from Ukraine's border, he added.",
+        "Zelensky has warned of possible \"massive\" Russian attacks ahead of New Year's Eve, when the second ceasefire is due to begin."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "07a2e06b89aee19f6ea6649bc06a4b5ddc266e2c92198e086931b8e3482eacc1",
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.1,
+        "recency": 0.087
+      }
+    },
+    {
       "id": 470,
       "title": "You don't need a receipt - your rights to return Christmas presents",
       "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro",
@@ -611,6 +2008,454 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.149
+      }
+    },
+    {
+      "id": 467,
+      "title": "許正宇：香港要由國際資金「必經之路」成為「必選之地」",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883096-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:21:58Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "上市融資"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "財經事務及庫務局局長許正宇表示，明年是讓今年播下的種子扎根成長的一年，黃金中央清算及結算系統將於首季正式啟用，並與即時支付結算系統連接，實現貨銀對付；以人民幣計價、實物交割的黃金期貨計劃下半年推出，香港將不只是黃金的交易點，而是集合清算、倉儲、定價及風險管理的完整市場。",
+        "許正宇在網誌，以《在變局中做國家與世界之間的可信橋樑：2026年回顧與2027年展望》撰文，指出企業財資中心稅務優惠的修訂條例草案明年上半年提交立法會，引入預先審批機制，讓跨國企業把資金中樞設在香港時有更大確定性；當局將為修訂特專科技公司上市制度展開諮詢，並籌備推行「T+1」結算。",
+        "許正宇認為，今年可以用「開局」概括，又以三個「新」回顧今年工作：在國際地位踏上新台階，由參與者到議程推動者，提到亞太經合組織財長會首次在香港舉行；戰略布局進入新模式，香港按國家十五五規劃及香港五年規劃的方向，建好平台及完善稅制；在市場生態取得新進展，提到以黃金為切入點，構建大宗商品交易生態圈。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883096-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "許正宇：香港要由國際資金「必經之路」成為「必選之地」",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883096-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b6d9b17bb86aea1531a9bf605dd0436f22ff98c0b015546f96d82b92ecb46da1",
+      "translations": {
+        "zh-Hant": {
+          "title": "許正宇：香港要由國際資金「必經之路」成為「必選之地」",
+          "summary_bullets": [
+            "財經事務及庫務局局長許正宇表示，明年是讓今年播下的種子紮根成長的一年，黃金中央清算及結算系統將於首季正式啟用，並與即時支付結算系統連線，實現貨銀對付；以人民幣計價、實物交割的黃金期貨計劃下半年推出，香港將不只是黃金的交易點，而是集合清算、倉儲、定價及風險管理的完整市場。",
+            "許正宇在網誌，以《在變局中做國家與世界之間的可信橋樑：2026年回顧與2027年展望》撰文，指出企業財資中心稅務優惠的修訂條例草案明年上半年提交立法會，引入預先審批機制，讓跨國企業把資金中樞設在香港時有更大確定性；當局將為修訂特專科技公司上市制度展開諮詢，並籌備推行「T+1」結算。",
+            "許正宇認為，今年可以用「開局」概括，又以三個「新」回顧今年工作：在國際地位踏上新臺階，由參與者到議程推動者，提到亞太經合組織財長會首次在香港舉行；戰略佈局進入新模式，香港按國家十五五規劃及香港五年規劃的方向，建好平臺及完善稅制；在市場生態取得新進展，提到以黃金為切入點，構建大宗商品交易生態圈。"
+          ],
+          "source_hash": "b6d9b17bb86aea1531a9bf605dd0436f22ff98c0b015546f96d82b92ecb46da1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Xu Jong-woo: Hong Kong must be made an \"ave-à-vis\" by international funding.",
+          "summary_bullets": [
+            "According to the Director of the Financial and Treasury Department, Xu Jong-woo, next year will be a year in which the seeds planted this year will take root and the gold central clearing and clearing system will be officially launched in the first quarter and linked to the immediate payment settlement system to meet the silver bill; In the second half of the year, the gold futures plan, which is priced in renminbi and delivered in kind, will not only serve as a trading point for gold, but will be a complete market for pooling liquidation, warehousing, pricing and risk management.",
+            "(a) Xu Jongwoo, in his online contribution, \" Making a credible bridge between the State and the world in a changing world: 2026 Review and Vision 2027 \" , noted that the draft revised regulation on tax incentives for CIES was submitted to the Legislative Council in the first half of the year to introduce a pre-approval mechanism to give multinational enterprises greater certainty when they had their financial hub in Hong Kong; The authorities will consult on the revision of the specialty technology company listing system and prepare for the introduction of the T+1 settlement.",
+            "According to Xu Jong-woo, this year can be summed up with a \"start up\" and a review of the work this year with three \"new\": a new step in international standing, with participants coming to the agenda promoters, referring to the first time that the APEC finance director is in Hong Kong; (a) A new model of strategic planning, with Hong Kong establishing a platform and improving its tax system in line with the five-year plan and the five-year plan of Hong Kong; New advances have been made in market ecology, with gold as an entry point for the construction of large commodity trade eco-circles."
+          ],
+          "source_hash": "b6d9b17bb86aea1531a9bf605dd0436f22ff98c0b015546f96d82b92ecb46da1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
+      }
+    },
+    {
+      "id": 466,
+      "title": "啟德零售館今年租戶銷售額增長約45%　受惠盛事經濟與社區消費",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883098-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T05:35:51Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "景氣就業"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "啟德體育園表示，受惠於全年接連舉辦國際級體育賽事、大型演唱會及多元娛樂活動，加上啟德發展區住宅項目陸續入伙，帶動今年啟德零售館租戶的零售銷售額按年增長約45%，包括超市及生活百貨、個人護理及美容用品，以及運動用品等核心零售類別；過去3個月平日客流亦錄得雙位數增長，反映租戶已逐步建立穩定的日常客群。",
+        "啟德體育園發言人表示，零售館的亮麗表現，充分反映盛事經濟與社區消費雙引擎的增長潛力。",
+        "園方因應政府「票尾經濟」倡議，聯同商戶推出常態化「票尾優惠」，參與商戶自開幕以來增加逾7成至逾70間。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883098-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "啟德零售館今年租戶銷售額增長約45%　受惠盛事經濟與社區消費",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883098-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "65fc0301c055383b297ba9fe2a811c60783be86fbb3090ae67daab9badaeaf93",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
+      }
+    },
+    {
+      "id": 465,
+      "title": "恒指公司：金融業暫為今年恒指表現貢獻最大行業",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883100-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:34:25Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "恒生指數公司指出，截至上周四，恒指今年累計下跌11.4%，相當於2933點，結束過去兩年升勢。",
+        "各行業當中，金融業為恒指帶來597點升幅，是貢獻最大的行業，其次是醫療保健業，帶來363點的升幅；表現最差是非必需消費，拖累恒指下跌2079點。",
+        "恒指公司表示，今年恒生指數成份股增至95隻，較去年底淨增加6隻，進一步邁向100隻成份股的目標。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883100-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "恒指公司：金融業暫為今年恒指表現貢獻最大行業",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883100-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "245b6dee52c5773565bff57d34e31e1ce6d9ba74214ed8c86dc4a7984a34ff9f",
+      "translations": {
+        "zh-Hant": {
+          "title": "恒指公司：金融業暫為今年恒指表現貢獻最大行業",
+          "summary_bullets": [
+            "恒生指數公司指出，截至上週四，恒指今年累計下跌11.4%，相當於2933點，結束過去兩年升勢。",
+            "各行業當中，金融業為恒指帶來597點升幅，是貢獻最大的行業，其次是醫療保健業，帶來363點的升幅；表現最差是非必需消費，拖累恒指下跌2079點。",
+            "恒指公司表示，今年恒生指數成份股增至95隻，較去年底淨增加6隻，進一步邁向100隻成份股的目標。"
+          ],
+          "source_hash": "245b6dee52c5773565bff57d34e31e1ce6d9ba74214ed8c86dc4a7984a34ff9f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The financial sector is now the sector that has contributed most to this year's constant performance.",
+          "summary_bullets": [
+            "Heinrich Index stated that, as of last Thursday, it was a cumulative decline of 11.4 per cent this year, equivalent to 2933 points, ending the two-year surge.",
+            "The financial sector, which brings up 597 points to the constant finger, is the sector that contributes the most, followed by the health care sector, which brings up 363 points; The worst performance was non-essential consumption, with a steady decline of 2079 points.",
+            "The constant indicator indicates that this year the heinogeneity index component shares increased to 95, a net increase of six over the end of last year, moving further towards the target of 100 components."
+          ],
+          "source_hash": "245b6dee52c5773565bff57d34e31e1ce6d9ba74214ed8c86dc4a7984a34ff9f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
+      }
+    },
+    {
+      "id": 464,
+      "title": "精實測控延遲上市計劃",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883106-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T06:41:19Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "上市融資"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "珠海精實測控技術宣布，經考慮現行市況等因素，決定延遲進行全球發售及在聯交所主板上市計劃。",
+        "公司又表示，仍致力於適時完成全球發售及上市。",
+        "精實測控原本計劃全球發售逾1140萬股，其中香港佔約10%，預計最高集資總額約4.2億元。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883106-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "精實測控延遲上市計劃",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883106-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b45ae87f76842e177d933b7deb77314c207be70bdc86de8286dcef6d64ad88c0",
+      "translations": {
+        "zh-Hant": {
+          "title": "精實測控延遲上市計劃",
+          "summary_bullets": [
+            "珠海精實測控技術宣佈，經考慮現行市況等因素，決定延遲進行全球發售及在聯交所主機板上市計劃。",
+            "公司又表示，仍致力於適時完成全球發售及上市。",
+            "精實測控原本計劃全球發售逾1140萬股，其中香港佔約10%，預計最高集資總額約4.2億元。"
+          ],
+          "source_hash": "b45ae87f76842e177d933b7deb77314c207be70bdc86de8286dcef6d64ad88c0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Qualified control of late listing plans",
+          "summary_bullets": [
+            "The Pearl Sea Advanced Monitoring and Control (CES) announced that, taking into account current market conditions, it was decided to delay the global distribution and listing of the joint premises.",
+            "The company also indicated that it remained committed to completing global distribution and listing in due course.",
+            "It is estimated that Hong Kong is expected to raise up to a maximum of about $420 million, out of a planned global distribution of more than 11.4 million."
+          ],
+          "source_hash": "b45ae87f76842e177d933b7deb77314c207be70bdc86de8286dcef6d64ad88c0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
+      }
+    },
+    {
+      "id": 463,
+      "title": "滬深股市收市個別發展　滬股再創1個月新低",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883113-20261228.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T07:11:36Z",
+      "fetched_at": "2026-12-28T08:49:59.553142Z",
+      "updated_at": "2026-12-28T08:49:59.553142Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "滬深股市收市個別發展，但變動不大。",
+        "光纖概念、電池及電力等股份上升；貴金屬、房地產、影視院線等股份下跌。",
+        "上證綜合指數收市報3553點，跌4點，跌幅0.11%，再創1個月新低。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883113-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬深股市收市個別發展　滬股再創1個月新低",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883113-20261228.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-28T08:49:59.553142Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "77b077861b0909be7f5cda70ba536a7a42a73444b280ae335981dbcbf28fe476",
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.087
       }
     },
     {
@@ -810,6 +2655,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.073
+      }
+    },
+    {
+      "id": 459,
+      "title": "美伊開戰近10個月　伊朗稱核活動「比以前更強大」",
+      "url": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-28T01:10:15Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "伊朗",
+        "美國",
+        "Iran",
+        "以色列"
+      ],
+      "summary_bullets": [
+        "美伊開戰近10個月 伊朗稱核活動「比以前更強大」",
+        "美國總統川普（Donald Trump）當時指稱，伊朗試圖重啟核計畫，並強調伊朗永遠不能擁有核武。",
+        "美國財經媒體CNBC報導，伊朗通訊社（IRNA）引述伊朗副總統兼伊朗原子能組織（Atomic Energy Organization of Iran）主席艾斯拉米（Mohammad Eslami）說法指出：「毫無疑問，伊朗核工業活動加速推進的腳步並未放緩，活動規模也未減少。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美伊開戰近10個月　伊朗稱核活動「比以前更強大」",
+          "url": "https://www.cna.com.tw/news/aopl/202612280021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a8221f334ab498a45bfe6a9df04659c4c2f1c22a2fd78ba8d8831ef2e4190355",
+      "translations": {
+        "zh-Hant": {
+          "title": "美伊開戰近10個月　伊朗稱核活動「比以前更強大」",
+          "summary_bullets": [
+            "美伊開戰近10個月 伊朗稱核活動「比以前更強大」",
+            "美國總統川普（Donald Trump）當時指稱，伊朗試圖重啟核計畫，並強調伊朗永遠不能擁有核武。",
+            "美國財經媒體CNBC報導，伊朗通訊社（IRNA）引述伊朗副總統兼伊朗原子能組織（Atomic Energy Organization of Iran）主席艾斯拉米（Mohammad Eslami）說法指出：「毫無疑問，伊朗核工業活動加速推進的腳步並未放緩，活動規模也未減少。"
+          ],
+          "source_hash": "a8221f334ab498a45bfe6a9df04659c4c2f1c22a2fd78ba8d8831ef2e4190355",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Iran claims that nuclear activities are \"more powerful than ever.\"",
+          "summary_bullets": [
+            "Iran claims that nuclear activities are \"more powerful than ever.\"",
+            "United States President Donald Trump then alleged that Iran was trying to restart its nuclear programme and stressed that Iran could never possess nuclear weapons.",
+            "According to the United States financial media, CNBC, the Iranian News Agency (IRNA), citing Iran’s Vice-President and Chairman of the Iranian Atomic Energy Organization (Atomic Energy Organization of Iran), Mohammad Eslami, states: “There is no doubt that Iran’s accelerated nuclear industry activities have not slowed down, nor have they decreased in scale."
+          ],
+          "source_hash": "a8221f334ab498a45bfe6a9df04659c4c2f1c22a2fd78ba8d8831ef2e4190355",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.057
       }
     },
     {
@@ -1313,6 +3262,110 @@
         "convergence": 0.0,
         "velocity": 0.6,
         "recency": 0.073
+      }
+    },
+    {
+      "id": 451,
+      "title": "After France, who will shape the Sahel?",
+      "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T00:33:07Z",
+      "fetched_at": "2026-12-28T01:36:59.051252Z",
+      "updated_at": "2026-12-28T01:36:59.051252Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "France",
+        "Russia",
+        "International Monetary Fund",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "France has lost its military foothold in Mali, Burkina Faso and Niger, but the departure of French troops has not, by itself, made the three countries more secure or economically independent.",
+        "The three military-led governments announced their withdrawal in January 2024 after disputes over sanctions and demands for their return to civilian rule.",
+        "The relationship gives Russia a stronger diplomatic and security presence in a region where France has lost much of its influence."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "After France, who will shape the Sahel?",
+          "url": "https://www.aljazeera.com/news/2026/12/28/after-france-who-will-shape-the-sahel?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-28T01:36:59.051252Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "47cd8e1781887d2a37d1e7e60c93dc56bb4c827ddcd0a51f02534d86f6464a80",
+      "translations": {
+        "zh-Hant": {
+          "title": "在法國之後,誰將塑造薩赫勒?",
+          "summary_bullets": [
+            "法國已經失去了在馬裡,布吉納法索和尼日的軍事立足地,但法國出動軍隊本身並不能使這三國更加安全或經濟獨立.",
+            "三個由軍方領導的政府在制裁和要求恢復文官統治的爭議後於2024年1月宣佈撤軍.",
+            "這種關係使俄羅斯在一個法國已喪失了很大影響力的區域擁有更強大的外交和安全存在."
+          ],
+          "source_hash": "47cd8e1781887d2a37d1e7e60c93dc56bb4c827ddcd0a51f02534d86f6464a80",
+          "is_machine": true
+        },
+        "en": {
+          "title": "After France, who will shape the Sahel?",
+          "summary_bullets": [
+            "France has lost its military foothold in Mali, Burkina Faso and Niger, but the departure of French troops has not, by itself, made the three countries more secure or economically independent.",
+            "The three military-led governments announced their withdrawal in January 2024 after disputes over sanctions and demands for their return to civilian rule.",
+            "The relationship gives Russia a stronger diplomatic and security presence in a region where France has lost much of its influence."
+          ],
+          "source_hash": "47cd8e1781887d2a37d1e7e60c93dc56bb4c827ddcd0a51f02534d86f6464a80",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.9,
+        "recency": 0.057
       }
     },
     {
@@ -2299,6 +4352,113 @@
       }
     },
     {
+      "id": 437,
+      "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+      "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T19:20:39Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "Miguel Diaz-Canel",
+        "United Nations",
+        "Iran",
+        "China"
+      ],
+      "summary_bullets": [
+        "The Caribbean Community (CARICOM), a regional intergovernmental association, has offered to mediate between Cuba and the United States, amid growing fears that US President Donald Trump could order a military attack on the island.",
+        "In a statement on Sunday, a majority of the leaders in the 15-member bloc warned about the consequences of military action, not only for Cubans but also for Caribbean nationals working and studying on the island.",
+        "The Cuban government has updated its defence plans and stepped up military preparations in anticipation of a potential US attack."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+          "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "12b7d5a8c865620f195bcb79f4ad9b15e7ec233652d307f2da24177ab8c2ca65",
+      "translations": {
+        "zh-Hant": {
+          "title": "加共體提出在不斷加劇的緊張局勢下,在古巴和美國之間進行調解。",
+          "summary_bullets": [
+            "加勒比共同體(加共體)作為一個區域性政府間協會,提出在古巴和美國之間進行調解,因為人們日益擔心美國總統唐納德·特朗普可以下令對該島發動軍事襲擊.",
+            "15個成員集團的大多數領導人在星期日的宣告中警告說,軍事行動不僅會給古巴人帶來後果,而且會給在島上工作和學習的加勒比國民帶來後果。",
+            "古巴政府更新了防禦計劃,並加緊了軍事準備,以迎接美國可能發動的襲擊."
+          ],
+          "source_hash": "12b7d5a8c865620f195bcb79f4ad9b15e7ec233652d307f2da24177ab8c2ca65",
+          "is_machine": true
+        },
+        "en": {
+          "title": "CARICOM offers to mediate between Cuba and the US amid rising tensions",
+          "summary_bullets": [
+            "The Caribbean Community (CARICOM), a regional intergovernmental association, has offered to mediate between Cuba and the United States, amid growing fears that US President Donald Trump could order a military attack on the island.",
+            "In a statement on Sunday, a majority of the leaders in the 15-member bloc warned about the consequences of military action, not only for Cubans but also for Caribbean nationals working and studying on the island.",
+            "The Cuban government has updated its defence plans and stepped up military preparations in anticipation of a potential US attack."
+          ],
+          "source_hash": "12b7d5a8c865620f195bcb79f4ad9b15e7ec233652d307f2da24177ab8c2ca65",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.045
+      }
+    },
+    {
       "id": 436,
       "title": "Sudan declares Ethiopia an aggressor state over alleged attacks",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/sudan-declares-ethiopia-an-aggressor-state-over-alleged-attacks?traffic_source=rss",
@@ -2590,6 +4750,415 @@
         "convergence": 0.0,
         "velocity": 0.6,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 433,
+      "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+      "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T20:45:19Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "World Bank"
+      ],
+      "summary_bullets": [
+        "United States President Donald Trump has threatened to ban money transfers to Somalia, ratcheting up his administration’s campaign against the Somali American community.",
+        "They also argued that the Somali refugees were lawfully admitted after exhaustive security screenings.",
+        "Somalia has been mired in overlapping conflicts since the collapse of its central government in 1991."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "url": "https://www.aljazeera.com/news/2026/12/27/trump-threatens-us-remittance-ban-to-stop-alleged-somali-scammers?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b13b5a8135256efc46437931e2e7b1c492e4084ee0d5e0c2b07af2c6186cb292",
+      "translations": {
+        "zh-Hant": {
+          "title": "特朗普威脅美國禁止匯款,",
+          "summary_bullets": [
+            "美國總統特朗普威脅禁止向索馬利亞轉移資金,",
+            "他們還爭辯說,經過詳盡的安全檢查,索馬利亞難民被合法接納。",
+            "自1991年中央政府倒臺以來,索馬利亞一直陷入重疊的衝突之中。"
+          ],
+          "source_hash": "b13b5a8135256efc46437931e2e7b1c492e4084ee0d5e0c2b07af2c6186cb292",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump threatens US remittance ban to stop alleged Somali ‘scammers’",
+          "summary_bullets": [
+            "United States President Donald Trump has threatened to ban money transfers to Somalia, ratcheting up his administration’s campaign against the Somali American community.",
+            "They also argued that the Somali refugees were lawfully admitted after exhaustive security screenings.",
+            "Somalia has been mired in overlapping conflicts since the collapse of its central government in 1991."
+          ],
+          "source_hash": "b13b5a8135256efc46437931e2e7b1c492e4084ee0d5e0c2b07af2c6186cb292",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 18.9,
+        "recency": 0.045
+      }
+    },
+    {
+      "id": 432,
+      "title": "Serbia’s student-backed Saicic projected to win presidential election",
+      "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T20:50:19Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Aleksandar Vucic",
+        "United States",
+        "European Union",
+        "Russia",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Radomir Saicic, a chemistry professor backed by Serbia’s student-led political movement, is on course to win the country’s presidential election with 83.7 percent of the vote, pollster Crta said on Sunday.",
+        "Saicic, 65, faced outgoing Interior Minister Ivica Dacic, whose Socialist Party was a longtime coalition partner of former President Aleksandar Vucic, and businessman Bogoljub Karic, another former ally of Vucic.",
+        "Serbia, a candidate for European Union membership, has maintained close ties with Russia and resisted imposing sanctions on Moscow over its war in Ukraine."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Serbia’s student-backed Saicic projected to win presidential election",
+          "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b5509fca8d94449240e6f3acd508e2f559debba7d49020b0f3f8ddbfaf363c28",
+      "translations": {
+        "zh-Hant": {
+          "title": "塞爾維亞學生支援的賽西克預計會贏得總統選舉。",
+          "summary_bullets": [
+            "拉多米爾·賽契克(Radomir Saicic)是一位化學教授, 受到塞爾維亞學生領導的政治運動的支援,",
+            "65歲的賽契克面對即將卸任的內政部長伊維卡·達契克,他的社會黨是前總統阿列克桑達爾·武契克的長期聯盟夥伴,商人博戈柳布·卡里克是武契克的另一個前盟友.",
+            "塞爾維亞是歐洲聯盟成員的候選國,它與俄羅斯保持了密切聯絡並抵制對其在烏克蘭的戰爭對莫斯科實施制裁。"
+          ],
+          "source_hash": "b5509fca8d94449240e6f3acd508e2f559debba7d49020b0f3f8ddbfaf363c28",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Serbia’s student-backed Saicic projected to win presidential election",
+          "summary_bullets": [
+            "Radomir Saicic, a chemistry professor backed by Serbia’s student-led political movement, is on course to win the country’s presidential election with 83.7 percent of the vote, pollster Crta said on Sunday.",
+            "Saicic, 65, faced outgoing Interior Minister Ivica Dacic, whose Socialist Party was a longtime coalition partner of former President Aleksandar Vucic, and businessman Bogoljub Karic, another former ally of Vucic.",
+            "Serbia, a candidate for European Union membership, has maintained close ties with Russia and resisted imposing sanctions on Moscow over its war in Ukraine."
+          ],
+          "source_hash": "b5509fca8d94449240e6f3acd508e2f559debba7d49020b0f3f8ddbfaf363c28",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 17.7,
+        "recency": 0.045
+      }
+    },
+    {
+      "id": 431,
+      "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T18:22:24Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Kingdom",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The UK government has reaffirmed its stance that there is \"no basis\" to believe most people in Northern Ireland wish to leave the UK after Ireland's deputy leader said it would continue planning for Irish unification in the new year.",
+        "Tánaiste (Irish deputy prime minister) Simon Harris said he believed there was \"growing\" momentum for a united Ireland.",
+        "Harris said it was his hope that he and Taoiseach (Irish prime minister) Micheál Martin \"could bring proposals to government early in 2027 about what the Irish government would see as a next natural step\"."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f1766dadbf8d581583deb5727e0f658ae1b1c52a40092439e245dd14916dd1b3",
+      "translations": {
+        "zh-Hant": {
+          "title": "愛爾蘭副首相說, 邊境民調“沒有依據”,",
+          "summary_bullets": [
+            "英國政府重申其立場,認為在愛爾蘭副領導人表示將在新年繼續計劃愛爾蘭統一後,北愛爾蘭大多數人希望離開英國,這是\"沒有根據的\".",
+            "塔奈斯特(英語:Tánaiste (Irish supreme)) 西蒙·哈里斯(英語:Simon Harris)表示,他相信愛爾蘭統一有\"增長\"的勢頭.",
+            "哈里斯說,他和陶瓦塞克(英語:Taoiseach (Irish Prime Minister))米歇爾·馬丁\"可以在2027年初向政府提出關於愛爾蘭政府會認為下一步自然步驟的建議\"."
+          ],
+          "source_hash": "f1766dadbf8d581583deb5727e0f658ae1b1c52a40092439e245dd14916dd1b3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+          "summary_bullets": [
+            "The UK government has reaffirmed its stance that there is \"no basis\" to believe most people in Northern Ireland wish to leave the UK after Ireland's deputy leader said it would continue planning for Irish unification in the new year.",
+            "Tánaiste (Irish deputy prime minister) Simon Harris said he believed there was \"growing\" momentum for a united Ireland.",
+            "Harris said it was his hope that he and Taoiseach (Irish prime minister) Micheál Martin \"could bring proposals to government early in 2027 about what the Irish government would see as a next natural step\"."
+          ],
+          "source_hash": "f1766dadbf8d581583deb5727e0f658ae1b1c52a40092439e245dd14916dd1b3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.045
+      }
+    },
+    {
+      "id": 430,
+      "title": "Serbia's student-led movement declares victory in presidential election",
+      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T21:08:48Z",
+      "fetched_at": "2026-12-27T21:34:07.072091Z",
+      "updated_at": "2026-12-27T21:34:07.072091Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Serbia's student led-movement has declared victory in the country's presidential election, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.",
+        "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
+        "Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T21:34:07.072091Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a874c3e7318c8603019483fd8c45696fdb9da9e14a744a3a8a350c41d41d1dac",
+      "translations": {
+        "zh-Hant": {
+          "title": "塞爾維亞學生領導的運動宣佈總統選舉勝利",
+          "summary_bullets": [
+            "塞爾維亞學生領導運動宣佈該國總統選舉獲勝,初步結果顯示其候選人拉多米爾·賽契奇贏得了超過80%的選票.",
+            "根據CRTA的資料,選舉的投票率為33.2%,大大低於10月的議會選舉。",
+            "Dejan Šoškić在最近議會選舉中獲勝後本週初投票成為總理,"
+          ],
+          "source_hash": "a874c3e7318c8603019483fd8c45696fdb9da9e14a744a3a8a350c41d41d1dac",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "summary_bullets": [
+            "Serbia's student led-movement has declared victory in the country's presidential election, with preliminary results showing their candidate, Radomir Saičić, winning more than 80% of the vote.",
+            "Turnout in the election was 33.2%, according to CRTA - considerably lower than in October's parliamentary elections.",
+            "Dejan Šoškić, whom Student List members voted to become their prime minister-elect earlier this week following their victory in the recent parliamentary elections, was among those casting his vote on Sunday."
+          ],
+          "source_hash": "a874c3e7318c8603019483fd8c45696fdb9da9e14a744a3a8a350c41d41d1dac",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.045
       }
     },
     {
@@ -3400,6 +5969,130 @@
       }
     },
     {
+      "id": 421,
+      "title": "忘了科技7雄  華爾街看好明年股市由超大型雲端業者占鰲頭",
+      "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-27T15:43:17Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "美國",
+        "Amazon",
+        "Google",
+        "谷歌",
+        "Alphabet",
+        "微軟",
+        "Microsoft",
+        "Meta",
+        "甲骨文",
+        "Oracle",
+        "高盛",
+        "Goldman Sachs",
+        "摩根士丹利",
+        "Morgan Stanley",
+        "摩根大通",
+        "JPMorgan"
+      ],
+      "summary_bullets": [
+        "（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。",
+        "「華爾街日報」（The Wall Street Journal）報導，「科技7雄」（Magnificent Seven）原本在近幾年還是火熱話題，但已是過去；晶片股雖曾在今年初爆發強勁漲勢，之後也已大幅消風。",
+        "超大型雲端業者股價現行季先是走軟，最後2週再反轉走揚；其中亞馬遜股價本月至今上漲約6%，甲骨文更勁揚近9%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "AMZN",
+        "GOOGL",
+        "MSFT",
+        "META",
+        "ORCL",
+        "GS",
+        "MS",
+        "JPM"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "忘了科技7雄  華爾街看好明年股市由超大型雲端業者占鰲頭",
+          "url": "https://www.cna.com.tw/news/aopl/202612270174.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a221d9b85fb4811b5d1dd9a5008321adf17023c9767035a7691d95df37303446",
+      "translations": {
+        "zh-Hant": {
+          "title": "忘了科技7雄  華爾街看好明年股市由超大型雲端業者佔鰲頭",
+          "summary_bullets": [
+            "（中央社紐約27日綜合外電報導）近期美國股市再度由一批科技業巨擘領漲，但非曾經風光的「科技7雄」，而是超大型雲端服務商（hyperscaler），分析師看好它們受惠人工智慧（AI）熱潮，將主導明年股市走勢。",
+            "「華爾街日報」（The Wall Street Journal）報導，「科技7雄」（Magnificent Seven）原本在近幾年還是火熱話題，但已是過去；晶片股雖曾在今年初爆發強勁漲勢，之後也已大幅消風。",
+            "超大型雲端業者股價現行季先是走軟，最後2週再反轉走揚；其中亞馬遜股價本月至今上漲約6%，甲骨文更勁揚近9%。"
+          ],
+          "source_hash": "a221d9b85fb4811b5d1dd9a5008321adf17023c9767035a7691d95df37303446",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Forgot the technology seven-year-old Wall Street, and next year, the stock market will be dominated by the giant cloud-dwellers.",
+          "summary_bullets": [
+            "The US stock market has recently been boosted again by a group of giants in science and technology, but instead of the once-gown \"tech 7\", it is a super-massive cloud servicer (hyperscaler) whose analysts are confident that they will gain access to artificial intelligence (AI) and will dominate next year's stock market.",
+            "The Wall Street Journal reports that Magnificent Seven has been a hot topic in recent years, but has passed. Although the chip stock had experienced a strong surge at the beginning of the year, it had since been significantly reduced.",
+            "(a) The current season of super-large cloud-enders ' stock prices starts with softening and then reverses in the last two weeks; Of these, Amazon stock prices have risen by about 6 per cent this month and Oracle has increased by almost 9 per cent."
+          ],
+          "source_hash": "a221d9b85fb4811b5d1dd9a5008321adf17023c9767035a7691d95df37303446",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.036
+      }
+    },
+    {
       "id": 420,
       "title": "紐時：美軍機密報告揭伊朗戰爭失誤　不改恐難贏中國",
       "url": "https://www.cna.com.tw/news/aopl/202612280002.aspx",
@@ -3802,6 +6495,112 @@
       }
     },
     {
+      "id": 416,
+      "title": "Russian attacks kill at least 12 across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-27T16:30:35Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Oleh Syniehubov",
+        "Vitalii Diakivnych",
+        "Russia",
+        "Volodymyr Zelenskyy",
+        "Vladimir Putin"
+      ],
+      "summary_bullets": [
+        "A wave of Russian attacks has killed at least 12 people across Ukraine, local officials announced, only days after a 48-hour ceasefire expired on Christmas Day.",
+        "Ukrainian President Volodymyr Zelenskyy said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire.",
+        "Polish Defence Minister Wladyslaw Kosiniak-Kamysz said Saturday that a drone that crashed in the country’s southeast was likely Russian and had been sent off course by the Ukrainian military."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russian attacks kill at least 12 across Ukraine",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "859a75026337b4411795d0a429bca0a06b7b8a8241947f2d62d3dbc348fc5674",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄軍襲擊在烏克蘭全國至少造成12人死亡",
+          "summary_bullets": [
+            "當地官員宣佈, 在聖誕節48小時的停火結束僅幾天後,",
+            "烏克蘭總統沃洛德米爾·澤連斯基(英語:Volodymyr Zelenskyy)星期天表示,俄羅斯在上星期發射了超過1,750枚攻擊無人機和近1000枚制導航空炸彈,其中包括48小時停火.",
+            "波蘭國防部長Wladyslaw Kosiniak-Kamysz星期六表示, 一架墜毀在該國東南部的無人機很可能是俄羅斯人,"
+          ],
+          "source_hash": "859a75026337b4411795d0a429bca0a06b7b8a8241947f2d62d3dbc348fc5674",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russian attacks kill at least 12 across Ukraine",
+          "summary_bullets": [
+            "A wave of Russian attacks has killed at least 12 people across Ukraine, local officials announced, only days after a 48-hour ceasefire expired on Christmas Day.",
+            "Ukrainian President Volodymyr Zelenskyy said on Sunday that Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included the 48-hour ceasefire.",
+            "Polish Defence Minister Wladyslaw Kosiniak-Kamysz said Saturday that a drone that crashed in the country’s southeast was likely Russian and had been sent off course by the Ukrainian military."
+          ],
+          "source_hash": "859a75026337b4411795d0a429bca0a06b7b8a8241947f2d62d3dbc348fc5674",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.036
+      }
+    },
+    {
       "id": 415,
       "title": "Estonian FM Tsahkna: ‘Putin is boiling Europe like a frog’",
       "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/27/estonian-fm-tsahkna-putin-is-boiling-europe-like-a?traffic_source=rss",
@@ -4100,6 +6899,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.062
+      }
+    },
+    {
+      "id": 412,
+      "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+      "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T12:01:12Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Iran",
+        "Red Sea"
+      ],
+      "summary_bullets": [
+        "Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.",
+        "Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.",
+        "An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a \"maritime embargo\" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b28f6faf3b67ef9b460331c064f57ce9307d226199a735b78f243cd183cdcd64",
+      "translations": {
+        "zh-Hant": {
+          "title": "兩名婦女在利雅得被攔截的胡塞導彈碎片炸死,",
+          "summary_bullets": [
+            "沙烏地阿拉伯民防機構在利雅得截獲的胡塞導彈碎片墜落,兩名婦女被炸死。",
+            "雖然近年來衝突基本上處於休眠狀態,但在伊朗戰爭爆發後戰鬥加劇.",
+            "在德黑蘭支援的胡塞宣佈對沙烏地阿拉伯實施\"海上禁運\"後,7月非正式停火破裂,並開始導彈和無人駕駛飛機襲擊沙特在紅海的機場,石油設施和油輪."
+          ],
+          "source_hash": "b28f6faf3b67ef9b460331c064f57ce9307d226199a735b78f243cd183cdcd64",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
+          "summary_bullets": [
+            "Two women have been killed by falling debris from an intercepted Houthi missile in Riyadh, Saudi Arabia's civil defence agency has said.",
+            "Although the conflict had largely been dormant in recent years, fighting has intensified following the outbreak of the Iran war.",
+            "An informal ceasefire unravelled in July after the Tehran-backed Houthis announced a \"maritime embargo\" against Saudi Arabia and began missile and drone attacks on Saudi airports, oil facilities and tankers in the Red Sea."
+          ],
+          "source_hash": "b28f6faf3b67ef9b460331c064f57ce9307d226199a735b78f243cd183cdcd64",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.036
       }
     },
     {
@@ -4490,6 +7393,107 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.097
+      }
+    },
+    {
+      "id": 407,
+      "title": "China completes trade barrier probes into US actions",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-27T13:30:25Z",
+      "fetched_at": "2026-12-27T17:31:04.223013Z",
+      "updated_at": "2026-12-27T17:31:04.223013Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "China",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday.",
+        "A spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations.",
+        "The two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China completes trade barrier probes into US actions",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883016-20261227.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-27T17:31:04.223013Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-29T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-29T22:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c051a408ddb8b512f24938133f05558acfaf90e67a2f487a0942c167d940ff64",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國完成對美國行動的貿易壁壘探測",
+          "summary_bullets": [
+            "中國已完成了對美國破壞全球生產和供應鏈以及阻礙綠色產品貿易行為的兩次貿易壁壘調查,並將在適當時機公佈最終調查結果,商務部星期日表示.",
+            "一名發言人說,該部以公正、公正和透明的方式進行了調查,並根據有關法律和條例得出結論。",
+            "華盛頓於當月早些時候針對中國啟動了兩項第301節調查,對工業產能過剩和強迫勞動的指控進行了調查,此後,這兩項調查於3月27日啟動,作為對等舉措。"
+          ],
+          "source_hash": "c051a408ddb8b512f24938133f05558acfaf90e67a2f487a0942c167d940ff64",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China completes trade barrier probes into US actions",
+          "summary_bullets": [
+            "China has completed two trade barrier investigations into US actions that undermine global production and supply chains and impede trading of green products, and will release the final findings at an appropriate time, the Ministry of Commerce said on Sunday.",
+            "A spokesperson said the ministry has conducted the investigations in a fair, impartial and transparent manner and drawn conclusions in accordance with relevant laws and regulations.",
+            "The two investigations were launched on March 27 as a reciprocal move after Washington launched two Section 301 investigations targeting China earlier that month, into claims of excess industrial capacity and forced labour."
+          ],
+          "source_hash": "c051a408ddb8b512f24938133f05558acfaf90e67a2f487a0942c167d940ff64",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.036
       }
     },
     {
