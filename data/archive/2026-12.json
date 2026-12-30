@@ -1,7 +1,310 @@
 {
   "month": "2026-12",
-  "total": 564,
+  "total": 599,
   "items": [
+    {
+      "id": 699,
+      "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
+      "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Europe has spent years arguing about whether renewable electricity is cheap while repeatedly allowing expensive gas to determine what much of its electricity costs.",
+        "Those are different questions.",
+        "Taxes, network charges, supplier hedges and government interventions can obscure wholesale changes."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
+          "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fd511670fb391f4b54c0d142ac5c7d783278417b7ee5c77c373dfb5be478eca2",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.243
+      }
+    },
+    {
+      "id": 692,
+      "title": "Politics overrules personal experience: partisanship and antidepressants",
+      "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:41:40Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Over the decades, the US has seen a lot of basic scientific information become polarized.",
+        "Evolution, climate change, and (more recently) vaccine safety have all seen differences grow in the views of partisans, driven by factors unrelated to the quality of our knowledge regarding these topics.",
+        "Earlier in 2026, Kennedy announced that the federal government would be seeking to discourage the use of antidepressants."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Politics overrules personal experience: partisanship and antidepressants",
+          "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a2e668fc0dd7ec0277505d0c4155d56b2b3dfd4a3f8ff3923c7f4f3653c9f83f",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.243
+      }
+    },
+    {
+      "id": 685,
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:06:31Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "European Union"
+      ],
+      "summary_bullets": [
+        "More than 5,700 people have died trying to reach Spain this year, driven largely by soaring fatalities along the Atlantic passage from The Gambia, a Spanish migration rights group has said.",
+        "Irregular immigration was also a central issue in Spain’s recent general election, which brought an end to eight years of Socialist government under Prime Minister Pedro Sanchez, a proponent of more open migration policies.",
+        "The conservative Popular Party and far-right, anti-immigration Vox, who are working together to form a new government, have blamed Sanchez’s migration policies for encouraging dangerous irregular migration and failing to protect Spain’s borders."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+          "url": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "62129500ee1b6f41e5a44b2184f95b07af9e07123409e289dce5288afc3f73fe",
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.243
+      }
+    },
+    {
+      "id": 684,
+      "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:39:58Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "“We are willing to shed blood to protect it.”",
+        "Hezbollah supporters blocked Beirut roads with burning tyres as soldiers carrying riot shields deployed nearby.",
+        "The group rejects disarmament and says seized explosives were meant to confront Israeli forces occupying southern Lebanon."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hezbollah supporters block Beirut roads over push to disarm group",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hezbollah-supporters-block-beirut-roads-over-push-to-disarm-group?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "49a7356864b37a631d7b0b297d5f32849a27d9d0ddc3906b7ab5c4ead412712b",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.243
+      }
+    },
     {
       "id": 654,
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
@@ -82,6 +385,84 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.247
+      }
+    },
+    {
+      "id": 643,
+      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+      "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:32:13Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Iran’s foreign minister has said there have been “misunderstandings” between Tehran and Baghdad as the Iraqi government accelerates efforts to disarm Iran-allied armed groups, state media reported.",
+        "Iranian Foreign Minister Abbas Araghchi said on Tuesday that while Tehran has attempted to help Baghdad resolve its challenges as it reins in Iraq’s powerful militias, “certain misunderstandings have arisen”, Iranian state media reported.",
+        "Iraqi Prime Minister Ali al-Zaidi is one of the most pro-US Iraqi leaders to take power since Saddam Hussein was toppled in 2003."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
+          "url": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "974148011eeba378e9f25571ef6132bec6fef6790ec73931e2b0489a059b2254",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.18
       }
     },
     {
@@ -329,6 +710,545 @@
       }
     },
     {
+      "id": 629,
+      "title": "簡化申請營辦低軌衞星牌照審批　政府稱有助培育壯大新興產業",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883275-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:41:10Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "政府公布簡化申請營辦低軌衞星牌照審批安排，將發牌模式由「一對牌對一衞星」簡化為「一對牌對一星座」。",
+        "政府發言人表示，為落實今年《施政報告》提出的措施以及積極對接國家「十五五」規劃，從通訊層面支持太空經濟發展。",
+        "政府已完成研究簡化申請營辦低軌衞星牌照的審批流程，至「以星座為本」的發牌模式。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883275-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "簡化申請營辦低軌衞星牌照審批　政府稱有助培育壯大新興產業",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883275-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a8b9dcde439ba867ab2ea4e425ab27db203fbe72105186e34c3673fa895cda2a",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.18
+      }
+    },
+    {
+      "id": 621,
+      "title": "Iraq Sends Another Oil Cargo via Syria",
+      "url": "https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:57:04Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+        "Iraq began exporting oil products through Syria earlier this year, initially focusing on fuel oil before expanding to crude.",
+        "Baghdad is also trying to attract US oil majors with lucrative contracts to help finance a crude pipeline through Syria."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iraq Sends Another Oil Cargo via Syria",
+          "url": "https://www.rigzone.com/news/wire/iraq_sends_another_oil_cargo_via_syria-29-dec-2026-185417-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e2db9751ab3ed61e91a8d3cd17f2fdec33f6dbf28e8d89a6621b87d6e6924153",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊拉克透過敘利亞傳送另一批石油貨物",
+          "summary_bullets": [
+            "伊拉克在幾個星期的時間裡從敘利亞出口了第二批原油,利用陸路繞過波斯灣,定期襲擊船隻威脅到從該地區運輸的有意義的恢復。",
+            "今年早些時候,伊拉克開始透過敘利亞出口石油產品,最初的重點是燃料石油,然後擴大到原油。",
+            "巴格達還試圖吸引擁有有利可圖合同的美國石油大公司,幫助為一條透過敘利亞的原油管道提供資金。"
+          ],
+          "source_hash": "e2db9751ab3ed61e91a8d3cd17f2fdec33f6dbf28e8d89a6621b87d6e6924153",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iraq Sends Another Oil Cargo via Syria",
+          "summary_bullets": [
+            "Iraq has exported its second cargo of crude from Syria in the space of a few weeks, using an overland route to bypass the Persian Gulf, where regular attacks on vessels threaten a meaningful recovery in shipments from the region.",
+            "Iraq began exporting oil products through Syria earlier this year, initially focusing on fuel oil before expanding to crude.",
+            "Baghdad is also trying to attract US oil majors with lucrative contracts to help finance a crude pipeline through Syria."
+          ],
+          "source_hash": "e2db9751ab3ed61e91a8d3cd17f2fdec33f6dbf28e8d89a6621b87d6e6924153",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 616,
+      "title": "美軍空襲古巴哈瓦那　泰國深表關切籲和平談判",
+      "url": "https://www.cna.com.tw/news/aopl/202612290189.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:43:16Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "（中央社記者李宗憲曼谷29日專電）美國總統川普下令空襲古巴，泰國外交部今天發表聲明深表關切，重申一貫反對在國際關係中以不符合「聯合國憲章」宗旨與原則的方式使用武力，並呼籲各方防止局勢升級，以和平方式解決問題。",
+        "泰國副總理兼外交部長希哈薩（Sihasak Phuangketkeow）今天中午向媒體表示，泰國對相關局勢感到憂慮，原則上反對在國際關係中使用武力，以及任何不符合「聯合國憲章」宗旨與原則的行動。",
+        "泰國在古巴沒有設立大使館，但若有泰國公民受到影響，政府將進一步通報及查證。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290189.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍空襲古巴哈瓦那　泰國深表關切籲和平談判",
+          "url": "https://www.cna.com.tw/news/aopl/202612290189.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "187cc9c530f63aa691ea670558b21723bd41da567ee3af2d638b111b54e2ed0a",
+      "translations": {
+        "zh-Hant": {
+          "title": "美軍空襲古巴哈瓦那　泰國深表關切籲和平談判",
+          "summary_bullets": [
+            "（中央社記者李宗憲曼谷29日專電）美國總統川普下令空襲古巴，泰國外交部今天發表宣告深表關切，重申一貫反對在國際關係中以不符合「聯合國憲章」宗旨與原則的方式使用武力，並呼籲各方防止局勢升級，以和平方式解決問題。",
+            "泰國副總理兼外交部長希哈薩（Sihasak Phuangketkeow）今天中午向媒體表示，泰國對相關局勢感到憂慮，原則上反對在國際關係中使用武力，以及任何不符合「聯合國憲章」宗旨與原則的行動。",
+            "泰國在古巴沒有設立大使館，但若有泰國公民受到影響，政府將進一步通報及查證。"
+          ],
+          "source_hash": "187cc9c530f63aa691ea670558b21723bd41da567ee3af2d638b111b54e2ed0a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "United States air strikes in Havana, Cuba",
+          "summary_bullets": [
+            "The Ministry of Foreign Affairs of Thailand issued a statement today expressing its deep concern at the air strikes against Cuba ordered by President Trump of the United States (reporter Li Zhong Guangbian Bangkok 29), reiterating its consistent rejection of the use of force in international relations in a manner inconsistent with the purposes and principles of the Charter of the United Nations, and calling on all parties to prevent the escalation of the situation and to resolve the issue peacefully.",
+            "The Deputy Prime Minister and Minister for Foreign Affairs of Thailand, Sihasak Phuangketkeow, expressed to the media today at noon his country's concerns about the situation and its rejection in principle of the use of force in international relations and any action inconsistent with the purposes and principles of the Charter of the United Nations.",
+            "Thailand does not have an embassy in Cuba, but the Government will further inform and verify if Thai citizens are affected."
+          ],
+          "source_hash": "187cc9c530f63aa691ea670558b21723bd41da567ee3af2d638b111b54e2ed0a",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.9,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 615,
+      "title": "韓國擬終結兒童海外送養　2026年將掛零70年首見",
+      "url": "https://www.cna.com.tw/news/aopl/202612290194.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:50:26Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社首爾29日綜合外電報導）韓國過去大量將兒童送往海外家庭收養，但因造假、不當拆散家庭等弊端叢生，政府決定逐步喊停。",
+        "美聯社報導，韓國保健福祉部（Ministry of Health and Welfare）收養政策組組長尹章烈（Yoon Jangyeol，音譯）表示，政府去年7月自民間機構接管收養及收養後續服務以來，便未批准任何由非親屬收養的海外收養案。",
+        "韓國政府今年僅核准1件跨國收養案，這名孩童預計前往美國依親。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290194.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓國擬終結兒童海外送養　2026年將掛零70年首見",
+          "url": "https://www.cna.com.tw/news/aopl/202612290194.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "89344d3a07700de6e0e0de556de2de6bec2957ea6a74a6f7889f0f1647f47e05",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 614,
+      "title": "哈瓦那遭襲軍事設施　古巴官員稱用於生產爐具、整修漁船",
+      "url": "https://www.cna.com.tw/news/aopl/202612290195.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:52:28Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "中國"
+      ],
+      "summary_bullets": [
+        "哈瓦那遭襲軍事設施 古巴官員稱用於生產爐具、整修漁船",
+        "（中央社哈瓦那28日綜合外電報導）古巴總統狄亞士-卡奈今年4月視察哈瓦那港北岸一處軍事工業設施時，高階官員向他展示修復完成的火車馬達、改裝後的漁船，以及生產替代燃料爐具的計畫。",
+        "美國總統川普如今表示，這座工廠也在秘密製造及測試用來攻擊美國的無人機，並以此作為下令於今天凌晨對古巴發動軍事打擊的部分理由。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290195.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "哈瓦那遭襲軍事設施　古巴官員稱用於生產爐具、整修漁船",
+          "url": "https://www.cna.com.tw/news/aopl/202612290195.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cf98a3159581bc9204f2eb022afbfc5d031af302e50c93d2d343b84160a6f077",
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 613,
+      "title": "遭美國空襲　凸顯加拿大與古巴80年特殊外交關係",
+      "url": "https://www.cna.com.tw/news/aopl/202612290200.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:03:39Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "伊朗",
+        "Carleton University"
+      ],
+      "summary_bullets": [
+        "（中央社記者程愛芬溫哥華28日專電）美國空襲古巴，令加拿大與古巴跨越80年的特殊雙邊關係再度成為焦點。",
+        "自1945年建交以來，渥太華與哈瓦那的外交連結從未中斷，一直有強大的經貿聯繫，甚至前總理杜魯道父子都對古巴有濃厚情感；然而面對加美關係正處於如履薄冰之際，加拿大這次卻對古巴問題採取了更謹慎的態度。",
+        "加拿大總理卡尼（Mark Carney）表示，渥太華對美軍行動「深表關切」，稱「聯合國憲章」第二條列明，所有會員國均須以和平方式解決國際爭端；呼籲美國與古巴立即展開具實質意義的磋商，緩和緊張局勢。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290200.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "遭美國空襲　凸顯加拿大與古巴80年特殊外交關係",
+          "url": "https://www.cna.com.tw/news/aopl/202612290200.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9c5ef664781297e0c16e8719b7f261f2d6356a86b0bf063b4d11198fb638359d",
+      "translations": {
+        "zh-Hant": {
+          "title": "遭美國空襲　凸顯加拿大與古巴80年特殊外交關係",
+          "summary_bullets": [
+            "（中央社記者程愛芬溫哥華28日專電）美國空襲古巴，令加拿大與古巴跨越80年的特殊雙邊關係再度成為焦點。",
+            "自1945年建交以來，渥太華與哈瓦那的外交連結從未中斷，一直有強大的經貿聯絡，甚至前總理杜魯道父子都對古巴有濃厚情感；然而面對加美關係正處於如履薄冰之際，加拿大這次卻對古巴問題採取了更謹慎的態度。",
+            "加拿大總理卡尼（Mark Carney）表示，渥太華對美軍行動「深表關切」，稱「聯合國憲章」第二條列明，所有會員國均須以和平方式解決國際爭端；呼籲美國與古巴立即展開具實質意義的磋商，緩和緊張局勢。"
+          ],
+          "source_hash": "9c5ef664781297e0c16e8719b7f261f2d6356a86b0bf063b4d11198fb638359d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The American air strike highlighted 80 years of special diplomatic relations between Canada and Cuba.",
+          "summary_bullets": [
+            "The air strikes by the United States against Cuba (CounterCounsel journalist Cheng Ivan Vancouver 28th) have once again brought to the fore the special bilateral relationship between Canada and Cuba over the past 80 years.",
+            "The diplomatic ties between Ottawa and Havana have never been broken since the establishment of the relationship in 1945, and there have been strong economic and trade ties, even with the strong feelings of the father and son of former Prime Minister Trudo with regard to Cuba; However, this time, Canada has taken a more cautious approach to Cuba in the face of relations between the United States and the United States at a time when they are on a thin ice sheet.",
+            "Canada's Prime Minister Mark Carney stated that Ottawa was \"regarding\" the actions of the United States military, stating that Article 2 of the Charter of the United Nations states that all Member States must settle international disputes by peaceful means; Call upon the United States and Cuba to engage immediately in meaningful consultations to ease tensions."
+          ],
+          "source_hash": "9c5ef664781297e0c16e8719b7f261f2d6356a86b0bf063b4d11198fb638359d",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 7.4,
+        "recency": 0.115
+      }
+    },
+    {
       "id": 612,
       "title": "韓薪資防衛隊盼減輕上班族負擔　擬依物價調課稅級距",
       "url": "https://www.cna.com.tw/news/aopl/202612290204.aspx",
@@ -409,6 +1329,83 @@
       }
     },
     {
+      "id": 611,
+      "title": "卡斯楚女兒長年流亡美國　喊話古巴掌權家人：認清你們已經輸了",
+      "url": "https://www.cna.com.tw/news/aopl/202612290206.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:07:52Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "卡斯楚女兒長年流亡美國 喊話古巴掌權家人：認清你們已經輸了",
+        "（中央社邁阿密28日綜合外電報導）在川普政府對古巴發動軍事打擊後，已故古巴領導人暨革命領袖卡斯楚流亡美國的女兒費南德茲表示，這帶給她古巴共產政權有望改變的「希望」，並向她仍在古巴掌權的家人喊話：「認清你們已經輸了。",
+        "美國有線電視新聞網（CNN）報導，費南德茲於1980年代末期對古巴政府感到幻滅，並開始公開批評當局，隨後於1993年逃離古巴。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290206.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "卡斯楚女兒長年流亡美國　喊話古巴掌權家人：認清你們已經輸了",
+          "url": "https://www.cna.com.tw/news/aopl/202612290206.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e508691ea822d6ba76707871cd3a53e5e2c859bd8fc8da9d87aa9663e4f0df07",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.115
+      }
+    },
+    {
       "id": 610,
       "title": "馬來西亞再改組內閣　阿末扎希不復任副首相",
       "url": "https://www.cna.com.tw/news/aopl/202612290209.aspx",
@@ -482,6 +1479,159 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 609,
+      "title": "美國大使館外數千人抗議　古巴總統狄亞士卡奈喊「絕不投降」",
+      "url": "https://www.cna.com.tw/news/aopl/202612290210.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:19:01Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "法新社報導，身穿橄欖綠軍服的狄亞士-卡奈對群眾高喊：「這裡沒有人會投降，該死的！",
+        "」這是否認川普所稱美國國務卿盧比歐（Marco Rubio）將於「今天和明天」與古巴領導人進行會談的說法。",
+        "在美國大使館外的集會上，狄亞士-卡奈也重申古巴政府正在「審慎」應對。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290210.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國大使館外數千人抗議　古巴總統狄亞士卡奈喊「絕不投降」",
+          "url": "https://www.cna.com.tw/news/aopl/202612290210.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6f5aa817602ba61a742905075571bcd50317476c8f33aa1ff7edfe11fb15e479",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 608,
+      "title": "南韓：北韓今年竊取規模約2300億元虛擬資產　創紀錄新高",
+      "url": "https://www.cna.com.tw/news/aopl/202612290222.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:57:26Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社首爾29日綜合外電報導）南韓國家情報院今天發布報告指出，北韓2026年從海外企業竊取價值達9.3兆韓元（約新台幣2300億元）的虛擬資產，創紀錄新高。",
+        "北韓持續以駭客攻擊作為獲取外匯及規避國際制裁的主要手段。",
+        "國情院表示，駭客2026年鎖定南韓政府機關、關鍵設施，以及民間製造業與國防企業，利用軟體或資安設備的漏洞，或透過供應商防護較薄弱的網路系統實施入侵。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290222.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "南韓：北韓今年竊取規模約2300億元虛擬資產　創紀錄新高",
+          "url": "https://www.cna.com.tw/news/aopl/202612290222.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "87115c1fe6c18a0cab8a0b6f62bd9363af68fd2c23115c3c00a87c3d73ab318e",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
       }
     },
     {
@@ -588,6 +1738,183 @@
         "convergence": 0.0,
         "velocity": 8.6,
         "recency": 0.157
+      }
+    },
+    {
+      "id": 606,
+      "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+      "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T06:25:22Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Climate change made most of the extreme weather events that scientists studied in 2026 more severe or more likely, according to a new report (PDF) by World Weather Attribution (WWA), but human decisions made some of the disasters worse.",
+        "The year is on course to be the warmest or second-warmest on record, according to the Copernicus Climate Change Service.",
+        "The world can no longer avoid passing 1.5 degrees Celsius (2.7 degrees Fahrenheit) of long-term warming, according to the United Nations."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Climate change linked to 19 of 24 extreme weather events in 2026: Report",
+          "url": "https://www.aljazeera.com/news/2026/12/29/climate-change-linked-to-19-of-24-extreme-weather-events-in-2026-report?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fbae39534cc2dec2e37895b09c3b7bbd20734d7a3f8e481b47adab29a9c8bffc",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 604,
+      "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+      "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T06:37:58Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "航運咽喉"
+      ],
+      "entities": [
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "A Qatari liquefied natural gas carrier has been hit by multiple “unidentified objects” while transiting the Strait of Hormuz, the Qatar Gas Transport Company reports.",
+        "The company, also known as Nakilat, said in a statement on Tuesday that none of the Bu Samra carrier’s crew members was injured during the incident on Monday.",
+        "Nakilat said it is in direct coordination with the vessel’s manager and the crew, adding that it will conduct an evaluation for “any potential pollution or environmental impact”."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+          "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ee251187455d01b923861dc1d7b69208023e0d372442a839f738e1709e13fad7",
+      "translations": {
+        "zh-Hant": {
+          "title": "卡達天然氣載體在霍爾木茲海峽被不明物體擊中",
+          "summary_bullets": [
+            "卡達天然氣運輸公司報告稱,卡達液化天然氣航空公司在霍爾木茲海峽過境時受到多個“不明物體”的撞擊。",
+            "該公司又名Nakilat,星期二在一份宣告中說,Bu Samra號航空母艦的船員在星期一事件中沒有受傷。",
+            "Nakilat說,這是與船隻的經理和船員直接協調進行的,並補充說,它將對 \" 任何潛在的汙染或環境影響 \" 進行評價。"
+          ],
+          "source_hash": "ee251187455d01b923861dc1d7b69208023e0d372442a839f738e1709e13fad7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
+          "summary_bullets": [
+            "A Qatari liquefied natural gas carrier has been hit by multiple “unidentified objects” while transiting the Strait of Hormuz, the Qatar Gas Transport Company reports.",
+            "The company, also known as Nakilat, said in a statement on Tuesday that none of the Bu Samra carrier’s crew members was injured during the incident on Monday.",
+            "Nakilat said it is in direct coordination with the vessel’s manager and the crew, adding that it will conduct an evaluation for “any potential pollution or environmental impact”."
+          ],
+          "source_hash": "ee251187455d01b923861dc1d7b69208023e0d372442a839f738e1709e13fad7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
       }
     },
     {
@@ -743,6 +2070,106 @@
       }
     },
     {
+      "id": 598,
+      "title": "Seven killed as ethnic violence flares in India’s Manipur",
+      "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:17:09Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Gunmen have killed seven people and wounded two from the minority Naga community in the northeastern Indian state of Manipur, local police said.",
+        "The Kuki-Zo Council, a tribal body, has written to India’s Chief Election Commissioner demanding the deferment of the state’s Assembly elections, which are due in early 2027.",
+        "The council argues that prevailing security conditions are not able to withstand holding a free and fair election."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Seven killed as ethnic violence flares in India’s Manipur",
+          "url": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fbdeecc3c0a7abe811976be939641953522943a69f64bc4b9ba1a10c4adcb3f0",
+      "translations": {
+        "zh-Hant": {
+          "title": "在印度曼尼普爾,七人死於種族暴力",
+          "summary_bullets": [
+            "當地警察說,槍手打死了7人,打傷了印度東北部曼尼普爾邦的Naga少數民族社群中的2人。",
+            "Kuki-Zo理事會是一個部落機構,已經致函印度的首席選舉專員,要求推遲定於2027年初舉行的邦議會選舉。",
+            "理事會認為,目前的安全狀況無法承受舉行自由和公正的選舉。"
+          ],
+          "source_hash": "fbdeecc3c0a7abe811976be939641953522943a69f64bc4b9ba1a10c4adcb3f0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Seven killed as ethnic violence flares in India’s Manipur",
+          "summary_bullets": [
+            "Gunmen have killed seven people and wounded two from the minority Naga community in the northeastern Indian state of Manipur, local police said.",
+            "The Kuki-Zo Council, a tribal body, has written to India’s Chief Election Commissioner demanding the deferment of the state’s Assembly elections, which are due in early 2027.",
+            "The council argues that prevailing security conditions are not able to withstand holding a free and fair election."
+          ],
+          "source_hash": "fbdeecc3c0a7abe811976be939641953522943a69f64bc4b9ba1a10c4adcb3f0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.115
+      }
+    },
+    {
       "id": 597,
       "title": "Special educational needs reform rollout 'patchy', minister says",
       "url": "https://www.bbc.co.uk/news/articles/cqn00l7z008zo",
@@ -895,6 +2322,163 @@
       }
     },
     {
+      "id": 592,
+      "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+      "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:13:04Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Four people, including a Ukrainian pilot, have been killed after a plane crashed while approaching an airport in south-eastern Nigeria, authorities say.",
+        "Nigeria's aviation minister said two cabin crew members and a flight engineer were killed alongside the pilot, while the co-pilot was the sole survivor.",
+        "Aviation Minister Festus Keyamo said the Embraer ERJ-145 aircraft had been cleared to land at 21:53 local time (20:53 GMT) before air traffic controllers lost contact with it."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Ukrainian pilot among four killed in plane crash near Nigerian airport",
+          "url": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2780dd043338db0272810809644bf19d2c0261eff7d69664379667f6105809ce",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 590,
+      "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T01:41:10Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Mark Warner",
+        "Mike Lee",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Democrats have argued that the Trump administration has not provided adequate justification for the US military strikes in Cuba and vowed to rein in the president with a war powers measure to block further action.",
+        "\"Congress has constitutional war powers, control over military funding, and the authority to compel testimony.",
+        "Under the US Constitution, only Congress can declare war, but the president has the power to take military action."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Democrats push war powers measure after Trump's strikes on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "06924335c62a125e1ccbe519e36e38c2ae77e2bc3e89cf90e7200642e95052fa",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.115
+      }
+    },
+    {
       "id": 588,
       "title": "Hong Kong home prices fall again, rents hit record",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm",
@@ -977,6 +2561,109 @@
       }
     },
     {
+      "id": 587,
+      "title": "StanChart restores online services after latest outage",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883239-20261229.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T05:20:22Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "Hong Kong",
+        "Singapore",
+        "Standard Chartered Bank"
+      ],
+      "summary_bullets": [
+        "Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa.",
+        "\"Protecting our clients and maintaining the resilience of our banking services remain our priorities,\" the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience.",
+        "Singapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883239-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "StanChart restores online services after latest outage",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883239-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "HK",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f110e090e8df16bb1d688794dbc218eeaf61eedbc905f2efe0289f8d1990bcea",
+      "translations": {
+        "zh-Hant": {
+          "title": "StanChart 在最近斷電後恢復線上服務",
+          "summary_bullets": [
+            "標準渣打在星期二說,由於技術困難干擾了香港、亞洲其他地區以及非洲獲得數字服務的機會,星期一晚上恢復了跨受影響市場的線上和移動銀行服務。",
+            "\"保護我們的客戶,保持我們的銀行服務的復原力仍然是我們的優先事項\",銀行在一封電子郵件宣告中表示,銀行對帶來的不便表示歉意,並感謝客戶的耐心.",
+            "新加坡的中央銀行新加坡貨幣管理局(貨幣管理局)說,標準渣打銀行(新加坡)有限公司或新加坡銀行和證券公司星期一下午通知它其數字銀行服務中斷。"
+          ],
+          "source_hash": "f110e090e8df16bb1d688794dbc218eeaf61eedbc905f2efe0289f8d1990bcea",
+          "is_machine": true
+        },
+        "en": {
+          "title": "StanChart restores online services after latest outage",
+          "summary_bullets": [
+            "Standard Chartered said on Tuesday it had restored online and mobile banking services across impacted markets on Monday night after technical difficulties disrupted access to its digital services in Hong Kong, other parts of Asia as well as Africa.",
+            "\"Protecting our clients and maintaining the resilience of our banking services remain our priorities,\" the bank said in an emailed statement, adding that it apologised for the inconvenience caused and thanked clients for their patience.",
+            "Singapore's central bank, the Monetary Authority of Singapore (MAS), said Standard Chartered Bank (Singapore) Ltd, or SCBSL, informed it on the afternoon of Monday of a disruption to its digital banking services."
+          ],
+          "source_hash": "f110e090e8df16bb1d688794dbc218eeaf61eedbc905f2efe0289f8d1990bcea",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
       "id": 585,
       "title": "韓國計劃擴闊稅階以紓緩民眾生活成本上升壓力",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883247-20261229.htm",
@@ -1049,6 +2736,617 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 584,
+      "title": "滬深股市收市上升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:40:07Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "滬深股市收市上升，但升幅有限。",
+        "網絡安全、數據安全、軟件開發等股份上升；電池、機場航運、房地產、光伏設備等股份下跌。",
+        "上證綜合指數收市報3562點，升8點，升幅0.25%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬深股市收市上升",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883254-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "af54f7e77e614cdbd18c2010ce676b46e9b801bdd0608b3cbb53ed2410567059",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 583,
+      "title": "金管局：渣打短期內再出現多個市場服務受阻　要求徹查事故原因",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:43:59Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局"
+      ],
+      "summary_bullets": [
+        "金管局表示，非常關注事件，指出事故影響廣泛，短期內因集團系統問題再出現多個市場服務受阻。",
+        "金管局正與銀行密切跟進，要求徹查事故原因，盡快提交報告，並採取有效措施加強系統穩定性。",
+        "金管局強調，已要求銀行加強與客戶溝通，確保客戶利益得到保障。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金管局：渣打短期內再出現多個市場服務受阻　要求徹查事故原因",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883255-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fc2cc26f806f7fea4e634fe6cae802d6b122b37d10150454d65fcf210c622d72",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 581,
+      "title": "數字辦推「智企理」平台　具備企業身分認證和數碼簽署等功能",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883266-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:35:35Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "數字政策辦公室宣布，正式推出「智企理」數碼企業身份平台，為本地企業提供安全、可信的數碼企業身分。",
+        "作為企業版的「智方便」，「智企理」具備企業身分認證、數碼簽署、預填表格和文件包等主要功能，便利企業使用「智企理」平台上的數字政府及公私營機構服務。",
+        "平台同時為用戶提供「AI助手」，解答查詢及提供個人化服務，亦為企業推薦與政府資助計劃和其他公共資源相關的支援服務。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883266-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "數字辦推「智企理」平台　具備企業身分認證和數碼簽署等功能",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883266-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a7f2cc9bf1143c92026f393f67d880f35f142508400a38d580a6375cb160e8bf",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 580,
+      "title": "內地4類貸款貼息政策延至明年底　擴大經辦機構範圍及支持領域",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883273-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:23:25Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "國家財政部、國家發改委、工信部、商務部、人民銀行、國家金融監管總局等多個部門發布通知，延續並優化實施財政金融協同促內需政策，具體措施包括將中小微企業、設備更新、服務業經營主體及個人消費4類貸款貼息政策，延長至明年底，到期後可視情況研究延長政策實施期限。",
+        "貼息政策的經辦機構範圍亦擴大，開展相關信貸業務的銀行都可按規定辦理貸款貼息，個人消費貸款貼息更覆蓋消費金融公司和汽車金融公司。",
+        "中央財政將向國家融資擔保基金增加注資100億元人民幣，實施「國家—省—市」三級政府融資擔保體系股權投資與業務聯動，並向省級擔保機構注資，優先支持在促進就業創業、配套風險補償、拓展業務規模、降低擔保費率等方面成效較好的政府性融資擔保、再擔保機構。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883273-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地4類貸款貼息政策延至明年底　擴大經辦機構範圍及支持領域",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883273-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7a7dad535c2f6242fe5488ef20bcbd9e3d5743f48d54ff1614506e2b284d37fc",
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.115
+      }
+    },
+    {
+      "id": 579,
+      "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+      "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T20:00:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Red Sea",
+        "Saudi Arabia"
+      ],
+      "summary_bullets": [
+        "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday as tit-for-tat strikes between the militant group and the kingdom showed little sign of abating.",
+        "Saudi Arabia remains locked in its most recent conflict with the Yemeni Houthis after launching a new full-scale military campaign against the militia in October, with the goal of eliminating the group.",
+        "The two sides, which have been in conflict to varying degrees for the last decade, had struck a truce in 2022 to ease hostilities."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+          "url": "https://www.rigzone.com/news/wire/houthi_attack_kills_2_injures_dozens_in_riyadh-28-dec-2026-185413-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c8cedf282946d8617e46ef7a18ae130e649d05ae15f895b38febce7517ff03f2",
+      "translations": {
+        "zh-Hant": {
+          "title": "Houthi 攻擊殺死2名傷者,",
+          "summary_bullets": [
+            "沙特首都利雅得遭到胡塞族襲擊, 造成兩名女性死亡,",
+            "沙烏地阿拉伯在10月對民兵發動了新的全面軍事行動,目標是消滅該團體之後,仍被鎖定在最近與葉門呼圖斯人的衝突之中。",
+            "過去十年中,雙方在不同的程度上發生衝突,於2022年停戰,以緩和敵對行動。"
+          ],
+          "source_hash": "c8cedf282946d8617e46ef7a18ae130e649d05ae15f895b38febce7517ff03f2",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Houthi Attack Kills 2, Injures Dozens in Riyadh",
+          "summary_bullets": [
+            "A Houthi attack on the Saudi capital of Riyadh killed two women and injured two dozen other people on Saturday as tit-for-tat strikes between the militant group and the kingdom showed little sign of abating.",
+            "Saudi Arabia remains locked in its most recent conflict with the Yemeni Houthis after launching a new full-scale military campaign against the militia in October, with the goal of eliminating the group.",
+            "The two sides, which have been in conflict to varying degrees for the last decade, had struck a truce in 2022 to ease hostilities."
+          ],
+          "source_hash": "c8cedf282946d8617e46ef7a18ae130e649d05ae15f895b38febce7517ff03f2",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.075
+      }
+    },
+    {
+      "id": 576,
+      "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T20:00:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "工業金屬"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too.",
+        "At the end of November, Argentina’s YPF, Italy’s Eni, and Abu Dhabi’s XRG took the final investment decision for Argentina LNG, a $51-billion integrated export project, which is expected to make Argentina a major LNG exporter by the early 2030s, boost national and local GDP, create thousands of jobs, and improve the road and community infrastructure in one of the world’s most remote regions.",
+        "This underdeveloped region in Argentina hopes the huge project will bring benefits to the community for the first time since an iron ore mine in Sierra Grande closed in 1992 after two decades of operations."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "01530cb14ca6a1a2d7ab0677e026050648e75435675d1512dc74f3465cbf7fd1",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴塔哥尼亞想要阿根廷510億LNG的股權",
+          "summary_bullets": [
+            "南美洲最南端的巴塔哥尼亞居民希望,將阿根廷巨型Vaca Muerta頁岩中的天然氣帶到國際市場的大型專案也將有利於當地的工業和基礎設施。",
+            "11月底,阿根廷的YPF、義大利的Eni和阿布扎比的XRG對阿根廷LNG作出了最後的投資決定,這是一個510億美元的綜合出口專案,預計到20世紀30年代初阿根廷將成為LNG的主要出口國,促進國家和地方GDP,創造上千個就業機會,並改善世界最偏遠地區之一的道路和社群基礎設施。",
+            "阿根廷這個欠發達地區希望這個龐大的專案將給社群帶來好處,這是自1992年Sierra Grande的一個鐵礦石礦在經過20年的作業後關閉以來第一次。"
+          ],
+          "source_hash": "01530cb14ca6a1a2d7ab0677e026050648e75435675d1512dc74f3465cbf7fd1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
+          "summary_bullets": [
+            "Residents in South America’s southernmost region, Patagonia, hope that the megaproject to bring natural gas from Argentina’s giant Vaca Muerta shale play to international markets will benefit local industry and infrastructure, too.",
+            "At the end of November, Argentina’s YPF, Italy’s Eni, and Abu Dhabi’s XRG took the final investment decision for Argentina LNG, a $51-billion integrated export project, which is expected to make Argentina a major LNG exporter by the early 2030s, boost national and local GDP, create thousands of jobs, and improve the road and community infrastructure in one of the world’s most remote regions.",
+            "This underdeveloped region in Argentina hopes the huge project will bring benefits to the community for the first time since an iron ore mine in Sierra Grande closed in 1992 after two decades of operations."
+          ],
+          "source_hash": "01530cb14ca6a1a2d7ab0677e026050648e75435675d1512dc74f3465cbf7fd1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.075
+      }
+    },
+    {
+      "id": 573,
+      "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:00:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "ExxonMobil",
+        "Ukraine",
+        "Iran",
+        "Chevron"
+      ],
+      "summary_bullets": [
+        "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the interest of international oil majors.",
+        "This and multiple prior international oil companies’ (IOC) exits from the Greek upstream market raise questions over how much of Greece’s assumed offshore gas potential could eventually translate into actual production.",
+        "Producing relatively heavy and sour 27° API crude since 1981, Prinos and its satellite fields have collectively yielded some 130 million barrels."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Is-Greece-Europes-Last-Great-Gas-Exploration-Frontier.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "UA",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c6fc3708a79a71d5e99ba21c38b8cdbfe8b0749b66042ae44f286934f7ec1693",
+      "translations": {
+        "zh-Hant": {
+          "title": "希臘是歐洲最後的大天然氣勘探邊界嗎?",
+          "summary_bullets": [
+            "正當歐洲天然氣資源開發的商業吸引力達到多年來的最高點時,該大陸最雄心勃勃的近海勘探活動之一似乎正在失去國際石油大國的興趣。",
+            "此前的國際石油公司(IOC)從希臘上游市場退出,這令人懷疑希臘假定的離岸天然氣潛力最終可轉化為實際生產。",
+            "自1981年以來,Prinos及其衛星場生產了相對重而酸的27°API原油,共生產了約1.3億桶。"
+          ],
+          "source_hash": "c6fc3708a79a71d5e99ba21c38b8cdbfe8b0749b66042ae44f286934f7ec1693",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Is Greece Europe’s Last Great Gas Exploration Frontier?",
+          "summary_bullets": [
+            "At a time when the commercial attractiveness of developing Europe’s own natural gas resources is at its highest in years, one of the continent’s most ambitious offshore exploration campaigns appears to be losing the interest of international oil majors.",
+            "This and multiple prior international oil companies’ (IOC) exits from the Greek upstream market raise questions over how much of Greece’s assumed offshore gas potential could eventually translate into actual production.",
+            "Producing relatively heavy and sour 27° API crude since 1981, Prinos and its satellite fields have collectively yielded some 130 million barrels."
+          ],
+          "source_hash": "c6fc3708a79a71d5e99ba21c38b8cdbfe8b0749b66042ae44f286934f7ec1693",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.075
       }
     },
     {
@@ -1199,6 +3497,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.242
+      }
+    },
+    {
+      "id": 570,
+      "title": "安理會29日將開會討論美國攻擊古巴　歐盟籲局勢降溫尊重國際法",
+      "url": "https://www.cna.com.tw/news/aopl/202612290017.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:07:02Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "中國",
+        "台灣"
+      ],
+      "summary_bullets": [
+        "（中央社紐約聯合國總部28日綜合外電報導）聯合國安全理事會輪值主席表示，針對美國總統川普下令攻擊古巴一事，安理會將於美東時間29日召開緊急會議。",
+        "聯合國秘書長古特瑞斯（Antonio Guterres）稱此舉違反國際法。",
+        "路透社報導，歐盟外交和安全政策高級代表卡拉斯（Kaja Kallas）在聲明中表示：「歐盟對針對古巴的軍事行動表示關切，並敦促各方保持最大克制，避免採取進一步軍事行動，並緩和緊張局勢。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290017.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "安理會29日將開會討論美國攻擊古巴　歐盟籲局勢降溫尊重國際法",
+          "url": "https://www.cna.com.tw/news/aopl/202612290017.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "65c769f5ede595ebd67ac72b573b8f799c2b980b1168a82c0c939a39e14d4012",
+      "translations": {
+        "zh-Hant": {
+          "title": "安理會29日將開會討論美國攻擊古巴　歐盟籲局勢降溫尊重國際法",
+          "summary_bullets": [
+            "（中央社紐約聯合國總部28日綜合外電報導）聯合國安全理事會輪值主席表示，針對美國總統川普下令攻擊古巴一事，安理會將於美東時間29日召開緊急會議。",
+            "聯合國秘書長古特瑞斯（Antonio Guterres）稱此舉違反國際法。",
+            "路透社報導，歐盟外交和安全政策高階代表卡拉斯（Kaja Kallas）在宣告中表示：「歐盟對針對古巴的軍事行動表示關切，並敦促各方保持最大剋制，避免採取進一步軍事行動，並緩和緊張局勢。"
+          ],
+          "source_hash": "65c769f5ede595ebd67ac72b573b8f799c2b980b1168a82c0c939a39e14d4012",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Council will meet on 29 December to discuss the United States attack on Cuba and the European Union ' s call for a cooling of the situation and respect for international law.",
+          "summary_bullets": [
+            "The Chairman-in-Office of the United Nations Security Council stated that the Council would convene an emergency meeting on 29 United States-East time in response to an attack on Cuba ordered by President Trump.",
+            "The Secretary-General of the United Nations, Antonio Guterres, claimed that this was a violation of international law.",
+            "Reuters reported that the EU High Representative for Foreign Affairs and Security Policy, Kaja Kallas, stated in his statement that “the EU is concerned about the military action against Cuba and urges all parties to exercise maximum restraint, refrain from further military action and reduce tensions."
+          ],
+          "source_hash": "65c769f5ede595ebd67ac72b573b8f799c2b980b1168a82c0c939a39e14d4012",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.075
       }
     },
     {
@@ -1382,6 +3785,110 @@
         "convergence": 0.0,
         "velocity": 16.6,
         "recency": 0.103
+      }
+    },
+    {
+      "id": 567,
+      "title": "美投資移民門檻修法後首度調升　明年起一般投資須4129萬元增幅約19%",
+      "url": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:42:11Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據",
+        "景氣就業"
+      ],
+      "entities": [
+        "台灣",
+        "美國",
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社記者張欣瑜舊金山28日專電）台灣是美國投資移民重要來源市場之一。",
+        "美國國土安全部（DHS）今天在聯邦公報正式刊登公告；明年元旦起，美國投資移民（EB-5）一般投資門檻將提高至125萬美元（約新台幣4129萬元）。",
+        "根據今天刊登的聯邦公報，一般投資移民門檻將由105萬美元提高至125萬美元，增幅約19%；投資於鄉村、高失業率地區或符合資格的基礎建設計畫，最低投資金額則由80萬美元提高至93萬7500美元，增幅約17.2%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美投資移民門檻修法後首度調升　明年起一般投資須4129萬元增幅約19%",
+          "url": "https://www.cna.com.tw/news/aopl/202612290021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "02a795ae067d59306396c5632a83e44d6a92d6bbc051c6e3cd2eb64c57727979",
+      "translations": {
+        "zh-Hant": {
+          "title": "美投資移民門檻修法後首度調升　明年起一般投資須4129萬元增幅約19%",
+          "summary_bullets": [
+            "（中央社記者張欣瑜舊金山28日專電）臺灣是美國投資移民重要來源市場之一。",
+            "美國國土安全部（DHS）今天在聯邦公報正式刊登公告；明年元旦起，美國投資移民（EB-5）一般投資門檻將提高至125萬美元（約新臺幣4129萬元）。",
+            "根據今天刊登的聯邦公報，一般投資移民門檻將由105萬美元提高至125萬美元，增幅約19%；投資於鄉村、高失業率地區或符合資格的基礎建設計畫，最低投資金額則由80萬美元提高至93萬7500美元，增幅約17.2%。"
+          ],
+          "source_hash": "02a795ae067d59306396c5632a83e44d6a92d6bbc051c6e3cd2eb64c57727979",
+          "is_machine": true
+        },
+        "en": {
+          "title": "For the first time since the U.S. investment immigration threshold law was revised, the average investment rate will have increased by about 19 per cent from $41.29 million next year.",
+          "summary_bullets": [
+            "Taiwan is one of the major sources of American investment for immigrants.",
+            "The U.S. Department of Homeland Security (DHS) officially announced today in the Federal Gazette; The general investment threshold for United States investment migrants (EB-5) will be raised to $1.25 million (approximately $4.12 million) next year on Monday.",
+            "According to the Federal Gazette published today, the general investment migration threshold will be raised from $1.05 million to $1.25 million, an increase of approximately 19 per cent; Investments in rural areas, areas with high unemployment or eligible infrastructure programmes increased from $0.8 million to $937,500, an increase of about 17.2 per cent."
+          ],
+          "source_hash": "02a795ae067d59306396c5632a83e44d6a92d6bbc051c6e3cd2eb64c57727979",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.075
       }
     },
     {
@@ -1973,6 +4480,167 @@
       }
     },
     {
+      "id": 559,
+      "title": "British couple imprisoned in Iran plead for international help",
+      "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-28T23:34:13Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "summary_bullets": [
+        "A British couple who have been held in Iran since January 2025 have called on European governments, international bodies and the media to help secure their release.",
+        "Craig and Lindsay Foreman made the appeal in a letter released by their supporters on Monday while on hunger strike inside Tehran’s Evin Prison, according to the AFP news agency.",
+        "Two other foreign detainees signed the letter: Turkish aid worker Serkan Eren and German documentary filmmaker Bastian Brusecke."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "British couple imprisoned in Iran plead for international help",
+          "url": "https://www.aljazeera.com/news/2026/12/28/british-couple-imprisoned-in-iran-plead-for-international-help?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a85fe5afc2c4aae4bf96697b1a878e220e40b19295ac5d24799391ce3d59a7a5",
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.075
+      }
+    },
+    {
+      "id": 558,
+      "title": "Morocco’s Israel ties face public opposition over Gaza war",
+      "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:11:14Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Israel",
+        "Gaza",
+        "United States",
+        "West Bank",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Rabat, Morocco – When 25-year-old student Kaoutar Rais joined a demonstration in Tetouan on December 22, she was marking six years since Morocco restored diplomatic relations with Israel.",
+        "In September 2026, Moroccan Foreign Minister Nasser Bourita met with his then-Israeli counterpart, Gideon Saar, and US Ambassador to the United Nations, Mike Waltz, in New York.",
+        "The September 2026 agreement, by contrast, points to a closer relationship that could extend into security, defence, technology and trade."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Morocco’s Israel ties face public opposition over Gaza war",
+          "url": "https://www.aljazeera.com/news/2026/12/29/moroccos-israel-ties-face-public-opposition-over-gaza-war?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2ad2cf48499f3f606eec3d134adfb8e668825d78949d5fb7cea97264a3c93c1f",
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.075
+      }
+    },
+    {
       "id": 557,
       "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
       "url": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
@@ -2288,6 +4956,204 @@
       }
     },
     {
+      "id": 552,
+      "title": "油價曾受美國襲擊古巴消息刺激升逾1%　最終收市下跌",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T21:40:26Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "能源原物料"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "- 美國襲擊古巴軍事設施後，刺激國際油價一度升逾1%，英美期油價格最終分別跌0.7%和近1.3%收市。",
+        "美國襲擊古巴軍事設施後，刺激國際油價一度升逾1%，最終收市向下。",
+        "市場亦關注霍爾木茲海峽有運油輪受到襲擊。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "油價曾受美國襲擊古巴消息刺激升逾1%　最終收市下跌",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ecdc2f65f99ee6aae97eb336ea580f0c0d72f9a582b84ea1d1ea11536d9199f8",
+      "translations": {
+        "zh-Hant": {
+          "title": "油價曾受美國襲擊古巴訊息刺激升逾1%　最終收市下跌",
+          "summary_bullets": [
+            "- 美國襲擊古巴軍事設施後，刺激國際油價一度升逾1%，英美期油價格最終分別跌0.7%和近1.3%收市。",
+            "美國襲擊古巴軍事設施後，刺激國際油價一度升逾1%，最終收市向下。",
+            "市場亦關注霍爾木茲海峽有運油輪受到襲擊。"
+          ],
+          "source_hash": "ecdc2f65f99ee6aae97eb336ea580f0c0d72f9a582b84ea1d1ea11536d9199f8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil prices were stimulated by the US attack on Cuba, rising by over 1 per cent, and eventually falling.",
+          "summary_bullets": [
+            "- Following the attack by the United States on Cuban military installations, the international oil price was stimulated by an increase of more than 1 per cent and eventually fell by 0.7 per cent and nearly 1.3 per cent, respectively, in the United States and the United States.",
+            "Following the attack by the United States on Cuban military installations, international oil prices rose by over 1 per cent and eventually came down.",
+            "The market is also concerned about the attack on tankers in the Strait of Hormuz."
+          ],
+          "source_hash": "ecdc2f65f99ee6aae97eb336ea580f0c0d72f9a582b84ea1d1ea11536d9199f8",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.075
+      }
+    },
+    {
+      "id": 550,
+      "title": "美元上升　地緣政局不穩引發避險需求",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883197-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T22:33:07Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "央行政策"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美元上升，美國空襲古巴引發避險需求。",
+        "美元指數在紐約尾市升近0.3%，報106.44。",
+        "歐元兌美元跌近0.3%，較早時報1.0666美元。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883197-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美元上升　地緣政局不穩引發避險需求",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883197-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fe9b2104bb5118f2ce9833e2bf4d0a9c87a1bc83d2ae52a3a6cdf7311b12379b",
+      "translations": {
+        "zh-Hant": {
+          "title": "美元上升　地緣政局不穩引發避險需求",
+          "summary_bullets": [
+            "美元上升，美國空襲古巴引發避險需求。",
+            "美元指數在紐約尾市升近0.3%，報106.44。",
+            "歐元兌美元跌近0.3%，較早時報1.0666美元。"
+          ],
+          "source_hash": "fe9b2104bb5118f2ce9833e2bf4d0a9c87a1bc83d2ae52a3a6cdf7311b12379b",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The dollar goes up, the geopolitics goes up, the need to avoid risk.",
+          "summary_bullets": [
+            "The United States dollar has risen, and United States air strikes against Cuba have triggered a need for protection.",
+            "The United States dollar index rose by almost 0.3 per cent in New York City, as reported in 106.44.",
+            "The euro fell by nearly 0.3 per cent against the United States dollar, with an earlier report of $1.0666."
+          ],
+          "source_hash": "fe9b2104bb5118f2ce9833e2bf4d0a9c87a1bc83d2ae52a3a6cdf7311b12379b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.075
+      }
+    },
+    {
       "id": 548,
       "title": "日韓股市初段升近1%或以上",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883205-20261229.htm",
@@ -2527,6 +5393,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.103
+      }
+    },
+    {
+      "id": 545,
+      "title": "Oil Prices Shrug Off Cuba Strikes",
+      "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T10:42:44Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Saxo Bank",
+        "Iran",
+        "Donald Trump",
+        "United States",
+        "United Nations",
+        "White House"
+      ],
+      "summary_bullets": [
+        "Oil prices have largely shrugged off news of targeted U.S. strikes on Cuba for several reasons, Ole S.",
+        "Hansen, Saxo Bank’s Head of Commodity Strategy, said in a statement posted on his X page on Monday.",
+        "The Saxo Bank Head of Commodity Strategy also highlighted that the U.S. dollar is trading higher in response to the developments in Cuba, “providing an additional headwind for commodities”."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Prices Shrug Off Cuba Strikes",
+          "url": "https://www.rigzone.com/news/oil_prices_shrug_off_cuba_strikes-28-dec-2026-185408-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fcf8696761b1ddc4fafeffffbda6698324a9a54b4131d43878f9e8cf366bb1bc",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴石油價格暴跌",
+          "summary_bullets": [
+            "Ole S. 石油價格在很大程度上壓低了美國針對古巴的襲擊的訊息,原因有幾方面。",
+            "Saxo銀行商品戰略負責人Hansen星期一在其X頁上發表的一份宣告中說:",
+            "薩克索銀行商品戰略負責人也強調,美國美元貿易額較高,以適應古巴的事態發展,“為商品提供了額外的頭風”。"
+          ],
+          "source_hash": "fcf8696761b1ddc4fafeffffbda6698324a9a54b4131d43878f9e8cf366bb1bc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Prices Shrug Off Cuba Strikes",
+          "summary_bullets": [
+            "Oil prices have largely shrugged off news of targeted U.S. strikes on Cuba for several reasons, Ole S.",
+            "Hansen, Saxo Bank’s Head of Commodity Strategy, said in a statement posted on his X page on Monday.",
+            "The Saxo Bank Head of Commodity Strategy also highlighted that the U.S. dollar is trading higher in response to the developments in Cuba, “providing an additional headwind for commodities”."
+          ],
+          "source_hash": "fcf8696761b1ddc4fafeffffbda6698324a9a54b4131d43878f9e8cf366bb1bc",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.05
       }
     },
     {
@@ -3057,6 +6028,110 @@
         "convergence": 0.0,
         "velocity": 4.6,
         "recency": 0.104
+      }
+    },
+    {
+      "id": 538,
+      "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T14:00:00Z",
+      "fetched_at": "2026-12-28T19:29:17.985408Z",
+      "updated_at": "2026-12-28T19:29:17.985408Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz",
+        "China",
+        "India"
+      ],
+      "summary_bullets": [
+        "Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told Bloomberg on Monday.",
+        "Talks between some refiners in Asia and Middle Eastern oil exporters continue, with days left until the January 2027 loadings have to begin.",
+        "What I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Asia-Bargains-for-Better-Term-Oil-Supply-Deals-for-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-28T19:29:17.985408Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "37139af0838fbc8033930d533e100bc1911d90d4e7d713d1c347ce560c59d582",
+      "translations": {
+        "zh-Hant": {
+          "title": "2027年亞洲貿易促進更好的石油供應交易",
+          "summary_bullets": [
+            "亞洲各地的煉油廠商仍在拖延2027年石油供應期與中東生產商的交易,因為有些進口商希望合同條款允許他們免予處罰,以防他們取消貨物或改變物流,參與會談的匿名商人星期一告訴布隆伯格。",
+            "亞洲一些煉油廠和中東石油出口國之間的會談仍在繼續,離2027年1月的裝貨還有幾天時間。",
+            "我所報道的Tsvetana Paraskova 是一位能源與商品記者,他為Oilproject.com貢獻了近十年,覆蓋全球能源市場,商品,......"
+          ],
+          "source_hash": "37139af0838fbc8033930d533e100bc1911d90d4e7d713d1c347ce560c59d582",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Asia Bargains for Better Term Oil Supply Deals for 2027",
+          "summary_bullets": [
+            "Refiners across Asia are still dragging their feet on the 2027 term oil supply deals with Middle Eastern producers as some importers want contract clauses freeing them from penalties in case they cancel cargoes or change logistics, anonymous traders involved in the talks told Bloomberg on Monday.",
+            "Talks between some refiners in Asia and Middle Eastern oil exporters continue, with days left until the January 2027 loadings have to begin.",
+            "What I Cover Tsvetana Paraskova is an energy and commodities journalist who has contributed to Oilprice.com for nearly a decade, covering global energy markets, commodities,…"
+          ],
+          "source_hash": "37139af0838fbc8033930d533e100bc1911d90d4e7d713d1c347ce560c59d582",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 17.1,
+        "recency": 0.05
       }
     },
     {
