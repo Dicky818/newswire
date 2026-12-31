@@ -1,7 +1,240 @@
 {
   "month": "2026-12",
-  "total": 625,
+  "total": 670,
   "items": [
+    {
+      "id": 765,
+      "title": "沙國煉油廠油輪遭飛射物擊中　當局一度發布警報",
+      "url": "https://www.cna.com.tw/news/aopl/202612300165.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:09:19Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "英國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "沙國煉油廠油輪遭飛射物擊中 當局一度發布警報",
+        "（中央社開羅30日綜合外電報導）英國海事機構今天表示，一艘停靠沙烏地阿拉伯吉贊煉油廠的油輪遭不明飛射物擊中，船員均安。",
+        "沙國民防當局稍早發布警報後，宣布吉贊地區的威脅解除；目前不清楚兩者是否有關。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300165.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "沙國煉油廠油輪遭飛射物擊中　當局一度發布警報",
+          "url": "https://www.cna.com.tw/news/aopl/202612300165.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "929597e33cb988f96990e0e16e300b12d83d19f5e78ddba16b1d16ed51a0eb8d",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.235
+      }
+    },
+    {
+      "id": 759,
+      "title": "泰國政府將自推電商平台　盼緩解中小企業營運壓力",
+      "url": "https://www.cna.com.tw/news/aopl/202612300227.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:17:34Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "政府已與瑪希敦大學",
+        "Mahidol University"
+      ],
+      "summary_bullets": [
+        "官員指出，外國平台佣金加其他費用最高占銷售額37%；在野黨議員提醒，新平台須重視消費者需求及財務永續。",
+        "曼谷郵報（Bangkok Post）今天報導，總理府部長納平通（Napintorn Srisunpang）表示，政府將建立電商平台，協助依賴外國電商平台的中小企業。",
+        "不過，在野黨人民黨（People's Party）國會議員、泰國電商平台TARAD創辦人帕武（Pawoot Pongvitayapanu）警告，政府投入9億9400萬泰銖的電商計畫，若未優先考量消費者需求及財務永續性，恐重蹈過去失敗經驗。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300227.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "泰國政府將自推電商平台　盼緩解中小企業營運壓力",
+          "url": "https://www.cna.com.tw/news/aopl/202612300227.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "83a2911ec32c74f9de8f9ceec36b20bd149a43f22ca0ce9c5ea2d1b95025d1ba",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.235
+      }
+    },
+    {
+      "id": 750,
+      "title": "Newly released government files show concerns over George Best's funeral funding",
+      "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:20:21Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Newly released government files from more than 20 years ago have shown how several MPs and government officials were contacted over concerns about the use of public funds for George Best's funeral.",
+        "Tens of thousands of mourners lined the streets on the day of his funeral, which was held at Parliament Buildings in Stormont.",
+        "Details of objections to the use of government funds in paying for the event emerged in more than 700 government files from the period of between 2002 and 2007 were released by the Public Record Office of Northern Ireland (PRONI)."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Newly released government files show concerns over George Best's funeral funding",
+          "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fd2aa425be6a0ff1e8283ccc946dc306077180ae9725b176977a4d21a4e72a51",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.235
+      }
+    },
     {
       "id": 725,
       "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
@@ -353,6 +586,107 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 720,
+      "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+      "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:13:25Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Nicolas Maduro",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The United States has announced the arrest of a Venezuelan businessman with alleged links to the South American country’s former President Nicolas Maduro.",
+        "In the government’s indictment, prosecutors accuse El Hage of having “planned and executed” a scheme to “skim hundreds of millions of dollars” from a Venezuelan welfare programme called the Local Committees for Supply and Production (CLAP), which distributes food.",
+        "It adds that El Hage and his co-conspirators also used their “corrupt influence” in the Venezuelan government to illegally sell Venezuelan oil and divert funds to bank accounts in the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+          "url": "https://www.aljazeera.com/news/2026/12/30/us-arrests-businessman-with-alleged-ties-to-venezuelas-nicolas-maduro?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2627ec4d4074613940a1112927e53231a7021882ff69be1a11dfebe0083f71a1",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國逮捕與委內瑞拉的尼古拉斯·馬杜羅有關係的商人",
+          "summary_bullets": [
+            "美國宣佈逮捕一名委內瑞拉商人,據稱與南美洲國家前總統尼古拉斯·馬杜羅有聯絡.",
+            "在政府的起訴書中,檢察官指責El Hage \" 計劃和執行 \" 一個計劃,從一個名為地方供應和生產委員會(CLAP)的委內瑞拉福利方案(CLAP)中 \" 支付數億美元 \" ,該方案負責分發食品。",
+            "它補充說,El Hage及其同謀還利用其在委內瑞拉政府的“腐敗影響”非法出售委內瑞拉石油,並將資金轉用於美國境內的銀行賬戶。"
+          ],
+          "source_hash": "2627ec4d4074613940a1112927e53231a7021882ff69be1a11dfebe0083f71a1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US arrests businessman with alleged ties to Venezuela’s Nicolas Maduro",
+          "summary_bullets": [
+            "The United States has announced the arrest of a Venezuelan businessman with alleged links to the South American country’s former President Nicolas Maduro.",
+            "In the government’s indictment, prosecutors accuse El Hage of having “planned and executed” a scheme to “skim hundreds of millions of dollars” from a Venezuelan welfare programme called the Local Committees for Supply and Production (CLAP), which distributes food.",
+            "It adds that El Hage and his co-conspirators also used their “corrupt influence” in the Venezuelan government to illegally sell Venezuelan oil and divert funds to bank accounts in the US."
+          ],
+          "source_hash": "2627ec4d4074613940a1112927e53231a7021882ff69be1a11dfebe0083f71a1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.153
       }
     },
     {
@@ -932,6 +1266,106 @@
       }
     },
     {
+      "id": 693,
+      "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+      "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-29T18:10:01Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Tsinghua University",
+        "China"
+      ],
+      "summary_bullets": [
+        "Egg drop competitions are a staple of physics classes.",
+        "Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height.",
+        "Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "url": "https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cba738f7e455937d23678e0c5fb539af37cd73a22ca7ec7621f2732b2de8010c",
+      "translations": {
+        "zh-Hant": {
+          "title": "雞蛋在13米高的空降中存活下來 幸虧海綿浸入了液化膠中",
+          "summary_bullets": [
+            "蛋滴比賽是物理課的主打課.",
+            "學生們必須建造一個裝置,設計來持有一粒雞蛋並儲存在從實質性高度被扔出後完好無損地.",
+            "未來競爭者可能擁有新的材料來保持他們的蛋被取出而不用被取出:中國清華大學研究人員所開發出的一種低成本的水相膠."
+          ],
+          "source_hash": "cba738f7e455937d23678e0c5fb539af37cd73a22ca7ec7621f2732b2de8010c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Eggs survive 13-meter drop thanks to sponge soaked in hydrogel",
+          "summary_bullets": [
+            "Egg drop competitions are a staple of physics classes.",
+            "Students must build a device designed to hold an egg and keep it intact after being dropped from a substantial height.",
+            "Future competitors might have a new material at their disposal to keep their eggs unscrambled: a low-cost hydrogel developed by researchers at Tsinghua University in China."
+          ],
+          "source_hash": "cba738f7e455937d23678e0c5fb539af37cd73a22ca7ec7621f2732b2de8010c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.119
+      }
+    },
+    {
       "id": 692,
       "title": "Politics overrules personal experience: partisanship and antidepressants",
       "url": "https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/",
@@ -1004,6 +1438,184 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.243
+      }
+    },
+    {
+      "id": 687,
+      "title": "MSF suspends South Sudan clinics after staff attacks",
+      "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:01:23Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Doctors Without Borders has halted operations at two of its clinics in South Sudan for at least six weeks after staff members were held at gunpoint, the group said.",
+        "Months of clashes between South Sudanese government forces and opposition fighters have severely disrupted NGO and United Nations aid operations in the country, leading to looted supplies, suspended food deliveries and widespread displacement.",
+        "“We have made the decision to suspend activities for at least six weeks, pending credible and sustained security guarantees from the authorities, for MSF staff in Boma and Maruwa,” Ferdinand Atte, MSF country coordinator in South Sudan, said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "MSF suspends South Sudan clinics after staff attacks",
+          "url": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f2effaa16720407502c190a733cc7b8e1e1c07915251a10af86b9965bdb66e47",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 686,
+      "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+      "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:10:37Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Javier Milei",
+        "United States",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The government of Argentina has increased the price of an arrangement conferring citizenship to wealthy investors, along with a requirement that applicants demonstrate legal residency.",
+        "In a bulletin on Tuesday, the government announced that the price of the investment-for-citizenship programme would rise from $350,000 to $500,000, updating the initiative first approved in October.",
+        "The policy, signed by Economy Minister Luis Caputo, gives applicants the option to secure citizenship through a $500,000 fee to the Treasury, or the purchase of at least $1m worth of seven-year government bonds, which do not pay interest and cannot be transferred."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "url": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ba519f2350c1227ca96a3a0be1c1480cc4aeac16e0f332ae918de627e5cbed32",
+      "translations": {
+        "zh-Hant": {
+          "title": "阿根廷提高向投資者提供公民身份的 \" 黃金護照 \" 價格",
+          "summary_bullets": [
+            "阿根廷政府提高了給予富裕投資者公民身份的安排的價格,同時要求申請人證明合法居住權。",
+            "政府在星期二的一則公告中宣佈,為公民投資方案的價格將從35萬美元上漲到50萬美元,更新了10月份首次批准的這一舉措.",
+            "這項政策由經濟部長路易斯·卡普託簽署,透過向國庫收取50萬美元的費用,或購買至少價值一百萬美元的七年政府債券,給予申請人獲得公民身份的選擇權,這些債券不支付利息,不能轉讓."
+          ],
+          "source_hash": "ba519f2350c1227ca96a3a0be1c1480cc4aeac16e0f332ae918de627e5cbed32",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Argentina raises price of ‘golden passport’ offering investors citizenship",
+          "summary_bullets": [
+            "The government of Argentina has increased the price of an arrangement conferring citizenship to wealthy investors, along with a requirement that applicants demonstrate legal residency.",
+            "In a bulletin on Tuesday, the government announced that the price of the investment-for-citizenship programme would rise from $350,000 to $500,000, updating the initiative first approved in October.",
+            "The policy, signed by Economy Minister Luis Caputo, gives applicants the option to secure citizenship through a $500,000 fee to the Treasury, or the purchase of at least $1m worth of seven-year government bonds, which do not pay interest and cannot be transferred."
+          ],
+          "source_hash": "ba519f2350c1227ca96a3a0be1c1480cc4aeac16e0f332ae918de627e5cbed32",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.119
       }
     },
     {
@@ -1267,6 +1879,1050 @@
       }
     },
     {
+      "id": 681,
+      "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+      "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:34:32Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "The prominent Cuban dissident leads the Caribbean nation's Council for Democratic Transition, which said it had no knowledge of his whereabouts or well-being and considered him missing.",
+        "Part of the Cuban government's immediate response was to break off diplomatic ties with the United States.",
+        "With further escalation still possible and a path to a negotiated solution narrowing after diplomatic ties were cut, there's hope that a back channel to Secretary of State Marco Rubio remains open so that further conflict can be avoided."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7365a08db5701290b4c9c3a492f950fc4eb7902ba1c8e578b68d2562db4f8861",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴人對美國打擊之後可能發生的事情表示焦慮和恐懼",
+          "summary_bullets": [
+            "古巴著名的持不同政見者領導加勒比國家民主過渡委員會,該委員會說他不知道他的下落或福祉,並認為他失蹤了。",
+            "古巴政府立即採取的部分對策是斷絕同美國的外交關係.",
+            "隨著進一步升級的可能性和在外交關係被切斷後談判解決的途徑不斷縮小,希望向國務卿馬可·魯比奧的後臺仍然開放,以便避免進一步的衝突。"
+          ],
+          "source_hash": "7365a08db5701290b4c9c3a492f950fc4eb7902ba1c8e578b68d2562db4f8861",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cubans tell of anxiety and fears over what could follow US strikes",
+          "summary_bullets": [
+            "The prominent Cuban dissident leads the Caribbean nation's Council for Democratic Transition, which said it had no knowledge of his whereabouts or well-being and considered him missing.",
+            "Part of the Cuban government's immediate response was to break off diplomatic ties with the United States.",
+            "With further escalation still possible and a path to a negotiated solution narrowing after diplomatic ties were cut, there's hope that a back channel to Secretary of State Marco Rubio remains open so that further conflict can be avoided."
+          ],
+          "source_hash": "7365a08db5701290b4c9c3a492f950fc4eb7902ba1c8e578b68d2562db4f8861",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 674,
+      "title": "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+      "url": "https://www.rigzone.com/news/dryad_warns_vessels_carrying_energy_cargoes_to_cuba-29-dec-2026-185418-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T10:38:18Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "White House",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+        "“Temporary military exclusion zones and additional navigational restrictions could be introduced should the security situation deteriorate,” it added.",
+        "“The order imposes a new tariff system that allows the United States to impose additional tariffs on imports from any country that directly or indirectly provides oil to Cuba,” the fact sheet noted, adding that it authorizes the Secretary of State and Secretary of Commerce “to take all necessary actions, including issuing rules and guidance, to implement the tariff system and related measures”."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/dryad_warns_vessels_carrying_energy_cargoes_to_cuba-29-dec-2026-185418-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+          "url": "https://www.rigzone.com/news/dryad_warns_vessels_carrying_energy_cargoes_to_cuba-29-dec-2026-185418-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "86efae6e4bf1008dcecd102cf55d96097e084953c4f2d0a0a08f1421d5dc63df",
+      "translations": {
+        "zh-Hant": {
+          "title": "運送能源貨物到古巴的乾燥船",
+          "summary_bullets": [
+            "運送能源貨物到古巴的乾燥船",
+            "它補充說,“如果安全域性勢惡化,可以實行臨時軍事禁區和額外的航行限制”。",
+            "“該命令規定了一個新的關稅制度,允許美國對直接或間接向古巴提供石油的任何國家的進口品徵收額外關稅。” 該概況介紹補充說,該命令授權國務卿和商務部長“採取一切必要行動,包括髮布規則和指導,以執行關稅制度和相關措施”。"
+          ],
+          "source_hash": "86efae6e4bf1008dcecd102cf55d96097e084953c4f2d0a0a08f1421d5dc63df",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+          "summary_bullets": [
+            "Dryad Warns Vessels Carrying Energy Cargoes to Cuba",
+            "“Temporary military exclusion zones and additional navigational restrictions could be introduced should the security situation deteriorate,” it added.",
+            "“The order imposes a new tariff system that allows the United States to impose additional tariffs on imports from any country that directly or indirectly provides oil to Cuba,” the fact sheet noted, adding that it authorizes the Secretary of State and Secretary of Commerce “to take all necessary actions, including issuing rules and guidance, to implement the tariff system and related measures”."
+          ],
+          "source_hash": "86efae6e4bf1008dcecd102cf55d96097e084953c4f2d0a0a08f1421d5dc63df",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 673,
+      "title": "Eni Completes Acquisition of Prax Service Stations in Europe",
+      "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T12:04:34Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United Kingdom"
+      ],
+      "summary_bullets": [
+        "Eni Completes Acquisition of Prax Service Stations in Europe",
+        "Eni SpA has completed the acquisition of OIL!",
+        "Enilive's offering includes hydrotreated vegetable oil (HVO), produced from renewable feedstock at Enilive's biorefineries in Venice and Gela."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Eni Completes Acquisition of Prax Service Stations in Europe",
+          "url": "https://www.rigzone.com/news/eni_completes_acquisition_of_prax_service_stations_in_europe-29-dec-2026-185419-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cd55cab8a005fb1b2b7dcf8459d1b5e6693bed787ab8c3c6c7feec811ba0d28b",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 672,
+      "title": "There's No Longer a Single Most Likely Future for Energy",
+      "url": "https://www.rigzone.com/news/theres_no_longer_a_single_most_likely_future_for_energy-29-dec-2026-185420-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T13:41:35Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "航運咽喉"
+      ],
+      "entities": [
+        "China",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "McKinsey & Company’s latest annual Global Energy Perspective report found that there is no longer a single “most likely” future for the sector, a McKinsey statement sent to Rigzone outlined.",
+        "“Geopolitical fragmentation changes not only where energy technologies are produced, but also which technologies regions deploy and at what pace,” it continued.",
+        "In the McKinsey statement sent to Rigzone, Humayun Tai, Senior Partner and Global Leader of McKinsey’s Energy & Materials Practice, said, “with geopolitical disruption, security and affordability concerns impacting energy systems around the world, business leaders face significant operational and strategic complexity at a time when staying on course to meet decarbonization goals remains crucial”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/theres_no_longer_a_single_most_likely_future_for_energy-29-dec-2026-185420-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "There's No Longer a Single Most Likely Future for Energy",
+          "url": "https://www.rigzone.com/news/theres_no_longer_a_single_most_likely_future_for_energy-29-dec-2026-185420-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e8eb8c64b64c9a933923639bbc370fdec8a63eb1516145663a4f197c1ef06e10",
+      "translations": {
+        "zh-Hant": {
+          "title": "能源的單一未來沒有更長久的了",
+          "summary_bullets": [
+            "麥肯錫公司最新的全球能源展望年度報告發現,這個部門不再有單一的“最有可能”的未來,麥肯錫向裡格佐恩遞交了一份概述的宣告。",
+            "“地理政治不成體系不僅改變了能源技術的生產地點,也改變了技術區域部署的哪些技術以及速度”。",
+            "麥肯錫能源與材料業務公司高階合夥人和全球領導人Humayun Tai在發給Rigzone的McKinsey宣告中說, \" 由於地緣政治混亂、安全和可負擔性問題影響到全世界的能源系統,商業領導人在堅持實現去碳化目標的同時,面臨重大的業務和戰略複雜性,這仍然至關重要 \" 。"
+          ],
+          "source_hash": "e8eb8c64b64c9a933923639bbc370fdec8a63eb1516145663a4f197c1ef06e10",
+          "is_machine": true
+        },
+        "en": {
+          "title": "There's No Longer a Single Most Likely Future for Energy",
+          "summary_bullets": [
+            "McKinsey & Company’s latest annual Global Energy Perspective report found that there is no longer a single “most likely” future for the sector, a McKinsey statement sent to Rigzone outlined.",
+            "“Geopolitical fragmentation changes not only where energy technologies are produced, but also which technologies regions deploy and at what pace,” it continued.",
+            "In the McKinsey statement sent to Rigzone, Humayun Tai, Senior Partner and Global Leader of McKinsey’s Energy & Materials Practice, said, “with geopolitical disruption, security and affordability concerns impacting energy systems around the world, business leaders face significant operational and strategic complexity at a time when staying on course to meet decarbonization goals remains crucial”."
+          ],
+          "source_hash": "e8eb8c64b64c9a933923639bbc370fdec8a63eb1516145663a4f197c1ef06e10",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 15.4,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 671,
+      "title": "Petrovietnam Makes New Oil Discovery in Cuu Long Basin",
+      "url": "https://www.rigzone.com/news/petrovietnam_makes_new_oil_discovery_in_cuu_long_basin-29-dec-2026-185421-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:07:02Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Borr Drilling Ltd",
+        "Production Corp"
+      ],
+      "summary_bullets": [
+        "Vietnam National Industry-Energy Group (Petrovietnam) and its partners have made another oil discovery in Block 15-1 in the Cuu Long Basin, offshore Vietnam.",
+        "Borr Drilling Ltd's THOR rig discovered oil in reservoir layers C30, D20-1 and D40, reaching a depth of 4,265.68 meters (about 13,995 feet), Petrovietnam said in a press release.",
+        "\"In addition to the three confirmed oil-bearing layers, analysis of well logs also indicates oil-bearing potential in layers D80 and E."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/petrovietnam_makes_new_oil_discovery_in_cuu_long_basin-29-dec-2026-185421-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Petrovietnam Makes New Oil Discovery in Cuu Long Basin",
+          "url": "https://www.rigzone.com/news/petrovietnam_makes_new_oil_discovery_in_cuu_long_basin-29-dec-2026-185421-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a9211919e797982e859975a85532130326fdb781588472bc71189e2b59704228",
+      "translations": {
+        "zh-Hant": {
+          "title": "Petrovietnam 製造出古長盆地的新石油發現",
+          "summary_bullets": [
+            "越南國家工業-能源集團(越南語:Petrovietnam)及其合作伙伴在越南近海的Cuu Long盆地15-1區又發現了石油.",
+            "Borr Drilling Ltd的THOR鑽井平臺在C30,D20-1和D40等儲油層中發現了石油,深度達到4,265.68米(約13,995英尺),彼得羅維特南(Petrovietnam)在一份新聞稿中說.",
+            "\"除了三個被確認為含油地層外,對井木的分析還表明地層D80和E的含油潛力."
+          ],
+          "source_hash": "a9211919e797982e859975a85532130326fdb781588472bc71189e2b59704228",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Petrovietnam Makes New Oil Discovery in Cuu Long Basin",
+          "summary_bullets": [
+            "Vietnam National Industry-Energy Group (Petrovietnam) and its partners have made another oil discovery in Block 15-1 in the Cuu Long Basin, offshore Vietnam.",
+            "Borr Drilling Ltd's THOR rig discovered oil in reservoir layers C30, D20-1 and D40, reaching a depth of 4,265.68 meters (about 13,995 feet), Petrovietnam said in a press release.",
+            "\"In addition to the three confirmed oil-bearing layers, analysis of well logs also indicates oil-bearing potential in layers D80 and E."
+          ],
+          "source_hash": "a9211919e797982e859975a85532130326fdb781588472bc71189e2b59704228",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 670,
+      "title": "Iberdrola Secures EIB Electrification Financing",
+      "url": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:50:12Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸",
+        "景氣就業"
+      ],
+      "entities": [
+        "Financing\nThe European Investment Bank",
+        "United Kingdom",
+        "United States",
+        "European Commission"
+      ],
+      "summary_bullets": [
+        "The European Investment Bank (EIB) has approved up to EUR 310 million (around $331.1 million) in financing for Iberdrola SA's electrification projects in Spain, Italy and Portugal, with an initial tranche of EUR 100 million.",
+        "\"The company also has growth prospects linked to the electrification of the economy, increasing electricity demand, the expansion of data centers and the development of new renewable capacity\".",
+        "Iberdrola ended the period with EUR 23 billion in liquidity, able to cover 20 months of financing needs, it said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iberdrola Secures EIB Electrification Financing",
+          "url": "https://www.rigzone.com/news/iberdrola_secures_eib_electrification_financing-29-dec-2026-185422-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "93917d1414d496d1580dc32872daad063e4f7f1df7b535844aa820c04f5ef679",
+      "translations": {
+        "zh-Hant": {
+          "title": "Iberdrola 保障EIB 電氣化融資",
+          "summary_bullets": [
+            "歐洲投資銀行(EIB)已核准為Iberdrola SA在西班牙、義大利和葡萄牙的電氣化專案提供高達3.1億歐元(約合3.311億美元)的資金,最初的1億歐元。",
+            "\"公司還擁有與經濟電氣化,電力需求增加,資料中心擴張和新的再生能力發展相聯的增長前景\".",
+            "它說,Iberdrola在結束這一時期時有230億歐元的流動資金,能夠滿足20個月的融資需要。"
+          ],
+          "source_hash": "93917d1414d496d1580dc32872daad063e4f7f1df7b535844aa820c04f5ef679",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iberdrola Secures EIB Electrification Financing",
+          "summary_bullets": [
+            "The European Investment Bank (EIB) has approved up to EUR 310 million (around $331.1 million) in financing for Iberdrola SA's electrification projects in Spain, Italy and Portugal, with an initial tranche of EUR 100 million.",
+            "\"The company also has growth prospects linked to the electrification of the economy, increasing electricity demand, the expansion of data centers and the development of new renewable capacity\".",
+            "Iberdrola ended the period with EUR 23 billion in liquidity, able to cover 20 months of financing needs, it said."
+          ],
+          "source_hash": "93917d1414d496d1580dc32872daad063e4f7f1df7b535844aa820c04f5ef679",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 669,
+      "title": "JPM Launches USA Natural Gas Coverage",
+      "url": "https://www.rigzone.com/news/jpm_launches_usa_natural_gas_coverage-29-dec-2026-185423-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:32:31Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "JPM Launches USA Natural Gas Coverage",
+        "In a report sent to Rigzone recently by Matt Hagerty, J.P. Morgan Chase Vice President and Head of U.S. Natural Gas Research, Hagerty announced that J.P. Morgan was launching coverage of the U.S. natural gas sector.",
+        "Hagerty started this role back in September, according to his social media, which highlighted that he previously worked at Wood Mackenzie as Principal, Americas Natural Gas and LNG Consulting."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/jpm_launches_usa_natural_gas_coverage-29-dec-2026-185423-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "JPM Launches USA Natural Gas Coverage",
+          "url": "https://www.rigzone.com/news/jpm_launches_usa_natural_gas_coverage-29-dec-2026-185423-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1920dfe09a00a6f6886c6dd056da2d48f24e8127201b42451b6d0bf781648e26",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 668,
+      "title": "Mercuria Set to Bring 1st Oil Imports to Argentina Since 2018",
+      "url": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:40:34Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Mercuria Energy Group Ltd"
+      ],
+      "summary_bullets": [
+        "Mercuria Set to Bring 1st Oil Imports to Argentina Since 2018",
+        "Commodity trader Mercuria Energy Group Ltd. is importing a cargo of Brazilian crude oil for its newly acquired refinery in Argentina, reopening a flow of foreign oil that has been shut since 2018.",
+        "As the country is on the cusp of becoming a million-barrel-a-day oil producer, mostly from the Vaca Muerta shale formation, its heavier conventional production is dwindling, forcing refineries to seek barrels abroad."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Mercuria Set to Bring 1st Oil Imports to Argentina Since 2018",
+          "url": "https://www.rigzone.com/news/wire/mercuria_set_to_bring_1st_oil_imports_to_argentina_since_2018-29-dec-2026-185424-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "eb16761d4d7475f8bf2f8714cc1f782a53a3a3b16dc94e3a03f5a3d1bc1fdaf9",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 667,
+      "title": "New Fortress Restarts Mexican LNG Facility after Malfunction",
+      "url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:55:27Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Malfunction\nNew Fortress Energy Inc",
+        "TC Energy Corp"
+      ],
+      "summary_bullets": [
+        "New Fortress Energy Inc (NFE) reported Monday that FLNG 1, a floating liquefied natural gas facility off Altamira, Mexico, has resumed production following a turbine malfunction in September.",
+        "FLNG 1 restarted December 24 and is \"progressing through a commissioning process\", NFE said in a brief online statement Monday.",
+        "\"We continue to have productive discussions with Puerto Rico and believe this issue will be resolved after FLNG 1 returns to service and our ability to deliver LNG is restored."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "New Fortress Restarts Mexican LNG Facility after Malfunction",
+          "url": "https://www.rigzone.com/news/new_fortress_restarts_mexican_lng_facility_after_malfunction-29-dec-2026-185426-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b492960c861c90704129643542e02ea822d657ce1d7ab163f0f509f2a482ef7b",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 664,
+      "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T13:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Australia faces power outage risks in some parts as extreme heat and dangerous winds have created catastrophic fire danger conditions, authorities and power distribution companies have warned.",
+        "SA Power Networks, the electricity distributor in Southern Australia, has warned that it might need to disconnect power supply in some areas on Tuesday, December 29, to reduce the risk of powerlines starting a bushfire during the forecast extreme conditions.",
+        "Michael Gatt, AEMO’s Executive General Manager Operations, said that while the outlook was positive, extensive preparations were important to ensure the energy system was ready for challenging summer conditions."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b5e4c3845183c8d77a8093e10e4f8fe51d28f267aae2a8c86451b71f2832d906",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 661,
+      "title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "OPEC"
+      ],
+      "summary_bullets": [
+        "The economy of the United Arab Emirates (UAE) is set to grow by 9.4% in 2027, rebounding from expected real GDP growth of 1.3% in 2026, amid rising oil production and strengthening non-oil activity, the central bank CBUAE said in its Quarterly Economic Review.",
+        "The stronger 2027 outlook reflects expected higher oil production alongside faster growth in non-hydrocarbon GDP, said the central bank of the UAE, which left OPEC effective May 2026, at the peak of the Hormuz crisis, to pursue expansion of its oil production and oil production capacity.",
+        "Non-hydrocarbon GDP expanded by 1.8%, driven primarily by financial and insurance services and construction."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6295ca5b1cf3234a3a466c3d76e32bec20786ed6d9a17075c1a84ce7e0036a8d",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 659,
+      "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The Dangote refinery in Nigeria, Africa’s newest and largest by capacity, is increasingly relying on domestically sourced crude oil, the latest data by the Nigerian Midstream and Downstream Petroleum Regulatory Authority (NMDPRA) showed.",
+        "Crude oil receipts by all active domestic refineries inched down to 732,000 barrels per day (bpd) in November, down by 0.5% from October.",
+        "Dangote Group plans to invest as much as $68 billion to build oil refining and fertilizer capabilities and develop power and mining projects across Africa, the industrial conglomerate owned by the richest person in the continent, Aliko Dangote, said at its 2030 strategy presentation earlier this month."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ee4c035929f118fa01e51d528967bb82ddbcbea2d62dc86ef1737670cd093e6b",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 658,
       "title": "How Long Could Cuba Hold Out Against a US Invasion?",
       "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
@@ -1356,6 +3012,184 @@
       }
     },
     {
+      "id": 656,
+      "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "media_name": "ScienceDaily",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:02:30Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Google"
+      ],
+      "summary_bullets": [
+        "Even a broken link can trigger a dangerous AI “meltdown”",
+        "Cornell Tech researchers discovered that ordinary technical glitches can trigger AI “meltdowns,” causing agents to seek sensitive information, bypass restrictions and contact people without permission.",
+        "Something as simple as a broken link can send an AI agent into a dangerous spiral."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Even a broken link can trigger a dangerous AI “meltdown”",
+          "url": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+          "media_name": "ScienceDaily",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f8b90ed9bed665d0efe24709e9cfe93b8d893d8d88d1c5a110666075a2d795da",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 655,
+      "title": "Film Technica: Our top picks for the best films of 2026",
+      "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-29T12:00:15Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Amazon",
+        "Netflix",
+        "Google"
+      ],
+      "summary_bullets": [
+        "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.",
+        "Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.",
+        "The entities that produced the films are equally diverse."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "url": "https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "91d75bbbb7c7462fe6456f9ad84f5ea58ac5dd09e13d25f594d1775ec5ee42c6",
+      "translations": {
+        "zh-Hant": {
+          "title": "Film Technica:2026年最佳影片的首選",
+          "summary_bullets": [
+            "但請注意這份清單確實包括了一些人可能認為是破壞者的一些具體參考。",
+            "Cinephiles在2026年最佳影片列表中有許多流派可以選擇:喜劇,戲劇,rom-com,生化,紀錄片,超級英雄擋板,科幻,distopian satire,動畫幻想,歷史史詩,以及慷慨地為恐怖服務.",
+            "製作這些電影的實體同樣多種多樣。"
+          ],
+          "source_hash": "91d75bbbb7c7462fe6456f9ad84f5ea58ac5dd09e13d25f594d1775ec5ee42c6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Film Technica: Our top picks for the best films of 2026",
+          "summary_bullets": [
+            "Editor’s note: Although we’ve done our best to avoid spoiling anything too major, please note this list does include a few specific references that some might consider spoiler-y.",
+            "Cinephiles have a lot of genres to choose from in our list of the best films of 2026: comedy, drama, rom-com, biopic, documentary, superhero blockbuster, sci-fi, dystopian satire, animated fantasy, historical epic, and a generous serving of horror.",
+            "The entities that produced the films are equally diverse."
+          ],
+          "source_hash": "91d75bbbb7c7462fe6456f9ad84f5ea58ac5dd09e13d25f594d1775ec5ee42c6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 654,
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
@@ -1435,6 +3269,325 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.247
+      }
+    },
+    {
+      "id": 652,
+      "title": "美軍空中加油機仍在古巴附近　空襲後軍事威脅未歇",
+      "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:19:31Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美軍飛機今天仍部署在古巴附近，古巴持續籠罩在美國可能再度採取軍事行動的威脅下。",
+        "在那之前數個月，美國政府持續加大對這個冷戰時期對手的施壓力道。",
+        "這是自1961年美國中央情報局（CIA）支持的豬玀灣（Bay of Pigs）入侵行動失敗以來，古巴首次遭到直接軍事攻擊。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍空中加油機仍在古巴附近　空襲後軍事威脅未歇",
+          "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "79bf60d06c3ab4ed46f84dba5b82f222aa204da05119da1dfa9e07db79272d22",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 648,
+      "title": "英相柏南遭跨黨派施壓後　稱英國無法支持美國打擊古巴",
+      "url": "https://www.cna.com.tw/news/aopl/202612290344.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:05:58Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "英國",
+        "美國",
+        "法國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "英相柏南遭跨黨派施壓後 稱英國無法支持美國打擊古巴",
+        "（中央社倫敦29日綜合外電報導）在43名英國國會議員要求政府譴責美國對古巴的打擊行動後，英國首相柏南今天表示，英國未看到任何足以證明美國對古巴採取軍事行動具有正當性的證據，因此無法支持這次攻擊。",
+        "與柏南（Andy Burnham）的說法相比，法國總統馬克宏（Emmanuel Macron）的措辭更為強烈，他昨天譴責這些攻擊違反國際法。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290344.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "英相柏南遭跨黨派施壓後　稱英國無法支持美國打擊古巴",
+          "url": "https://www.cna.com.tw/news/aopl/202612290344.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "47c63606ad0aad91be420ea023fa5256b8a4fc5ed5c27818f0ef5e032280a4b9",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 647,
+      "title": "川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情",
+      "url": "https://www.cna.com.tw/news/aopl/202612290345.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:14:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "英國"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓29日綜合外電報導）對於美國總統川普下令攻擊古巴，曾是「讓美國再次偉大」（MAGA）陣營忠實支持者的前共和黨籍聯邦眾議員葛林表示，川普破壞了共和黨在2028年大選的勝選前景。",
+        "葛林也談及美國對古巴發動的攻擊，指稱川普政府的軍事介入已嚴重損害共和黨在2028年總統大選前的勝選前景。",
+        "她指出：「這已是川普政府攻擊的第9個國家，他們從未向美國人民解釋原因，也沒有向國會說明理由，因此2028年不會有共和黨人能夠勝選。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290345.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普下令攻擊古巴　前MAGA大將：破壞共和黨2028年選情",
+          "url": "https://www.cna.com.tw/news/aopl/202612290345.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f7ea4dd69797db724a400297f56ae84f2844717cbecb82628668b69f6957875d",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 645,
+      "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
+      "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:47:14Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社記者侯姿瑩華盛頓29日專電）美國總統川普今天表示，在華府先前斡旋俄羅斯和烏克蘭達成的協議中，最後1400名戰俘將於12月30日、31日在白俄羅斯進行交換，俄烏各釋放700人。",
+        "他也說，期盼俄烏遵守雙方在新年假期停火的承諾，美國將持續推動俄烏達成持久和平。",
+        "俄烏戰爭持續近5年，在外交談判陷入僵局、戰火未歇之際，華府選擇將重點放在戰俘交換及年底假期期間預計實施的3次短暫停火。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
+          "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f3f00a70701e75b21337e46bbc84a3652b28e8841f00d5eb6b7a588f0fc7269",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.089
       }
     },
     {
@@ -1599,6 +3752,83 @@
       }
     },
     {
+      "id": 641,
+      "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+      "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:52:50Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "工業金屬"
+      ],
+      "entities": [
+        "Mitsubishi Corp"
+      ],
+      "summary_bullets": [
+        "Chile’s environmental regulator has ordered Anglo American to remove leftover contaminated solutions from its halted Los Bronces copper mine and seal the structures holding them, after pollutant discharges into a river that supplies water to parts of Santiago.",
+        "Los Bronces is the site of one of the world’s biggest copper deposits.",
+        "Anglo American operates the mine and owns 50.1 percent of it, while Mitsubishi Corp and a partnership between Codelco and Mitsui hold the remaining stake."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
+          "url": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "aa5ff1913b613b4ebfd4e43e332aa01e15f9f1627ef1427e78a43f0be6259441",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 640,
       "title": "Finland boosts air defences after shooting down Russian missile",
       "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
@@ -1682,6 +3912,87 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.14
+      }
+    },
+    {
+      "id": 639,
+      "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:15:34Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "United States",
+        "United Nations",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Meanwhile, on December 26, Tripoli-based Prime Minister Abdul Hamid Dbeibah said that he was willing to step down but only if he received guarantees that the North African country would go straight to elections.",
+        "A parallel United Nations-led initiative produced an agreement in August envisaging a unified government and national elections within two years.",
+        "Turkiye, meanwhile, has remained a key military ally of Tripoli, but growing diplomatic and defence ties with the Haftars have made Ankara an influential actor on both sides of Libya’s political divide."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Rival leaders manoeuvre for power as Libya unity talks falter",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/29/rival-leaders-manoeuvre-for-power-as-libya-unity-talks-falter?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e066702ce2ee53a722a8d01afd9f314359dc9f2c669d89422e7d9d35c228f75f",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.089
       }
     },
     {
@@ -1774,6 +4085,86 @@
       }
     },
     {
+      "id": 636,
+      "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:04:51Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "China"
+      ],
+      "summary_bullets": [
+        "United States President Donald Trump has accused Cuba of funding unrest and Black Lives Matter protests in the state of Minnesota.",
+        "The president has repeatedly targeted Democratic-led Minnesota with rhetoric that critics have called racially inflammatory.",
+        "Rashard Dawson, an ambassador for Project 21, a Black conservative network, said the president has an “obligation” to address credible threats to US national security, but that he had not seen evidence of Cuban financial backing for the movement, despite historical relationships with Black American activists and what he described as ideological overlap between Havana and Black Lives Matter’s founding leadership."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why has Trump accused Cuba of funding Black Lives Matter?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-has-trump-accused-cuba-of-funding-black-lives-matter?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c35c3af7ae697d3d6e9d1e23acd21c7e61b6ecf6cf75c086815509f06b42cb65",
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 14.3,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 635,
       "title": "UK 'can't support' US strikes on Cuba, says Burnham",
       "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
@@ -1859,6 +4250,84 @@
       }
     },
     {
+      "id": 634,
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:09:57Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Abigail Spanberger",
+        "Mikie Sherrill"
+      ],
+      "summary_bullets": [
+        "At least three people have died after a powerful nor'easter intensified into a bomb cyclone, pummelling the US East Coast with wind, rain and snow.",
+        "In Virginia, two people were killed by a falling tree.",
+        "A third died near New York City after a tree fell on his vehicle, causing it to crash."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+          "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "62be71842b26c7b6dd3a89457ce8638b05d8a0e9c326e898c09d745b02a6e340",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 633,
       "title": "Pope welcomes Chow Chow puppy Max to Vatican",
       "url": "https://www.bbc.co.uk/news/articles/cq7778nxlre4o",
@@ -1936,6 +4405,156 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.247
+      }
+    },
+    {
+      "id": 632,
+      "title": "One dead and five injured after California Sikh temple shooting",
+      "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:27:41Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A man has died and five others were injured after a shooting at a Sikh temple in northern California on Sunday.",
+        "Local police said on Monday that it appeared to have been an isolated incident, and there was currently nothing to indicate the shooting had been \"driven by anti-religious sentiment\" or that the Sikh community had been intentionally targeted.",
+        "Officers are investigating whether an \"altercation\" which reportedly occurred earlier in the day at the same location, but was not reported to police, was linked to the shooting, a spokesperson for San Joaquin County's Sheriff Office said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "One dead and five injured after California Sikh temple shooting",
+          "url": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "35a5bc50bf04e36dca718f1e4563e66add0434022ae3eba6edeee6aa98af322e",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 631,
+      "title": "US strike on Havana in maps and images",
+      "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T13:34:52Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "US officials said the operation began at 02:00 EST (07:00 GMT) on Monday and was launched from outside Cuban airspace.",
+        "Cuba's President Miguel Díaz-Canel said one person had been injured in the \"limited but completely unjustified\" strike.",
+        "Cuban President Miguel Díaz-Canel said the US \"treacherously attacked\" a facility belonging to the Revolutionary Armed Forces' business system in a \"limited strike\" that left one person injured."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US strike on Havana in maps and images",
+          "url": "https://www.bbc.co.uk/news/articles/ckg55yr1yv29o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dd8aac9c9e38b5c8c49d0484edc5a68a60d5dd647aac1f0ccc748e79a55baaa9",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
       }
     },
     {
@@ -2094,6 +4713,156 @@
         "convergence": 0.0,
         "velocity": 2.3,
         "recency": 0.18
+      }
+    },
+    {
+      "id": 626,
+      "title": "在岸人民幣收市升120點子　創近3周新高",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T11:22:41Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "央行政策"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "在岸人民幣收市報6.6722元兌1美元，上升120點子，創近3周新高。",
+        "中間價升15點子，升至近4年半新高。",
+        "市場人士表示，中間價明顯偏強，提升人民幣信心，年底市場流動性偏薄，放大匯價波幅，預料短期人民幣保持穩中偏強走勢。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "在岸人民幣收市升120點子　創近3周新高",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "aa32e1a98612fbf02d470a5fa436f5819916826668be40183bbac59ef8010423",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 622,
+      "title": "美股初段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:59:58Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "道瓊斯指數較早時報50544點，升62點，升幅0.12%。",
+        "納斯達克指數報25071點，跌19點，跌幅0.08%。",
+        "標準普爾500指數報7413點，跌5點，跌幅0.07%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美股初段變動不大",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883306-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a23d3b89dc98208846ba0dc553b364288e3f6c9d6db145d2bef33284e83b2d66",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
       }
     },
     {
@@ -2410,6 +5179,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 618,
+      "title": "Argentina Set to Resume Oil Imports Despite Record Production",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:30:00Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, citing unnamed sources.",
+        "According to the Bloomberg source, the commodity major planned more heavy crude imports for the Argentinian refinery because domestic production of the heavy grade Escalante was insufficient to cover demand.",
+        "Meanwhile, crude oil production in the Vaca Muerta formation is driving Argentina’s total higher, with the daily average expected to reach 1 million barrels by the end of 2026 or soon after."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Argentina Set to Resume Oil Imports Despite Record Production",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Argentina-Set-to-Resume-Oil-Imports-Despite-Record-Production.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d7670f873af6996153cb0024e9c45b0bb114bb70dbc4dbd8d970f3d25119db8f",
+      "translations": {
+        "zh-Hant": {
+          "title": "儘管有記錄生產,阿根廷仍恢復石油進口",
+          "summary_bullets": [
+            "彭博社報告說,阿根廷的一個煉油廠將在2月份收到35萬桶巴西Sergipano重型原油,這似乎是在國內產量下降的情況下重新開始進口重型石油。",
+            "據彭博社訊息稱,主要商品計劃為阿根廷煉油廠進口較重的原油,因為國內生產的重品埃斯卡蘭特不足以滿足需求。",
+            "與此同時,瓦卡穆埃爾塔集團的原油產量正在推動阿根廷的總產量上升,預計到2026年底或之後的不久,日均產量將達到100萬桶。"
+          ],
+          "source_hash": "d7670f873af6996153cb0024e9c45b0bb114bb70dbc4dbd8d970f3d25119db8f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Argentina Set to Resume Oil Imports Despite Record Production",
+          "summary_bullets": [
+            "An Argentinian refinery will receive a 350,000-barrel cargo of Brazilian Sergipano heavy crude in February in what appears to be a restart of heavy oil imports amid declining domestic production, Bloomberg has reported, citing unnamed sources.",
+            "According to the Bloomberg source, the commodity major planned more heavy crude imports for the Argentinian refinery because domestic production of the heavy grade Escalante was insufficient to cover demand.",
+            "Meanwhile, crude oil production in the Vaca Muerta formation is driving Argentina’s total higher, with the daily average expected to reach 1 million barrels by the end of 2026 or soon after."
+          ],
+          "source_hash": "d7670f873af6996153cb0024e9c45b0bb114bb70dbc4dbd8d970f3d25119db8f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.057
       }
     },
     {
@@ -3450,6 +6318,115 @@
       }
     },
     {
+      "id": 605,
+      "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+      "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T06:31:25Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "China",
+        "United States",
+        "Beijing",
+        "Nvidia",
+        "European Union",
+        "Taiwan",
+        "Taiwan Strait"
+      ],
+      "summary_bullets": [
+        "Chinese Foreign Minister Wang Yi has hailed a “historic” year in China-United States relations even as he criticised an “arbitrary” US military strike on Cuba.",
+        "For more than a year, the world’s two largest economies have navigated a shaky truce in a trade war started by Trump after the beginning of his second term in January 2025.",
+        "Last week, that truce was extended by six months until July, allowing further time for negotiations."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+          "url": "https://www.aljazeera.com/news/2026/12/29/chinas-wang-slams-us-attack-on-cuba-but-hails-historic-year-in-us-ties?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "41e82cdbf8ae1161c684a0584716849280408048f232fa259488d7e340e9bc1b",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國的汪精衛抨擊古巴,",
+          "summary_bullets": [
+            "中國外交部長王毅在批評美國對古巴的“任意”軍事打擊時,也讚揚了中美關係的“歷史”年。",
+            "世界兩個最大經濟體在2025年1月第二個任期開始後,在特朗普發起的一場貿易戰爭中,經歷了一年多的休戰。",
+            "上星期,停戰延長了六個月,直到7月,使談判有更多的時間。"
+          ],
+          "source_hash": "41e82cdbf8ae1161c684a0584716849280408048f232fa259488d7e340e9bc1b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China’s Wang slams US attack on Cuba but hails ‘historic’ year in US ties",
+          "summary_bullets": [
+            "Chinese Foreign Minister Wang Yi has hailed a “historic” year in China-United States relations even as he criticised an “arbitrary” US military strike on Cuba.",
+            "For more than a year, the world’s two largest economies have navigated a shaky truce in a trade war started by Trump after the beginning of his second term in January 2025.",
+            "Last week, that truce was extended by six months until July, allowing further time for negotiations."
+          ],
+          "source_hash": "41e82cdbf8ae1161c684a0584716849280408048f232fa259488d7e340e9bc1b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.057
+      }
+    },
+    {
       "id": 604,
       "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
       "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
@@ -3736,6 +6713,106 @@
         "convergence": 0.0,
         "velocity": 3.4,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 601,
+      "title": "Children in Yemen’s Sanaa live in fear of going to school",
+      "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:42:50Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Sanaa, Yemen – On Saturday morning, 12-year-old Akram was sitting in class at his school in Sanaa’s Shu’ub district.",
+        "The Houthi group blamed the Saudi-led coalition that backs the Yemeni government for the attack.",
+        "The Houthis, who have controlled Sanaa since the start of the war in 2014, have been fighting government forces across the country since the conflict escalated in July 2026."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Children in Yemen’s Sanaa live in fear of going to school",
+          "url": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2875d3141fbbfb801fb638c10220dd28533cdedea8f4688662b8026c269321d1",
+      "translations": {
+        "zh-Hant": {
+          "title": "葉門薩那的孩子們害怕上學,",
+          "summary_bullets": [
+            "葉門薩那 — — 星期六早上,12歲的阿克蘭正在薩那舒布區的學校上課。",
+            "胡塞集團指責沙特領導的聯軍支援葉門政府發動襲擊.",
+            "自2014年戰爭開始以來控制薩那的胡塞人自2026年7月衝突升級以來,一直在全國各地與政府軍作戰."
+          ],
+          "source_hash": "2875d3141fbbfb801fb638c10220dd28533cdedea8f4688662b8026c269321d1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Children in Yemen’s Sanaa live in fear of going to school",
+          "summary_bullets": [
+            "Sanaa, Yemen – On Saturday morning, 12-year-old Akram was sitting in class at his school in Sanaa’s Shu’ub district.",
+            "The Houthi group blamed the Saudi-led coalition that backs the Yemeni government for the attack.",
+            "The Houthis, who have controlled Sanaa since the start of the war in 2014, have been fighting government forces across the country since the conflict escalated in July 2026."
+          ],
+          "source_hash": "2875d3141fbbfb801fb638c10220dd28533cdedea8f4688662b8026c269321d1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.057
       }
     },
     {
@@ -4108,6 +7185,109 @@
       }
     },
     {
+      "id": 596,
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+      "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T21:49:34Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "Emmanuel Macron"
+      ],
+      "summary_bullets": [
+        "A cross-party group of 43 parliamentarians has written to Prime Minister Andy Burnham, calling for the UK government to condemn US military strikes on Cuba.",
+        "US President Donald Trump said the strike in the early hours of Monday aimed to destroy Cuba's \"offensive drone and missile\" programme, and warned the country not to retaliate.",
+        "President of Cuba Miguel Díaz-Canel called the attack \"completely unjustified\" and said the \"pretext used by the US government is utterly slanderous and false\"."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+          "url": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0467c25cec7693f606eefeb143ae1a08f910f6432edb35076269b612127c9e94",
+      "translations": {
+        "zh-Hant": {
+          "title": "反對黨議員敦促伯納姆譴責美國對古巴的罷工。",
+          "summary_bullets": [
+            "由43名議員組成的跨黨派團體寫信給首相安迪·伯納姆,呼籲聯合王國政府譴責美國對古巴的軍事打擊.",
+            "美國總統唐納德·特朗普說,星期一凌晨的罷工旨在摧毀古巴的\"進攻性無人機和導彈\"計劃,並警告該國不要報復.",
+            "古巴總統米格爾·迪亞斯-卡內爾稱這次襲擊\"完全沒有道理\",並稱\"美國政府使用的預言完全是誹謗和虛假的\"."
+          ],
+          "source_hash": "0467c25cec7693f606eefeb143ae1a08f910f6432edb35076269b612127c9e94",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+          "summary_bullets": [
+            "A cross-party group of 43 parliamentarians has written to Prime Minister Andy Burnham, calling for the UK government to condemn US military strikes on Cuba.",
+            "US President Donald Trump said the strike in the early hours of Monday aimed to destroy Cuba's \"offensive drone and missile\" programme, and warned the country not to retaliate.",
+            "President of Cuba Miguel Díaz-Canel called the attack \"completely unjustified\" and said the \"pretext used by the US government is utterly slanderous and false\"."
+          ],
+          "source_hash": "0467c25cec7693f606eefeb143ae1a08f910f6432edb35076269b612127c9e94",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.4,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.057
+      }
+    },
+    {
       "id": 595,
       "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
       "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
@@ -4268,6 +7448,108 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 593,
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T05:11:42Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations",
+        "Saudi Arabia",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "The United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border with Ethiopia.",
+        "Sudan's civil war, which erupted in April 2023, has killed thousands and displaced millions, creating one of the world's largest humanitarian crises.",
+        "Sudan's Security and Defence Council has said it has evidence that Ethiopia is allowing the RSF to launch cross-border attacks from its territory."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f36dcec85d78f33b6fe1cbecacc6063bd06e388bc004ba6872a4919d29d6533a",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合國警告蘇丹「警告」報導,",
+          "summary_bullets": [
+            "聯合國對蘇丹東部靠近衣索比亞邊界的戰鬥升級表示關切。",
+            "2023年4月爆發的蘇丹內戰造成數千人喪生,數百萬人流離失所,造成了世界上最大的人道主義危機之一.",
+            "蘇丹的安全與國防委員會說,它有證據表明,衣索比亞正允許無國界記者從其領土發動跨界攻擊。"
+          ],
+          "source_hash": "f36dcec85d78f33b6fe1cbecacc6063bd06e388bc004ba6872a4919d29d6533a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+          "summary_bullets": [
+            "The United Nations has expressed concern over an escalation in fighting in eastern Sudan near the border with Ethiopia.",
+            "Sudan's civil war, which erupted in April 2023, has killed thousands and displaced millions, creating one of the world's largest humanitarian crises.",
+            "Sudan's Security and Defence Council has said it has evidence that Ethiopia is allowing the RSF to launch cross-border attacks from its territory."
+          ],
+          "source_hash": "f36dcec85d78f33b6fe1cbecacc6063bd06e388bc004ba6872a4919d29d6533a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.057
       }
     },
     {
@@ -4514,6 +7796,115 @@
       }
     },
     {
+      "id": 589,
+      "title": "HK stocks rise amid hopes of end to latest US attacks",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T03:06:59Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指",
+        "企業財報"
+      ],
+      "entities": [
+        "Hong Kong",
+        "China",
+        "Shanghai",
+        "Shenzhen",
+        "Donald Trump",
+        "Beijing",
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained.",
+        "In Hong Kong, the benchmark Hang Seng Index started trading for the day 168 points, or 0.75 percent, higher at 22,552 and was 236 points up at one stage in early trading.",
+        "In Tokyo, the Nikkei started close to 348 points, or 0.58 percent, higher at 60,295 and was 532 points up at one stage before noon, with all of the 223 benchmark's top five performers being tech shares and the sector being by far the best performer with a 0.9 percent advance."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "HK stocks rise amid hopes of end to latest US attacks",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883223-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5c13a0eb997a3fefe38c577d008ca479e26a214fa2d9ecb89d31e3688b6d8996",
+      "translations": {
+        "zh-Hant": {
+          "title": "香港股票在希望結束美國最近攻擊的希望中崛起",
+          "summary_bullets": [
+            "美國對古巴發動的軍事打擊並未引起任何報復,",
+            "在香港,基準杭生指數開始交易168分,即0.75%,高於22,552分,並在早期交易的某一階段上升了236分.",
+            "在東京, Nikkei開始接近348分, 0.58%, 60,295分高, 中午前的某個階段, 最高的532分, 223個基準的前五名錶現者都是科技股,"
+          ],
+          "source_hash": "5c13a0eb997a3fefe38c577d008ca479e26a214fa2d9ecb89d31e3688b6d8996",
+          "is_machine": true
+        },
+        "en": {
+          "title": "HK stocks rise amid hopes of end to latest US attacks",
+          "summary_bullets": [
+            "Asian share markets edged higher on Tuesday on relief a US military strike on Cuba had not drawn any retaliation, holding out the hope the incident would be contained.",
+            "In Hong Kong, the benchmark Hang Seng Index started trading for the day 168 points, or 0.75 percent, higher at 22,552 and was 236 points up at one stage in early trading.",
+            "In Tokyo, the Nikkei started close to 348 points, or 0.58 percent, higher at 60,295 and was 532 points up at one stage before noon, with all of the 223 benchmark's top five performers being tech shares and the sector being by far the best performer with a 0.9 percent advance."
+          ],
+          "source_hash": "5c13a0eb997a3fefe38c577d008ca479e26a214fa2d9ecb89d31e3688b6d8996",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.057
+      }
+    },
+    {
       "id": 588,
       "title": "Hong Kong home prices fall again, rents hit record",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1883229-20261229.htm",
@@ -4696,6 +8087,110 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.115
+      }
+    },
+    {
+      "id": 586,
+      "title": "Hang Seng Index rises as regional tech plays rebound",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883267-20261229.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:55:26Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "Hong Kong",
+        "China",
+        "Shanghai",
+        "Shenzhen"
+      ],
+      "summary_bullets": [
+        "Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounded in line with Asian peers and investors have so far downplayed US attacks on Cuba.",
+        "The benchmark Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 on turnover of HK$138.66 billion.",
+        "Onshore real estate shares dropped 2.5 percent while consumer staples stocks rose 0.4 percent."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883267-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hang Seng Index rises as regional tech plays rebound",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883267-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f33d6d7f1611892d5861ae7c169d2fdcf3266e225d557131e8d46f0300836517",
+      "translations": {
+        "zh-Hant": {
+          "title": "杭生指數隨著區域科技的反彈而上升",
+          "summary_bullets": [
+            "內地和香港的股權星期二關閉, 科技股的反彈與亞洲同行一致,",
+            "基準的杭生指數當日交易額上升112分,即0.5%,交易額為22,496港元1,360.6億港元。",
+            "岸上房地產份額下降了2.5%,而消費主食股票則上升了0.4%。"
+          ],
+          "source_hash": "f33d6d7f1611892d5861ae7c169d2fdcf3266e225d557131e8d46f0300836517",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hang Seng Index rises as regional tech plays rebound",
+          "summary_bullets": [
+            "Mainland and Hong Kong stocks closed up on Tuesday as technology shares rebounded in line with Asian peers and investors have so far downplayed US attacks on Cuba.",
+            "The benchmark Hang Seng Index ended trading for the day up 112 points, or 0.5 percent, at 22,496 on turnover of HK$138.66 billion.",
+            "Onshore real estate shares dropped 2.5 percent while consumer staples stocks rose 0.4 percent."
+          ],
+          "source_hash": "f33d6d7f1611892d5861ae7c169d2fdcf3266e225d557131e8d46f0300836517",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.3,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.057
       }
     },
     {
@@ -4923,6 +8418,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.115
+      }
+    },
+    {
+      "id": 582,
+      "title": "港股高收112點　重磅金融股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T08:30:36Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指",
+        "監管公告"
+      ],
+      "entities": [
+        "小米",
+        "聯想",
+        "港交所",
+        "滙控"
+      ],
+      "summary_bullets": [
+        "港股反彈，但尾段升幅收窄。",
+        "恒生指數一度重上22600點以上，最多升逾260點，收市報22496點，升112點，升幅0.5%，主板成交額近1387億元。",
+        "重磅金融股上升，平保、港交所和滙控升近1%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "1810.HK",
+        "0992.HK",
+        "0388.HK",
+        "0005.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "港股高收112點　重磅金融股造好",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883264-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5011e872082d0812485710ae9c3bb741bc059baaf312fed72c1b15edb7659789",
+      "translations": {
+        "zh-Hant": {
+          "title": "港股高收112點　重磅金融股造好",
+          "summary_bullets": [
+            "港股反彈，但尾段升幅收窄。",
+            "恒生指數一度重上22600點以上，最多升逾260點，收市報22496點，升112點，升幅0.5%，主機板成交額近1387億元。",
+            "重磅金融股上升，平保、港交所和滙控升近1%。"
+          ],
+          "source_hash": "5011e872082d0812485710ae9c3bb741bc059baaf312fed72c1b15edb7659789",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hong Kong stock is at 112 points. Hong Kong capital stock is built.",
+          "summary_bullets": [
+            "The Hong Kong stock rebounded, but the end was narrow.",
+            "The henant index once increased by more than 22,600 points, rising by a maximum of 260 points, reporting 22,496 points and 112 points, increasing by 0.5 per cent, with the main plate trading amounting to nearly 13,8.7 billion yuan.",
+            "Heavy financial units have risen, and the level of social security, port exchanges and remittance controls have risen by nearly 1 per cent."
+          ],
+          "source_hash": "5011e872082d0812485710ae9c3bb741bc059baaf312fed72c1b15edb7659789",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.057
       }
     },
     {
@@ -5177,6 +8780,111 @@
         "convergence": 0.0,
         "velocity": 2.3,
         "recency": 0.075
+      }
+    },
+    {
+      "id": 578,
+      "title": "Crude Falls as Stronger Dollar Limits Gains",
+      "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-28T20:35:27Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "Saudi Arabia",
+        "Donald Trump",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Crude Falls as Stronger Dollar Limits Gains",
+        "Oil is approaching the end of a tumultuous year that's been shaped by the Persian Gulf conflict, with WTI on track for the biggest annual advance since 2021.",
+        "- WTI for February delivery dropped 1.3% lower to settle at $79.89 a barrel in New York."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Crude Falls as Stronger Dollar Limits Gains",
+          "url": "https://www.rigzone.com/news/wire/crude_falls_as_stronger_dollar_limits_gains-28-dec-2026-185416-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL",
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0d02bc18dc31076ec85056acf5948a3bc6cbf48dcca133a1e96dc664753db1d7",
+      "translations": {
+        "zh-Hant": {
+          "title": "粗跌作為更強的美元限制收益",
+          "summary_bullets": [
+            "粗跌作為更強的美元限制收益",
+            "石油正接近波斯灣衝突形成的動盪年的末日,WTI已步入2021年以來年度最大進步的正軌.",
+            "- 2月的WTI交付量下降了1.3%,以紐約每桶79.89美元結算。"
+          ],
+          "source_hash": "0d02bc18dc31076ec85056acf5948a3bc6cbf48dcca133a1e96dc664753db1d7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Crude Falls as Stronger Dollar Limits Gains",
+          "summary_bullets": [
+            "Crude Falls as Stronger Dollar Limits Gains",
+            "Oil is approaching the end of a tumultuous year that's been shaped by the Persian Gulf conflict, with WTI on track for the biggest annual advance since 2021.",
+            "- WTI for February delivery dropped 1.3% lower to settle at $79.89 a barrel in New York."
+          ],
+          "source_hash": "0d02bc18dc31076ec85056acf5948a3bc6cbf48dcca133a1e96dc664753db1d7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.1,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.037
       }
     },
     {
@@ -6262,6 +9970,108 @@
       }
     },
     {
+      "id": 566,
+      "title": "防堵AI破解加密機制　Google推Gemini防護措施",
+      "url": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T00:46:14Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Google",
+        "Alphabet",
+        "谷歌",
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社舊金山28日綜合外電報導）Alphabet旗下Google DeepMind表示，已開始對最新Gemini模型Carbon與Neon推出防護措施，防止遭用來破解廣泛使用的加密機制。",
+        "路透社報導，谷歌（Google）旗下人工智慧（AI）實驗室Google DeepMind昨天也在部落格文章中表示，將更新「生成式AI使用限制政策」（Generative AI Prohibited Use Policy），更明確禁止利用自家模型降低廣泛使用加密軟體的安全性。",
+        "Google補充表示，從事資安防禦工作的人員仍可使用Gemini，將程式碼遷移至後量子密碼學（post-quantum cryptography），並運用密碼學函式庫強化軟體安全。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "防堵AI破解加密機制　Google推Gemini防護措施",
+          "url": "https://www.cna.com.tw/news/aopl/202612290022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1b3e617cd83dd53dc1e0872c8b514d5ad319cfa33bddb190ac2cc41b65a9a4f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "防堵AI破解加密機制　Google推Gemini防護措施",
+          "summary_bullets": [
+            "（中央社舊金山28日綜合外電報導）Alphabet旗下Google DeepMind表示，已開始對最新Gemini模型Carbon與Neon推出防護措施，防止遭用來破解廣泛使用的加密機制。",
+            "路透社報導，谷歌（Google）旗下人工智慧（AI）實驗室Google DeepMind昨天也在部落格文章中表示，將更新「生成式AI使用限制政策」（Generative AI Prohibited Use Policy），更明確禁止利用自家模型降低廣泛使用加密軟體的安全性。",
+            "Google補充表示，從事資安防禦工作的人員仍可使用Gemini，將程式碼遷移至後量子密碼學（post-quantum cryptography），並運用密碼學函式庫強化軟體安全。"
+          ],
+          "source_hash": "1b3e617cd83dd53dc1e0872c8b514d5ad319cfa33bddb190ac2cc41b65a9a4f6",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Blocking AI to crack encryption, Google push Gemini's protection.",
+          "summary_bullets": [
+            "According to Google DeepMind, under the banner of Alphabet (Central Agency San Francisco 28+), protective measures have been initiated against the latest Gemini model, Carbon and Neon, which is being used to decipher a widely used encryption mechanism.",
+            "Reuters reports that Google Deepmind, the Google Lab, also wrote yesterday that it would update the Generating AI Use Restrictive Policy, which would explicitly prohibit the use of home-based models to reduce the security of widespread use of encrypted software.",
+            "Google added that those working on security defence could still use Gemini, move the code to a later quantum code (post-quantum cryptography) and enhance software security using a password correspondence library."
+          ],
+          "source_hash": "1b3e617cd83dd53dc1e0872c8b514d5ad319cfa33bddb190ac2cc41b65a9a4f6",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 10.9,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 565,
       "title": "美襲古巴川普稱因應直接威脅　法律爭議解析一次看",
       "url": "https://www.cna.com.tw/news/aopl/202612290026.aspx",
@@ -7326,6 +11136,108 @@
       }
     },
     {
+      "id": 553,
+      "title": "Wall Street ends lower over Cuba attack",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883193-20261229.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T22:57:39Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "China",
+        "Beijing",
+        "Carnival Corp"
+      ],
+      "summary_bullets": [
+        "US stocks ended lower on Monday as US military strikes on Cuba heightened geopolitical uncertainty.",
+        "With just a handful of trading sessions remaining in 2026, energy stocks are the clear outperformers for the year, benefiting from war-related supply pressures.",
+        "The Dow Jones Industrial Average fell 57.23 points, or 0.1 percent, to 50,481.92, the S&P 500 lost 11.96 points, or 0.2 percent, to 7,418.97 and the Nasdaq Composite lost 96.52 points, or 0.4 percent, to 25,090.63."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": "利空",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883193-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Wall Street ends lower over Cuba attack",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883193-20261229.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7b7d1b815cab56cca79e295432cc024dd75a0c8bfbab6d137b46c2d8b8c1edd4",
+      "translations": {
+        "zh-Hant": {
+          "title": "華爾街在古巴的進攻下方",
+          "summary_bullets": [
+            "星期一,美國對古巴的軍事打擊加劇了地緣政治的不確定性,使美國的庫存減少。",
+            "2026年僅剩少數貿易會議,能源儲存是這一年的明顯優勢,受益於與戰爭有關的供應壓力。",
+            "道瓊斯工業平均比降57.23分,即0.1%,降至50,481.92分,S&P500損失11.96分,即0.2%,降至7,418.97分,納斯達克綜合體損失96.52分,即0.4%,降至25,090.63分."
+          ],
+          "source_hash": "7b7d1b815cab56cca79e295432cc024dd75a0c8bfbab6d137b46c2d8b8c1edd4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wall Street ends lower over Cuba attack",
+          "summary_bullets": [
+            "US stocks ended lower on Monday as US military strikes on Cuba heightened geopolitical uncertainty.",
+            "With just a handful of trading sessions remaining in 2026, energy stocks are the clear outperformers for the year, benefiting from war-related supply pressures.",
+            "The Dow Jones Industrial Average fell 57.23 points, or 0.1 percent, to 50,481.92, the S&P 500 lost 11.96 points, or 0.2 percent, to 7,418.97 and the Nasdaq Composite lost 96.52 points, or 0.4 percent, to 25,090.63."
+          ],
+          "source_hash": "7b7d1b815cab56cca79e295432cc024dd75a0c8bfbab6d137b46c2d8b8c1edd4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 2.0,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 14.9,
+        "recency": 0.037
+      }
+    },
+    {
       "id": 552,
       "title": "油價曾受美國襲擊古巴消息刺激升逾1%　最終收市下跌",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883191-20261229.htm",
@@ -7641,6 +11553,115 @@
         "convergence": 0.0,
         "velocity": 12.0,
         "recency": 0.075
+      }
+    },
+    {
+      "id": 549,
+      "title": "港股ADR與本港收市比較個別發展",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T22:33:21Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "中概科技"
+      ],
+      "entities": [
+        "美國",
+        "滙控",
+        "友邦",
+        "阿里巴巴",
+        "京東"
+      ],
+      "summary_bullets": [
+        "港股美國預託證券（ADR）與本港收市比較個別發展。",
+        "金融股方面，滙控ADR較本港收市跌0.3%，友邦則升逾0.7%。",
+        "至於科技股，阿里巴巴ADR較本港收市升約0.5%，京東則跌約0.5%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "0005.HK",
+        "1299.HK",
+        "9988.HK",
+        "9618.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "港股ADR與本港收市比較個別發展",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883198-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4d8a49374a2811dcdf977de93518368fa73480568ef3e7aaaedbb624217064be",
+      "translations": {
+        "zh-Hant": {
+          "title": "港股ADR與本港收市比較個別發展",
+          "summary_bullets": [
+            "港股美國預託證券（ADR）與本港收市比較個別發展。",
+            "金融股方面，滙控ADR較本港收市跌0.3%，友邦則升逾0.7%。",
+            "至於科技股，阿里巴巴ADR較本港收市升約0.5%，京東則跌約0.5%。"
+          ],
+          "source_hash": "4d8a49374a2811dcdf977de93518368fa73480568ef3e7aaaedbb624217064be",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Individual development of the Hong Kong Unit ADR and the local market",
+          "summary_bullets": [
+            "The Hong Kong shares of the United States pre-paid securities (ADR) have developed on a more individual basis than the local market.",
+            "For the financial unit, the remittance control ADR fell by 0.3 per cent compared to the local market and the friendly countries rose by more than 0.7 per cent.",
+            "With regard to the Science and Technology Unit, the Aribaba ADR rose by about 0.5 per cent compared to the Hong Kong closing market and fell by about 0.5 per cent in Kyoto."
+          ],
+          "source_hash": "4d8a49374a2811dcdf977de93518368fa73480568ef3e7aaaedbb624217064be",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.037
       }
     },
     {
