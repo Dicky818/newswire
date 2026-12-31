@@ -1,7 +1,861 @@
 {
   "month": "2026-12",
-  "total": 599,
+  "total": 625,
   "items": [
+    {
+      "id": 725,
+      "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T23:44:52Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "Iran",
+        "Nicolas Maduro",
+        "Joe Biden",
+        "Johns Hopkins University"
+      ],
+      "summary_bullets": [
+        "Shortly after the United States launched strikes on Cuba, Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth stood on either side of President Donald Trump as he presented his rationale for the attack on live television.",
+        "On the other, the secretary is a standing member of the president’s National Security Council where “decisions of war and peace are most often – or at least should be – decided”.",
+        "The US Congress, meanwhile, has the constitutional power to declare war and authorise military spending."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/what-roles-did-marco-rubio-and-pete-hegseth-play-in-us-strikes-on-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "add6acf08c9213eb3da04836a07c3925a071d9fd96113e60473cddf7f1e3337b",
+      "translations": {
+        "zh-Hant": {
+          "title": "馬可·魯比奧和皮特·赫格塞斯在美國對古巴的打擊中扮演了什麼角色?",
+          "summary_bullets": [
+            "美國對古巴發動打擊後不久,國務卿馬可·魯比奧和國防部長皮特·赫格塞特站在唐納德·特朗普總統的兩邊,因為他在電視直播中提出了襲擊的理由.",
+            "另一方面,秘書是總統國家安全委員會的常務成員,該委員會的 \" 戰爭與和平的決定往往是 -- -- 至少應該是 -- -- 決定。",
+            "與此同時,美國國會擁有宣戰和授權軍費的憲法權力。"
+          ],
+          "source_hash": "add6acf08c9213eb3da04836a07c3925a071d9fd96113e60473cddf7f1e3337b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "What roles did Marco Rubio and Pete Hegseth play in US strikes on Cuba?",
+          "summary_bullets": [
+            "Shortly after the United States launched strikes on Cuba, Secretary of State Marco Rubio and Secretary of Defense Pete Hegseth stood on either side of President Donald Trump as he presented his rationale for the attack on live television.",
+            "On the other, the secretary is a standing member of the president’s National Security Council where “decisions of war and peace are most often – or at least should be – decided”.",
+            "The US Congress, meanwhile, has the constitutional power to declare war and authorise military spending."
+          ],
+          "source_hash": "add6acf08c9213eb3da04836a07c3925a071d9fd96113e60473cddf7f1e3337b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 724,
+      "title": "Manchester City draw at Everton to stumble in Premier League title race",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T23:52:07Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Manchester City blew the chance to pressure Arsenal in the Premier League title race after a 0-0 draw at struggling Everton, while third-placed Brighton were also held 1-1 by Tottenham.",
+        "Leeds were the big winners on Tuesday as a 5-0 thrashing of Hull sent them into the top four.",
+        "Everton are now winless in eight league games – a run that has plunged the Toffees towards the relegation battle."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Manchester City draw at Everton to stumble in Premier League title race",
+          "url": "https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "43aa01b000cdaa533de3ba41a8373a67c9322f05d699eccae606a1ddfa917027",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 723,
+      "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+      "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:01:08Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Geidam, Nigeria – The arrival of Mahamid Arab families from Niger has divided residents of communities along northeastern Nigeria’s border.",
+        "Some are calling for tighter security, and others are warning that restrictions on cross-border movement threaten trade, family relationships and livelihoods.",
+        "Nigeria’s government announced on Monday that selected crossings with Niger would be closed after security briefings over the arrival of the Mahamid Arabs."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Mahamid Arabs fleeing Niger raise tensions along Nigeria border",
+          "url": "https://www.aljazeera.com/news/2026/12/30/mahamid-arabs-fleeing-niger-raise-tensions-along-nigeria-border?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ee899c93fbca674923d4ecdf0f2195c2e6c46499919844ac9b7e3a805fce13e0",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 721,
+      "title": "Muslims in German town to lose prayer space after AfD resolution",
+      "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:56:56Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Germany"
+      ],
+      "summary_bullets": [
+        "Muslims living in a small town northwest of Germany’s capital are set to lose their prayer space in January following a council resolution pushed by the far-right Alternative for Germany (AfD) party.",
+        "Municipal authorities in Velten, a town in the Oberhavel district of Brandenburg, 24km (15 miles) northwest of Berlin, declined to renew the lease for a community centre used by around 40 Muslims for prayers and other activities, German media have reported.",
+        "The dispute comes weeks after the AfD became the first far-right party to lead a German state since World War II, after its candidate Ulrich Siegmund was elected premier of Saxony-Anhalt."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Muslims in German town to lose prayer space after AfD resolution",
+          "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "707c4e1c76a60a56bb9bcd83e96484ee9dcb82d11d2957a72c1043b59724c0a4",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 719,
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:19:40Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Bola Tinubu"
+      ],
+      "summary_bullets": [
+        "Atiku Abubakar, Nigeria’s main opposition presidential candidate, has pledged to restore fuel subsidies if elected in January.",
+        "The African Democratic Congress (ADC) candidate first made the promise on December 8 at the launch of his manifesto and repeated it on Tuesday while campaigning in Kano, a northern city and key opposition stronghold.",
+        "The January 16 election is set to be a tight three-way contest between Abubakar, President Bola Tinubu and Peter Obi of the Nigeria Democratic Congress."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+          "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5e7d01de10f760c6bc8315522cbf2fc5c39362b8f7e49b831b407e5600dd72e4",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 718,
+      "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+      "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:30:36Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突",
+        "航運咽喉"
+      ],
+      "entities": [
+        "Red Sea",
+        "Saudi Arabia",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Yemen’s Houthis have claimed four attacks on energy facilities and an airport in Saudi Arabia, while warning that all Saudi ports along the Red Sea should be evacuated immediately.",
+        "Late on Tuesday, Houthi military spokesperson Yahya Saree said in a statement that the group carried out four operations in western and southwestern Saudi Arabia in retaliation for what he described as the Saudi-led coalition’s air attacks on Houthi-controlled oil facilities in Yemen.",
+        "Shortly after the attacks were claimed, the Houthi-run Humanitarian Operations Coordination Centre issued a notice calling for “the immediate evacuation of all Saudi ports on the Red Sea”, warning that they would become a “theatre of military operations”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Yemen’s Houthis claim attacks on Saudi energy sites, warn Red Sea ports",
+          "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "75114d7482b0bb3b93f4d5ec6b003667b0b52dda01309a6f0d2d20604295b746",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 716,
+      "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+      "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:47:02Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Philomena Lee, the Irish adoption rights campaigner who inspired the Oscar-nominated film Philomena, has died aged 93.",
+        "A law named in her honour came into effect in the UK in October, ensuring that women would not lose social welfare entitlements if they had received a payment from the Irish government's mother-and-baby homes redress scheme.",
+        "\"Not only with Philomena's Law, which was passed recently by Parliament, but also on the countless other Irish mothers whose babies were taken from them without their consent,\" he added."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Adoption rights campaigner Philomena Lee dies aged 93",
+          "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0e127eeff0ef31631ec649e18c1bfd88055d16f8c84bad72d8a38ed57c9fabce",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 714,
+      "title": "India's biggest corporate feuds that went public in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:40:10Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "India",
+        "Indian Institute",
+        "Reserve Bank",
+        "Sundaram Clayton Ltd",
+        "Saudi Arabia"
+      ],
+      "summary_bullets": [
+        "India's biggest corporate houses have built their businesses and reputations over decades, often keeping their most difficult disagreements behind closed doors.",
+        "\"The problem happens when the conflict is relationship-oriented,\" he told the BBC.",
+        "And a conflict at the top, when the stakes are so high, can have an impact on other stakeholders such as employees, customers and partners."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "India's biggest corporate feuds that went public in 2026",
+          "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "SA",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "91595247f1807081e08cb4d3cf23570d17562a55d128409094c3bd09c90f8798",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 712,
+      "title": "Cuba airspace restrictions eased for US airlines",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883330-20261230.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:57:23Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "European Union",
+        "Carnival Corp",
+        "Goldman Sachs"
+      ],
+      "summary_bullets": [
+        "In the wake of Monday's early-morning attacks, the FAA and the European Union Aviation Safety Agency (Easa) had asked airlines under their oversight not to fly in the Havana region.",
+        "The FAA said flights would remain prohibited in part of the Havana flight information region until 2 pm ET on Wednesday, according to a Notice to Airmen.",
+        "The Trump administration has allowed only relatively small shipments of fuel to reach the island's private sector in a program aimed at undercutting the Cuban government."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883330-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cuba airspace restrictions eased for US airlines",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883330-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8ac3f98c55ffd2e1801f8af3af737b70234a92bafb8f09adf299d00679f3797f",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
+    {
+      "id": 707,
+      "title": "韓國11月工業生產出乎市場預期按月跌0.2%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T00:17:15Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "韓國統計廳數據顯示，11月經季節調整後，韓國工業生產按月下跌0.2%，市場原先預期上升2.8%。",
+        "數據按年升8.6%，升幅低過預期的11%。",
+        "期內，服務業產出按月升1%。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓國11月工業生產出乎市場預期按月跌0.2%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883337-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d4a140bb42d3a265fdc9bb09b883a8e524a8ca405bf94fb53f15fb2e929c2916",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.241
+      }
+    },
     {
       "id": 699,
       "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
@@ -306,6 +1160,202 @@
       }
     },
     {
+      "id": 683,
+      "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:44:57Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Ronald Reagan",
+        "Florida International University"
+      ],
+      "summary_bullets": [
+        "Speaking in the Vedado district on December 24, he said the country had reached high levels of defence readiness this year, in line with a decades-old military doctrine known as the War of the Whole People, or Guerra de Todo el Pueblo in Spanish.",
+        "Meanwhile, US President Donald Trump warned that Washington was “not finished”, adding that “phase one is not the end”, raising the prospect of further military action against the Caribbean island.",
+        "The National Assembly has the authority to declare war on the recommendation of the president, although the Council of State can exercise that power if parliament is in recess and cannot be convened in time."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/could-havana-invoke-cubas-war-of-the-whole-people-doctrine?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "daf1f60b82db7892fffd052ecf9ae6506f0a2ae720de4d6d9136860e66b309f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "哈瓦那能否援引古巴的 \" 全體人民戰爭 \" 理論?",
+          "summary_bullets": [
+            "他於12月24日在維達多區發表講話,表示該國今年已經達到高水平的防禦準備狀態,這符合一個被稱作\"全民戰爭\"(\"War of the Wall People\")或\"西班牙語的Guerra de Todo el Pueblo\"(\"Guerra de Todo el Pueblo\")的長達數十年之久的軍事學說.",
+            "與此同時,美國總統唐納德·特朗普警告說,華盛頓“尚未完成”,並補充說“第一階段不是結束”,這提高了對加勒比島採取進一步軍事行動的前景。",
+            "國民議會有權根據總統的建議宣戰,但如果議會休會,不能及時召開會議,則國務委員會可以行使這一權力。"
+          ],
+          "source_hash": "daf1f60b82db7892fffd052ecf9ae6506f0a2ae720de4d6d9136860e66b309f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?",
+          "summary_bullets": [
+            "Speaking in the Vedado district on December 24, he said the country had reached high levels of defence readiness this year, in line with a decades-old military doctrine known as the War of the Whole People, or Guerra de Todo el Pueblo in Spanish.",
+            "Meanwhile, US President Donald Trump warned that Washington was “not finished”, adding that “phase one is not the end”, raising the prospect of further military action against the Caribbean island.",
+            "The National Assembly has the authority to declare war on the recommendation of the president, although the Council of State can exercise that power if parliament is in recess and cannot be convened in time."
+          ],
+          "source_hash": "daf1f60b82db7892fffd052ecf9ae6506f0a2ae720de4d6d9136860e66b309f6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.188
+      }
+    },
+    {
+      "id": 658,
+      "title": "How Long Could Cuba Hold Out Against a US Invasion?",
+      "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:00:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Ukraine",
+        "Russia",
+        "International Republican Institute"
+      ],
+      "summary_bullets": [
+        "Much like the buildup to US military operations in Venezuela, which essentially ended Nicolás Maduro's illegitimate presidency overnight, there has been a parade of doomsday predictions made by pro-Cuba elements in the event that regime change is attempted within the communist country.",
+        "What's usually missing from the dire predictions against US overreach is any analysis of the actual military capabilities of the Cuban government.",
+        "Similar warnings were trumpeted just before operations in Venezuela, and they proved to be poorly conceived, though the outcome there was the removal of a leader rather than full regime change: Maduro's former vice president, Delcy Rodriguez, still runs the country with no timetable for elections."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How Long Could Cuba Hold Out Against a US Invasion?",
+          "url": "https://oilprice.com/Geopolitics/North-America/How-Long-Could-Cuba-Hold-Out-Against-a-US-Invasion.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "71bad3de6fd81b292e5c54dfe6403f681afb7f5b60ed116549f14ae825cda3d1",
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.14
+      }
+    },
+    {
       "id": 654,
       "title": "A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.",
       "url": "https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/",
@@ -546,6 +1596,266 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.247
+      }
+    },
+    {
+      "id": 640,
+      "title": "Finland boosts air defences after shooting down Russian missile",
+      "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:53:32Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "NATO",
+        "Ukraine",
+        "Russia",
+        "Vladimir Putin"
+      ],
+      "summary_bullets": [
+        "Finland has announced plans to upgrade its air defences after a Russian cruise missile crossed into its airspace last week.",
+        "Although Russian drones have sporadically crossed into NATO airspace during the war in Ukraine, the incident marked the first confirmed interception of a Russian cruise missile over a European NATO member.",
+        "Following Russia’s full-scale invasion of Ukraine, Finland, which shares a 1,340km (830-mile) border with Russia, ended decades of its Cold War-era neutrality by joining NATO in 2023."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Finland boosts air defences after shooting down Russian missile",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "598fb41c1943cb32e522f9547fc86e8024c2b5d8d6cc7f19bcac0e2ccba9d0bf",
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.14
+      }
+    },
+    {
+      "id": 637,
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:47:17Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "James Monroe",
+        "White House",
+        "Israel",
+        "Iran",
+        "Australian National University"
+      ],
+      "summary_bullets": [
+        "Protests have sprung up around the world calling out what many demonstrators say is US “imperialism”.",
+        "The doctrine is named after former US President James Monroe, who first articulated the US’s stance as a regional watchdog in an annual message to Congress in 1823.",
+        "Since he took office, Trump’s government has toppled Venezuela’s government, abducted its president and struck alleged drug cartels at sea."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+          "url": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4b2ae61f7dd23d41589478216d5b6b8151c99920c11a7bdd9ed8de22ec7b276c",
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.14
+      }
+    },
+    {
+      "id": 635,
+      "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+      "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:51:58Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Prime Minister Andy Burnham says the UK has not \"seen evidence to justify US action in Cuba and can't support it\", after a US strike on a base in Havana on Monday.",
+        "In a social media post, Burnham said the government was \"focusing on de-escalation and diplomacy\" and was \"in touch with the US and partners\".",
+        "US President Donald Trump said he had aimed to destroy Cuba's \"offensive drone and missile\" programme with Monday's attack, and warned the country not to retaliate."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UK 'can't support' US strikes on Cuba, says Burnham",
+          "url": "https://www.bbc.co.uk/news/articles/cjp33ynd3zd0o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4a24080c6442d24a294f27e305be5081e007a1c88bae23c6b035ff87dc1e8957",
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.14
       }
     },
     {
@@ -885,6 +2195,327 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.115
+      }
+    },
+    {
+      "id": 620,
+      "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T06:30:00Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait.",
+        "At the time of writing, Brent crude was trading at $91.21 per barrel, and West Texas Intermediate was trading at $80.88 per barrel, with both set to end the year with sizable, double-digit gains.",
+        "At least nine vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential large supply disruptions."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Fresh-Tanker-Attacks-Rock-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "68bd425a772678befe59375a86bdd12e7cfd03eba44dec1aabdaf77f8860f376",
+      "translations": {
+        "zh-Hant": {
+          "title": "油價上升,如新油輪襲擊般,將霍爾木茲海峽搖動起來。",
+          "summary_bullets": [
+            "在霍木茲海峽發生兩起新的油輪襲擊事件,以及有報道稱伊朗海軍一架無人駕駛飛機因涉嫌在海峽埋設地雷而被美軍摧毀後,原油價格今日上漲.",
+            "在編寫本報告時,布倫特原油以每桶91.21美元交易,西德克薩斯州中級公司以每桶80.88美元交易,這兩家公司都預定在年底以可觀的兩位數收益進行交易.",
+            "自12月24日以來,在波斯灣、霍爾穆茲海峽和阿曼灣,至少有9艘船只受到攻擊,因為伊朗繼續瞄準來自中東的石油運輸,使市場對潛在的大規模供應中斷保持警覺。"
+          ],
+          "source_hash": "68bd425a772678befe59375a86bdd12e7cfd03eba44dec1aabdaf77f8860f376",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz",
+          "summary_bullets": [
+            "Crude oil prices moved higher today after two new attacks on tankers in the Strait of Hormuz and a report of an Iranian naval drone that was destroyed by U.S. forces on suspicion of attempting to lay mines in the strait.",
+            "At the time of writing, Brent crude was trading at $91.21 per barrel, and West Texas Intermediate was trading at $80.88 per barrel, with both set to end the year with sizable, double-digit gains.",
+            "At least nine vessels have come under attack in the Persian Gulf, the Strait of Hormuz, and the Gulf of Oman since December 24, as Iran continues to target oil shipments from the Middle East, keeping the market on alert about potential large supply disruptions."
+          ],
+          "source_hash": "68bd425a772678befe59375a86bdd12e7cfd03eba44dec1aabdaf77f8860f376",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 619,
+      "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:30:00Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "India"
+      ],
+      "summary_bullets": [
+        "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, the Peninsula reported.",
+        "The report noted that Iranian claims of mine strikes on tankers remained unconfirmed.",
+        "All in all, four LNG carriers owned by the Qatar Gas Transport Company have become the targets of attacks in the Persian Gulf since the start of the month."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Another-Qatari-LNG-Carrier-Hit-in-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7d954d6d74a459fc0957e259e75fcaa3bcffa1bc101c86b2b612411e45542cfb",
+      "translations": {
+        "zh-Hant": {
+          "title": "另一艘卡達LNG運輸船在霍爾木茲海峽遇襲",
+          "summary_bullets": [
+            "一家卡達LNG航空母艦已成為荷爾穆茲海峽最近遭受損害的船隻,媒體報道布桑拉號被多個不明物體擊中,卡達天然氣運輸公司,半島報道.",
+            "報告指出,伊朗關於油輪遭到地雷襲擊的說法仍未得到證實。",
+            "卡達天然氣運輸公司擁有的四艘LNG航空母艦自本月初起就成為波斯灣襲擊的目標."
+          ],
+          "source_hash": "7d954d6d74a459fc0957e259e75fcaa3bcffa1bc101c86b2b612411e45542cfb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Another Qatari LNG Carrier Hit in the Strait of Hormuz",
+          "summary_bullets": [
+            "A Qatari LNG carrier has become the latest vessel to suffer damage in the Strait of Hormuz, with media reporting that the Bu Samra was hit by multiple unidentified objects, as confirmed by Qatar Gas Transport Company, the Peninsula reported.",
+            "The report noted that Iranian claims of mine strikes on tankers remained unconfirmed.",
+            "All in all, four LNG carriers owned by the Qatar Gas Transport Company have become the targets of attacks in the Persian Gulf since the start of the month."
+          ],
+          "source_hash": "7d954d6d74a459fc0957e259e75fcaa3bcffa1bc101c86b2b612411e45542cfb",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
+      }
+    },
+    {
+      "id": 617,
+      "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:45:00Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "White House",
+        "United States"
+      ],
+      "summary_bullets": [
+        "Experts are questioning the Trump Administration’s rationale behind Monday’s strikes on Cuba, while Democrats vow to restrict the war powers of the American President when they take control of Congress next week.",
+        "Cuba’s proximity to the Gulf Coast placed major oil and gas refineries and critical merchant shipping routes under threat, from New Orleans through the Panama Canal and into the Atlantic,” the White House said after President Trump ordered the U.S. military to carry out a precision strike against “Cuba’s offensive drone and missile program.”",
+        "The House can and will take action to stop the reckless and costly military adventurism,” Jeffries said, pledging to advance next week, as Democrats take majority control of both the House and Senate, a war powers resolution to prohibit President Trump from engaging in further hostilities against Cuba."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Experts-Question-Trumps-Claim-That-Cuba-Threatened-US-Oil-Refineries.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0f5bb02827f540e6d7a5136b983aa4cba2ff105f8031c614063703a245a8ccf0",
+      "translations": {
+        "zh-Hant": {
+          "title": "專家質疑特朗普聲稱古巴威脅美國.煉油廠",
+          "summary_bullets": [
+            "專家質疑特朗普政府星期一對古巴罷工背後的理由,而民主黨人則發誓在下週控制國會時限制美國總統的戰爭權力.",
+            "白宮在特朗普總統命令美國軍方對“古巴的進攻性無人機和導彈計劃”進行精確打擊後,",
+            "Jeffries說, 隨著民主黨佔據眾議院和參議院的多數控制權, 一項禁止川普總統對古巴進一步敵對的戰爭權力決議,"
+          ],
+          "source_hash": "0f5bb02827f540e6d7a5136b983aa4cba2ff105f8031c614063703a245a8ccf0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Experts Question Trump’s Claim That Cuba Threatened U.S. Oil Refineries",
+          "summary_bullets": [
+            "Experts are questioning the Trump Administration’s rationale behind Monday’s strikes on Cuba, while Democrats vow to restrict the war powers of the American President when they take control of Congress next week.",
+            "Cuba’s proximity to the Gulf Coast placed major oil and gas refineries and critical merchant shipping routes under threat, from New Orleans through the Panama Canal and into the Atlantic,” the White House said after President Trump ordered the U.S. military to carry out a precision strike against “Cuba’s offensive drone and missile program.”",
+            "The House can and will take action to stop the reckless and costly military adventurism,” Jeffries said, pledging to advance next week, as Democrats take majority control of both the House and Senate, a war powers resolution to prohibit President Trump from engaging in further hostilities against Cuba."
+          ],
+          "source_hash": "0f5bb02827f540e6d7a5136b983aa4cba2ff105f8031c614063703a245a8ccf0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.089
       }
     },
     {
@@ -1995,6 +3626,119 @@
       }
     },
     {
+      "id": 602,
+      "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+      "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T07:39:20Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "European Union",
+        "European Commission",
+        "West Bank",
+        "Gaza",
+        "Israel",
+        "United States",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "The European Union seems to think so – the European Commission agreed on December 23 to a roadmap to reset relations after a tumultuous period under Eisenkot’s predecessor, Benjamin Netanyahu.",
+        "As part of the roadmap, the Israeli government has agreed to tackle “extremist violence” and prosecute violent crime in the occupied West Bank.",
+        "Defence Minister Avigdor Lieberman declared on December 17 that about 30 outposts in Areas A and B would be dismantled."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+          "url": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c2fed386820d91e822fbd4d2c331ad7faac8d7105dca1c4ac5ca0f4b2ce70161",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴勒斯坦週刊:以色列非法前哨被夷為平地,",
+          "summary_bullets": [
+            "歐盟似乎如此認為 — — 歐盟委員會於12月23日同意了在埃森科特的前身內塔尼亞胡統治下動盪時期後重新確定關係的路線圖。",
+            "作為路線圖的一部分,以色列政府同意處理“極端主義暴力”,並起訴被佔領的西岸的暴力犯罪。",
+            "國防部長阿維格多·利伯曼於12月17日宣佈,將在A區和B區拆除大約30個前哨。"
+          ],
+          "source_hash": "c2fed386820d91e822fbd4d2c331ad7faac8d7105dca1c4ac5ca0f4b2ce70161",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Palestine Weekly: Illegal Israeli outposts razed, rebuilt under new gov’t",
+          "summary_bullets": [
+            "The European Union seems to think so – the European Commission agreed on December 23 to a roadmap to reset relations after a tumultuous period under Eisenkot’s predecessor, Benjamin Netanyahu.",
+            "As part of the roadmap, the Israeli government has agreed to tackle “extremist violence” and prosecute violent crime in the occupied West Bank.",
+            "Defence Minister Avigdor Lieberman declared on December 17 that about 30 outposts in Areas A and B would be dismantled."
+          ],
+          "source_hash": "c2fed386820d91e822fbd4d2c331ad7faac8d7105dca1c4ac5ca0f4b2ce70161",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 600,
       "title": "Malaysia’s Anwar rules out Zahid return as deputy PM, offers new role",
       "url": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
@@ -2067,6 +3811,123 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 599,
+      "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+      "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T09:08:44Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump",
+        "Iran",
+        "White House",
+        "Israel",
+        "Gaza",
+        "Russia",
+        "Ukraine",
+        "France"
+      ],
+      "summary_bullets": [
+        "Hours after the United States military conducted strikes on Cuba, football superstar Cristiano Ronaldo made a public plea for world peace, urging leaders across the globe to “stop the wars”.",
+        "US President Donald Trump on Monday announced that his country’s military had carried out a “precision strike” on military facilities in Cuba’s capital, Havana, targeting what he described as Cuba’s offensive drone and missile programme.",
+        "While Ronaldo did not refer to a specific war, his comments come amid ongoing geopolitical tensions across the world – Israel’s genocidal war on Gaza has led to the death of 75,000 Palestinians, while Russia’s war in Ukraine is in its fifth year."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+          "url": "https://www.aljazeera.com/sports/2026/12/29/cristiano-ronaldo-plea-world-peace-stop-the-wars-united-states-cuba-trump?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8ce2c5c8678cce6ce0d0fe9a5f2d8ef7048d8977f1b294199a18bb5dbfd79877",
+      "translations": {
+        "zh-Hant": {
+          "title": "克里斯蒂亞諾·羅納爾多呼籲世界和平:‘停止戰爭'",
+          "summary_bullets": [
+            "美國軍方對古巴發動攻擊數小時後,足球超級明星克里斯蒂亞諾·羅納爾多公開呼籲世界和平,敦促全球領導人“停止戰爭”。",
+            "美國總統唐納德·特朗普星期一宣佈,他的國家軍方對古巴首都哈瓦那的軍事設施進行了\"精確打擊\",目標是他所稱的古巴的進攻性無人機和導彈計劃.",
+            "羅納爾多沒有提及一場具體的戰爭,但他的評論卻來自世界各地持續的地緣政治緊張局勢 — — 以色列對加沙的種族滅絕戰爭導致75,000名巴勒斯坦人死亡,而俄羅斯在烏克蘭的戰爭已進入第五個年頭。"
+          ],
+          "source_hash": "8ce2c5c8678cce6ce0d0fe9a5f2d8ef7048d8977f1b294199a18bb5dbfd79877",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+          "summary_bullets": [
+            "Hours after the United States military conducted strikes on Cuba, football superstar Cristiano Ronaldo made a public plea for world peace, urging leaders across the globe to “stop the wars”.",
+            "US President Donald Trump on Monday announced that his country’s military had carried out a “precision strike” on military facilities in Cuba’s capital, Havana, targeting what he described as Cuba’s offensive drone and missile programme.",
+            "While Ronaldo did not refer to a specific war, his comments come amid ongoing geopolitical tensions across the world – Israel’s genocidal war on Gaza has led to the death of 75,000 Palestinians, while Russia’s war in Ukraine is in its fifth year."
+          ],
+          "source_hash": "8ce2c5c8678cce6ce0d0fe9a5f2d8ef7048d8977f1b294199a18bb5dbfd79877",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
       }
     },
     {
@@ -2247,6 +4108,94 @@
       }
     },
     {
+      "id": 595,
+      "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+      "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T05:48:49Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Oxford University",
+        "European Commission",
+        "France",
+        "China",
+        "United Kingdom"
+      ],
+      "summary_bullets": [
+        "The number of migrants coming to the UK in small boats fell by nearly 40% in 2026, to its lowest level in five years.",
+        "Dr Mihnea Cuibus, a senior researcher at Oxford University's Migration Observatory, said government policies in the UK, the EU and developments across the world have all played an important role, though they are \"impossible to disentangle\".",
+        "There were 29% fewer arriving in the first 10 months of 2026, compared with the same period in 2025, according to Frontex, the EU border agency, which tracks \"irregular migration\", outside normal rules."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Small boat arrivals fell in 2026 - what might be behind the drop?",
+          "url": "https://www.bbc.co.uk/news/articles/c64gg5nzdd15o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "909a29213c90e0ccfb1c1ea45af8f954557bd663ee6d7d5670fe5099344a71af",
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.089
+      }
+    },
+    {
       "id": 594,
       "title": "How a tragic crash bonded an outback cop and an Italian dog named Grinch McFly",
       "url": "https://www.bbc.co.uk/news/articles/c81dvdnxgwelo",
@@ -2394,6 +4343,92 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.115
+      }
+    },
+    {
+      "id": 591,
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-28T20:03:17Z",
+      "fetched_at": "2026-12-29T09:57:45.860286Z",
+      "updated_at": "2026-12-29T09:57:45.860286Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Vladimir Putin",
+        "Alexander Stubb",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Russia's President Vladimir Putin has acknowledged Moscow's \"responsibility\" for a cruise missile that entered Finnish airspace last week.",
+        "Finland's allies had previously condemned the violation, with Nato Secretary General Mark Rutte saying it was \"yet another dangerous incident\" caused by Russia's full-scale invasion of Ukraine.",
+        "Poland has previously claimed that Russian cruise missiles have violated its airspace, including in November when Defence Minister Wladyslaw Kosiniak-Kamysz said a Kh-101 missile hit a rural area in southeastern Poland about 50km (31 miles) from the Ukrainian border."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Putin admits Russian cruise missile entered Finnish airspace",
+          "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T09:57:45.860286Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4933295ed63aa9c5996d053117e61c815237f4914c035566b28fd0e6ba634d17",
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.089
       }
     },
     {
@@ -3145,6 +5180,114 @@
       }
     },
     {
+      "id": 577,
+      "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T19:30:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "貴金屬"
+      ],
+      "entities": [
+        "China",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers.",
+        "Exports of industrial supplies, a category that includes oil, gold and other materials, fell 5.4% from October.",
+        "It counts dollars, so a lower oil price reduces the value of the same number of barrels, and the U.S. benchmark, WTI, averaged $89.38 in November, down from $102.07 in October."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/US-Goods-Trade-Deficit-Hits-Record-as-Gulf-Coast-Crude-Exports-Slump.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "10de67573b12579113c0c06e15dcc570d4d8ea1bdb35d6ea06a925c6d8927d3b",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國.貨物貿易赤字記錄為海灣海岸粗糙出口",
+          "summary_bullets": [
+            "美國貨物貿易逆差在11月創歷史新高,達1 627億美元,同月來自海灣海岸的原油出口下滑,因為高油輪價格將亞洲買家趕走。",
+            "工業用品的出口,包括石油、黃金和其他材料的出口,比10月份下降了5.4%。",
+            "它計算美元,因此較低的油價會降低同樣數量的桶的價值,美國的基準WTI在11月平均為89.38美元,低於10月的102.07美元."
+          ],
+          "source_hash": "10de67573b12579113c0c06e15dcc570d4d8ea1bdb35d6ea06a925c6d8927d3b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "U.S. Goods Trade Deficit Hits Record as Gulf Coast Crude Exports Slump",
+          "summary_bullets": [
+            "The U.S. goods trade deficit hit an all-time high of $162.7 billion in November, the same month crude exports from the Gulf Coast slumped as high tanker rates drove away Asian buyers.",
+            "Exports of industrial supplies, a category that includes oil, gold and other materials, fell 5.4% from October.",
+            "It counts dollars, so a lower oil price reduces the value of the same number of barrels, and the U.S. benchmark, WTI, averaged $89.38 in November, down from $102.07 in October."
+          ],
+          "source_hash": "10de67573b12579113c0c06e15dcc570d4d8ea1bdb35d6ea06a925c6d8927d3b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 576,
       "title": "Patagonia Wants a Share of Argentina’s $51 Billion LNG Boom",
       "url": "https://oilprice.com/Energy/Natural-Gas/Patagonia-Wants-a-Share-of-Argentinas-51-Billion-LNG-Boom.html",
@@ -3243,6 +5386,233 @@
         "convergence": 0.0,
         "velocity": 1.1,
         "recency": 0.075
+      }
+    },
+    {
+      "id": 575,
+      "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T22:00:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Russia",
+        "European Union",
+        "France",
+        "Ukraine",
+        "United States",
+        "Germany"
+      ],
+      "summary_bullets": [
+        "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday.",
+        "Advocates for more sanctions have dismissed the boomerang effect of these sanctions as Russian propaganda, but the figures speak for themselves: last year, the EU was the biggest collective buyer of Russian LNG, spending some $11.2 billion on the commodity.",
+        "It was Bloomberg again that pointed out the drawbacks of the sanction policy of Brussels earlier this month, noting that this winter has been a challenge for the European Union energy-wise, with colder weather prompting deeper draws from natural gas inventories, depleting the bloc’s gas stocks faster than in previous years—right when its second-largest LNG supplier was about to be banned from supplying, in the middle of winter, no less."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2c86cce37a20d2757a3536dfed26d71eeca8bab6f1eea8fc610d21104cca8a2d",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲的LNG禁令在五年低潮時就已經到來",
+          "summary_bullets": [
+            "最後兩批液化天然氣從Novatek的Yamal LNG設施運出,正在前往歐盟途中,這是俄羅斯LNG在禁令於星期五生效前最後一次向歐盟運送。",
+            "更多制裁的倡導者們否認了這些制裁的繁榮效應,認為是俄羅斯的宣傳,但這些數字本身就說明了這一點:去年,歐盟是俄羅斯LNG最大的集體買主,在商品上花費了約112億美元.",
+            "彭博社再次指出本月早些時候布魯塞爾制裁政策的弊端,指出今年冬天對歐盟能源來說是一個挑戰,因為較冷的天氣促使更深地吸收天然氣庫存,使該集團的天然氣庫存耗盡的速度比前幾年快,而當時其第二大液化天然氣供應商即將在冬季中旬被禁止供應。"
+          ],
+          "source_hash": "2c86cce37a20d2757a3536dfed26d71eeca8bab6f1eea8fc610d21104cca8a2d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+          "summary_bullets": [
+            "The last two cargoes of liquefied natural gas from Novatek’s Yamal LNG facility have left Russia and are en route to the European Union in what would be the last deliveries of Russian LNG to the bloc before a ban enters into effect on Friday.",
+            "Advocates for more sanctions have dismissed the boomerang effect of these sanctions as Russian propaganda, but the figures speak for themselves: last year, the EU was the biggest collective buyer of Russian LNG, spending some $11.2 billion on the commodity.",
+            "It was Bloomberg again that pointed out the drawbacks of the sanction policy of Brussels earlier this month, noting that this winter has been a challenge for the European Union energy-wise, with colder weather prompting deeper draws from natural gas inventories, depleting the bloc’s gas stocks faster than in previous years—right when its second-largest LNG supplier was about to be banned from supplying, in the middle of winter, no less."
+          ],
+          "source_hash": "2c86cce37a20d2757a3536dfed26d71eeca8bab6f1eea8fc610d21104cca8a2d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 574,
+      "title": "Why Iraq Won't Leave OPEC in 2027",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-28T23:00:00Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "OPEC",
+        "Saudi Arabia",
+        "Iran",
+        "ExxonMobil",
+        "Chevron",
+        "Strait of Hormuz",
+        "United States",
+        "Federal Reserve",
+        "Federal Reserve Bank"
+      ],
+      "summary_bullets": [
+        "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied.",
+        "On November 29, OPEC+ endorsed the consultants' review even though Baghdad had rejected its finding, held production targets steady for the first quarter, gave countries disputing their numbers until the end of March to argue, and pushed the decision on the rest of 2027 to June 6, or earlier if the market allows.",
+        "Saudi Energy Minister Prince Abdulaziz bin Salman said on December 15 that OPEC+ won't set quotas until the security problems disrupting crude exports are resolved."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why Iraq Won't Leave OPEC in 2027",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Why-Iraq-Wont-Leave-OPEC-in-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8b0a856e03df1b94acda8ad95762308d25c445be846a052797e0ed29eba35930",
+      "translations": {
+        "zh-Hant": {
+          "title": "為什麼伊拉克不會在2027年離開歐佩克?",
+          "summary_bullets": [
+            "伊拉克在要求增加配額時遭到沙烏地阿拉伯的拒絕,11月的歐佩克+會議沒有增加配額,一天後據報伊拉克正在考慮退出,伊拉克石油部否認了這一點。",
+            "11月29日,歐佩克+認可了顧問審查,儘管巴格達拒絕了審查結論,第一季度生產目標保持穩定,讓有爭議的國家爭論到3月底,並將2027年其餘時間的決定推到6月6日,或者在市場允許的情況下更早。",
+            "沙特能源大臣阿卜杜勒-阿齊茲·本·薩勒曼親王在12月15日表示,歐佩克+不會設定配額,除非破壞原油出口的安全問題得到解決."
+          ],
+          "source_hash": "8b0a856e03df1b94acda8ad95762308d25c445be846a052797e0ed29eba35930",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Why Iraq Won't Leave OPEC in 2027",
+          "summary_bullets": [
+            "Iraq was turned down by Saudi Arabia when it asked for a bigger quota, came out of November's OPEC+ meeting without one, and was reported a day later to be considering a walkout, which its own oil ministry denied.",
+            "On November 29, OPEC+ endorsed the consultants' review even though Baghdad had rejected its finding, held production targets steady for the first quarter, gave countries disputing their numbers until the end of March to argue, and pushed the decision on the rest of 2027 to June 6, or earlier if the market allows.",
+            "Saudi Energy Minister Prince Abdulaziz bin Salman said on December 15 that OPEC+ won't set quotas until the security problems disrupting crude exports are resolved."
+          ],
+          "source_hash": "8b0a856e03df1b94acda8ad95762308d25c445be846a052797e0ed29eba35930",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.058
       }
     },
     {
@@ -5052,6 +7422,126 @@
         "convergence": 0.0,
         "velocity": 12.0,
         "recency": 0.075
+      }
+    },
+    {
+      "id": 551,
+      "title": "道指低收57點　納指跌近0.4%　地緣政局不穩",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-28T22:32:25Z",
+      "fetched_at": "2026-12-29T02:34:13.454609Z",
+      "updated_at": "2026-12-29T02:34:13.454609Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "美國",
+        "Tesla",
+        "Alphabet",
+        "Meta",
+        "微軟",
+        "美光",
+        "英特爾",
+        "Nvidia"
+      ],
+      "summary_bullets": [
+        "美股3大指數收市下跌，美國對古巴發動軍事打擊，加劇地緣政治局勢不確定。",
+        "道瓊斯指數反覆向下，初段最多跌230點，其後一度輕微倒升，收市報50481點，跌57點，跌幅0.1%。",
+        "納斯達克指數報25090點，跌96點，跌幅近0.4%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "TSLA",
+        "GOOGL",
+        "META",
+        "MSFT",
+        "MU",
+        "INTC",
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "道指低收57點　納指跌近0.4%　地緣政局不穩",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883196-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T02:34:13.454609Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T10:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T17:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3831ac5c98a3d3777f412ddb91765b45ff4f595c87e8f6f260b450d9021a6960",
+      "translations": {
+        "zh-Hant": {
+          "title": "道指低收57點　納指跌近0.4%　地緣政局不穩",
+          "summary_bullets": [
+            "美股3大指數收市下跌，美國對古巴發動軍事打擊，加劇地緣政治局勢不確定。",
+            "道瓊斯指數反覆向下，初段最多跌230點，其後一度輕微倒升，收市報50481點，跌57點，跌幅0.1%。",
+            "納斯達克指數報25090點，跌96點，跌幅近0.4%。"
+          ],
+          "source_hash": "3831ac5c98a3d3777f412ddb91765b45ff4f595c87e8f6f260b450d9021a6960",
+          "is_machine": false
+        },
+        "en": {
+          "title": "It's a low 57, a low of 0.4 percent, and it's unstable.",
+          "summary_bullets": [
+            "The fall in the three major indices of the United States share and the military strikes launched by the United States against Cuba have exacerbated the geopolitical uncertainty.",
+            "The Dow Jones index went down again and again, with a peak drop of 230 points in the beginning of the period, followed by a slight drop, with the market reporting 50481 points, down 57 points, or 0.1 per cent.",
+            "The NASDAQ index reported 25,090 points, down 96 points, or nearly 0.4 per cent."
+          ],
+          "source_hash": "3831ac5c98a3d3777f412ddb91765b45ff4f595c87e8f6f260b450d9021a6960",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.058
       }
     },
     {
