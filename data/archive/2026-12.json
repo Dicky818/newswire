@@ -1,7 +1,238 @@
 {
   "month": "2026-12",
-  "total": 670,
+  "total": 697,
   "items": [
+    {
+      "id": 787,
+      "title": "Deportation review hearing for mum of Nowak killer",
+      "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T12:45:14Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "The mother of Henry Nowak's killer will have a hearing to review the Home Office's decision to deport her next month.",
+        "Kaur was detained under immigration powers after having been freed from her prison sentence under the government's early release scheme on 8 December.",
+        "Government guidance, external states that where a person has an in-country right of appeal, they will have 14 days from when they are sent the notice of decision to appeal and they cannot be removed while the appeal is pending."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Deportation review hearing for mum of Nowak killer",
+          "url": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7e28fa58aa01aea74c5607dee73d1a12693d800fe65ee8975b448b2a98d6173d",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.236
+      }
+    },
+    {
+      "id": 784,
+      "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+      "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:04:41Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Snap Inc",
+        "Meta",
+        "Google"
+      ],
+      "summary_bullets": [
+        "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m, external to settle allegations its platform was deliberately designed to be addictive to young users.",
+        "The firm expects to pay $350m initially, with the figure potentially rising to $500m if additional states join.",
+        "Payments will be spread over eight years."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d1cb408f95bb1cac8ddf411d1d56430b4c28fd3f7c33f6a3c0a4b008fc5cfe43",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.236
+      }
+    },
+    {
+      "id": 783,
+      "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+      "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:35:16Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A Catholic bishop has told the BBC that the bodies of 34 people have been found beheaded after being abducted by gunmen from three churches at a remote village in northern Mozambique.",
+        "The Mozambican government has condemned the violence and \"religious persecution\" following several deadly attacks.",
+        "Mozambique's defence ministry on Wednesday denounced the violence but gave no details of how many people had been killed."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Bishop says more than 30 Christians beheaded in Mozambique",
+          "url": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "babad139fc7f5b8b1ca41c94b2d9bbb0e9e8765637364a11909a77a5f17fa112",
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.236
+      }
+    },
     {
       "id": 765,
       "title": "沙國煉油廠油輪遭飛射物擊中　當局一度發布警報",
@@ -79,6 +310,108 @@
         "convergence": 0.0,
         "velocity": 0.6,
         "recency": 0.235
+      }
+    },
+    {
+      "id": 763,
+      "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+      "url": "https://www.cna.com.tw/news/aopl/202612300176.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:32:43Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "香港",
+        "香港大學"
+      ],
+      "summary_bullets": [
+        "（中央社東京30日綜合外電報導）日本多年來流行動物咖啡廳，讓顧客與貓頭鷹、水豚等動物在店內互動，但由於外界日益關注衛生、動物遭不當對待等問題，甚至涉及走私等疑慮，日本政府決定展開調查。",
+        "法新社報導，近年來這類咖啡廳的數量不斷攀升，並吸引遊客前往撫摸與餵食這些動物，然而日本政府並不知道這些店家的數量、飼養的物種，以及動物的環境，因此日本環境省計劃在明年3月前蒐集相關資料，再評估是否制訂規範與後續措施。",
+        "他表示，「這些店家飼養的動物，並非一般家庭常見的寵物…確保這些動物受到妥善照顧非常重要」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300176.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+          "url": "https://www.cna.com.tw/news/aopl/202612300176.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "babc49bb7de94ff9e0456aa37830458f80cd88addde9358950af07174431f421",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
+          "summary_bullets": [
+            "（中央社東京30日綜合外電報導）日本多年來流行動物咖啡廳，讓顧客與貓頭鷹、水豚等動物在店內互動，但由於外界日益關注衛生、動物遭不當對待等問題，甚至涉及走私等疑慮，日本政府決定展開調查。",
+            "法新社報導，近年來這類咖啡廳的數量不斷攀升，並吸引遊客前往撫摸與餵食這些動物，然而日本政府並不知道這些店家的數量、飼養的物種，以及動物的環境，因此日本環境省計劃在明年3月前蒐集相關資料，再評估是否制訂規範與後續措施。",
+            "他表示，「這些店家飼養的動物，並非一般家庭常見的寵物…確保這些動物受到妥善照顧非常重要」。"
+          ],
+          "source_hash": "babc49bb7de94ff9e0456aa37830458f80cd88addde9358950af07174431f421",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Japanese Animal Café is under investigation. The otters, the owls are the focus.",
+          "summary_bullets": [
+            "The Japanese government has decided to investigate for many years, as a result of growing outside concerns about health, inappropriate treatment of animals, and even concerns about smuggling, in Japan's popular animal café, where customers interact with animals like owls and dolphins.",
+            "Agence France-Presse reported that in recent years the number of such cafés has been rising and that tourists have been attracted to touch and feed the animals, but the Japanese Government is not aware of the number of such shops, the species they raise, and the animal environment, and the Ministry of the Environment plans to gather information and assess whether there are regulations and follow-up measures by March next year.",
+            "He stated that “the animals that are raised by the shopkeepers are not common pets in the family ... It is important to ensure that they are properly cared for”."
+          ],
+          "source_hash": "babc49bb7de94ff9e0456aa37830458f80cd88addde9358950af07174431f421",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.154
       }
     },
     {
@@ -233,6 +566,273 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.235
+      }
+    },
+    {
+      "id": 749,
+      "title": "New UK-funded French task force to target small boat crossings from remote spots",
+      "url": "https://www.bbc.co.uk/news/articles/cky887z36686o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:27:38Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "France"
+      ],
+      "summary_bullets": [
+        "A French task force has been set up to stop small boat crossings from remote spots along the coast following fears people-smuggling gangs could move operations further west amid a crackdown.",
+        "The police unit will be based in Normandy in north-western France and will use \"specialist techniques\" to intercept \"taxi boats\", which operate by collecting migrants from along the coast, the Home Office said.",
+        "The majority of small boat crossing have been launched across the English Channel from around Calais and Dunkirk, where the stretch between France and the UK is shorter."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "New UK-funded French task force to target small boat crossings from remote spots",
+          "url": "https://www.bbc.co.uk/news/articles/cky887z36686o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7208bd6a5795cda32cf981cd36ba18eb780d608a903108768dc1caa63d141ee7",
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.154
+      }
+    },
+    {
+      "id": 747,
+      "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+      "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:25:19Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "South Korea",
+        "Lee Jae"
+      ],
+      "summary_bullets": [
+        "Once known as the world's largest \"baby exporter\", South Korea is on course to end the year without sending a single child for adoption overseas, a health ministry official told the BBC - a first in more than 70 years.",
+        "Following the Korean War in the 1950s, South Korea was one of the world's poorest countries with an estimated 100,000 orphaned and displaced children.",
+        "The government then began an overseas adoption program, handled by private agencies, that saw some 170,000 children sent to adoptive families - with many ending up in the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "98bb91695fb3546f94d78407d064c241ce1fbd5414652b4567e264d86dd4ab91",
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.154
+      }
+    },
+    {
+      "id": 731,
+      "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
+      "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:41:39Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "英國",
+        "法國",
+        "NATO",
+        "以色列",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "綜合法新社和路透社報導，國際強權今天警告美國，不應再對古巴發動進一步攻擊，但美國總統川普政府堅稱，美軍空襲這個由共產黨執政的島國具有正當理由。",
+        "在聯合國會議上，同為聯合國安全理事會常任理事國的英國及法國罕見與北約（NATO）盟友美國立場分歧，拒絕支持華府的軍事行動。",
+        "法國駐聯合國代表引述法國總統馬克宏（Emmanuel Macron）的批評指出，馬克宏對「美國違反國際法，對古巴採取軍事行動表示遺憾」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
+          "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "32b978faf0f6697c65bf2e4e041c1840e37d96cf517bfea266e62ecbe7bfa553",
+      "translations": {
+        "zh-Hant": {
+          "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
+          "summary_bullets": [
+            "綜合法新社和路透社報導，國際強權今天警告美國，不應再對古巴發動進一步攻擊，但美國總統川普政府堅稱，美軍空襲這個由共產黨執政的島國具有正當理由。",
+            "在聯合國會議上，同為聯合國安全理事會常任理事國的英國及法國罕見與北約（NATO）盟友美國立場分歧，拒絕支援華府的軍事行動。",
+            "法國駐聯合國代表引述法國總統馬克宏（Emmanuel Macron）的批評指出，馬克宏對「美國違反國際法，對古巴採取軍事行動表示遺憾」。"
+          ],
+          "source_hash": "32b978faf0f6697c65bf2e4e041c1840e37d96cf517bfea266e62ecbe7bfa553",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The American air strike against Cuba has triggered international condemnation.",
+          "summary_bullets": [
+            "The United States Government of President Trump has maintained that the United States air strikes, an island under Communist rule, are justified.",
+            "At the United Nations, the United Kingdom, which is a permanent member of the United Nations Security Council, and France, rarely disagree with the position of the United States, an ally of NATO (NATO), refusing to support Washington's military operations.",
+            "The representative of France to the United Nations cited criticisms by President Emmanuel Macron of France that he had expressed his regret that the United States was carrying out military operations against Cuba in violation of international law."
+          ],
+          "source_hash": "32b978faf0f6697c65bf2e4e041c1840e37d96cf517bfea266e62ecbe7bfa553",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.1
       }
     },
     {
@@ -1191,6 +1791,83 @@
       }
     },
     {
+      "id": 706,
+      "title": "中國乘聯分會：明年汽車補貼政策超預期　料內地車市零售增長3%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:15:17Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "中國乘用車市場信息聯席分會秘書長崔東樹表示，明年汽車補貼政策超預期，樂觀預計國內車市零售按年增長3%，新能源車滲透率達75%，車市逐步走出今年階段性低谷。",
+        "崔東樹在微信公眾平台上撰文，指出明年汽車消費補貼政策總體好過他早前預期，尤其是推出新能源乘用車新購補貼政策，對拉動首購及增購需求、促進車市恢復增長有很好的促進作用。",
+        "他早前預計，明年國內車市零售按年增長2%左右。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "中國乘聯分會：明年汽車補貼政策超預期　料內地車市零售增長3%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883345-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3be89f4a6580236b3f1ab353abaf883894dec6bd7b2463f73ece55b7670955e6",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.1
+      }
+    },
+    {
       "id": 699,
       "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
       "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
@@ -1263,6 +1940,81 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.243
+      }
+    },
+    {
+      "id": 698,
+      "title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:30:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Frontera Energy and Excelerate Energy finalized agreements Tuesday to bring a floating LNG import vessel to Colombia's Puerto Bahía terminal, with commercial operations expected to begin in February 2027.",
+        "Colombia is increasingly turning to imported natural gas as its own production declines, with another dry season threatening to push gas demand even higher.",
+        "Another dry spell could leave Colombia buying even more LNG just to make up for what its hydroelectric plants can't produce."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "45694699dd10ee6fcb58908e1c039812c6c6555cd3a548bec48fcf75d4eab554",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.078
       }
     },
     {
@@ -1438,6 +2190,165 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.243
+      }
+    },
+    {
+      "id": 691,
+      "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
+      "url": "https://www.cna.com.tw/news/aopl/202612300005.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:36:22Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "NATO"
+      ],
+      "summary_bullets": [
+        "法新社報導，西比哈在烏克蘭首都基輔表示：「每一次類似的緊張局勢升溫，都會分散外界對烏克蘭的注意力。",
+        "基輔仰賴西方盟友提供的軍事補給和數十億美元財務支持，以抵抗資源充裕的俄羅斯軍隊。",
+        "北大西洋公約組織（NATO）若干成員國擔心自身防空能力吃緊，因此對於增加向烏克蘭交付如愛國者（Patriot）防空系統等先進裝備，顯得猶豫不決。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國空襲古巴　基輔憂轉移注意力、削弱國際援烏力道",
+          "url": "https://www.cna.com.tw/news/aopl/202612300005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2619acd3362b5d00d02cd63d07d746e9c6fd813af5118dfdca18c4afdb238f2d",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.078
+      }
+    },
+    {
+      "id": 689,
+      "title": "美軍空襲古巴聯合國召開緊急會議　美大使提解除禁運4要求",
+      "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:20:35Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "聯合國",
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "美國駐聯合國大使瓦爾茲在會議上為美軍攻擊辯護，並提到古巴當局必須滿足4項條件，包括承諾舉行自由且公正的選舉，才能結束美國長期以來的貿易禁運。",
+        "美國總統川普（Donald Trump）宣稱，古巴對美國構成直接的軍事威脅，並以此為由下令於28日凌晨發動攻擊，但哈瓦那當局否認這項說法。",
+        "他表示，川普總統履行職責，採取行動保護美國本土免受日益增長的「進攻性軍事威脅」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美軍空襲古巴聯合國召開緊急會議　美大使提解除禁運4要求",
+          "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7b1d42d49848fb38141815319bd376a65d3c13dab95698cfe86bc9c49874ffed",
+      "score_breakdown": {
+        "total": 1.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.078
       }
     },
     {
@@ -1978,6 +2889,284 @@
         "convergence": 0.0,
         "velocity": 5.1,
         "recency": 0.119
+      }
+    },
+    {
+      "id": 679,
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-29T19:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Federal Deposit Insurance Corporation"
+      ],
+      "summary_bullets": [
+        "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations.",
+        "The asset-size thresholds are adjusted annually based on the average change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), which is a measure of inflation.",
+        "As a result of the 3.49 percent increase in the CPI-W for the period ending in November 2026, the CRA asset-size thresholds for small banks and intermediate small banks are adjusted as follows:"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f62f9887fa7b4e5f9e7ba2c3dd717e45f8f825a53c82b7cd73d4d2552f8300d7",
+      "translations": {
+        "zh-Hant": {
+          "title": "各機構根據《社群再投資法》條例釋出年度資產規模閾值",
+          "summary_bullets": [
+            "聯邦儲備委員會和聯邦存款保險公司今天宣佈了2027年更新的社群再投資法案\"小銀行\"和\"中介小銀行\"資產大小閾值,依據其目前適用的CRA條例.",
+            "資產規模閾值每年根據城市工資勞動者和書記員消費價格指數(CPI-W)的平均變化來調整,這是衡量通貨膨脹的一個尺度.",
+            "由於2026年11月終了期間消費物價指數上升了3.49%,對小銀行和中間小銀行的CRA資產規模門檻調整如下:"
+          ],
+          "source_hash": "f62f9887fa7b4e5f9e7ba2c3dd717e45f8f825a53c82b7cd73d4d2552f8300d7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+          "summary_bullets": [
+            "The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations.",
+            "The asset-size thresholds are adjusted annually based on the average change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), which is a measure of inflation.",
+            "As a result of the 3.49 percent increase in the CPI-W for the period ending in November 2026, the CRA asset-size thresholds for small banks and intermediate small banks are adjusted as follows:"
+          ],
+          "source_hash": "f62f9887fa7b4e5f9e7ba2c3dd717e45f8f825a53c82b7cd73d4d2552f8300d7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.078
+      }
+    },
+    {
+      "id": 678,
+      "title": "歐股收市變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:16:17Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "德國",
+        "法國",
+        "英國"
+      ],
+      "summary_bullets": [
+        "歐洲主要股市收市變動不大。",
+        "德國DAX指數報26493點，升39點，升幅逾0.1%。",
+        "法國CAC指數報8396點，跌5點，跌幅近0.1%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "歐股收市變動不大",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883319-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7bb4e0d468b03b1fa4bb3a098b7a1ee74eb599d0bb3391b51cf88f62b469079a",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐股收市變動不大",
+          "summary_bullets": [
+            "歐洲主要股市收市變動不大。",
+            "德國DAX指數報26493點，升39點，升幅逾0.1%。",
+            "法國CAC指數報8396點，跌5點，跌幅近0.1%。"
+          ],
+          "source_hash": "7bb4e0d468b03b1fa4bb3a098b7a1ee74eb599d0bb3391b51cf88f62b469079a",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The stock market in Europe has not changed much.",
+          "summary_bullets": [
+            "Major stock market acquisitions in Europe have not changed much.",
+            "The DAX index in Germany reported 26,493 points, 39 points, or more than 0.1 per cent.",
+            "The French CAC index reported 8396 points, down by 5 points, by almost 0.1 per cent."
+          ],
+          "source_hash": "7bb4e0d468b03b1fa4bb3a098b7a1ee74eb599d0bb3391b51cf88f62b469079a",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.078
+      }
+    },
+    {
+      "id": 675,
+      "title": "國際油價低收近1%或以上",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883325-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:27:14Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "能源原物料"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "國際油價一度升逾1%，受霍爾木茲海峽運油輪受襲事件影響，但最終收市下跌近1%或以上。",
+        "倫敦布蘭特期油收市報每桶89.37美元，跌78美仙，跌幅近0.9%。",
+        "紐約期油報每桶78.93美元，跌96美仙，跌幅1.2%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883325-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "國際油價低收近1%或以上",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883325-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "95336d36eaee4165e23df9c5f346fb8695cdcd1199eca321bd084ec283fdbaa7",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.078
       }
     },
     {
@@ -2770,6 +3959,196 @@
       }
     },
     {
+      "id": 663,
+      "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "China"
+      ],
+      "summary_bullets": [
+        "Britain exports every year up to 10,000 tons of black mass, the metal-rich powder recovered from end-of-life batteries, according to estimates by industry experts cited by FT.",
+        "The UK exports continue despite the UK’s ambitious battery strategy to have 20% of total annual UK demand for critical minerals met through recycling of products to recover critical minerals by 2035.",
+        "The UK, the other G-7 countries, and their Western allies are looking to reduce their dependence on China in the supply of critical minerals, which are essential for military, clean energy manufacturing, and AI technologies."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/UK-Urged-to-Boost-Battery-Recycling-to-Source-Critical-Minerals.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a08f9382cb340ac9bd9d943b2bb03bfd3af79a4a21d473ff15bc43465a73cd22",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合王國敦促將電池回收到源關鍵礦物",
+          "summary_bullets": [
+            "英國每年出口高達一萬噸的黑色質量,根據FT所引用的行業專家的估計,富含金屬的粉末從報廢電池中回收.",
+            "儘管聯合王國的雄心勃勃的電池戰略是,透過回收產品,到2035年回收關鍵礦物,滿足聯合王國每年關鍵礦物總需求的20%,但英國的出口仍在繼續。",
+            "英國,其他七國集團國家,以及它們的西方盟國,都在想減少對中國關鍵礦物供應的依賴,這些礦物對軍事,清潔能源製造,AI技術至關重要."
+          ],
+          "source_hash": "a08f9382cb340ac9bd9d943b2bb03bfd3af79a4a21d473ff15bc43465a73cd22",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UK Urged to Boost Battery Recycling to Source Critical Minerals",
+          "summary_bullets": [
+            "Britain exports every year up to 10,000 tons of black mass, the metal-rich powder recovered from end-of-life batteries, according to estimates by industry experts cited by FT.",
+            "The UK exports continue despite the UK’s ambitious battery strategy to have 20% of total annual UK demand for critical minerals met through recycling of products to recover critical minerals by 2035.",
+            "The UK, the other G-7 countries, and their Western allies are looking to reduce their dependence on China in the supply of critical minerals, which are essential for military, clean energy manufacturing, and AI technologies."
+          ],
+          "source_hash": "a08f9382cb340ac9bd9d943b2bb03bfd3af79a4a21d473ff15bc43465a73cd22",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 9.1,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 662,
+      "title": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
+      "url": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:00:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "Russia",
+        "Iran",
+        "Washington Institute",
+        "China",
+        "Beijing",
+        "Nicolas Maduro",
+        "Rick Scott",
+        "John Curtis"
+      ],
+      "summary_bullets": [
+        "US strikes against Cuba have marked a dramatic escalation in Washington’s campaign against the Caribbean island’s communist government, with the Trump administration signaling that military pressure could continue until Havana makes major political concessions.",
+        "President Donald Trump said on December 28 that the US military operation had accomplished its objective, describing strikes on a naval facility in Havana as successful while warning Cuba against retaliation.",
+        "US Defense Secretary Pete Hegseth said US F-35 fighter jets struck the facilities, while Secretary of State Marco Rubio argued that Trump had a duty to protect American national security."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why Trump Is Taking Aim at Cuba’s Drone Arsenal",
+          "url": "https://oilprice.com/Geopolitics/North-America/Why-Trump-Is-Taking-Aim-at-Cubas-Drone-Arsenal.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a0c7360d3da6caf92d6493bc150da377c93a25d742a05d4c69541a08de253bf3",
+      "score_breakdown": {
+        "total": 1.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 661,
       "title": "UAE’s Economy to Surge 9.4% in 2027 as Oil Output Jumps",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/UAEs-Economy-to-Surge-94-in-2027-as-Oil-Output-Jumps.html",
@@ -3272,6 +4651,112 @@
       }
     },
     {
+      "id": 653,
+      "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年",
+      "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T13:46:20Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "美國",
+        "輝達",
+        "英特爾",
+        "Intel"
+      ],
+      "summary_bullets": [
+        "（中央社紐約29日綜合外電報導）根據全球資本市場研究機構The Kobeissi Letter（TKL）彙整的數據，美國費城半導體指數今年單日漲跌幅至少達5%的交易日有33天，不但創2002年網路泡沫破裂以來新高，同時也是去年總數的3倍以上。",
+        "Finance網站報導，回溯至網路泡沫破裂期間，2000年費城半導體指數單日漲跌幅至少5%的交易日有64天。",
+        "這正是市場邁向2027年所汲取的教訓，不要因為AI據稱將改變世界，就買進半導體股，應該還要檢視公司的獲利表現、現金流量、利潤率，以及管理層是否能兌現承諾。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "NVDA",
+        "INTC"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年",
+          "url": "https://www.cna.com.tw/news/aopl/202612290328.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "788f05fa2f6d15253e7440c1e0734a049a659809cca2ebf20c58428e29618738",
+      "translations": {
+        "zh-Hant": {
+          "title": "2026半導體股走勢如雲霄飛車　創網路泡沫破裂以來最動盪一年",
+          "summary_bullets": [
+            "（中央社紐約29日綜合外電報導）根據全球資本市場研究機構The Kobeissi Letter（TKL）彙整的資料，美國費城半導體指數今年單日漲跌幅至少達5%的交易日有33天，不但創2002年網路泡沫破裂以來新高，同時也是去年總數的3倍以上。",
+            "Finance網站報導，回溯至網路泡沫破裂期間，2000年費城半導體指數單日漲跌幅至少5%的交易日有64天。",
+            "這正是市場邁向2027年所汲取的教訓，不要因為AI據稱將改變世界，就買進半導體股，應該還要檢視公司的獲利表現、現金流量、利潤率，以及管理層是否能兌現承諾。"
+          ],
+          "source_hash": "788f05fa2f6d15253e7440c1e0734a049a659809cca2ebf20c58428e29618738",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The 2026 semiconductor unit has been moving like a cloudy vehicle, the most volatile year since the bubble burst.",
+          "summary_bullets": [
+            "According to data collected by the Global Capital Market Research Institute, The Kobeissi Letterer (TKL), the United States Philly Semiconductor Index (FCI) fell by at least 5 per cent a day for 33 days this year, not only at a new high since the burst of the Internet bubble in 2002, but also more than three times the last year.",
+            "The Finance website reported that during the bursting of the Internet bubble, the Philadelphia Semiconductor Index (PCI) fell by at least 5 per cent a day for 64 days in 2000.",
+            "This is the lesson learned by the market towards 2027, not to buy semiconductor shares because AI is said to be changing the world, but also to examine the company ' s profitability, cash flow, profitability and whether management can deliver on its commitments."
+          ],
+          "source_hash": "788f05fa2f6d15253e7440c1e0734a049a659809cca2ebf20c58428e29618738",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 652,
       "title": "美軍空中加油機仍在古巴附近　空襲後軍事威脅未歇",
       "url": "https://www.cna.com.tw/news/aopl/202612290333.aspx",
@@ -3346,6 +4831,326 @@
         "convergence": 0.0,
         "velocity": 13.1,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 651,
+      "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+      "url": "https://www.cna.com.tw/news/aopl/202612290337.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:30:40Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據",
+        "銀行信貸"
+      ],
+      "entities": [
+        "世界銀行",
+        "World Bank",
+        "聯合國",
+        "台灣",
+        "中國",
+        "日本",
+        "印度",
+        "美國"
+      ],
+      "summary_bullets": [
+        "CNBC報導，越南和菲律賓今年獲得世界銀行（World Bank）調升為「中高所得」國家，寮國也在年底前脫離聯合國（UN）「最低度開發國家」行列。",
+        "然而同一時間，許多其他經濟體卻苦於債務攀升、通膨壓力及能源成本高昂等難題，也就是以K型下行端產業如農業、紡織、營建及觀光等為重的國家。",
+        "儘管亞洲開發銀行（ADB）預估，亞太地區開發中經濟體今年整體成長率可達5%，但這類預測卻掩蓋了區域內和各國內日益擴大的K型分化。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290337.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+          "url": "https://www.cna.com.tw/news/aopl/202612290337.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "JP",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9fdee25ce0102880902616a7aa95f2b31be585a056328031d0039a57a2225223",
+      "translations": {
+        "zh-Hant": {
+          "title": "從農民、K型經濟到Lisa　亞洲今年遭遇好壞排行榜",
+          "summary_bullets": [
+            "CNBC報導，越南和菲律賓今年獲得世界銀行（World Bank）調升為「中高所得」國家，寮國也在年底前脫離聯合國（UN）「最低度開發國家」行列。",
+            "然而同一時間，許多其他經濟體卻苦於債務攀升、通膨壓力及能源成本高昂等難題，也就是以K型下行端產業如農業、紡織、營建及觀光等為重的國家。",
+            "儘管亞洲開發銀行（ADB）預估，亞太地區開發中經濟體今年整體成長率可達5%，但這類預測卻掩蓋了區域內和各國內日益擴大的K型分化。"
+          ],
+          "source_hash": "9fdee25ce0102880902616a7aa95f2b31be585a056328031d0039a57a2225223",
+          "is_machine": false
+        },
+        "en": {
+          "title": "From farmers, the K-based economy to Lisa, Asia's hit a good and bad run this year.",
+          "summary_bullets": [
+            "The CNBC reports that Viet Nam and the Philippines were upgraded this year from the World Bank to \"middle-income\" countries, and that the Lao PDR is graduating from the United Nations' \"lowest-development countries\" by the end of the year.",
+            "At the same time, however, many other economies suffered from problems such as rising debt, inflationary pressures and high energy costs, i.e., countries with low-end K industries such as agriculture, textiles, construction and tourism.",
+            "Although the Asian Development Bank (ADB) estimates that developing economies in the Asia-Pacific region could grow at an overall rate of 5 per cent this year, such projections mask the growing K-type fragmentation within the region and within countries."
+          ],
+          "source_hash": "9fdee25ce0102880902616a7aa95f2b31be585a056328031d0039a57a2225223",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 650,
+      "title": "大馬民間團體集會聲援古巴　外交部譴責美國軍事攻擊",
+      "url": "https://www.cna.com.tw/news/aopl/202612290340.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:43:47Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "美國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "（中央社記者黃自強吉隆坡29日專電）美國總統川普昨天下令對古巴發動精準打擊，馬來西亞民間團體今晚在吉隆坡美國大使館前舉行抗議集會，民眾高舉抗議標語，聲援古巴。",
+        "蔡添強呼籲馬來西亞政府持續發聲，敦促國際社會尊重國際法及聯合國，也期盼大馬民眾透過各種方式協助古巴，減輕美國長期制裁所帶來的壓力。",
+        "根據大馬外交部今天發布的聲明，美國於28日對古巴發動軍事攻擊，嚴重違反國家主權及領土完整原則，也違反聯合國憲章及國際法有關禁止使用武力的規定。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290340.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "大馬民間團體集會聲援古巴　外交部譴責美國軍事攻擊",
+          "url": "https://www.cna.com.tw/news/aopl/202612290340.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "89b084da302829c734671251a0342a8eb4df6e3ec154d83f75b0799ec3fa1c66",
+      "translations": {
+        "zh-Hant": {
+          "title": "大馬民間團體集會聲援古巴　外交部譴責美國軍事攻擊",
+          "summary_bullets": [
+            "（中央社記者黃自強吉隆坡29日專電）美國總統川普昨天下令對古巴發動精準打擊，馬來西亞民間團體今晚在吉隆坡美國大使館前舉行抗議集會，民眾高舉抗議標語，聲援古巴。",
+            "蔡添強呼籲馬來西亞政府持續發聲，敦促國際社會尊重國際法及聯合國，也期盼大馬民眾透過各種方式協助古巴，減輕美國長期制裁所帶來的壓力。",
+            "根據大馬外交部今天發布的宣告，美國於28日對古巴發動軍事攻擊，嚴重違反國家主權及領土完整原則，也違反聯合國憲章及國際法有關禁止使用武力的規定。"
+          ],
+          "source_hash": "89b084da302829c734671251a0342a8eb4df6e3ec154d83f75b0799ec3fa1c66",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Ministry of Foreign Affairs condemns the United States military attack.",
+          "summary_bullets": [
+            "President Trump ordered a precision strike against Cuba yesterday, and Malaysian civil society organized a protest rally in front of the American Embassy in Kuala Lumpur tonight to raise protest slogans in solidarity with Cuba.",
+            "He called on the Government of Malaysia to make a sustained appeal to the international community to respect international law and the United Nations, and looked forward to the help of the people of the Greater Mae in various ways to ease the pressure of the long-standing United States sanctions.",
+            "In accordance with the statement issued today by the Ministry of Foreign Affairs of the Bahamas, the United States launched a military attack against Cuba on 28 December, which constitutes a serious violation of the principles of State sovereignty and territorial integrity and of the provisions of the Charter of the United Nations and international law prohibiting the use of force."
+          ],
+          "source_hash": "89b084da302829c734671251a0342a8eb4df6e3ec154d83f75b0799ec3fa1c66",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 12.0,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 649,
+      "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
+      "url": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:00:56Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "北京",
+        "中國",
+        "美國",
+        "德國",
+        "法國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "（中央社台北29日電）中國外交部長王毅今天譴責美國任意對古巴動武，但同時說今年是中美關係史上「歷史性、標誌性」的年分。",
+        "中國外交部28日透過發言人「答記者問」，「強烈譴責」美國「再次對一個主權國家動武」，敦促美方立即停止對古巴的軍事行動和封鎖制裁。",
+        "中國經常批評未經聯合國安理會批准進行的軍事行動，奉行不干涉政策，避免捲入其他國家的衝突。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
+          "url": "https://www.cna.com.tw/news/aopl/202612290343.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6d0b34fbbb6de1e072cf68c8ad423d561b866701115583b1e5a6f8a77e5b8e63",
+      "translations": {
+        "zh-Hant": {
+          "title": "王毅譴責美襲古巴同時讚中美關係　歐媒關注北京立場",
+          "summary_bullets": [
+            "（中央社臺北29日電）中國外交部長王毅今天譴責美國任意對古巴動武，但同時說今年是中美關係史上「歷史性、標誌性」的年分。",
+            "中國外交部28日透過發言人「答記者問」，「強烈譴責」美國「再次對一個主權國家動武」，敦促美方立即停止對古巴的軍事行動和封鎖制裁。",
+            "中國經常批評未經聯合國安理會批准進行的軍事行動，奉行不干涉政策，避免捲入其他國家的衝突。"
+          ],
+          "source_hash": "6d0b34fbbb6de1e072cf68c8ad423d561b866701115583b1e5a6f8a77e5b8e63",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wang Yi condemned the American invasion of Cuba and praised the relations between China and the United States.",
+          "summary_bullets": [
+            "China's Foreign Minister Wang Yi condemned the arbitrary use of force by the United States against Cuba today, but said that this year was the \"historical, landmark\" year in the history of relations between China and the United States.",
+            "The Chinese Ministry of Foreign Affairs, through its spokesman, “Responding to journalists,” on 28 June, “reconcedly condemns” the United States “renewed its use of force against a sovereign country” and urges the United States to immediately end its military operations against Cuba and its embargo sanctions.",
+            "China has often criticized military operations carried out without the approval of the Security Council of the United Nations, and has pursued a policy of non-interference to avoid involvement in conflicts in other countries."
+          ],
+          "source_hash": "6d0b34fbbb6de1e072cf68c8ad423d561b866701115583b1e5a6f8a77e5b8e63",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
       }
     },
     {
@@ -3513,6 +5318,105 @@
       }
     },
     {
+      "id": 646,
+      "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
+      "url": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T15:47:07Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "法新社報導，澤倫斯基（Volodymyr Zelenskyy）今天在社群媒體發文指出：「俄羅斯正準備再次對我們的城市和社區發動大規模攻擊，就在新年及停火第二階段開始前。",
+        "在美國居中斡旋下，俄烏規劃於3次節慶期間停火，每次為期48小時，涵蓋耶誕節、新年及1月初的東正教耶誕節。",
+        "耶誕節期間的停火並未發生重大攻擊，但雙方都指控對方在前線違反停火協議數百次，使得停火安排蒙上陰影。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
+          "url": "https://www.cna.com.tw/news/aopl/202612290348.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "88f5da3d8483bb35eec2f696686c30bc57ac7a8756ba26c0d141ea0ffadb66eb",
+      "translations": {
+        "zh-Hant": {
+          "title": "澤倫斯基示警：俄擬在新年停火前發動大規模攻擊",
+          "summary_bullets": [
+            "法新社報導，澤倫斯基（Volodymyr Zelenskyy）今天在社群媒體發文指出：「俄羅斯正準備再次對我們的城市和社群發動大規模攻擊，就在新年及停火第二階段開始前。",
+            "在美國居中斡旋下，俄烏規劃於3次節慶期間停火，每次為期48小時，涵蓋耶誕節、新年及1月初的東正教耶誕節。",
+            "耶誕節期間的停火並未發生重大攻擊，但雙方都指控對方在前線違反停火協議數百次，使得停火安排蒙上陰影。"
+          ],
+          "source_hash": "88f5da3d8483bb35eec2f696686c30bc57ac7a8756ba26c0d141ea0ffadb66eb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Zelensky Warning: Russia intends to launch a large-scale attack before the New Year's ceasefire.",
+          "summary_bullets": [
+            "According to Agence France Presse, Volodymyr Zelenskyy wrote in social media today that “Russia is preparing to launch yet another mass attack on our cities and communities just before the New Year and the start of the second phase of the ceasefire.”",
+            "Under the United States-based mediation, the Union planned a 48-hour ceasefire during three festivals, covering Christmas, the New Year and Orthodox Christmas in early January.",
+            "The ceasefire during the Christmas season did not result in major attacks, but the ceasefire arrangements were overshadowed by hundreds of allegations by both sides of violations of the ceasefire on the front line."
+          ],
+          "source_hash": "88f5da3d8483bb35eec2f696686c30bc57ac7a8756ba26c0d141ea0ffadb66eb",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 645,
       "title": "川普：俄烏再換俘1400人　盼雙方遵守新年假期停火承諾",
       "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx",
@@ -3588,6 +5492,88 @@
         "convergence": 0.0,
         "velocity": 13.1,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 644,
+      "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
+      "url": "https://www.cna.com.tw/news/aopl/202612300003.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:48:17Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國",
+        "聯合國",
+        "中國",
+        "同樣在會議上發言的哥倫比亞大學",
+        "Columbia University"
+      ],
+      "summary_bullets": [
+        "法新社報導，古特瑞斯說：「所有相關各方都必須停止進一步軍事行動，保持最大限度的克制，並以最審慎的態度行事，以避免誤判。",
+        "美國總統川普宣稱，古巴對美國構成直接的軍事威脅，並以此為由下令於28日夜間發動攻擊。",
+        "古特瑞斯稍早稱美國的空襲違反國際法；他強調，古巴人民早已面臨嚴峻的經濟與人道挑戰，不應讓古巴人進一步承受軍事對抗擴大的後果。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國攻擊古巴　聯合國秘書長籲停止軍事行動",
+          "url": "https://www.cna.com.tw/news/aopl/202612300003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4c7b549d28a2ce54f9968184f73df9666df60c87fb8729c340286fdd31871f4b",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.058
       }
     },
     {
@@ -4716,6 +6702,182 @@
       }
     },
     {
+      "id": 628,
+      "title": "金管局罰圓幣科技140萬元　未達反洗錢及恐怖分子集資最低準則",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883279-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T10:23:09Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "央行政策"
+      ],
+      "entities": [
+        "金管局"
+      ],
+      "summary_bullets": [
+        "金管局表示，金融管理專員對圓幣錢包違反《支付系統及儲值支付工具條例》，未能符合打擊洗錢及恐怖分子資金籌集措施的最低準則，罰款140萬元。",
+        "金管局調查發現，圓幣錢包在2023年11月至去年3月期間，未有制定健全及適當管控制度。",
+        "金管局助理總裁（法規及打擊清洗黑錢）陳景宏表示，儲值支付工具持牌人如向其他金融機構提供服務，處理機構客戶的收付款，將可能面對較高的洗錢及恐怖分子資金籌集風險，持牌人的管控制度須因應面對較高的風險而調整至相稱水平。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883279-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金管局罰圓幣科技140萬元　未達反洗錢及恐怖分子集資最低準則",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883279-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e193165e62c2ed29700ed3a23e516981a2b1c373bd9297e0dcecdb419ed2abf4",
+      "translations": {
+        "zh-Hant": {
+          "title": "金管局罰圓幣科技140萬元　未達反洗錢及恐怖分子集資最低準則",
+          "summary_bullets": [
+            "金管局表示，金融管理專員對圓幣錢包違反《支付系統及儲值支付工具條例》，未能符合打擊洗錢及恐怖分子資金籌集措施的最低準則，罰款140萬元。",
+            "金管局調查發現，圓幣錢包在2023年11月至去年3月期間，未有制定健全及適當管控制度。",
+            "金管局助理總裁（法規及打擊清洗黑錢）陳景宏表示，儲值支付工具持牌人如向其他金融機構提供服務，處理機構客戶的收付款，將可能面對較高的洗錢及恐怖分子資金籌集風險，持牌人的管控制度須因應面對較高的風險而調整至相稱水平。"
+          ],
+          "source_hash": "e193165e62c2ed29700ed3a23e516981a2b1c373bd9297e0dcecdb419ed2abf4",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Authority fined 1.4 million yuan in coin technology and did not meet minimum standards for anti-money laundering and terrorist financing.",
+          "summary_bullets": [
+            "According to the Authority, the Commissioner for Financial Management had failed to meet the minimum criteria for measures to combat money-laundering and terrorist financing, in violation of the Regulations on Payment Systems and Storage Value Payment Instruments, and had fined $1.4 million.",
+            "The survey by the Authority found that the wallet of the currency had not been properly and properly controlled between November 2023 and March of last year.",
+            "The Assistant Managing Director (Regulations and the Fight against Money Laundering) Chen Xing Hong of the Authority indicated that, if the holders of the value payment instruments provided services to other financial institutions and processed the payments received by their clients, they might face a higher risk of money-laundering and terrorist fund-raising and that the card-holders ' control system would have to be adjusted to a level commensurate with the higher risks they would face."
+          ],
+          "source_hash": "e193165e62c2ed29700ed3a23e516981a2b1c373bd9297e0dcecdb419ed2abf4",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 627,
+      "title": "中電近3億港元出售內地最後一項燃煤資產組合",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883283-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T11:03:27Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "北京"
+      ],
+      "summary_bullets": [
+        "中電控股公布，以接近2.42億元人民幣，相當於2.8億港元，向北京國電出售持有的國華合營企業全部30%權益。",
+        "交易完成後，集團在內地不再持有任何燃煤發電業務權益。",
+        "中電公告說，與北京國電訂立協議後，國華合營企業將分類為「持作出售資產」，隨即產生約12.53億元一次性非現金虧損並於今年入帳，將減少年度總盈利。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883283-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "中電近3億港元出售內地最後一項燃煤資產組合",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883283-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3e39d774c369880c9d3ce1aaebe63e0a31a71b4d1bf254097b524c682be675cc",
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 626,
       "title": "在岸人民幣收市升120點子　創近3周新高",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883280-20261229.htm",
@@ -4788,6 +6950,308 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 625,
+      "title": "國資委：將指導央企開展常態化穩市工作　包括加大回購增持力度等",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883294-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T12:30:26Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "上市融資"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "國務院國資委表示，將指導中央企業開展常態化穩市工作，包括加大回購增持力度，指導中國誠通、中國國新和具備條件的央企用好用足股票回購增持貸款，當中，中國誠通及中國國新自去年4月起，已累計增持逾1000億元人民幣。",
+        "國資委負責人回應記者提問時表示，會指導央企將股票回購註銷作為市值管理的重要工具及長期、基礎性投資者回報安排，在央企控股上市公司股價非理性下跌等情況下積極增持股票；引導央企在穩定資本市場預期、提振投資者信心方面作出示範。",
+        "當局又指，將支持地方國企綜合運用回購增持、現金分紅等手段穩預期、增信心；加強與中證監等部門的協同配合，指導央企規範有序開展穩市工作，嚴禁利用上市公司股票回購增持從事內幕交易、操縱市場及證券欺詐等。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883294-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "國資委：將指導央企開展常態化穩市工作　包括加大回購增持力度等",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883294-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a5ccb4dd8787e98f430bbd8c5378e0f985a5d38f9e4c66a2b76983950d50cc94",
+      "translations": {
+        "zh-Hant": {
+          "title": "國資委：將指導央企開展常態化穩市工作　包括加大回購增持力度等",
+          "summary_bullets": [
+            "國務院國資委表示，將指導中央企業開展常態化穩市工作，包括加大回購增持力度，指導中國誠通、中國國新和具備條件的央企用好用足股票回購增持貸款，當中，中國誠通及中國國新自去年4月起，已累計增持逾1000億元人民幣。",
+            "國資委負責人回應記者提問時表示，會指導央企將股票回購登出作為市值管理的重要工具及長期、基礎性投資者回報安排，在央企控股上市公司股價非理性下跌等情況下積極增持股票；引導央企在穩定資本市場預期、提振投資者信心方面作出示範。",
+            "當局又指，將支援地方國企綜合運用回購增持、現金分紅等手段穩預期、增信心；加強與中證監等部門的協同配合，指導央企規範有序開展穩市工作，嚴禁利用上市公司股票回購增持從事內幕交易、操縱市場及證券欺詐等。"
+          ],
+          "source_hash": "a5ccb4dd8787e98f430bbd8c5378e0f985a5d38f9e4c66a2b76983950d50cc94",
+          "is_machine": true
+        },
+        "en": {
+          "title": "NEC: will guide Zong to work on normal and stable markets, including more repurchases, etc.",
+          "summary_bullets": [
+            "The State Council's National Finance Committee has indicated that it will guide central enterprises in their normal stabilization market efforts, including increasing repurchase growth and directing China's Shinchong, China's new and eligible Zong Zhang to repurchase and increase loans with sufficient stock. China has accumulated an increase of over RMB 100 billion since April.",
+            "Responding to questions from journalists, the head of the National Council of Finance said that it would guide Zong to make stock buy-back cancellations an important tool for market value management and long-term, fundamental investor-repaying arrangements, and to actively increase stock in the face of irrational declines in the equity prices of companies listed by Zong; • Lead Zong Zong to demonstrate how to stabilize capital market expectations and boost investor confidence.",
+            "The authorities also indicated that local State enterprises would be supported in their efforts to ensure a steady expectation and confidence, using such means as buy-back increases and cash dividends; Strengthening of synergies with the authorities, such as the CSA, to guide the firm in the orderly conduct of steady market operations, and to strictly prohibit the use of the shares of listed companies to repurchase their shares for insider trading, market manipulation and securities fraud."
+          ],
+          "source_hash": "a5ccb4dd8787e98f430bbd8c5378e0f985a5d38f9e4c66a2b76983950d50cc94",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 624,
+      "title": "渣打服務受阻致部分同業結算延誤　金管局貼現窗昨投放353億元",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883302-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:20:49Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局",
+        "香港"
+      ],
+      "summary_bullets": [
+        "渣打回覆本台查詢時表示，昨日因技術問題，導致部分銀行服務短暫受阻，所有受影響服務已於昨晚全面恢復，事件導致香港部分銀行同業結算及交收出現延誤，或對市場流動性及金管局貼現窗的使用造成影響。",
+        "金管局表示，正與相關銀行及集團密切跟進支付延遲原因和改善方案。",
+        "貼現窗是金管局其中一項常設港元流動資金安排，目的是促進銀行同業支付系統暢順運作，銀行可按運作需要使用。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883302-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "渣打服務受阻致部分同業結算延誤　金管局貼現窗昨投放353億元",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883302-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5440211edb5fcc6cf45b1bf3c91c25a46b1b3b72672c6237bc9a56b94a67e909",
+      "translations": {
+        "zh-Hant": {
+          "title": "渣打服務受阻致部分同業結算延誤　金管局貼現窗昨投放353億元",
+          "summary_bullets": [
+            "渣打回覆本臺查詢時表示，昨日因技術問題，導致部分銀行服務短暫受阻，所有受影響服務已於昨晚全面恢復，事件導致香港部分銀行同業結算及交收出現延誤，或對市場流動性及金管局貼現窗的使用造成影響。",
+            "金管局表示，正與相關銀行及集團密切跟進支付延遲原因和改善方案。",
+            "貼現窗是金管局其中一項常設港元流動資金安排，目的是促進銀行同業支付系統暢順運作，銀行可按運作需要使用。"
+          ],
+          "source_hash": "5440211edb5fcc6cf45b1bf3c91c25a46b1b3b72672c6237bc9a56b94a67e909",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Some of the delays in settlement caused by the slag service caused the Authority's discount window dropped $35.3 billion yesterday.",
+          "summary_bullets": [
+            "In response to a query from the desk, the scum indicated that yesterday some banking services were temporarily blocked due to technical problems and that all affected services were fully restored last night, which resulted in delays in the settlement and collection of some Hong Kong ' s bank accounts or had an impact on market liquidity and the use of the Golden Authority ' s discount window.",
+            "The Authority indicated that the causes of delays in payments and the improvement programme were being followed up closely with the relevant banks and groups.",
+            "The discount window is one of the permanent Hong Kong dollar liquidity arrangements of the Authority, which is designed to facilitate the smooth operation of the inter-bank payment system, which banks can use as they need to operate."
+          ],
+          "source_hash": "5440211edb5fcc6cf45b1bf3c91c25a46b1b3b72672c6237bc9a56b94a67e909",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 623,
+      "title": "分析料銀行資金需求緊張短暫　貼現窗借入資金並非大型流動性問題",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883305-20261229.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T14:59:43Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局",
+        "美國"
+      ],
+      "summary_bullets": [
+        "港元拆息個別發展，隔夜拆息升至約4.6346厘，較上日升近21個點子，創逾1年新高；與按揭相關的1個月拆息則跌穿4厘，最新報3.9739厘，較上日跌近6點子，連跌4日。",
+        "渣打表示，昨日服務受阻導致部分同業結算及交收延誤，或對市場流動性及金管局貼現窗的使用造成影響；金管局則指，正與相關銀行及集團密切跟進支付延遲原因和改善方案。",
+        "安富資本共同創辦人廖嘉豪表示，銀行透過貼現窗借入資金，受多項因素影響，但未見本港出現大型流動性問題。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883305-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "分析料銀行資金需求緊張短暫　貼現窗借入資金並非大型流動性問題",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883305-20261229.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-30T23:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4cfa2a05ae94e954fc17a1496ffdb7e39a262e2821d9b313ad67a5ef3b728c83",
+      "translations": {
+        "zh-Hant": {
+          "title": "分析料銀行資金需求緊張短暫　貼現窗借入資金並非大型流動性問題",
+          "summary_bullets": [
+            "港元拆息個別發展，隔夜拆息升至約4.6346釐，較上日升近21個點子，創逾1年新高；與按揭相關的1個月拆息則跌穿4釐，最新報3.9739釐，較上日跌近6點子，連跌4日。",
+            "渣打表示，昨日服務受阻導致部分同業結算及交收延誤，或對市場流動性及金管局貼現窗的使用造成影響；金管局則指，正與相關銀行及集團密切跟進支付延遲原因和改善方案。",
+            "安富資本共同創辦人廖嘉豪表示，銀行透過貼現窗借入資金，受多項因素影響，但未見本港出現大型流動性問題。"
+          ],
+          "source_hash": "4cfa2a05ae94e954fc17a1496ffdb7e39a262e2821d9b313ad67a5ef3b728c83",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Analysis of the short-term financial needs of the banks.",
+          "summary_bullets": [
+            "The Hong Kong dollar has grown to about 4.6346 cents per night, up from nearly 21 points in the past and up to more than one year; The one-month break-up related to mortgages fell by 4 cents, the latest being 3.9739 cents, which fell by nearly 6 points compared to the previous day and fell by 4 days.",
+            "Slags indicate that the obstruction of yesterday ' s services resulted in delays in some of the co-payment and collections, or had an impact on market liquidity and the use of the Discount Window of the Authority; The Authority, for its part, indicated that the causes of delays in payments and the improvement programme were being closely followed up with the relevant banks and groups.",
+            "The Co-founder of Andfu Capital, Liao Ga-Ho, stated that the bank borrowed funds through a discount window, which was influenced by a number of factors, but did not see a major liquidity problem in Hong Kong."
+          ],
+          "source_hash": "4cfa2a05ae94e954fc17a1496ffdb7e39a262e2821d9b313ad67a5ef3b728c83",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 11.4,
+        "recency": 0.058
       }
     },
     {
