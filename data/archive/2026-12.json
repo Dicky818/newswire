@@ -1,7 +1,162 @@
 {
   "month": "2026-12",
-  "total": 771,
+  "total": 791,
   "items": [
+    {
+      "id": 865,
+      "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+      "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T01:52:39Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Australian retail giant Woolworths has revealed A$1bn ($647m, £509m) in losses this month after it suffered a cyber-attack that forced it to shut down its online operations.",
+        "The country's government has also been affected, with the Department of Home Affairs, which is responsible for cyber-security, reporting a cyber-incident just before Christmas and the Attorney General's department confirming a breach on 11 December.",
+        "Australian Home Affairs Minister Tony Burke warned on 9 December that cyber-attacks that were previously two and a half years in the making could now take just 31 minutes due to hackers having access to tools that were \"previously unheard of\"."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+          "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "599aa8877b74ae4c50d99a13d33925d65400b3db5035e098b3304c16904b5833",
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.088
+      }
+    },
+    {
+      "id": 864,
+      "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+      "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T00:07:05Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "制裁關稅"
+      ],
+      "entities": [
+        "France",
+        "Keith Bell"
+      ],
+      "summary_bullets": [
+        "Temperatures as high as 34C (93.2F) were driving up demand for air conditioning, and while there was little wind to turn Britain's turbines, there appeared to be enough electricity.",
+        "One experienced control room engineer, whose work involves assessing and maintaining the security of Britain's electricity system, says engineers had raised concerns with both the energy regulator Ofgem and the government before 23 June, but felt they were getting nowhere.",
+        "In 2003, the government told Parliament that around 2-3% of electricity demand in England and Wales was traded through the balancing mechanism - the market engineers use to make these adjustments."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+          "url": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "435002b2f051df16c011023c94021aeeb9045bb60ddc811aef6f0483f41b31be",
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.088
+      }
+    },
     {
       "id": 853,
       "title": "The Trump Administration doesn't have a science policy; it has four",
@@ -255,6 +410,83 @@
       }
     },
     {
+      "id": 850,
+      "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+      "url": "https://www.cna.com.tw/news/aopl/202612310009.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T18:56:38Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "以色列"
+      ],
+      "summary_bullets": [
+        "（中央社耶路撒冷30日綜合外電報導）以色列媒體報導，艾森科特（Gadi Eisenkot）雖然已取代尼坦雅胡（Benjamin Netanyahu）出任總理，卻尚未能正式入住總理官邸，被迫暫時棲身飯店。",
+        "法新社報導，尼坦雅胡在卸下政府首長職務數週後，仍拒絕搬離這處國有官邸。",
+        "艾森科特政府尚未公開評論此事，但他的親信告訴第12頻道，艾森科特決心盡快搬進總理官邸，即使得住在專供維安人員使用的公寓也在所不惜。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "尼坦雅胡拒搬出總理官邸　以色列新總理艾森科特被迫住飯店",
+          "url": "https://www.cna.com.tw/news/aopl/202612310009.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b799345d78eafc210eed0eb2aa1ab5ea5330f9286fbecd6d1d4b07baf45d1b57",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
       "id": 849,
       "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
       "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
@@ -404,6 +636,197 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.099
+      }
+    },
+    {
+      "id": 847,
+      "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
+      "url": "https://www.cna.com.tw/news/aopl/202612310014.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T21:36:52Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "北京",
+        "中國",
+        "美國",
+        "英國",
+        "新加坡",
+        "香港",
+        "之後在賓州大學"
+      ],
+      "summary_bullets": [
+        "（中央社記者廖漢原華盛頓30日專電）「紐約時報」今天報導，一名獲中國情報機構授意的中國籍劉姓律師，在2024年與一名美國駐北京外交官有情愛關係。",
+        "紐約時報（New York Times）30日引述不具名知情人士說法報導，美國司法部已調查一名美國高級律師事務所威凱平和而德（WilmerHale）的中國籍劉姓律師，在中國情報機構授意下，藉職務之便，與美國駐北京外交官發展性關係。",
+        "知情人士指出，聯邦機構曾就威凱平和而德律師劉婷婷（Tingting Liu，音譯）與中國情報機構的關係，向事務所提出警告，當時美國政府希望瞭解，劉女對美國駐外最重要使領館之一的北京大使館，造成的風險範圍。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310014.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
+          "url": "https://www.cna.com.tw/news/aopl/202612310014.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "UK",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "01980a3e3eb53c985837690c2e9b6d7767dce6053fd574d699fde59249fdb5e1",
+      "translations": {
+        "zh-Hant": {
+          "title": "紐時：美人計疑雲　北京利用律師接近美外交官",
+          "summary_bullets": [
+            "（中央社記者廖漢原華盛頓30日專電）「紐約時報」今天報導，一名獲中國情報機構授意的中國籍劉姓律師，在2024年與一名美國駐北京外交官有情愛關係。",
+            "紐約時報（New York Times）30日引述不具名知情人士說法報導，美國司法部已調查一名美國高階律師事務所威凱平和而德（WilmerHale）的中國籍劉姓律師，在中國情報機構授意下，藉職務之便，與美國駐北京外交官發展性關係。",
+            "知情人士指出，聯邦機構曾就威凱平和而德律師劉婷婷（Tingting Liu，音譯）與中國情報機構的關係，向事務所提出警告，當時美國政府希望瞭解，劉女對美國駐外最重要使領館之一的北京大使館，造成的風險範圍。"
+          ],
+          "source_hash": "01980a3e3eb53c985837690c2e9b6d7767dce6053fd574d699fde59249fdb5e1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "New times: The beauty of the clouds, Beijing uses lawyers to approach American diplomats.",
+          "summary_bullets": [
+            "The New York Times reported today that a Chinese lawyer, a Chinese lawyer, had a relationship with a United States diplomat in Beijing in 2024.",
+            "The New York Times, 30 days after citing anonymous sources, reported that the United States Department of Justice had investigated a Chinese lawyer, Liu Yi, of the United States senior law firm Wilmer Hale, who had developed sexual relations with United States diplomats in Beijing on the advice of Chinese intelligence agencies.",
+            "According to the source, the federal agencies had warned the firm about the relationship between Wei Kaiping and the lawyer Tinting Liu, a Chinese intelligence agency, and the United States Government had asked about the scope of the risk that Liu would pose to one of the most important United States embassies and consulates abroad."
+          ],
+          "source_hash": "01980a3e3eb53c985837690c2e9b6d7767dce6053fd574d699fde59249fdb5e1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
+      }
+    },
+    {
+      "id": 844,
+      "title": "Greece to enforce social media ban for under-15s from January 1",
+      "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:35:04Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "European Commission",
+        "Meta",
+        "United Kingdom",
+        "France"
+      ],
+      "summary_bullets": [
+        "Greece is set to start enforcing a ban on the use of major social media apps by children aged under 15 from January 1, the prime minister has announced.",
+        "The law, approved by Greece’s parliament in October, will require age verification on social networks and impose penalties if companies fail to comply.",
+        "“I believe this battle with the big tech giants will ultimately be won, precisely because the pressure from public opinion, from parents and from children themselves will be such that it will eventually force the platforms to adapt,” the Greek prime minister said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Greece to enforce social media ban for under-15s from January 1",
+          "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8d3249a6a51c6118c39325127f45652e011621031309affbf1d4bd9a2081b6b3",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.069
       }
     },
     {
@@ -2351,6 +2774,107 @@
       }
     },
     {
+      "id": 773,
+      "title": "Nigerian Oil Production Stabilizes",
+      "url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:13:57Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "OPEC",
+        "Bola Tinubu",
+        "Nigerian National Petroleum Co Ltd"
+      ],
+      "summary_bullets": [
+        "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said Tuesday the West African country produced an average of 1.66 million barrels per day (MMbpd) of oil and condensate year to date.",
+        "\"[G]ains have been recorded as crude oil production has stabilized, with Nigeria meeting its assigned OPEC quota for seven consecutive months as of November 2026 as opposed to three times in the whole of 2025\", the NUPRC said in a one-year performance report for its chief executive, Oritsemeyiwa Eyesan.",
+        "Nigeria is required to produce 1.5 MMbpd of oil in 2025 and 2026 under the Organization of the Petroleum Exporting Countries' (OPEC) quota system."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nigerian Oil Production Stabilizes",
+          "url": "https://www.rigzone.com/news/nigerian_oil_production_stabilizes-30-dec-2026-185428-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "dc0eeaa2fc2e73d8f1812a9e96c77fd70e9161a39164110648db49262ebedb92",
+      "translations": {
+        "zh-Hant": {
+          "title": "奈及利亞石油生產穩定",
+          "summary_bullets": [
+            "奈及利亞上游石油監管委員會(NUPRC)說,西非國家星期二每天平均生產166萬桶石油和冷凝油。",
+            "\"[G]收益被記錄為原油生產已穩定下來,截至2026年11月,奈及利亞連續7個月達到歐佩克分配的配額,而整個2025年只有3次\",NUPRC在其執行長Oritsemeyiwa Eyenan的一年業績報告中說.",
+            "根據石油輸出國組織(歐佩克)的配額制度,奈及利亞必須在2025年和2026年生產1.5兆帕的石油。"
+          ],
+          "source_hash": "dc0eeaa2fc2e73d8f1812a9e96c77fd70e9161a39164110648db49262ebedb92",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Nigerian Oil Production Stabilizes",
+          "summary_bullets": [
+            "The Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said Tuesday the West African country produced an average of 1.66 million barrels per day (MMbpd) of oil and condensate year to date.",
+            "\"[G]ains have been recorded as crude oil production has stabilized, with Nigeria meeting its assigned OPEC quota for seven consecutive months as of November 2026 as opposed to three times in the whole of 2025\", the NUPRC said in a one-year performance report for its chief executive, Oritsemeyiwa Eyesan.",
+            "Nigeria is required to produce 1.5 MMbpd of oil in 2025 and 2026 under the Organization of the Petroleum Exporting Countries' (OPEC) quota system."
+          ],
+          "source_hash": "dc0eeaa2fc2e73d8f1812a9e96c77fd70e9161a39164110648db49262ebedb92",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 768,
       "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
@@ -2450,6 +2974,187 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.114
+      }
+    },
+    {
+      "id": 767,
+      "title": "跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
+      "url": "https://www.cna.com.tw/news/aopl/202612300129.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T05:56:01Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "台灣"
+      ],
+      "summary_bullets": [
+        "（中央社基輔29日綜合外電報導）俄羅斯與烏克蘭即將進入48小時跨年停火，不過烏克蘭總統澤倫斯基持續警告，俄羅斯在停火前將發動大規模空襲。",
+        "俄羅斯與烏克蘭即將進入由美國斡旋的48小時停火，這是耶誕與新年停火協議中的第2階段，預定格林威治時間30日21時01分（台灣時間31日凌晨5時01分）生效。",
+        "儘管雙方同意暫時停止攻擊，但針對長期停火或結束戰爭，協議仍沒有任何進展。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300129.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "跨年停火前數小時　俄羅斯飛彈再襲烏克蘭",
+          "url": "https://www.cna.com.tw/news/aopl/202612300129.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d094a4eb473afea822614731aa942d9725992a88599029648cab237141fd09e2",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 766,
+      "title": "伊藤洋華堂將出售中國事業　重心放回日本超市",
+      "url": "https://www.cna.com.tw/news/aopl/202612300146.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T06:21:38Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "中國",
+        "日本",
+        "北京"
+      ],
+      "summary_bullets": [
+        "伊藤洋華堂在中國事業的控股公司為「伊藤洋華堂（中國）投資」並預計把這間公司90%股權，出售給中國大型流通業者北京新辰商業集團。",
+        "這筆交易預計在今年完成，交易金額上看數十億日圓。",
+        "全盛時期在中國大陸共經營14家店舖，但近年受到網路購物普及等因素影響，業績持續低迷。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300146.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "伊藤洋華堂將出售中國事業　重心放回日本超市",
+          "url": "https://www.cna.com.tw/news/aopl/202612300146.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b804d62459fd10f46e2b37c4c5abe606b445e16ec172c403636eaa709523801b",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊藤洋華堂將出售中國事業　重心放回日本超市",
+          "summary_bullets": [
+            "伊藤洋華堂在中國事業的控股公司為「伊藤洋華堂（中國）投資」並預計把這間公司90%股權，出售給中國大型流通業者北京新辰商業集團。",
+            "這筆交易預計在今年完成，交易金額上看數十億日圓。",
+            "全盛時期在中國大陸共經營14家店舖，但近年受到網路購物普及等因素影響，業績持續低迷。"
+          ],
+          "source_hash": "b804d62459fd10f46e2b37c4c5abe606b445e16ec172c403636eaa709523801b",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Ito Yenhua Hall will sell the Chinese business and return to the Japanese supermarket.",
+          "summary_bullets": [
+            "Ito Yohua Hall, a holding company that works in China, invests in Ito Yohua Hall (China) and is expected to sell 90 per cent of the company's shares to the Beijing Xinhai Business Group, China's major negotiator.",
+            "The transaction is expected to be completed this year, with billions of yen in value.",
+            "In China, 14 shops were operated in mainland China, but in recent years they have been affected by factors such as the spread of Internet shopping, and their performance has continued to decline."
+          ],
+          "source_hash": "b804d62459fd10f46e2b37c4c5abe606b445e16ec172c403636eaa709523801b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
       }
     },
     {
@@ -2712,6 +3417,214 @@
       }
     },
     {
+      "id": 762,
+      "title": "美媒：美軍打擊加經濟制裁  中國對古巴的能源支持可能難再續",
+      "url": "https://www.cna.com.tw/news/aopl/202612300179.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:36:50Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "中國",
+        "美國",
+        "北京"
+      ],
+      "summary_bullets": [
+        "美媒：美軍打擊加經濟制裁 中國對古巴的能源支持可能難再續",
+        "美媒報導，隨著美國加大對古巴的能源封鎖和經濟制裁，中國生產的太陽能設備成為古巴應對能源短缺的重要來源，但是美國政府最近已將一家涉及中國太陽能產品進口和銷售的中古合資企業列入制裁名單。",
+        "報導說，美國最新軍事行動是否會進一步切斷中國對古巴的太陽能設備供應，以及受美方制裁的中古合資企業是否已被實質性遏制或仍在營運，目前還不清楚；而隨著川普政府加大對古巴的軍事與經濟施壓，華府能否持續壓縮北京對哈瓦那的能源支持並迫使中國企業在制裁威懾下退出相關合作，正成為檢驗美國對古巴施壓成效與遏制中國西半球影響力的關鍵。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300179.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美媒：美軍打擊加經濟制裁  中國對古巴的能源支持可能難再續",
+          "url": "https://www.cna.com.tw/news/aopl/202612300179.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d865aefa5c38a54a406897154e1528e2b19fa0f2103459330a0880fd452e6a71",
+      "translations": {
+        "zh-Hant": {
+          "title": "美媒：美軍打擊加經濟制裁  中國對古巴的能源支援可能難再續",
+          "summary_bullets": [
+            "美媒：美軍打擊加經濟制裁 中國對古巴的能源支援可能難再續",
+            "美媒報導，隨著美國加大對古巴的能源封鎖和經濟制裁，中國生產的太陽能裝置成為古巴應對能源短缺的重要來源，但是美國政府最近已將一家涉及中國太陽能產品進口和銷售的中古合資企業列入制裁名單。",
+            "報導說，美國最新軍事行動是否會進一步切斷中國對古巴的太陽能裝置供應，以及受美方制裁的中古合資企業是否已被實質性遏制或仍在營運，目前還不清楚；而隨著川普政府加大對古巴的軍事與經濟施壓，華府能否持續壓縮北京對哈瓦那的能源支援並迫使中國企業在制裁威懾下退出相關合作，正成為檢驗美國對古巴施壓成效與遏制中國西半球影響力的關鍵。"
+          ],
+          "source_hash": "d865aefa5c38a54a406897154e1528e2b19fa0f2103459330a0880fd452e6a71",
+          "is_machine": true
+        },
+        "en": {
+          "title": "American media: US troops fighting against economic sanctions in China and China's energy support for Cuba may be difficult to renew",
+          "summary_bullets": [
+            "American media: US troops fighting against economic sanctions in China and China's energy support for Cuba may be difficult to renew",
+            "The United States media reported that, in the wake of the increased United States energy embargo and economic sanctions against Cuba, solar energy equipment produced by China had become an important source of energy shortages in Cuba, but that the United States Government had recently placed on the sanctions list a Chinese-Cuban joint venture involving the import and sale of Chinese solar energy products.",
+            "It is unclear whether the latest United States military operation will further cut off China ' s supply of solar equipment to Cuba and whether the US-sanctioned China-Cuban joint venture has been substantially curtailed or is still in operation; With the increased military and economic pressure on Cuba by the Trump Government, the ability of Washington to continue to reduce Beijing ' s energy support to Havana and to force Chinese enterprises to withdraw from cooperation under the deterrent of sanctions is becoming the key to testing the effectiveness of United States pressure on Cuba and to curb China ' s influence in the western hemisphere."
+          ],
+          "source_hash": "d865aefa5c38a54a406897154e1528e2b19fa0f2103459330a0880fd452e6a71",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 761,
+      "title": "日經指數歲末收盤首度突破6萬點　全年漲幅創高",
+      "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:54:09Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [
+        "日本",
+        "美國",
+        "以色列",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "日經指數歲末收盤首度突破6萬點 全年漲幅創高",
+        "（中央社東京30日綜合外電報導）今天是東京證券交易所今年最後一個交易日。",
+        "日本首相高市早苗今天前往東京證券交易所參加收盤儀式，提到股市今年全年漲幅創下新高時表示，「企業收益與股市表現亮眼，透過稅收自然增加，帶動各項預算措施擴大，讓更多民眾也能受惠。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日經指數歲末收盤首度突破6萬點　全年漲幅創高",
+          "url": "https://www.cna.com.tw/news/aopl/202612300216.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "30a206aa8d2edd55429edb68926f1072753f4343c2db63ef39b13c4c133f16d1",
+      "translations": {
+        "zh-Hant": {
+          "title": "日經指數歲末收盤首度突破6萬點　全年漲幅創高",
+          "summary_bullets": [
+            "日經指數歲末收盤首度突破6萬點 全年漲幅創高",
+            "（中央社東京30日綜合外電報導）今天是東京證券交易所今年最後一個交易日。",
+            "日本首相高市早苗今天前往東京證券交易所參加收盤儀式，提到股市今年全年漲幅創下新高時表示，「企業收益與股市表現亮眼，透過稅收自然增加，帶動各項預算措施擴大，讓更多民眾也能受惠。"
+          ],
+          "source_hash": "30a206aa8d2edd55429edb68926f1072753f4343c2db63ef39b13c4c133f16d1",
+          "is_machine": false
+        },
+        "en": {
+          "title": "At the end of the spectrum, the first round of the solar cycle was over 60,000 points, and the year was a year-round increase.",
+          "summary_bullets": [
+            "At the end of the spectrum, the first round of the solar cycle was over 60,000 points, and the year was a year-round increase.",
+            "Today is the last day of the Tokyo Stock Exchange deal.",
+            "Japan’s Prime Minister, Sumi Takahumi, went to Tokyo’s Stock Exchange today to attend the closing ceremony, referring to the stock market’s upswing this year, saying that “business earnings and stock markets are showing good performance, with natural increases in tax revenues, leading to budget measures that will benefit more people as well."
+          ],
+          "source_hash": "30a206aa8d2edd55429edb68926f1072753f4343c2db63ef39b13c4c133f16d1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 760,
       "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
       "url": "https://www.cna.com.tw/news/aopl/202612300225.aspx",
@@ -2866,6 +3779,114 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.235
+      }
+    },
+    {
+      "id": 758,
+      "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+      "url": "https://www.cna.com.tw/news/aopl/202612300241.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:25:04Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "中國",
+        "輝達",
+        "喬治城大學",
+        "Georgetown University",
+        "美國",
+        "上海",
+        "Shanghai"
+      ],
+      "summary_bullets": [
+        "報導指出，時代之門的業務擴張顯示，涉入非法晶片交易的企業如何同時建立合法科技業務，並運用取得的運算資源、資金與業界人脈拓展事業。",
+        "業界知情人士表示，這類公司通常擁有雄厚資金與政治背景，使其能為取得貨源所需的高風險交易籌措資金。",
+        "根據合約金額及當時硬體市值估算，這些B200系統的銷售金額約為4億美元。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "NVDA"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300241.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+          "url": "https://www.cna.com.tw/news/aopl/202612300241.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "67a673cc2bd494b47f0eb426d6e1863b57f8f2b268ba0fe611ed87964ff65ed7",
+      "translations": {
+        "zh-Hant": {
+          "title": "金融時報揭露中國非法輝達晶片交易與科技業錯綜複雜關係",
+          "summary_bullets": [
+            "報導指出，時代之門的業務擴張顯示，涉入非法晶片交易的企業如何同時建立合法科技業務，並運用取得的運算資源、資金與業界人脈拓展事業。",
+            "業界知情人士表示，這類公司通常擁有雄厚資金與政治背景，使其能為取得貨源所需的高風險交易籌措資金。",
+            "根據合約金額及當時硬體市值估算，這些B200系統的銷售金額約為4億美元。"
+          ],
+          "source_hash": "67a673cc2bd494b47f0eb426d6e1863b57f8f2b268ba0fe611ed87964ff65ed7",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Financial Times has revealed the complex relationship between China's illegal trade in Faida chip and the science and technology industry.",
+          "summary_bullets": [
+            "It was reported that the expansion of business at the door of the times had shown how businesses involved in illicit chip trading could simultaneously establish legitimate scientific and technological operations and use the acquired computing resources, funds and business outreach.",
+            "According to industry sources, such companies usually have a strong financial and political background to finance high-risk transactions required to obtain the source of the goods.",
+            "Based on the contract amount and the market value of the hardware at the time, the sales of these B200 systems were estimated to be approximately $400 million."
+          ],
+          "source_hash": "67a673cc2bd494b47f0eb426d6e1863b57f8f2b268ba0fe611ed87964ff65ed7",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.033
       }
     },
     {
@@ -3167,6 +4188,106 @@
       }
     },
     {
+      "id": 754,
+      "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+      "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:56:02Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Gaza",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Driving winter rain and plunging temperatures have turned Gaza’s displacement camps into freezing pools of mud and sewage, deepening the misery of families uprooted by Israel’s war on the territory.",
+        "As Palestinians face their fourth bitter winter since the latest war between Israel and Hamas began, flimsy tents and makeshift shacks offer little protection from storms battering the enclave.",
+        "Rising floodwaters have left about 1.4 million displaced people exposed to the cold and at heightened risk of disease, with emergency workers warning they lack pumps, fuel and basic equipment to drain the water."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+          "url": "https://www.aljazeera.com/gallery/2026/12/30/photos-freezing-rains-and-sewage-worsen-gazas-displacement-camp-crisis?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "271d0842d51d55172c3afd6382e7758ecf488ebf698346a143d3bb9c8b398f90",
+      "translations": {
+        "zh-Hant": {
+          "title": "照片:降雨被凍結,汙水使加沙流離失所營地危機惡化",
+          "summary_bullets": [
+            "冬季的降雨和高溫使加沙的流離失所營地變成冰冷的泥地和汙水池,加深了被以色列戰爭趕出領土的家庭的痛苦。",
+            "在巴勒斯坦人面臨自以色列和哈馬斯最近的戰爭開始以來的第四個苦冬之際,堅韌的帳篷和臨時棚屋幾乎無法防止暴風雨襲擊飛地。",
+            "不斷上升的洪水已使大約140萬流離失所者暴露在寒冷中,面臨更大的疾病風險,應急工作人員警告說,他們缺乏排水的泵、燃料和基本裝置。"
+          ],
+          "source_hash": "271d0842d51d55172c3afd6382e7758ecf488ebf698346a143d3bb9c8b398f90",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Photos: Freezing rains, sewage worsen Gaza’s displacement camp crisis",
+          "summary_bullets": [
+            "Driving winter rain and plunging temperatures have turned Gaza’s displacement camps into freezing pools of mud and sewage, deepening the misery of families uprooted by Israel’s war on the territory.",
+            "As Palestinians face their fourth bitter winter since the latest war between Israel and Hamas began, flimsy tents and makeshift shacks offer little protection from storms battering the enclave.",
+            "Rising floodwaters have left about 1.4 million displaced people exposed to the cold and at heightened risk of disease, with emergency workers warning they lack pumps, fuel and basic equipment to drain the water."
+          ],
+          "source_hash": "271d0842d51d55172c3afd6382e7758ecf488ebf698346a143d3bb9c8b398f90",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 753,
       "title": "From Saddam to Khamenei, the US has learned little about regime change",
       "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
@@ -3401,6 +4522,81 @@
       }
     },
     {
+      "id": 748,
+      "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+      "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:09:20Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "An award-winning Australian writer has had his stories pulled from a literary magazine after being accused of using AI in his submissions.",
+        "Jacaranda Journal, a literary publication based at the University of Queensland, said on Tuesday that it had withdrawn the short stories of Brisbane-based writer Kailum Graves in light of \"troubling allegations\" that they might have been AI-generated.",
+        "However, he said he had used Grammarly - a writing assistant software - which he has since learnt \"incorporates artificial intelligence and can affect AI detection results\"."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "AI allegations against award-winning Australian writer prompt magazine to remove stories",
+          "url": "https://www.bbc.co.uk/news/articles/cjy55nv46xzpo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5d5eab1a899b7b9a1885398dc1adfcf11648f82ca3911102e2662afbe7672e58",
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
       "id": 747,
       "title": "South Korea set to end year with no foreign adoptions, for first time in 70 years",
       "url": "https://www.bbc.co.uk/news/articles/cqkggzx1818ro",
@@ -3477,6 +4673,433 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.154
+      }
+    },
+    {
+      "id": 746,
+      "title": "Asian stocks open mixed as traders weigh AI outlook",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T03:12:37Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Hong Kong",
+        "Shanghai",
+        "Shenzhen",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "Investors were also keeping a wary eye on developments in Washington after its strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due later in the day.",
+        "Stocks on the mainland also dipped, with the benchmark Shanghai Composite Index down 0.26 percent to begin the day at 3,553 points while the Shenzhen Component Index opened 0.42 percent lower.",
+        "\"It appears that the decline in crude oil prices and (domestic) interest rates is providing support for the Japanese stock market,\" said Maki Sawada, an equities strategist at Nomura Securities."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Asian stocks open mixed as traders weigh AI outlook",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883365-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "38efb7c2426db72638db8f9387d3b6ccd72f3b6cd0623a67f311e0252d0817eb",
+      "translations": {
+        "zh-Hant": {
+          "title": "亞洲股票在貿易商重心時混合開放",
+          "summary_bullets": [
+            "投資者還警惕華盛頓在對古巴發動襲擊後的事態發展,這引起了國際上的譴責,而美聯儲12月會議的會議記錄也將在當天晚些時候到期。",
+            "大陸的股票也出現了倒閉,基準上海綜合指數下降了0.26%,開始的日均為3,553分,而深圳成份指數則下降了0.42%.",
+            "\"看來原油價格和(國內)利率的下跌為日本股市提供了支援\",野村證券的股票戰略家佐田慎一說."
+          ],
+          "source_hash": "38efb7c2426db72638db8f9387d3b6ccd72f3b6cd0623a67f311e0252d0817eb",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Asian stocks open mixed as traders weigh AI outlook",
+          "summary_bullets": [
+            "Investors were also keeping a wary eye on developments in Washington after its strikes on Cuba that sparked international condemnation, while minutes from the Federal Reserve's December meeting are also due later in the day.",
+            "Stocks on the mainland also dipped, with the benchmark Shanghai Composite Index down 0.26 percent to begin the day at 3,553 points while the Shenzhen Component Index opened 0.42 percent lower.",
+            "\"It appears that the decline in crude oil prices and (domestic) interest rates is providing support for the Japanese stock market,\" said Maki Sawada, an equities strategist at Nomura Securities."
+          ],
+          "source_hash": "38efb7c2426db72638db8f9387d3b6ccd72f3b6cd0623a67f311e0252d0817eb",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 745,
+      "title": "Asia stocks finish mostly higher as 2026 winds down",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883405-20261230.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:34:41Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "晶片製程",
+        "AI模型"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "China",
+        "Hong Kong",
+        "Shanghai",
+        "Shenzhen",
+        "Japan",
+        "South Korea"
+      ],
+      "summary_bullets": [
+        "Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology firms fluctuating amid concerns about new US chip export controls, the outlook for the AI investment boom and cybersecurity.",
+        "Meanwhile, cybersecurity questions have been raised by a series of high-profile hacking incidents that have raised concerns about the power of AI technology.",
+        "In Japan, the benchmark Nikkei 225 added 0.5 percent to end the day at 61,060, as shares of semiconductor maker Kioxia climbed 4.1 percent while computer chip equipment maker Tokyo Electron declined one percent."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883405-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Asia stocks finish mostly higher as 2026 winds down",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883405-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "HK",
+        "CN",
+        "JP",
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e4ea8d66837c7358a7c20ed0a4028c3579b7798d3d6b394505afef77742e6779",
+      "translations": {
+        "zh-Hant": {
+          "title": "2026年的風吹倒,亞洲的種群完成率最高",
+          "summary_bullets": [
+            "亞洲市場大部分在2026年週三結束時上升, 科技公司在擔心美國新的晶片出口控制、AI投資繁榮前景和網路安全時波動不定。",
+            "同時,一系列高調的駭客事件也提出了網路安全問題,引發了對AI技術力量的擔憂.",
+            "在日本,基準的Nikkei 225在61,060分的基礎上增加了0.5%,因為半導體製造者Kioxia的股份攀升了4.1%,而計算機晶片裝置製造者Tokyo Electron則下降了1%。"
+          ],
+          "source_hash": "e4ea8d66837c7358a7c20ed0a4028c3579b7798d3d6b394505afef77742e6779",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Asia stocks finish mostly higher as 2026 winds down",
+          "summary_bullets": [
+            "Asian markets mostly rose on Wednesday as 2026 comes to an end, with technology firms fluctuating amid concerns about new US chip export controls, the outlook for the AI investment boom and cybersecurity.",
+            "Meanwhile, cybersecurity questions have been raised by a series of high-profile hacking incidents that have raised concerns about the power of AI technology.",
+            "In Japan, the benchmark Nikkei 225 added 0.5 percent to end the day at 61,060, as shares of semiconductor maker Kioxia climbed 4.1 percent while computer chip equipment maker Tokyo Electron declined one percent."
+          ],
+          "source_hash": "e4ea8d66837c7358a7c20ed0a4028c3579b7798d3d6b394505afef77742e6779",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 744,
+      "title": "恒指半日升212點　汽車及電池股向好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883377-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T04:20:59Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指",
+        "中概科技"
+      ],
+      "entities": [
+        "京東",
+        "騰訊",
+        "比亞迪"
+      ],
+      "summary_bullets": [
+        "港股延續上日升勢，恒生指數曾接近22800點關口，升約300點，中午收市報22709點，升212點，升幅近1%，半日主板成交額近905億元。",
+        "兩隻新股首日掛牌，曦華科技半日報80.45元，較招股價高近1.1倍。",
+        "芯天下報77.2元，較招股價高近1.04倍。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "9618.HK",
+        "0700.HK",
+        "1211.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883377-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "恒指半日升212點　汽車及電池股向好",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883377-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "86c9b651a9cd97571e0d9b388a154fce14a39d8c24745bed11e125a4d9941095",
+      "translations": {
+        "zh-Hant": {
+          "title": "恒指半日升212點　汽車及電池股向好",
+          "summary_bullets": [
+            "港股延續上日升勢，恒生指數曾接近22800點關口，升約300點，中午收市報22709點，升212點，升幅近1%，半日主機板成交額近905億元。",
+            "兩隻新股首日掛牌，曦華科技半日報80.45元，較招股價高近1.1倍。",
+            "芯天下報77.2元，較招股價高近1.04倍。"
+          ],
+          "source_hash": "86c9b651a9cd97571e0d9b388a154fce14a39d8c24745bed11e125a4d9941095",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The constant finger is half-day up to 212. The car and battery are good.",
+          "summary_bullets": [
+            "The Hong Kong stock stock has continued to rise by 1 per cent, with the hesitancy index approaching the 22,800 point level, rising by about 300 points, closing at 22,709 points at noon, and rising by 212 points, with a half-day master plate of nearly 90.5 billion yuan.",
+            "Two new shares were listed on the first day, and the half-day newspaper Sichuantech was $80.45, nearly 1.1 times higher than the price of the offer.",
+            "The core report of $77.2 is almost 1.04 times higher than the price of the share."
+          ],
+          "source_hash": "86c9b651a9cd97571e0d9b388a154fce14a39d8c24745bed11e125a4d9941095",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
+      }
+    },
+    {
+      "id": 743,
+      "title": "兩新股稱來港上市屬國際化戰略重要支撐　擁抱國際資本市場",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883379-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T04:32:45Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "上市融資"
+      ],
+      "entities": [
+        "香港",
+        "中芯國際",
+        "中國"
+      ],
+      "summary_bullets": [
+        "內地無晶圓廠存儲晶片供應商芯天下董事長兼首席執行官龍冬慶表示，來港上市是公司國際化戰略重要支撐，坦言當前資本市場溫度較低，並非最佳發行時間，但公司上市是非常堅定的一步，對未來業績亦有信心，故按原定計劃今年完成上市。",
+        "他提到，公司早於2021年已在香港科學園設立研發中心，上市後會加大在港投入，同時視香港為公司國際化重要「橋頭堡」，在香港將設銷售公司覆蓋全球市場，助力海外拓展。",
+        "另一隻新股曦華科技董事長陳曦在上市儀式致辭說，香港正以更大力度擁抱人工智能，提到登陸港股是公司擁抱國際資本市場、拓展全球市場新起點，未來將持續技術創新，夯實中國晶片實力，並且為香港建設國際創新科技中心貢獻力量。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "0981.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883379-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "兩新股稱來港上市屬國際化戰略重要支撐　擁抱國際資本市場",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883379-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "593b683654787e6eca8ae5b7ceacc4b045e361c41678438bf778538af146b165",
+      "translations": {
+        "zh-Hant": {
+          "title": "兩新股稱來港上市屬國際化戰略重要支撐　擁抱國際資本市場",
+          "summary_bullets": [
+            "內地無晶圓廠儲存晶片供應商芯天下董事長兼執行長龍冬慶表示，來港上市是公司國際化戰略重要支撐，坦言當前資本市場溫度較低，並非最佳發行時間，但公司上市是非常堅定的一步，對未來業績亦有信心，故按原定計劃今年完成上市。",
+            "他提到，公司早於2021年已在香港科學園設立研發中心，上市後會加大在港投入，同時視香港為公司國際化重要「橋頭堡」，在香港將設銷售公司覆蓋全球市場，助力海外拓展。",
+            "另一隻新股曦華科技董事長陳曦在上市儀式致辭說，香港正以更大力度擁抱人工智慧，提到登陸港股是公司擁抱國際資本市場、拓展全球市場新起點，未來將持續技術創新，夯實中國晶片實力，並且為香港建設國際創新科技中心貢獻力量。"
+          ],
+          "source_hash": "593b683654787e6eca8ae5b7ceacc4b045e361c41678438bf778538af146b165",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Two new shares are called the internationalization strategy that underpins the international capital market.",
+          "summary_bullets": [
+            "The Chairman and Chief Executive Officer, Yong-jing, the mainland ' s Crystal-Free-Cystals Storer, stated that the coming to Hong Kong was an important support for the company ' s internationalization strategy, that it was not the best time to issue the capital market, but that the company ' s listing was a very firm step and had confidence in future performance, and that it was scheduled to be completed this year as planned.",
+            "He mentioned that the company had set up a research and development centre at the Hong Kong Science Park by 2021 and would increase its investment in Hong Kong when it came to the market, while considering Hong Kong as an important \"bridgehead\" for internationalization of the company.",
+            "In a public address, Chen Sei, Chairman of the new Director of Science and Technology, Sakai, said that Hong Kong was embracing artificial intelligence with greater vigour, mentioning that the Port-of-Land stock was a new starting point for companies to embrace international capital markets and expand global markets, that future technological innovation would continue, build on China ' s chip power, and contribute to the construction of the International Centre for Innovation Science and Technology in Hong Kong."
+          ],
+          "source_hash": "593b683654787e6eca8ae5b7ceacc4b045e361c41678438bf778538af146b165",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.033
       }
     },
     {
@@ -6296,6 +7919,121 @@
       }
     },
     {
+      "id": 711,
+      "title": "Wall Street ends lower amid AI worries, rising yields",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883324-20261230.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T23:04:43Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "Google",
+        "Alphabet",
+        "Nvidia",
+        "Microsoft",
+        "Micron",
+        "Broadcom",
+        "Donald Trump",
+        "Strait of Hormuz",
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech megacaps, while a rise in Treasury yields and recent US military strikes in Cuba also held equities in check.",
+        "The Dow Jones Industrial Average fell 25.98 points, or 0.1 percent, to 50,455.94, the S&P 500 lost 25.57 points, or 0.3 percent, to 7,393.40 and the Nasdaq Composite lost 154.30 points, or 0.6 percent, to 24,936.33.",
+        "Among individual stocks, IonQ jumped 8.4 percent, as the quantum computing company is scheduled to join the S&P MidCap 400 index before the opening of trading on January 4."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": [
+        "GOOGL",
+        "NVDA",
+        "MSFT",
+        "MU",
+        "AVGO"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883324-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Wall Street ends lower amid AI worries, rising yields",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883324-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e47dfe92584043a841f780a7228fa5be49bf3c066686bed9fec4b989c455d7c3",
+      "translations": {
+        "zh-Hant": {
+          "title": "華爾街在AI擔心下結束 產量上升",
+          "summary_bullets": [
+            "美國的股票在星期二關閉, 因為對AI貿易的擔憂對科技巨頭造成了壓力, 而財政部的產量上升和美國最近對古巴的軍事打擊也遏制了股票交易。",
+            "道瓊斯工業平均比降25.98分,即0.1%,降至50,455.94分,S&P500損失25.57分,即0.3%,降至7,393.40分,Nasdaq複合型損失154.30分,即0.6%,降至24,936.33分.",
+            "在單個股票中,IonQ跳出8.4%,因為量子計算公司計劃在1月4日開市前加入S&P MidCap 400指數."
+          ],
+          "source_hash": "e47dfe92584043a841f780a7228fa5be49bf3c066686bed9fec4b989c455d7c3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wall Street ends lower amid AI worries, rising yields",
+          "summary_bullets": [
+            "US stocks closed lower on Tuesday, as worries over the AI trade weighed on tech megacaps, while a rise in Treasury yields and recent US military strikes in Cuba also held equities in check.",
+            "The Dow Jones Industrial Average fell 25.98 points, or 0.1 percent, to 50,455.94, the S&P 500 lost 25.57 points, or 0.3 percent, to 7,393.40 and the Nasdaq Composite lost 154.30 points, or 0.6 percent, to 24,936.33.",
+            "Among individual stocks, IonQ jumped 8.4 percent, as the quantum computing company is scheduled to join the S&P MidCap 400 index before the opening of trading on January 4."
+          ],
+          "source_hash": "e47dfe92584043a841f780a7228fa5be49bf3c066686bed9fec4b989c455d7c3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.021
+      }
+    },
+    {
       "id": 710,
       "title": "Google says hacker accessed code from two AI models",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm",
@@ -7180,6 +8918,118 @@
         "convergence": 0.0,
         "velocity": 4.6,
         "recency": 0.039
+      }
+    },
+    {
+      "id": 700,
+      "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+      "url": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T19:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Donald Trump",
+        "United States",
+        "Miguel Diaz-Canel",
+        "Russia",
+        "Iran",
+        "American University",
+        "White House",
+        "United Nations",
+        "China",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up.",
+        "The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and two days after that the Dominican Republic, with American help, grabbed a load of diesel headed its way.",
+        "Rubio made a broader argument at Mar-a-Lago, which is that an anti-American government sitting 90 miles offshore is a national security risk all by itself."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+          "url": "https://oilprice.com/Geopolitics/International/What-Comes-Next-for-Cuba-After-the-US-Strikes-on-Havana.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bf006c3a119ac1cf4edaf558c87af190fb6461e61f02b2d4302e483a85103eb1",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國之後古巴的下場是什麼?對哈瓦那的打擊?",
+          "summary_bullets": [
+            "華盛頓花了整整一年時間 窒息古巴的燃料, 在過去的幾周裡,事情真的開始加熱。",
+            "美國推出新的制裁,包括對帶太陽能電池板到島上的公司的制裁,然後在平安夜,唐納德·特朗普總統稱古巴是一個失敗的國家,兩天後,多明尼加共和國在美國的幫助下,抓住一負荷柴油朝向了它的方向.",
+            "魯比奧在馬爾-拉戈(Mar-a-Lago)上提出了更寬泛的論點,即坐落在離岸90英里的反美國政府本身就是國家安全風險."
+          ],
+          "source_hash": "bf006c3a119ac1cf4edaf558c87af190fb6461e61f02b2d4302e483a85103eb1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "What Comes Next for Cuba After the U.S. Strikes on Havana?",
+          "summary_bullets": [
+            "Washington has spent all year choking off Cuba's fuel, and over the past couple of weeks things really started heating up.",
+            "The U.S. rolled out new sanctions, including on companies bringing solar panels to the island, then on Christmas Eve President Donald Trump was calling Cuba a failed nation, and two days after that the Dominican Republic, with American help, grabbed a load of diesel headed its way.",
+            "Rubio made a broader argument at Mar-a-Lago, which is that an anti-American government sitting 90 miles offshore is a national security risk all by itself."
+          ],
+          "source_hash": "bf006c3a119ac1cf4edaf558c87af190fb6461e61f02b2d4302e483a85103eb1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
       }
     },
     {
@@ -9242,6 +11092,116 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 677,
+      "title": "道指低收25點　科技股向下",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883322-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:14:19Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "美國",
+        "美光",
+        "Nvidia",
+        "英特爾",
+        "Alphabet",
+        "谷歌"
+      ],
+      "summary_bullets": [
+        "美股3大指數收市下跌，科技股向下，美國10年期債息創近1個月高位，美國對古巴的軍事打擊亦拖累股市表現。",
+        "道瓊斯指數反覆偏軟，收市報50455點，跌25點，跌幅不足0.1%。",
+        "納斯達克指數報24936點，跌154點，跌幅0.6%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "MU",
+        "NVDA",
+        "INTC",
+        "GOOGL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883322-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "道指低收25點　科技股向下",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883322-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "897587a280e724ff9c45d00702f80de7725a20052016c7b4bf8d2ffd23be5bcd",
+      "translations": {
+        "zh-Hant": {
+          "title": "道指低收25點　科技股向下",
+          "summary_bullets": [
+            "美股3大指數收市下跌，科技股向下，美國10年期債息創近1個月高位，美國對古巴的軍事打擊亦拖累股市表現。",
+            "道瓊斯指數反覆偏軟，收市報50455點，跌25點，跌幅不足0.1%。",
+            "納斯達克指數報24936點，跌154點，跌幅0.6%。"
+          ],
+          "source_hash": "897587a280e724ff9c45d00702f80de7725a20052016c7b4bf8d2ffd23be5bcd",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The dots are down at 25. The tech unit is down.",
+          "summary_bullets": [
+            "The United States military strike against Cuba has also slowed down the market ' s performance.",
+            "The Dow Jones index was repeatedly soft, reporting 50,455 points, a drop of 25 points, or less than 0.1 per cent.",
+            "The NASDAQ index reported 24936 points, down 154 points, down 0.6 per cent."
+          ],
+          "source_hash": "897587a280e724ff9c45d00702f80de7725a20052016c7b4bf8d2ffd23be5bcd",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.9,
+        "recency": 0.017
       }
     },
     {
