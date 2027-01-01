@@ -969,13 +969,35 @@
     "https://www.cna.com.tw/news/aopl/202701010013.aspx": "2027-01-01T00:12:32.804757Z",
     "https://www.cna.com.tw/news/aopl/202701010012.aspx": "2027-01-01T00:12:32.804757Z",
     "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html": "2027-01-01T00:12:32.804757Z",
-    "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html": "2027-01-01T00:12:32.804757Z"
+    "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html": "2027-01-01T00:12:32.804757Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1883676-20270101.htm": "2027-01-01T06:53:38.056035Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1883663-20270101.htm": "2027-01-01T06:53:38.056035Z",
+    "https://news.rthk.hk/rthk/ch/component/k2/1883662-20270101.htm": "2027-01-01T06:53:38.056035Z",
+    "https://news.rthk.hk/rthk/en/component/k2/1883630-20270101.htm": "2027-01-01T06:53:38.056035Z",
+    "https://www.bbc.co.uk/news/articles/cw0778394981o": "2027-01-01T06:53:38.056035Z",
+    "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o": "2027-01-01T06:53:38.056035Z",
+    "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo": "2027-01-01T06:53:38.056035Z",
+    "https://www.aljazeera.com/sports/2027/1/1/jj-gabriel-manchester-united-real-madrid-transfer-sign-football?traffic_source=rss": "2027-01-01T06:53:38.056035Z",
+    "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss": "2027-01-01T06:53:38.056035Z",
+    "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss": "2027-01-01T06:53:38.056035Z",
+    "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss": "2027-01-01T06:53:38.056035Z",
+    "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010112.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010111.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010109.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010108.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010102.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010094.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010090.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010088.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010073.aspx": "2027-01-01T06:53:38.056035Z",
+    "https://www.cna.com.tw/news/aopl/202701010072.aspx": "2027-01-01T06:53:38.056035Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2f28-eMrZXkGlJkcz8gcvGRDQc1oPQrc\""
+      "etag": "W/\"2ebf-GQSAH761zIqvtg903nSX/ZMSTjQ\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -985,83 +1007,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "etag": "\"5099-663f6d74e0931\"",
-      "last_modified": "Fri, 01 Jan 2027 00:01:25 GMT"
+      "etag": "\"52f4-663fc69d307bb\"",
+      "last_modified": "Fri, 01 Jan 2027 06:40:18 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
       "etag": "\"f834f939098dd1:0\"",
       "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-87a6a4fb\""
+      "etag": "\"myra-87cd0824\""
     },
     "bbc-world": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "etag": "W/\"31a6d66d70294aab300ff3b97754e32b\"",
-      "last_modified": "Thu, 31 Dec 2026 23:20:09 GMT"
+      "etag": "W/\"0f782d933216ac78b1cd4a63c6dfb1d0\"",
+      "last_modified": "Fri, 01 Jan 2027 06:32:34 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "last_modified": "Thu, 31 Dec 2026 23:59:36 GMT"
+      "last_modified": "Fri, 1 Jan 2027 05:58:33 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
       "etag": "\"bda85cc1299e29da19ae4de441ab8bb3\"",
       "last_modified": "Thu, 31 Dec 2026 20:30:27 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
       "last_modified": "Thu, 31 Dec 2026 17:20:02 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0,
-      "etag": "\"d9b1-663f6d98694b7\"",
-      "last_modified": "Fri, 01 Jan 2027 00:02:02 GMT"
+      "etag": "\"dba0-663fc6b51861f\"",
+      "last_modified": "Fri, 01 Jan 2027 06:40:43 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2027-01-01T00:12:32.804757Z",
+      "last_fetched_at": "2027-01-01T06:53:38.056035Z",
       "consecutive_failures": 0
     }
   }

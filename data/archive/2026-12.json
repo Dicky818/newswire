@@ -1,7 +1,495 @@
 {
   "month": "2026-12",
-  "total": 719,
+  "total": 741,
   "items": [
+    {
+      "id": 817,
+      "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T10:45:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突",
+        "航運咽喉"
+      ],
+      "entities": [
+        "Iran",
+        "Saudi Arabia",
+        "Red Sea",
+        "United Kingdom",
+        "American Petroleum Institute"
+      ],
+      "summary_bullets": [
+        "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and threats to the Middle East’s oil supply.",
+        "On Tuesday, Major General Turki Al-Malki, the spokesperson of the Saudi-led Coalition to Restore Legitimacy in Yemen, said the coalition had destroyed workshops for assembling ballistic missile and UAV components, as well as laboratories for producing chemical substances, “used by the terrorist Houthi militia to support its military effort.”",
+        "While claiming attacks on Saudi energy infrastructure, the Houthis also issued a notice for “the immediate evacuation of all Saudi ports on the Red Sea”, warning that they would become a “theatre of military operations.”"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "39306b649b1a042dc708db4b8c2d3d41f935bbbc168c58bb7aa868a945098cbc",
+      "translations": {
+        "zh-Hant": {
+          "title": "Houthis聲稱沙特能源設施遭到攻擊,",
+          "summary_bullets": [
+            "伊朗支援的葉門胡塞人聲稱襲擊了沙烏地阿拉伯的能源設施,並警告說,在持續的敵對行動和對中東石油供應的威脅中,紅海上的所有沙特港口都可能成為 \" 軍事行動之地 \" 。",
+            "星期二,沙特領導的葉門恢復合法聯盟發言人Turki Al-Malki少將說,該聯盟摧毀了用於收集彈道導彈和無人駕駛航空器部件的車間以及生產化學物質的實驗室,“這些化學物質被恐怖分子胡塞民兵用來支援其軍事努力”。",
+            "胡塞人聲稱攻擊沙特能源基礎設施,但也發出“立即撤離沙特紅海所有港口”的通知,警告說這些港口將成為“軍事行動的舞臺”。"
+          ],
+          "source_hash": "39306b649b1a042dc708db4b8c2d3d41f935bbbc168c58bb7aa868a945098cbc",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
+          "summary_bullets": [
+            "The Iran-backed Houthis in Yemen have claimed attacks on energy facilities in Saudi Arabia and warned that all Saudi ports on the Red Sea could become a “theatre of military operations”, amid ongoing hostilities and threats to the Middle East’s oil supply.",
+            "On Tuesday, Major General Turki Al-Malki, the spokesperson of the Saudi-led Coalition to Restore Legitimacy in Yemen, said the coalition had destroyed workshops for assembling ballistic missile and UAV components, as well as laboratories for producing chemical substances, “used by the terrorist Houthi militia to support its military effort.”",
+            "While claiming attacks on Saudi energy infrastructure, the Houthis also issued a notice for “the immediate evacuation of all Saudi ports on the Red Sea”, warning that they would become a “theatre of military operations.”"
+          ],
+          "source_hash": "39306b649b1a042dc708db4b8c2d3d41f935bbbc168c58bb7aa868a945098cbc",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 808,
+      "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+      "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-30T13:00:27Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Smart device owners have never had it easy.",
+        "In 2026, some of the missteps smart gadget companies made remind us that people can’t—and shouldn’t—have to navigate these obstacles alone.",
+        "Part of the challenge is that devices like connected refrigerators and glasses are still nascent compared to some other consumer technologies."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Customers paid the price for smart gadget companies’ growing pains in 2026",
+          "url": "https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "682bec50b392df10f624a7dc396ad559691f143f48eded27711bda7a4f2670b5",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 807,
+      "title": "準軍事組織從衣索比亞攻入蘇丹　英國外長發文關切",
+      "url": "https://www.cna.com.tw/news/aopl/202612300305.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T13:16:23Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "英國",
+        "聯合國"
+      ],
+      "summary_bullets": [
+        "（中央社倫敦30日綜合外電報導）英國外交大臣米勒班今天發布聲明，表示對蘇丹準軍事組織「快速支援部隊」（Rapid Support Forces, RSF）發動的攻擊深感關切，並支持蘇丹軍方所稱這波攻勢是從衣索比亞境內發起的說法。",
+        "他補充：「儘管（衣索比亞）總理阿邁德（Abiy Ahmed）曾承諾，不會讓任何針對蘇丹的攻擊從衣索比亞境內發起，這樣的攻擊仍然發生。",
+        "根據聯合國資料，蘇丹已有數以千計民眾逃離戰火，其中包括逃往距離邊境約150公里的加達里夫市。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300305.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "準軍事組織從衣索比亞攻入蘇丹　英國外長發文關切",
+          "url": "https://www.cna.com.tw/news/aopl/202612300305.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "64474e30d64ca0a6785bd5d8b5f862a671708f84f47581821c485de16002a0e8",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 806,
+      "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+      "url": "https://www.cna.com.tw/news/aopl/202612300307.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T13:22:28Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社記者羅薇佳雅加達30日專電）印尼首都雅加達持續推動大眾運輸建設，據統計，當地輕軌2026年累計載客量較去年增加58%。",
+        "雅加達省政府2027年將推動輕軌路線延伸工程，並延長營運時間，持續改善大眾運輸服務。",
+        "雅加達省政府旗下企業JAKPRO表示，延伸工程預計2027年初動工，目前正進行可行性研究、基本工程設計及沿線土質檢測，目標於2028年年中完工通車。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300307.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "雅加達輕軌運量年增58%　2027年續推路線延伸工程",
+          "url": "https://www.cna.com.tw/news/aopl/202612300307.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "952faf85a3e6f11d4093109be11f8229ecb0677f227de440583b1b6bc358c4f4",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 804,
+      "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
+      "url": "https://www.cna.com.tw/news/aopl/202612300316.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:22:52Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "馬航2027年行動電源新規定 每人限帶2個禁機上使用",
+        "（中央社記者黃自強吉隆坡30日專電）馬來西亞航空今天在臉書（Facebook）公告，明年1月1日起，每名旅客最多可攜帶2個行動電源登機，且僅能放置於隨身行李中，全程禁止使用；容量超過100瓦時（Wh）的行動電源則嚴禁攜帶登機。",
+        "根據馬航公告，新版行動電源攜帶、存放及使用規定自2027年元月實施，目的在保障乘客及機組人員安全。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300316.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
+          "url": "https://www.cna.com.tw/news/aopl/202612300316.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "549f440dd569193ed7ad810a74ddcd06cb29adbdff1c88804a23dd9009488e14",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
+    {
+      "id": 796,
+      "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+      "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:25:56Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Sudan’s foreign minister has accused Ethiopia of allowing its territory to be used by rebel groups to invade a neighbouring country, in an exclusive interview with Al Jazeera given just days after clashes erupted between the Sudanese army and the paramilitary Rapid Support Forces (RSF) near the border between Sudan and Ethiopia.",
+        "The foreign minister told Al Jazeera that Sudan’s military, which has been at war with the RSF for more than three years, had “neutralised” the group that attacked the border.",
+        "Ethiopia’s Ministry of Foreign Affairs rejected accusations of involvement on Saturday, as fighting near its border prompted international calls for restraint and the United Nations Security Council held an emergency meeting days later."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c84d5f146f1c5ea4d2c7840d92f871454e8159e7200f48d68771a5514c0902f0",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
+      }
+    },
     {
       "id": 795,
       "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
@@ -712,6 +1200,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.236
+      }
+    },
+    {
+      "id": 781,
+      "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:35:51Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump's",
+        "Iran",
+        "White House",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Secretary of State Marco Rubio was a conspicuous presence by President Donald Trump's side as they explained and defended the US decision to attack Cuba.",
+        "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
+        "Trump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+          "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "701b3f39baa9817ae739ced55d0e53ce7a52561d3db63163e356d54e38d4ed43",
+      "translations": {
+        "zh-Hant": {
+          "title": "分析:古巴襲擊後萬斯和魯比奧航行2028個緊繩.",
+          "summary_bullets": [
+            "美國國務卿馬可·魯比奧(Marco Rubio)在解釋和捍衛美國攻擊古巴的決定時,是唐納德·特朗普總統的一面明顯在場。",
+            "在軍事打擊後數小時的星期一上午,魯比奧對記者講話,他回應了特朗普的辯解,說一個\"危險的政權\"在佛羅里達州90英里外擁有他所說的能夠威脅美國利益和安全的武器是無法容忍的.",
+            "特朗普還被國防部長皮特·赫格塞斯和兩位情報主管在馬爾-阿-拉戈記者會上所圍攻,但他的副總統卻明顯缺席."
+          ],
+          "source_hash": "701b3f39baa9817ae739ced55d0e53ce7a52561d3db63163e356d54e38d4ed43",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Analysis: Vance and Rubio navigate 2028 tightrope after Cuba attack",
+          "summary_bullets": [
+            "Secretary of State Marco Rubio was a conspicuous presence by President Donald Trump's side as they explained and defended the US decision to attack Cuba.",
+            "Speaking to reporters on Monday morning in the hours after the military strike, Rubio echoed Trump's justification, saying it was intolerable for a \"dangerous regime\" 90 miles from Florida to possess weapons he said were capable of threatening American interests and security.",
+            "Trump also was flanked by Defence Secretary Pete Hegseth and two intelligence chiefs at the Mar-a-Lago press conference, but his vice-president was noticeably absent."
+          ],
+          "source_hash": "701b3f39baa9817ae739ced55d0e53ce7a52561d3db63163e356d54e38d4ed43",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.119
       }
     },
     {
@@ -1451,6 +2044,86 @@
       }
     },
     {
+      "id": 753,
+      "title": "From Saddam to Khamenei, the US has learned little about regime change",
+      "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:00:00Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Donald Trump",
+        "Highly Sophisticated Tracking Systems"
+      ],
+      "summary_bullets": [
+        "I struggled to answer, knowing that Iraqis themselves would have profoundly different reactions to his death.",
+        "The ground invasion that followed destroyed his regime, and the man at its centre eventually ended up in a courtroom.",
+        "In contrast to Bush’s invocation of democracy following Saddam’s execution, President Donald Trump boasted on social media that Khamenei “was unable to avoid our Intelligence and Highly Sophisticated Tracking Systems”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "From Saddam to Khamenei, the US has learned little about regime change",
+          "url": "https://www.aljazeera.com/opinions/2026/12/30/from-saddam-to-khamenei-the-us-has-learned-little-about-regime-change?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "941f4a07cf73f44f8e337f04469207e1209dd72823e81448f1a9fb77d6cb1d8f",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.077
+      }
+    },
+    {
       "id": 750,
       "title": "Newly released government files show concerns over George Best's funeral funding",
       "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
@@ -1684,6 +2357,124 @@
       }
     },
     {
+      "id": 737,
+      "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T23:00:00Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "India",
+        "Donald Trump",
+        "ExxonMobil",
+        "China",
+        "Russia",
+        "Iran",
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "Israel",
+        "European Union",
+        "Reliance Industries Ltd",
+        "ONGC Videsh Ltd"
+      ],
+      "summary_bullets": [
+        "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence.",
+        "Related: Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+        "Meanwhile, Brazil is producing a record-breaking 4 million bpd or so of crude oil and, including natural gas, its total hydrocarbon output has already hit a record of 5.3 million barrels of oil equivalent per day (boe/d)."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UK",
+        "EU",
+        "RU",
+        "IL",
+        "IR",
+        "SA",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef512ad4c8f8115b258b042333676155adcbf0eeaf5ca0a4ad24c38993c04b2c",
+      "translations": {
+        "zh-Hant": {
+          "title": "為什麼印度剛加入特朗普的秘密百年委內瑞拉石油動力遊戲?",
+          "summary_bullets": [
+            "1月3日尼古拉斯·馬杜羅總統被罷免後,委內瑞拉石油和天然氣部門的復甦在美國處於前列和中心。總統特朗普對華盛頓直接影響下的美國集團的構想。",
+            "相關:布倫特近90美元,俄羅斯石油低於50美元作為折扣命中記錄",
+            "同時,巴西生產的原油(約400萬桶)創下破紀錄,包括天然氣在內,其油氣總產量已創下每天530萬桶石油當量(Boe/d)的記錄。"
+          ],
+          "source_hash": "ef512ad4c8f8115b258b042333676155adcbf0eeaf5ca0a4ad24c38993c04b2c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+          "summary_bullets": [
+            "Following the 3 January removal of President Nicolás Maduro, the resuscitation of Venezuela’s oil and gas sector has stood front and centre in U.S. President Donald Trump’s vision of an ‘Americas’ bloc that operates directly under Washington’s influence.",
+            "Related: Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+            "Meanwhile, Brazil is producing a record-breaking 4 million bpd or so of crude oil and, including natural gas, its total hydrocarbon output has already hit a record of 5.3 million barrels of oil equivalent per day (boe/d)."
+          ],
+          "source_hash": "ef512ad4c8f8115b258b042333676155adcbf0eeaf5ca0a4ad24c38993c04b2c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.05
+      }
+    },
+    {
       "id": 731,
       "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
       "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
@@ -1791,6 +2582,106 @@
         "convergence": 0.0,
         "velocity": 9.7,
         "recency": 0.1
+      }
+    },
+    {
+      "id": 727,
+      "title": "日本青森地震規模4.9　最大震度4級",
+      "url": "https://www.cna.com.tw/news/aopl/202612300046.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:31:59Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社東京30日綜合外電報導）日本青森縣今天上午11時14分（台北時間10時14分）左右發生推估規模4.9地震，最大震度4出現在青森縣青森市與藤崎町。",
+        "日本氣象廳表示，這起地震不會帶來海嘯威脅。",
+        "北海道南部、秋田縣、岩手縣局部地區測到震度2與1不等的有感地震。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300046.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本青森地震規模4.9　最大震度4級",
+          "url": "https://www.cna.com.tw/news/aopl/202612300046.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "TW",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2aca45f72622cd5a9b0aaac60b0f226b7205168b9b1853440f083f6d64a8f0f5",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本青森地震規模4.9　最大震度4級",
+          "summary_bullets": [
+            "（中央社東京30日綜合外電報導）日本青森縣今天上午11時14分（臺北時間10時14分）左右發生推估規模4.9地震，最大震度4出現在青森縣青森市與藤崎町。",
+            "日本氣象廳表示，這起地震不會帶來海嘯威脅。",
+            "北海道南部、秋田縣、巖手縣區域性地區測到震度2與1不等的有感地震。"
+          ],
+          "source_hash": "2aca45f72622cd5a9b0aaac60b0f226b7205168b9b1853440f083f6d64a8f0f5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Qingsheng, Japan, 4.9 earthquake scale, maximum shock level 4.",
+          "summary_bullets": [
+            "Qingsheng County, Japan, had an estimated 4.9 earthquake at around 11.14 this morning (10.14 p.m. Taipei time), with the largest impact 4 occurring in Qingsheng City and Fujizaki City, Qingsheng County.",
+            "According to the Japan Meteorological Agency, the earthquake would not pose a tsunami threat.",
+            "Sensitivity earthquakes ranging from 2 to 1 were detected in the southern Hokkaido, Akita and Iwaku districts."
+          ],
+          "source_hash": "2aca45f72622cd5a9b0aaac60b0f226b7205168b9b1853440f083f6d64a8f0f5",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
       }
     },
     {
@@ -2062,6 +2953,116 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 722,
+      "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+      "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:45:12Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "United States",
+        "Israel",
+        "Iran",
+        "Gaza",
+        "Donald Trump",
+        "United Nations",
+        "West Bank",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Washington, DC – It has been an extraordinary year in United States foreign policy and conflict, beginning with the US military’s abduction of Venezuelan leader Nicolas Maduro in January.",
+        "It has been a year that has underscored the “extraordinary unbridled power of the office of the US president to authorise the use of military force and to wage war with seemingly fairly weak institutional oversight mechanisms”, Ben Saul, the United Nations special rapporteur on human rights and counterterrorism, told Al Jazeera.",
+        "The first day of the US-Israel war on Iran on February 28, 2026, saw one of the conflict’s most devastating attacks: a missile strike on a girls’ school in Minab that killed 157 people, including 123 children under the age of 13."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+          "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "90f8e16712ae62b3b53489181d82ecd0955fff22998741b2ed991ec80907f826",
+      "translations": {
+        "zh-Hant": {
+          "title": "“保持希望”:為美國外交政策尋求問責的一年。",
+          "summary_bullets": [
+            "華盛頓 — — 今年是美國外交政策和衝突的一個非同尋常的一年,從美國軍方1月份綁架委內瑞拉領導人尼古拉斯·馬杜羅開始。",
+            "聯合國人權和反恐問題特別報告員本·索爾告訴半島電視臺,今年“美國總統辦公室擁有特別無節制的權力,可以授權使用軍事武力,並與似乎相當薄弱的機構監督機制開戰。",
+            "2026年2月28日美以戰爭對伊朗的第一天,看到了這場衝突最具有破壞性的攻擊之一:對米納布的一所女子學校的導彈襲擊,造成157人死亡,其中包括123名13歲以下的兒童."
+          ],
+          "source_hash": "90f8e16712ae62b3b53489181d82ecd0955fff22998741b2ed991ec80907f826",
+          "is_machine": true
+        },
+        "en": {
+          "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
+          "summary_bullets": [
+            "Washington, DC – It has been an extraordinary year in United States foreign policy and conflict, beginning with the US military’s abduction of Venezuelan leader Nicolas Maduro in January.",
+            "It has been a year that has underscored the “extraordinary unbridled power of the office of the US president to authorise the use of military force and to wage war with seemingly fairly weak institutional oversight mechanisms”, Ben Saul, the United Nations special rapporteur on human rights and counterterrorism, told Al Jazeera.",
+            "The first day of the US-Israel war on Iran on February 28, 2026, saw one of the conflict’s most devastating attacks: a missile strike on a girls’ school in Minab that killed 157 people, including 123 children under the age of 13."
+          ],
+          "source_hash": "90f8e16712ae62b3b53489181d82ecd0955fff22998741b2ed991ec80907f826",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
       }
     },
     {
@@ -2417,6 +3418,115 @@
       }
     },
     {
+      "id": 717,
+      "title": "The end of the world? Why some experts are worried - and others aren't",
+      "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:03:49Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "基礎設施"
+      ],
+      "entities": [
+        "Microsoft",
+        "Brad Smith",
+        "Russia",
+        "Ukraine",
+        "United States",
+        "Vladimir Putin",
+        "Ohio State University",
+        "Cato Institute"
+      ],
+      "summary_bullets": [
+        "2026 was arguably the year that doomerism hit the mainstream.",
+        "Because it is laser-focused on making paperclips, from this point matters escalate severely and the AI ends up killing factory workers to turn their bodies into raw materials.",
+        "Like Stilgoe, he thinks the apocalyptic Terminator scenario is unlikely, because it would take a rogue AI time to build the physical infrastructure necessary to take over - and humans would have warning of the growing threat."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "url": "https://www.bbc.co.uk/news/articles/cw300l7240gdo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1aa08a9a3740a04fb765eb674edbb617f7eaf8b2387fc14468a037fee262798a",
+      "translations": {
+        "zh-Hant": {
+          "title": "世界末日嗎?為什麼有些專家擔心,另一些專家不擔心",
+          "summary_bullets": [
+            "2026年可以說是杜默主義衝擊主流的一年.",
+            "由於它以鐳射為中心製造紙屑,從此事態嚴重升級,AI最終殺死工廠工人,把他們的身體變成原料.",
+            "他和斯蒂爾戈一樣,認為末日終結者方案不太可能,因為要建立接管所需的有形基礎設施,需要一個無賴的AI時間,人類就會對日益嚴重的威脅發出警告。"
+          ],
+          "source_hash": "1aa08a9a3740a04fb765eb674edbb617f7eaf8b2387fc14468a037fee262798a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The end of the world? Why some experts are worried - and others aren't",
+          "summary_bullets": [
+            "2026 was arguably the year that doomerism hit the mainstream.",
+            "Because it is laser-focused on making paperclips, from this point matters escalate severely and the AI ends up killing factory workers to turn their bodies into raw materials.",
+            "Like Stilgoe, he thinks the apocalyptic Terminator scenario is unlikely, because it would take a rogue AI time to build the physical infrastructure necessary to take over - and humans would have warning of the growing threat."
+          ],
+          "source_hash": "1aa08a9a3740a04fb765eb674edbb617f7eaf8b2387fc14468a037fee262798a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
       "id": 716,
       "title": "Adoption rights campaigner Philomena Lee dies aged 93",
       "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o",
@@ -2667,6 +3777,107 @@
       }
     },
     {
+      "id": 713,
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T03:05:57Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Google",
+        "Security Engineering",
+        "Alphabet"
+      ],
+      "summary_bullets": [
+        "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+        "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.",
+        "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fb28241f2e74c913d86c1b4dbc624cc397cfb86b8792ab1768e3111e940fe8f1",
+      "translations": {
+        "zh-Hant": {
+          "title": "Google說在聖誕駭客入侵中 偷盜了尖端的AI程式碼",
+          "summary_bullets": [
+            "Google星期二說,在聖誕節發生網路安全漏洞後,駭客盜取了其兩個尖端人工智慧模型背後的程式碼副本.",
+            "科技巨頭說,一個駭客闖入了一個測試平臺,以獲得其最新AI系統之一的程式碼,名為雙子座4氫及其最先進的模型雙子座4碳.",
+            "最新的突破事件增加了最近全球網路攻擊的浪潮,這些攻擊與能夠進行巨大駭客攻擊的尖端新AI系統的崛起有關."
+          ],
+          "source_hash": "fb28241f2e74c913d86c1b4dbc624cc397cfb86b8792ab1768e3111e940fe8f1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Google says cutting-edge AI code stolen in Christmas hack",
+          "summary_bullets": [
+            "Google said on Tuesday that hackers have stolen copies of the code behind two of its cutting-edge artificial intelligence (AI) models after a cyber-security breach over Christmas.",
+            "The tech giant says a hacker broke into a testing platform to obtain the codes of one of its latest AI systems called Gemini 4 Hydrogen and its most advanced model Gemini 4 Carbon.",
+            "The latest breach adds to a recent wave of cyber-attacks around the world that have been linked to the rise of sophisticated new AI systems that can carry out huge hacking campaigns."
+          ],
+          "source_hash": "fb28241f2e74c913d86c1b4dbc624cc397cfb86b8792ab1768e3111e940fe8f1",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
       "id": 712,
       "title": "Cuba airspace restrictions eased for US airlines",
       "url": "https://news.rthk.hk/rthk/en/component/k2/1883330-20261230.htm",
@@ -2749,6 +3960,279 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.241
+      }
+    },
+    {
+      "id": 710,
+      "title": "Google says hacker accessed code from two AI models",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:17:29Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Google"
+      ],
+      "summary_bullets": [
+        "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech giant said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+        "The company describes its Carbon model as its \"strongest reasoning model\" which is ideal for tasks like software engineering, scientific research and cybersecurity.",
+        "Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Google says hacker accessed code from two AI models",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883343-20261230.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2121ed77e1e785769888c1a67fa65345e2f6c0a1ab874b83696226d154d5bdb5",
+      "translations": {
+        "zh-Hant": {
+          "title": "Google說從兩個AI模型中訪問到的駭客程式碼",
+          "summary_bullets": [
+            "一位身份不明的駭客在基於雲的\"測試環境\"中訪問並複製了Google的兩個AI模型的程式碼,被稱為雙子座4氫和碳,技術巨頭星期二說,專家在其中所說的是第一個從一個主要的矽谷公司中披露的AI技術被盜.",
+            "公司將其\"碳\"模型描述為\"最強推理模型\",對於軟體工程,科學研究和網路安全等任務來說是理想的.",
+            "Matt Suiche是AI網路安全代理公司Tolmo的工程師,他說,雖然這是第一次這樣的宣佈,但不太可能是最後一次。"
+          ],
+          "source_hash": "2121ed77e1e785769888c1a67fa65345e2f6c0a1ab874b83696226d154d5bdb5",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Google says hacker accessed code from two AI models",
+          "summary_bullets": [
+            "An unidentified hacker accessed and copied the code from two of Google's AI models, known as Gemini 4 Hydrogen and Carbon, in a cloud-based \"testing environment,\" the tech giant said on Tuesday, in what experts said was the first disclosed theft of AI technology from a major Silicon Valley firm.",
+            "The company describes its Carbon model as its \"strongest reasoning model\" which is ideal for tasks like software engineering, scientific research and cybersecurity.",
+            "Matt Suiche, an engineer at agentic AI cybersecurity company Tolmo, said while it was the first such announcement, it would not likely be the last."
+          ],
+          "source_hash": "2121ed77e1e785769888c1a67fa65345e2f6c0a1ab874b83696226d154d5bdb5",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
+      "id": 709,
+      "title": "金價跌逾1%　受美元及美債息上升影響",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883329-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-29T23:16:39Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "美債殖利率"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "金價跌逾1%，受美元及美債息上升影響。",
+        "現貨金在每盎司3600美元水平上落，較早時報3541.19美元，跌幅逾1.4%。",
+        "紐約2月期金收市報3564.2美元，跌幅近1.1%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883329-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金價跌逾1%　受美元及美債息上升影響",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883329-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f59288ecc8d68396afc004931080ae3e1b5a2a7c66ee65f629a258b41801096c",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
+      "id": 708,
+      "title": "日股初段偏軟　韓股跌逾1%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883341-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T00:17:05Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [
+        "日本"
+      ],
+      "summary_bullets": [
+        "日本和韓國股市在開市初段下跌。",
+        "日經平均指數較早時報60590點，跌165點，跌幅0.27%。",
+        "首爾綜合指數報5149點，跌88點，跌幅1.69%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883341-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日股初段偏軟　韓股跌逾1%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883341-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ad47683d8b0d88bf1cbf011c8c22a84332130e2c83a66aa3483ef8e889c79443",
+      "translations": {
+        "zh-Hant": {
+          "title": "日股初段偏軟　韓股跌逾1%",
+          "summary_bullets": [
+            "日本和韓國股市在開市初段下跌。",
+            "日經平均指數較早時報60590點，跌165點，跌幅0.27%。",
+            "首爾綜合指數報5149點，跌88點，跌幅1.69%。"
+          ],
+          "source_hash": "ad47683d8b0d88bf1cbf011c8c22a84332130e2c83a66aa3483ef8e889c79443",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Japanese stock is soft, and the Korean stock is down by over 1%.",
+          "summary_bullets": [
+            "Japanese and Korean stock markets fell at the beginning of the open market.",
+            "The average index for the daily cycle dropped by 0.27 per cent, down by 165 points, to 60,590 points in the earlier newspaper.",
+            "The Seoul Composite Index reported 5149 points, down 88 points, or 1.69 per cent."
+          ],
+          "source_hash": "ad47683d8b0d88bf1cbf011c8c22a84332130e2c83a66aa3483ef8e889c79443",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
       }
     },
     {
@@ -2906,6 +4390,156 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.1
+      }
+    },
+    {
+      "id": 705,
+      "title": "恒指競價時段跌70點　兩隻新股開市造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:29:24Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "港股競價時段下跌，恒生指數報22425點，跌70點，跌幅0.31%。",
+        "兩隻新股首日掛牌，曦華科技開市報80.8元，較招股價高約1.08倍。",
+        "芯天下報60.75元，較招股價高逾60%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "恒指競價時段跌70點　兩隻新股開市造好",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883349-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e198818148104e90790c827d5380fa0534169f24132c90cf398d5cec2ded5685",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
+      }
+    },
+    {
+      "id": 704,
+      "title": "滬深股市初段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T01:38:23Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "上證指數較早時報3568點，升5點，升幅0.16%。",
+        "深證成份指數報10323點，升5點，升幅0.06%。",
+        "創業板指數報2201點，升1點，升幅0.07%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬深股市初段變動不大",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883350-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "205dcb1e470af707bc77890c8dda76fffea04d509f6b8241c4458f22c37eb1d4",
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.05
       }
     },
     {
@@ -3110,6 +4744,109 @@
         "convergence": 0.0,
         "velocity": 4.0,
         "recency": 0.058
+      }
+    },
+    {
+      "id": 701,
+      "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+      "url": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T18:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據",
+        "銀行信貸"
+      ],
+      "entities": [
+        "United States",
+        "JPMorgan",
+        "Singapore"
+      ],
+      "summary_bullets": [
+        "Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid.",
+        "Transmission and distribution losses can undermine the financial sustainability of utilities and the efficiency of the power system, as well as threaten broader socio-economic development, according to a recent study published in the journal Next Energy.",
+        "The United States has increased spending from around $6 billion a year in 2000 to $35 billion a year, when adjusted for inflation."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+          "url": "https://oilprice.com/Energy/Energy-General/The-Trillion-Dollar-Race-to-Fix-the-Worlds-Power-Grids.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7039c37004ffd5848d067fb65c010200f02e9bcf6a84242baf7c8bf2cce02b47",
+      "translations": {
+        "zh-Hant": {
+          "title": "修補世界電源網格的三億-多拉爾賽跑",
+          "summary_bullets": [
+            "輸電損失是電力損失,多為熱能,因為電能穿越電網.",
+            "根據最近在《下個能源》雜誌上發表的一份研究報告,輸電和配電損失可能損害公用事業的財政可持續性和電力系統的效率,並威脅更廣泛的社會經濟發展。",
+            "美國將支出從2000年的每年約60億美元增加到了每年350億美元,並按通貨膨脹作出調整。"
+          ],
+          "source_hash": "7039c37004ffd5848d067fb65c010200f02e9bcf6a84242baf7c8bf2cce02b47",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Trillion-Dollar Race to Fix the World’s Power Grids",
+          "summary_bullets": [
+            "Transmission losses are the electrical energy lost, mostly as heat, as power travels across the grid.",
+            "Transmission and distribution losses can undermine the financial sustainability of utilities and the efficiency of the power system, as well as threaten broader socio-economic development, according to a recent study published in the journal Next Energy.",
+            "The United States has increased spending from around $6 billion a year in 2000 to $35 billion a year, when adjusted for inflation."
+          ],
+          "source_hash": "7039c37004ffd5848d067fb65c010200f02e9bcf6a84242baf7c8bf2cce02b47",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.039
       }
     },
     {
@@ -3367,6 +5104,212 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.058
+      }
+    },
+    {
+      "id": 695,
+      "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "工業金屬"
+      ],
+      "entities": [
+        "United States",
+        "White House",
+        "Columbia University",
+        "Iran",
+        "China"
+      ],
+      "summary_bullets": [
+        "Energy analysts have doubts—and some see a motive in critical minerals.",
+        "The analyst added that since almost all U.S. crude and LNG exports passed near Cuba on their way out of the Gulf Coast, \"the scale of the potentially affected flows is considerable.\"",
+        "Axios, for instance, reported many energy analysts have doubts about the plausibility of a Cuban threat to Gulf Coast infrastructure or, indeed, oil and LNG tankers."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "64bf114a688fcc33eb47420466ee53d129f9bd77f11fc784abe84f7c3af006e7",
+      "translations": {
+        "zh-Hant": {
+          "title": "分析家質疑古巴對美國的威脅.石油和LNG出口",
+          "summary_bullets": [
+            "能源分析師有疑問,有些人認為關鍵礦物有其動機。",
+            "分析師補充說,由於幾乎所有美國原油和LNG出口在出出出海灣海岸的途中都經過了古巴附近,\"潛在受影響流量的規模相當可觀\".",
+            "例如,Axios報告說,許多能源分析人員懷疑古巴威脅海灣海岸基礎設施或石油和液化天然氣油輪是否合理。"
+          ],
+          "source_hash": "64bf114a688fcc33eb47420466ee53d129f9bd77f11fc784abe84f7c3af006e7",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+          "summary_bullets": [
+            "Energy analysts have doubts—and some see a motive in critical minerals.",
+            "The analyst added that since almost all U.S. crude and LNG exports passed near Cuba on their way out of the Gulf Coast, \"the scale of the potentially affected flows is considerable.\"",
+            "Axios, for instance, reported many energy analysts have doubts about the plausibility of a Cuban threat to Gulf Coast infrastructure or, indeed, oil and LNG tankers."
+          ],
+          "source_hash": "64bf114a688fcc33eb47420466ee53d129f9bd77f11fc784abe84f7c3af006e7",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.039
+      }
+    },
+    {
+      "id": 694,
+      "title": "API Sees US Crude Inventories Surging",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:19:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Surging\nThe American Petroleum Institute",
+        "United States"
+      ],
+      "summary_bullets": [
+        "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25.",
+        "In the week prior, US crude oil inventories rose 2.484 million barrels.",
+        "Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish this year, according to API data."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "API Sees US Crude Inventories Surging",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6a764ab5e5e929aff84e3d98e129572cb3284b566b9555d8002cba39623bfb22",
+      "translations": {
+        "zh-Hant": {
+          "title": "API 參見美國粗金剛石庫存",
+          "summary_bullets": [
+            "美國石油學會(API)估計,美國原油庫存在12月25日終了的一週內猛增了850萬桶.",
+            "在前一週,美國原油庫存增加了2484萬桶。",
+            "不包括SPR在內的商業原油庫存在過去37週中已損失了近3 800萬桶,但根據API的資料,從今年開始到結束,已經增加了近1 200萬桶。"
+          ],
+          "source_hash": "6a764ab5e5e929aff84e3d98e129572cb3284b566b9555d8002cba39623bfb22",
+          "is_machine": true
+        },
+        "en": {
+          "title": "API Sees US Crude Inventories Surging",
+          "summary_bullets": [
+            "The American Petroleum Institute (API) estimated that crude oil inventories in the United States jumped by 8.5 million barrels in the week ending December 25.",
+            "In the week prior, US crude oil inventories rose 2.484 million barrels.",
+            "Commercial crude oil inventories excluding the SPR have lost almost 38 million barrels over the last 37 weeks, but have gained nearly 12 million from start to finish this year, according to API data."
+          ],
+          "source_hash": "6a764ab5e5e929aff84e3d98e129572cb3284b566b9555d8002cba39623bfb22",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.039
       }
     },
     {
@@ -8076,6 +10019,105 @@
         "convergence": 0.0,
         "velocity": 3.4,
         "recency": 0.089
+      }
+    },
+    {
+      "id": 638,
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:39:01Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Gaza"
+      ],
+      "summary_bullets": [
+        "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+        "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+        "Her death comes as UNICEF reports at least 387 Palestinian children have been killed since the ceasefire took effect in October 2025."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9b2b5659ea6db54a551e6e7e4910c94bcd37a41059937003ee5f197cd6e29f50",
+      "translations": {
+        "zh-Hant": {
+          "title": "加沙被以色列槍彈打死的10歲巴勒斯坦女孩",
+          "summary_bullets": [
+            "加沙被以色列槍彈打死的10歲巴勒斯坦女孩",
+            "一名10歲的巴勒斯坦女孩Rawan al-Marnakh被以色列在加沙北部的槍擊所殺害。",
+            "據兒童基金會報告,自2025年10月停火生效以來,至少有387名巴勒斯坦兒童被害。"
+          ],
+          "source_hash": "9b2b5659ea6db54a551e6e7e4910c94bcd37a41059937003ee5f197cd6e29f50",
+          "is_machine": true
+        },
+        "en": {
+          "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+          "summary_bullets": [
+            "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+            "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+            "Her death comes as UNICEF reports at least 387 Palestinian children have been killed since the ceasefire took effect in October 2025."
+          ],
+          "source_hash": "9b2b5659ea6db54a551e6e7e4910c94bcd37a41059937003ee5f197cd6e29f50",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.1,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.029
       }
     },
     {
