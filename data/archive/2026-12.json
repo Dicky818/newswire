@@ -1,7 +1,488 @@
 {
   "month": "2026-12",
-  "total": 697,
+  "total": 719,
   "items": [
+    {
+      "id": 795,
+      "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+      "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:56:32Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Iran",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "After days of tensions between Baghdad and Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups, officials say that there has been progress towards a deal that would see the group fulfil its commitment to put its weapons and fighters under state control.",
+        "But on Wednesday, Sabah al-Numan, al-Zaidi’s military spokesman, said that the government had “achieved important milestones” in the integration of Kataib Hezbollah into Iraq’s state-run Popular Mobilisation Forces (PMF).",
+        "“What the government has done up until now is dissolve some factions within the PMF and reintegrate them through a new approach, redistributing their members individually or in small groups across other PMF formations in different areas,” Majid al-Qaisi, an Iraqi military and security analyst, said."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+          "url": "https://www.aljazeera.com/news/2026/12/30/how-close-iraq-getting-control-over-iran-aligned-kataib-hezbollah?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ee11461d473044d49643b5f6065ed7353f032053ed2f26a695a68030602bc19c",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊拉克離獲得對與伊朗結盟的卡泰布真主黨的控制有多近?",
+          "summary_bullets": [
+            "在巴格達與伊拉克最強大的伊朗支援的武裝團體之一Kataib Hezbollah之間發生數日的緊張關係後,官員們說,在達成一項協議方面已經取得進展,該團體將履行其將其武器和戰鬥人員置於國家控制之下的承諾。",
+            "但扎伊迪的軍事發言人薩巴赫·努曼星期三表示,政府在將卡泰布真主黨併入伊拉克國營民眾動員部隊(PMF)方面實現了\"重要的里程碑\".",
+            "伊拉克軍方和安全分析師Majid al-Qaisi說,“政府迄今所做的是解散人民解放陣線內的一些派別,透過新的辦法,將其成員單獨或分成小組,在不同地區的人民解放陣線其他建制進行再分配。"
+          ],
+          "source_hash": "ee11461d473044d49643b5f6065ed7353f032053ed2f26a695a68030602bc19c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "How close is Iraq to gaining control over Iran-aligned Kataib Hezbollah?",
+          "summary_bullets": [
+            "After days of tensions between Baghdad and Kataib Hezbollah, one of Iraq’s most powerful Iran-backed armed groups, officials say that there has been progress towards a deal that would see the group fulfil its commitment to put its weapons and fighters under state control.",
+            "But on Wednesday, Sabah al-Numan, al-Zaidi’s military spokesman, said that the government had “achieved important milestones” in the integration of Kataib Hezbollah into Iraq’s state-run Popular Mobilisation Forces (PMF).",
+            "“What the government has done up until now is dissolve some factions within the PMF and reintegrate them through a new approach, redistributing their members individually or in small groups across other PMF formations in different areas,” Majid al-Qaisi, an Iraqi military and security analyst, said."
+          ],
+          "source_hash": "ee11461d473044d49643b5f6065ed7353f032053ed2f26a695a68030602bc19c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 794,
+      "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+      "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:23:27Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "South Korea"
+      ],
+      "summary_bullets": [
+        "South Korea has blocked internet company Naver from an $11bn takeover of cryptocurrency exchange operator Dunamu, citing competition risks.",
+        "On Wednesday, the Fair Trade Commission (FTC) prevented Naver Financial, Naver’s financial arm, from buying Dunamu, which operates the country’s largest cryptocurrency exchange, Upbit.",
+        "The deal valued Dunamu at 15.1 trillion won ($11.34bn)."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "South Korean regulator blocks Naver’s $11b purchase of crypto exchange",
+          "url": "https://www.aljazeera.com/news/2026/12/30/south-korean-regulator-blocks-navers-11b-purchase-of-crypto-exchange?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "KR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "622f9183641efacf8b06fd4addac9c3c496edcc54c330dbb7eebf4bd339e2d99",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 791,
+      "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+      "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:00:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Comfort Ero"
+      ],
+      "summary_bullets": [
+        "In a world that’s increasingly unstable, the human cost is rising.",
+        "International Crisis Group president and CEO Comfort Ero says part of the problem is that leaders of countries who in the past pushed for peace are now fuelling the instability.",
+        "And the president of the Red Cross, Mirjana Spoljaric, says the laws of war are being eroded."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Record crises, eroding rules: Is the world becoming more unstable?",
+          "url": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/30/record-crises-eroding-rules-is-the-world-becoming-more-unstable?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6ec3015d53b9c59ca161465d8aad82f795925d4b97d8425e6e7ca9ee839dcfc1",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 790,
+      "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+      "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:42:11Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Spain’s King Felipe has nominated the right-wing People’s Party (PP) leader Alberto Nunez Feijoo as candidate for prime minister, in a parliamentary vote he is almost certain to win after the far-right Vox party pledged its support.",
+        "Fejoo is set to replace outgoing Socialist Prime Minister Pedro Sanchez, who called and subsequently lost a snap election in November that became a referendum on his leadership.",
+        "Vox and PP won 186 parliamentary seats in the 350-seat lower house in the election, effectively ending Sanchez’s eight years as prime minister and securing a combined majority for the two parties."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Spain’s king nominates right-wing leader to face parliamentary PM vote",
+          "url": "https://www.aljazeera.com/news/2026/12/30/spains-king-nominates-right-wing-leader-to-face-parliamentary-pm-vote?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "120caa76a3b9d8c113bde666357a87580fb88cad1655eae8b8aa1c6eb295ef8e",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 789,
+      "title": "Councillor steps down to take new role with Reform",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:53:41Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A former deputy council leader who defected from the Conservatives to Reform UK has announced he will not contest the seat at the forthcoming local council elections in May.",
+        "Jellyman is set to take on a new role with the national party but said he would continue to serve the area until the election.",
+        "The incident led to him resigning his role on the council's cabinet."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Councillor steps down to take new role with Reform",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggegv1xzgo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7db255dea1a5e89438bd6d01523a61291f71a7ab0baea6919041c3c4e2cf0112",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 788,
+      "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T10:54:55Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Waiting in line to buy her third bottle of wine that evening was the moment a Welsh politician knew she needed help.",
+        "\"I was standing next to somebody else who was buying a flagon of cider, obviously an alcoholic, and I just realised what I was doing and I thought, 'I've really got a problem here',\" Lis McLean said.",
+        "But it was the warning from an A&E doctor who treated McLean following her admission with a head injury suffered in a fall while drinking that forced her to quit: \"If you don't stop, you will die.\""
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "'If you don't stop drinking, you'll die' - the warning that finally made politician quit",
+          "url": "https://www.bbc.co.uk/news/articles/cm5yy2525z4qo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6faf8663a0076a097ba2718ca6599bb9f62d7969a64b107fd516ebda0b12d3c4",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
     {
       "id": 787,
       "title": "Deportation review hearing for mum of Nowak killer",
@@ -231,6 +712,185 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.236
+      }
+    },
+    {
+      "id": 778,
+      "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+      "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:27:31Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "China"
+      ],
+      "summary_bullets": [
+        "The boss of Gucci's owner has apologised after he said its high-spending clients are \"crazy\" and can be milked \"like cows\".",
+        "In a statement on Wednesday, de Meo said he was \"truly sorry\" for some of his words, adding: \"we were having a tough conversation, at a tough time for Gucci, yet that day I went too far\".",
+        "He said the firm had \"often taken our most loyal clients for granted and given too little back\"."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1c30f3f4beee4ba4d1b60eefc8afcde3112351446ee61550a580574b7d14ce27",
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.174
+      }
+    },
+    {
+      "id": 768,
+      "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:30:00Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突",
+        "航運咽喉"
+      ],
+      "entities": [
+        "Iran",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said.",
+        "One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today.",
+        "The IRGC Navy, which has been reporting nearly daily explosions on tankers transiting Hormuz on routes unauthorized by Iran, warned tanker operators, owners, and shipping companies -- again -- that “the consequences of cooperating with the 'plundering US military'—specifically regarding the smuggling of oil through the Strait of Hormuz—will not be confined solely to the location where the violation occurred.”"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Says-Two-More-Oil-Tankers-Explode-Near-the-Strait-of-Hormuz.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8ab9d493447e30a60adfed31367804bd3a6500962ec1a64d3b547670ea5614d4",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊朗說,在霍爾木茲海峽附近還有兩艘油罐車爆炸",
+          "summary_bullets": [
+            "未經伊朗授權使用途經霍爾木茲海峽的兩艘油輪在當地時間星期三早期爆炸,伊斯蘭革命衛隊(IRGC)海軍說.",
+            "其中一艘油輪在霍爾木茲海峽以東的阿曼穆桑達姆半島附近爆炸,而另一艘則在窒息點以西爆炸,伊朗革命衛隊海軍在伊朗媒體今天所攜帶的一份宣告中說.",
+            "伊朗革命衛隊海軍每天幾乎報告在伊朗未經許可的航道上穿越霍爾木茲的油輪發生爆炸,並再次警告油輪運營者、船主和航運公司,“與`破壞美國軍隊'合作的後果——特別是在透過霍爾木茲海峽走私石油方面——將不僅限於違法行為發生地。”"
+          ],
+          "source_hash": "8ab9d493447e30a60adfed31367804bd3a6500962ec1a64d3b547670ea5614d4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iran Says Two More Oil Tankers Explode Near the Strait of Hormuz",
+          "summary_bullets": [
+            "Two oil tankers that had used a route through the Strait of Hormuz without authorization from Iran exploded early on Wednesday, local time, the Islamic Revolutionary Guard Corps (IRGC) Navy said.",
+            "One of the tankers exploded near Oman’s Musandam Peninsula east of the Strait of Hormuz, while the other exploded west of the chokepoint, the IRGC Navy said in a statement carried by Iranian media today.",
+            "The IRGC Navy, which has been reporting nearly daily explosions on tankers transiting Hormuz on routes unauthorized by Iran, warned tanker operators, owners, and shipping companies -- again -- that “the consequences of cooperating with the 'plundering US military'—specifically regarding the smuggling of oil through the Strait of Hormuz—will not be confined solely to the location where the violation occurred.”"
+          ],
+          "source_hash": "8ab9d493447e30a60adfed31367804bd3a6500962ec1a64d3b547670ea5614d4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.114
       }
     },
     {
@@ -490,6 +1150,304 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.235
+      }
+    },
+    {
+      "id": 757,
+      "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+      "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:07:37Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "China",
+        "Beijing",
+        "Shanghai",
+        "Taiwan",
+        "Xi Jinping"
+      ],
+      "summary_bullets": [
+        "The new Dune movie will be shown in China, according to an official notice and ticket platforms, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.",
+        "But an official notice released on Tuesday by the government-run China Movie Data Information Network showed that the movie will still begin general screening on December 31.",
+        "Amid escalating US-China tensions and rivalry, Beijing has been sensitive to perceived political messages as Chinese President Xi Jinping seeks a fourth term as the Chinese Communist Party’s general secretary next year."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+          "url": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2f6a88b7130d2dd14e52b8ab36e7944191c891097bf2ff9189b02c26a0445146",
+      "translations": {
+        "zh-Hant": {
+          "title": "在達賴喇嘛排賽取消首映後, 沙丘將在中國展出",
+          "summary_bullets": [
+            "新\"鄧\"電影將在中國上映,根據官方通知和票務平臺,儘管最近有達賴喇嘛參與一連串的當地首映活動被取消.",
+            "但由政府運營的\"中國電影資料資訊網\"星期二釋出的一份官方通知顯示,電影仍將從12月31日開始全面上映.",
+            "在中美緊張關係和對峙不斷升級的情況下,北京一直對感知的政治資訊很敏感,因為中國國家主席習近平尋求明年第四次出任中共總書記."
+          ],
+          "source_hash": "2f6a88b7130d2dd14e52b8ab36e7944191c891097bf2ff9189b02c26a0445146",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Dune to show in China after premiere cancelled over Dalai Lama row",
+          "summary_bullets": [
+            "The new Dune movie will be shown in China, according to an official notice and ticket platforms, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.",
+            "But an official notice released on Tuesday by the government-run China Movie Data Information Network showed that the movie will still begin general screening on December 31.",
+            "Amid escalating US-China tensions and rivalry, Beijing has been sensitive to perceived political messages as Chinese President Xi Jinping seeks a fourth term as the Chinese Communist Party’s general secretary next year."
+          ],
+          "source_hash": "2f6a88b7130d2dd14e52b8ab36e7944191c891097bf2ff9189b02c26a0445146",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.114
+      }
+    },
+    {
+      "id": 756,
+      "title": "In 2026, everyone could block and no one could build",
+      "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:09:45Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations",
+        "Strait of Hormuz",
+        "Iran",
+        "China",
+        "Donald Trump",
+        "Xi Jinping",
+        "Shenzhen",
+        "Beijing",
+        "Russia",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "On January 1, a caretaker secretary-general will take over leading the United Nations.",
+        "When US President Donald Trump and Chinese President Xi Jinping met in Shenzhen in November, the result was an extension of their truce, including the suspension of Beijing’s newest export controls, until January 10.",
+        "In Ukraine, a ceasefire may prove easier to negotiate than a durable agreement on territorial disputes and future security guarantees."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "In 2026, everyone could block and no one could build",
+          "url": "https://www.aljazeera.com/opinions/2026/12/30/in-2026-everyone-could-block-and-no-one-could-build?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cba6fd09df26ac7774ec870e9b3919c4c05a2a0e16ec078c72c90f2ca768f537",
+      "translations": {
+        "zh-Hant": {
+          "title": "在2026年,每個人都可以封鎖 沒有人可以建造",
+          "summary_bullets": [
+            "1月1日,一位看守秘書長將接任聯合國的領導。",
+            "11月美國總統唐納德·特朗普同中國國家主席習近平在深圳相會時,結果延長了他們的停戰,包括北京最新出口管制的暫停,至1月10日才恢復.",
+            "在烏克蘭,可能比就領土爭端和未來安全保障達成持久協議更容易談判停火。"
+          ],
+          "source_hash": "cba6fd09df26ac7774ec870e9b3919c4c05a2a0e16ec078c72c90f2ca768f537",
+          "is_machine": true
+        },
+        "en": {
+          "title": "In 2026, everyone could block and no one could build",
+          "summary_bullets": [
+            "On January 1, a caretaker secretary-general will take over leading the United Nations.",
+            "When US President Donald Trump and Chinese President Xi Jinping met in Shenzhen in November, the result was an extension of their truce, including the suspension of Beijing’s newest export controls, until January 10.",
+            "In Ukraine, a ceasefire may prove easier to negotiate than a durable agreement on territorial disputes and future security guarantees."
+          ],
+          "source_hash": "cba6fd09df26ac7774ec870e9b3919c4c05a2a0e16ec078c72c90f2ca768f537",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.114
+      }
+    },
+    {
+      "id": 755,
+      "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:23:15Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "South Korea",
+        "Saudi Arabia",
+        "Hanyang University"
+      ],
+      "summary_bullets": [
+        "Staying at the top of the women’s game may prove much harder.",
+        "Rivals are getting stronger, the WTA calendar is taking its toll and big-money exhibitions are competing for players’ time.",
+        "With the Australian Open fast approaching, six of the sport’s biggest stars gathered in Incheon, near Seoul, and spoke to Al Jazeera about what the season ahead has in store for them."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/andreeva-wins-in-south-korea-as-tennis-stars-balance-burnout-and-big-money?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "KR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2bb1b86078b7e1b92737221758575a2dbbb5b36c1d9a3cc9509336fab60844da",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.114
       }
     },
     {
@@ -1539,6 +2497,89 @@
       }
     },
     {
+      "id": 715,
+      "title": "Cuba backlash puts distance between US and European allies",
+      "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:33:11Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Russia",
+        "China",
+        "France"
+      ],
+      "summary_bullets": [
+        "Russia and China, who called the meeting, both condemned the attack, saying the US had violated international law, and the strikes were a flagrant violation.",
+        "Representatives from the UK and France were also critical, echoing Andy Burnham and Emmanuel Macron's position on the strikes.",
+        "US envoy Mike Waltz said the strikes were necessary and intended to protect US territory and international shipping lanes."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cuba backlash puts distance between US and European allies",
+          "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UK",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cb062ff5e735705e535fa60e3b178f9bc93334a63cf6c3ee1706e38cfc95c785",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.074
+      }
+    },
+    {
       "id": 714,
       "title": "India's biggest corporate feuds that went public in 2026",
       "url": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o",
@@ -1868,6 +2909,210 @@
       }
     },
     {
+      "id": 703,
+      "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+      "url": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Saudi Arabia",
+        "Strait of Hormuz"
+      ],
+      "summary_bullets": [
+        "The United Arab Emirates expects its hydrocarbon economy to expand by nearly a fifth next year supported by increased crude oil output and natural gas projects, the country’s central bank said in its quarterly economic review.",
+        "The country was expanding crude and liquefied natural gas output capacity even before the exit, and boosted oil production to record levels in July, according to the International Energy Agency.",
+        "Brent crude has averaged almost $91 a barrel this year, roughly a third more than in 2025, but has stayed below wartime highs since early November."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+          "url": "https://www.rigzone.com/news/wire/uae_sees_hydrocarbon_gdp_expanding_by_nearly_a_fifth_in_2027-29-dec-2026-185425-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "SA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "52dd092dea13edad70a16c94e6cecc91c61ebe978ae5bd18b690827b1b305b7c",
+      "translations": {
+        "zh-Hant": {
+          "title": "阿聯酋見碳氫化合物國內生產總值2027年增長近五分之一",
+          "summary_bullets": [
+            "阿拉伯聯合大公國中央銀行在季度經濟審查中表示,明年,在增加原油產出和天然氣專案的支援下,阿拉伯聯合大公國的油氣經濟有望擴大近五分之一。",
+            "據國際能源機構稱,該國甚至在出口前就正在擴大原油和液化天然氣的產能,並促使石油產量在7月達到創紀錄的水平。",
+            "布倫特原油今年平均每桶有91美元,大約比2025年多出三分之一,但自11月初起一直低於戰時高位."
+          ],
+          "source_hash": "52dd092dea13edad70a16c94e6cecc91c61ebe978ae5bd18b690827b1b305b7c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UAE Sees Hydrocarbon GDP Expanding by Nearly a Fifth in 2027",
+          "summary_bullets": [
+            "The United Arab Emirates expects its hydrocarbon economy to expand by nearly a fifth next year supported by increased crude oil output and natural gas projects, the country’s central bank said in its quarterly economic review.",
+            "The country was expanding crude and liquefied natural gas output capacity even before the exit, and boosted oil production to record levels in July, according to the International Energy Agency.",
+            "Brent crude has averaged almost $91 a barrel this year, roughly a third more than in 2025, but has stayed below wartime highs since early November."
+          ],
+          "source_hash": "52dd092dea13edad70a16c94e6cecc91c61ebe978ae5bd18b690827b1b305b7c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
+      }
+    },
+    {
+      "id": 702,
+      "title": "Oil Falls as Middle East Crude Flows Hold",
+      "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:48:51Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Oil Falls as Middle East Crude Flows Hold",
+        "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
+        "Brent for February delivery, due to expire Thursday, closed near $89 a barrel amid subdued year-end trading and broader market weakness."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Falls as Middle East Crude Flows Hold",
+          "url": "https://www.rigzone.com/news/wire/oil_falls_as_middle_east_crude_flows_hold-29-dec-2026-185427-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1b44d9c54fe75772af16062d72b327352cd396fff0ffc3a4bdc76570edb79f07",
+      "translations": {
+        "zh-Hant": {
+          "title": "中東的石油瀑布",
+          "summary_bullets": [
+            "中東的石油瀑布",
+            "由於霍爾木茲海峽繼續發生攻擊船隻事件,石油每桶滴入90美元以下,儘管透過水道的能源流量仍然強勁。",
+            "2月交貨的布倫特因星期四到期而關閉了近89美元一桶,年終交易疲軟和更廣泛的市場疲軟."
+          ],
+          "source_hash": "1b44d9c54fe75772af16062d72b327352cd396fff0ffc3a4bdc76570edb79f07",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Falls as Middle East Crude Flows Hold",
+          "summary_bullets": [
+            "Oil Falls as Middle East Crude Flows Hold",
+            "Oil dipped below $90 a barrel as attacks on ships continued in the Strait of Hormuz though energy flows through the waterway remained robust.",
+            "Brent for February delivery, due to expire Thursday, closed near $89 a barrel amid subdued year-end trading and broader market weakness."
+          ],
+          "source_hash": "1b44d9c54fe75772af16062d72b327352cd396fff0ffc3a4bdc76570edb79f07",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 699,
       "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
       "url": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
@@ -2015,6 +3260,113 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 696,
+      "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+      "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T21:00:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran",
+        "Israel",
+        "Strait of Hormuz",
+        "China",
+        "India"
+      ],
+      "summary_bullets": [
+        "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries.",
+        "In recent weeks, the oil import bill for energy importers has likely dropped with the decline in benchmark Brent prices to about $90 per barrel, but the LNG import costs jumped to about $19 billion in December alone, four times higher than in June, as winter heating and power demand soars.",
+        "China was the outlier as it drew from its large stock buffer and slashed its oil imports by 4 million barrels per day (bpd) at peak Hormuz crisis in the spring."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+          "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "RU",
+        "IL",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef9ac84eb6c502663c2e515cb39170f214515f5849b14b4a5085b9959bf29797",
+      "translations": {
+        "zh-Hant": {
+          "title": "680億美元額外燃料費用",
+          "summary_bullets": [
+            "能源進口商今年購買原油、天然氣和燃料多付了6800億美元,因為伊朗戰爭和殘廢的俄羅斯煉油能力將基準石油和天然氣價格提高到2022高,燃料價格創下許多國家最高紀錄。",
+            "最近幾周,隨著基準布倫特價格下降到每桶90美元左右,能源進口商的石油進口賬單可能下降,但僅12月,LNG進口成本就猛增到190億美元左右,比6月高4倍,因為冬季取暖和電力需求猛增.",
+            "中國在春季霍木茲危機高峰期,從其大型儲備緩衝中抽取石油,每天減少400萬桶石油進口量,因此處於邊緣地位。"
+          ],
+          "source_hash": "ef9ac84eb6c502663c2e515cb39170f214515f5849b14b4a5085b9959bf29797",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
+          "summary_bullets": [
+            "Energy importers have paid $680 billion more on buying crude oil, natural gas, and fuels this year as the Iran war and the crippled Russian refining capacity hiked benchmark oil and gas prices to 2022 highs and fuel prices to record highs in many countries.",
+            "In recent weeks, the oil import bill for energy importers has likely dropped with the decline in benchmark Brent prices to about $90 per barrel, but the LNG import costs jumped to about $19 billion in December alone, four times higher than in June, as winter heating and power demand soars.",
+            "China was the outlier as it drew from its large stock buffer and slashed its oil imports by 4 million barrels per day (bpd) at peak Hormuz crisis in the spring."
+          ],
+          "source_hash": "ef9ac84eb6c502663c2e515cb39170f214515f5849b14b4a5085b9959bf29797",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.2,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.058
       }
     },
     {
@@ -2349,6 +3701,123 @@
         "convergence": 0.0,
         "velocity": 11.4,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 688,
+      "title": "UN Security Council members spar over US strike on Cuba, international law",
+      "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-29T19:15:05Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations",
+        "United States",
+        "China",
+        "Russia",
+        "France",
+        "Donald Trump",
+        "Red Sea",
+        "Ukraine",
+        "Beijing",
+        "Taiwan",
+        "United Kingdom"
+      ],
+      "summary_bullets": [
+        "The United Nations Security Council has held an emergency meeting a day after the United States military conducted a strike on a drone storage facility in Cuba.",
+        "“President Trump will not allow … a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean,” he said, referring to the Yemen-based armed group that has attacked ships in the Red Sea since 2023.",
+        "MacIntosh said that her government has “not seen the evidence that would justify in international law the military action taken on 28 December, and consequently cannot support it”."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "UK",
+        "EU",
+        "UA",
+        "RU",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c9629c2846196f3cdec1d25addb3342cabb76430265ffbf7d8012170fe26fb0d",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合國安全理事會成員對美國對古巴的打擊,國際法,展開辯論",
+          "summary_bullets": [
+            "聯合國安理會在美國軍方對古巴一無人機儲存設施進行襲擊後一天召開緊急會議.",
+            "“特朗普總統不允許古巴政權的一股搖擺、動盪、失敗狀態成為加勒比的胡塞人,”他說,他提到自2023年以來在紅海襲擊船隻的以葉門為基地的武裝團體。",
+            "MacIntosh說,她的政府“沒有看到在國際法中證明12月28日採取的軍事行動是合理的證據,因此不能支援這種行動”。"
+          ],
+          "source_hash": "c9629c2846196f3cdec1d25addb3342cabb76430265ffbf7d8012170fe26fb0d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UN Security Council members spar over US strike on Cuba, international law",
+          "summary_bullets": [
+            "The United Nations Security Council has held an emergency meeting a day after the United States military conducted a strike on a drone storage facility in Cuba.",
+            "“President Trump will not allow … a tottering, destabilising, failed state of the Cuban regime to become the Houthis of the Caribbean,” he said, referring to the Yemen-based armed group that has attacked ships in the Red Sea since 2023.",
+            "MacIntosh said that her government has “not seen the evidence that would justify in international law the military action taken on 28 December, and consequently cannot support it”."
+          ],
+          "source_hash": "c9629c2846196f3cdec1d25addb3342cabb76430265ffbf7d8012170fe26fb0d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.0,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.058
       }
     },
     {
@@ -2790,6 +4259,98 @@
       }
     },
     {
+      "id": 682,
+      "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:54:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Beijing",
+        "China",
+        "United States"
+      ],
+      "summary_bullets": [
+        "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.",
+        "He was enthroned as the 10th reincarnation of Jebtsundamba Khutuktu, a major Tibetan Buddhist figure widely known as the Bogd in Mongolia.",
+        "No representatives from the Mongolian government were present at the ceremony."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "edf74cd5915274e29adcafda720082101072d402703b4f07f7aa513e88ef3a23",
+      "translations": {
+        "en": {
+          "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+          "summary_bullets": [
+            "An 11-year-old US-born boy has become the highest-ranking Buddhist leader in Mongolia, after a ceremony at a monastery in the capital, Ulaanbaatar.",
+            "He was enthroned as the 10th reincarnation of Jebtsundamba Khutuktu, a major Tibetan Buddhist figure widely known as the Bogd in Mongolia.",
+            "No representatives from the Mongolian government were present at the ceremony."
+          ],
+          "source_hash": "edf74cd5915274e29adcafda720082101072d402703b4f07f7aa513e88ef3a23",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.058
+      }
+    },
+    {
       "id": 681,
       "title": "Cubans tell of anxiety and fears over what could follow US strikes",
       "url": "https://www.bbc.co.uk/news/articles/crx22gw8891wo",
@@ -2889,6 +4450,116 @@
         "convergence": 0.0,
         "velocity": 5.1,
         "recency": 0.119
+      }
+    },
+    {
+      "id": 680,
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:40:58Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "China",
+        "Russia",
+        "United Nations",
+        "Donald Trump",
+        "United States",
+        "Volodymyr Zelensky",
+        "Ukraine",
+        "Emmanuel Macron"
+      ],
+      "summary_bullets": [
+        "The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation.",
+        "After the meeting, Ukrainian President Volodymyr Zelensky said it was \"cynical...and just plain stupid\" of Russia to condemn the US attack while its full-scale invasion of Ukraine continued.",
+        "The German government, meanwhile, said it had not received \"sufficient information to suggest that a military intervention would be consistent with international law\"."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "825dbc739072ea07d78066ecb7b5905fc9aca7824634019c5daeab6797e3459b",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國在聯合國緊急會議上對中國和俄羅斯的嚴厲批評後,為攻擊古巴進行辯護",
+          "summary_bullets": [
+            "美國堅持古巴在聯合國受到世界強國的激烈批評後,構成\"不斷加劇的進攻性軍事威脅\",這敦促古巴不要再對加勒比國家進行進一步打擊.",
+            "會議後,烏克蘭總統沃洛德米爾·澤連斯基表示,譴責美國發動襲擊是俄羅斯的\"殘忍......而且純粹愚蠢\",而與此同時,烏克蘭對烏克蘭的全面入侵仍在繼續.",
+            "與此同時,德國政府說,它沒有收到\"足夠的資訊來暗示軍事幹預將符合國際法\"."
+          ],
+          "source_hash": "825dbc739072ea07d78066ecb7b5905fc9aca7824634019c5daeab6797e3459b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+          "summary_bullets": [
+            "The US has insisted that Cuba poses a \"growing offensive military threat\" after facing fierce criticism at the United Nations from world powers, which urged it to hold off from further strikes against the Caribbean nation.",
+            "After the meeting, Ukrainian President Volodymyr Zelensky said it was \"cynical...and just plain stupid\" of Russia to condemn the US attack while its full-scale invasion of Ukraine continued.",
+            "The German government, meanwhile, said it had not received \"sufficient information to suggest that a military intervention would be consistent with international law\"."
+          ],
+          "source_hash": "825dbc739072ea07d78066ecb7b5905fc9aca7824634019c5daeab6797e3459b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 1.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 15.4,
+        "recency": 0.058
       }
     },
     {
@@ -3884,6 +5555,214 @@
       }
     },
     {
+      "id": 666,
+      "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T11:00:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [
+        "Iran",
+        "China",
+        "Jerry Kalogiratos",
+        "Strait of Hormuz",
+        "Red Sea"
+      ],
+      "summary_bullets": [
+        "The world’s top tanker operators and owners more than doubled their combined profits for the first nine months of 2026, with windfall earnings expected at year-end, too, as the Hormuz crisis and record-high freight rates boosted incomes.",
+        "For example, Oslo-listed Capital Tankers, which is owned by Greek shipping tycoon Evangelos Marinakis, said in its Q3 earnings release last month that “The market strength carried into the fourth quarter.”",
+        "“Rates have since eased, as freight costs began to erode trading margins and long-haul arbitrage, but remain at historically exceptional levels.”"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Tanker-Giants-Rake-In-27-Billion-as-Hormuz-Crisis-Sends-Rates-Soaring.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "330733ad5beaaf0ff8f75cb23b6653838028456f1658b12b14c06ddbbddc8e09",
+      "translations": {
+        "zh-Hant": {
+          "title": "27億美金的坦克巨星 霍木茲危機 發出迅猛的發聲",
+          "summary_bullets": [
+            "世界頂尖的油輪運營商和船主在2026年頭九個月的利潤總額翻了一番以上,隨著霍爾木茲危機和創紀錄的高運費提高了收入,預計年終也會出現意外收入。",
+            "例如,奧斯陸上市的由希臘航運大亨埃文傑洛斯·馬里納基斯(Evangelos Marinakis)擁有的\"資本油輪\"(Capital Tankers)在上個月的Q3收益發行中說道 : “ 市場實力已經進入了第四季度。 ”",
+            "“此後,運費有所緩解,因為運費開始侵蝕貿易利潤和長期套利,但仍處於歷史特殊水平。”"
+          ],
+          "source_hash": "330733ad5beaaf0ff8f75cb23b6653838028456f1658b12b14c06ddbbddc8e09",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tanker Giants Rake In $27 Billion as Hormuz Crisis Sends Rates Soaring",
+          "summary_bullets": [
+            "The world’s top tanker operators and owners more than doubled their combined profits for the first nine months of 2026, with windfall earnings expected at year-end, too, as the Hormuz crisis and record-high freight rates boosted incomes.",
+            "For example, Oslo-listed Capital Tankers, which is owned by Greek shipping tycoon Evangelos Marinakis, said in its Q3 earnings release last month that “The market strength carried into the fourth quarter.”",
+            "“Rates have since eased, as freight costs began to erode trading margins and long-haul arbitrage, but remain at historically exceptional levels.”"
+          ],
+          "source_hash": "330733ad5beaaf0ff8f75cb23b6653838028456f1658b12b14c06ddbbddc8e09",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.043
+      }
+    },
+    {
+      "id": 665,
+      "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T12:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Saudi Arabia",
+        "OPEC"
+      ],
+      "summary_bullets": [
+        "Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export.",
+        "The Minerva Pelagia, with a capacity to ship up to 700,000 barrels of crude oil, is currently near the Azores in the North Atlantic Ocean and signals it is for orders, according to data on the MarineTraffic database.",
+        "Last month, Iraq boosted its crude oil exports via the Turkish Mediterranean port Ceyhan to 500,000 barrels per day (bpd), as OPEC’s second-largest producer started trucking Basrah crude from the southern fields to the pipeline system to the north."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Iraq-Trucks-Crude-to-Syria-as-Hormuz-Attacks-Mount.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "bc5f92fc2e669a083b8348be3cb18afd867d33b5c12cb7c5ec6cab414f4fa9b0",
+      "translations": {
+        "zh-Hant": {
+          "title": "伊拉克卡車駛入敘利亞作為霍爾木茲山襲擊",
+          "summary_bullets": [
+            "伊拉克在兩個月內從敘利亞出口了兩批原油貨物,因為巴格達希望減少對霍爾木茲海峽的依賴,並採用各種替代路線,包括將原油運至敘利亞一個港口出口。",
+            "根據MarineTraffic資料庫的資料,Minerva Pelagia號可運載多達70萬桶原油,目前靠近北大西洋的亞速爾群島,併發出訂單訊號。",
+            "上個月,伊拉克透過土耳其地中海港口傑伊漢將原油出口提高到了每天50萬桶(bpd),因為歐佩克的第二大生產商開始從南部油田將巴士拉原油運至北部的輸油管系統。"
+          ],
+          "source_hash": "bc5f92fc2e669a083b8348be3cb18afd867d33b5c12cb7c5ec6cab414f4fa9b0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Iraq Trucks Crude to Syria as Hormuz Attacks Mount",
+          "summary_bullets": [
+            "Iraq exported two crude oil cargoes from Syria in two months as Baghdad looks to reduce its dependence on the Strait of Hormuz with varied alternative routes, including trucking crude to a Syrian port for export.",
+            "The Minerva Pelagia, with a capacity to ship up to 700,000 barrels of crude oil, is currently near the Azores in the North Atlantic Ocean and signals it is for orders, according to data on the MarineTraffic database.",
+            "Last month, Iraq boosted its crude oil exports via the Turkish Mediterranean port Ceyhan to 500,000 barrels per day (bpd), as OPEC’s second-largest producer started trucking Basrah crude from the southern fields to the pipeline system to the north."
+          ],
+          "source_hash": "bc5f92fc2e669a083b8348be3cb18afd867d33b5c12cb7c5ec6cab414f4fa9b0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.043
+      }
+    },
+    {
       "id": 664,
       "title": "Australia Braces for Power Cuts Amid Extreme Heat and Winds",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Braces-for-Power-Cuts-Amid-Extreme-Heat-and-Winds.html",
@@ -4227,6 +6106,119 @@
       }
     },
     {
+      "id": 660,
+      "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T16:15:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "工業金屬"
+      ],
+      "entities": [
+        "European Union",
+        "Russia",
+        "China",
+        "France",
+        "India",
+        "Israel",
+        "South Korea",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "- The European Union’s ban on Russian liquefied natural gas is taking full effect on 1 January 2027, removing 25-30 bcm of supply annually, while Russian pipeline imports will continue until September 2027.",
+        "Donald Trump’s attack on Cuba has so far had little impact on commodity markets as the Caribbean island nation plays a minuscule role in crude oil.",
+        "Indonesian mining shares fell after Jakarta imposed an immediate 60% levy on certain miners' total benefits, adding to commodity firms’ tax woes after the country’s coal and nickel miners were already facing export verification fees from early 2027."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Hormuz-Tensions-Keep-Brent-Above-90-Into-Year-End.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "KR",
+        "EU",
+        "RU",
+        "IL",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "88c502be3adc0ffd58e90148061f670a1e0614b444afc5fbf9720c7be024e93f",
+      "translations": {
+        "zh-Hant": {
+          "title": "霍穆茲緊張使布倫特年終超過90美元",
+          "summary_bullets": [
+            "- 歐洲聯盟對俄羅斯液化天然氣的禁令從2027年1月1日起全面生效,每年取消25-30 bcm的供應,而俄羅斯的管道進口將持續到2027年9月.",
+            "加勒比海島國在原油中扮演了微小的角色,",
+            "在雅加達立即對某些礦工的全部利益徵收了60%的稅後,印尼的礦業份額下降,這加劇了商品公司的稅收困境,因為該國煤礦和鎳礦從2027年初開始就已經面臨出口核查費。"
+          ],
+          "source_hash": "88c502be3adc0ffd58e90148061f670a1e0614b444afc5fbf9720c7be024e93f",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Hormuz Tensions Keep Brent Above $90 Into Year-End",
+          "summary_bullets": [
+            "- The European Union’s ban on Russian liquefied natural gas is taking full effect on 1 January 2027, removing 25-30 bcm of supply annually, while Russian pipeline imports will continue until September 2027.",
+            "Donald Trump’s attack on Cuba has so far had little impact on commodity markets as the Caribbean island nation plays a minuscule role in crude oil.",
+            "Indonesian mining shares fell after Jakarta imposed an immediate 60% levy on certain miners' total benefits, adding to commodity firms’ tax woes after the country’s coal and nickel miners were already facing export verification fees from early 2027."
+          ],
+          "source_hash": "88c502be3adc0ffd58e90148061f670a1e0614b444afc5fbf9720c7be024e93f",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.043
+      }
+    },
+    {
       "id": 659,
       "title": "Dangote Refinery Increasingly Relies on Domestic Nigerian Crude",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Refinery-Increasingly-Relies-on-Domestic-Nigerian-Crude.html",
@@ -4388,6 +6380,111 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.14
+      }
+    },
+    {
+      "id": 657,
+      "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T17:30:00Z",
+      "fetched_at": "2026-12-29T17:44:19.686840Z",
+      "updated_at": "2026-12-29T17:44:19.686840Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Ukraine",
+        "Iran",
+        "India",
+        "Russia"
+      ],
+      "summary_bullets": [
+        "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine.",
+        "Those Gulf barrels are now making their way to market, leaving Russian oil to once again compete for price-conscious buyers.",
+        "India, one of Russia's biggest oil customers, has cut its purchases considerably since the summer, even with Urals delivered to Indian ports now selling at a $12.85-per-barrel discount to Brent, the widest since April 2023."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Near-90-Russian-Oil-Below-50-as-Discounts-Hit-Records.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T17:44:19.686840Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T03:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T11:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "917255f8b111bb3479a22e1d8b14eeb4bdc3cf82a31839dcd204141e5ec1b56a",
+      "translations": {
+        "zh-Hant": {
+          "title": "布倫特近90美元,俄羅斯石油低於50美元作為折扣點選記錄",
+          "summary_bullets": [
+            "一些俄羅斯原油現在銷售價格不到一桶50美元,儘管布倫特貿易額接近90美元,對莫斯科資助烏克蘭戰爭的能力造成了更大的壓力.",
+            "這些海灣桶現在正在進入市場,使俄羅斯石油再次爭奪價格意識的買家。",
+            "印度是俄羅斯最大的石油客戶之一,自夏天起就大幅削減了購買量,即使烏拉爾斯被送到了印度港口,現在還是以12.85美元/桶的折扣價格向布倫特出售,這是自2023年4月以來最廣泛的."
+          ],
+          "source_hash": "917255f8b111bb3479a22e1d8b14eeb4bdc3cf82a31839dcd204141e5ec1b56a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Brent Near $90, Russian Oil Below $50 as Discounts Hit Records",
+          "summary_bullets": [
+            "Some Russian crude is now selling for less than $50 a barrel, despite Brent trading near $90, putting more pressure on Moscow's ability to finance its war in Ukraine.",
+            "Those Gulf barrels are now making their way to market, leaving Russian oil to once again compete for price-conscious buyers.",
+            "India, one of Russia's biggest oil customers, has cut its purchases considerably since the summer, even with Urals delivered to Indian ports now selling at a $12.85-per-barrel discount to Brent, the widest since April 2023."
+          ],
+          "source_hash": "917255f8b111bb3479a22e1d8b14eeb4bdc3cf82a31839dcd204141e5ec1b56a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.043
       }
     },
     {
