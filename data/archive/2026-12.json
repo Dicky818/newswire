@@ -1,7 +1,561 @@
 {
   "month": "2026-12",
-  "total": 741,
+  "total": 771,
   "items": [
+    {
+      "id": 853,
+      "title": "The Trump Administration doesn't have a science policy; it has four",
+      "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:12:33Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "For most of my tenure at Ars, one of the easiest parts of my job has been tracking the science policy environment in the US.",
+        "It’s been easy because, for the most part, it hasn’t changed much.",
+        "On the one hand, it’s proposing crippling cuts to science funding and all but declaring war on universities."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The Trump Administration doesn't have a science policy; it has four",
+          "url": "https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "08fb8d946cba61a2f2dca108dac00dfd3cb77168180971fdbad9606e176fcbac",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 852,
+      "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+      "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-30T21:07:58Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Metropolitan State University"
+      ],
+      "summary_bullets": [
+        "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band’s infamous “drummer curse.”",
+        "Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.",
+        "Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific “papers.”"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+          "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8a6c2d000335ddaa741f38bf145db5dd0ddebc74f3b6a010168bb1b31dc4700b",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 851,
+      "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
+      "url": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T18:55:36Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美國「國會山莊報」（The Hill）報導，在美國28日凌晨空襲古巴首都哈瓦那（Havana）後，「華盛頓郵報」（The Washington Post）以簡訊方式進行的民調發現，58%的美國民眾反對這次空襲，僅27%支持，另有15%不確定。",
+        "民主黨人和無黨派人士大多反對這項有限度的軍事行動，共和黨人則予以支持。",
+        "美國總統川普2024年競選時，曾以終結海外衝突作為政見，並承諾不會發動新的戰爭。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
+          "url": "https://www.cna.com.tw/news/aopl/202612310008.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "416d64de42a6dd9cb510559e5aeeef94ca055ea933b7d3cfbd4527ea86f2d374",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普下令攻擊古巴　華郵民調：近6成美國人反對",
+          "summary_bullets": [
+            "美國「國會山莊報」（The Hill）報導，在美國28日凌晨空襲古巴首都哈瓦那（Havana）後，「華盛頓郵報」（The Washington Post）以簡訊方式進行的民調發現，58%的美國民眾反對這次空襲，僅27%支援，另有15%不確定。",
+            "民主黨人和無黨派人士大多反對這項有限度的軍事行動，共和黨人則予以支援。",
+            "美國總統川普2024年競選時，曾以終結海外衝突作為政見，並承諾不會發動新的戰爭。"
+          ],
+          "source_hash": "416d64de42a6dd9cb510559e5aeeef94ca055ea933b7d3cfbd4527ea86f2d374",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Trump ordered an attack on Cuba.",
+          "summary_bullets": [
+            "The Hill of Congress reported that, following an air strike in Havana, Cuba, in the early hours of the 28th day of the United States, polls conducted by The Washington Post in the form of a text message revealed that 58 per cent of the American population opposed the air strike, only 27 per cent supported it, and 15 per cent were uncertain.",
+            "Democrats and non-partisans mostly opposed this limited military operation, supported by Republicans.",
+            "In his 2024 campaign, United States President Trump used the end of the conflict abroad as a political opinion and promised not to launch a new war."
+          ],
+          "source_hash": "416d64de42a6dd9cb510559e5aeeef94ca055ea933b7d3cfbd4527ea86f2d374",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 849,
+      "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
+      "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:42:42Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美空襲古巴前獲無人機情資 傳為政權內部異議者提供",
+        "（中央社華盛頓30日綜合外電報導）美國政府一名高層官員表示，在美軍對古巴發動空襲前，古巴共產政權內部的異議人士曾分享古巴無人機隊的相關情資。",
+        "這名官員告訴福斯新聞（Fox News）記者因斯特（Trey Yingst），美方掌握的古巴無人機影像並非透過美國間諜取得，而是由古巴政權內部人士主動提供。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美空襲古巴前獲無人機情資　傳為政權內部異議者提供",
+          "url": "https://www.cna.com.tw/news/aopl/202612310010.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8be4371daf93ea19facbd0e794fa6725c38dbaaba7b0bb135c62164d09ecb2a5",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 848,
+      "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+      "url": "https://www.cna.com.tw/news/aopl/202612310011.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:43:44Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "（中央社基輔30日綜合外電報導）烏克蘭士兵祖布里奇克（Valentyn Zubriychuk）在俄羅斯遭到囚禁逾2年後獲釋，返回烏克蘭的第一個念頭，就是向女友求婚。",
+        "路透社報導，祖布里奇克現年30歲，是來自烏克蘭首都基輔（Kyiv）以西日托米爾州（Zhytomyr Oblast）的音樂家，2024年12月10日在烏東頓內茨克州（Donetsk Oblast）遭俘虜。",
+        "祖布里奇克表示，他在獲釋前幾天，曾夢想回到家鄉，走下巴士親吻土地。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "烏克蘭戰俘遭囚逾2年獲釋　鏡頭前向家鄉女友求婚",
+          "url": "https://www.cna.com.tw/news/aopl/202612310011.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UA"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fe9b7d58ec75dca34fe40e78e678e324fa7249d1f998d5bac3ad2cbd4105ca57",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 837,
+      "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+      "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:46:57Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Andoni Iraola’s side were in danger of a damaging defeat at Villa Park on Wednesday after conceding twice in the first 26 minutes.",
+        "But the Reds were revitalised by Villa defender Tyrone Mings’ dismissal late in the first half.",
+        "Unai Emery’s men should have netted for a third time when Nicolas Jackson glided past the Liverpool defence for a looping shot that just dipped wide of the far post."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+          "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "42d2013bd55ec5cce0952057862bd319c94fe238fb22ab0f375d438ec5675936",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.099
+      }
+    },
+    {
+      "id": 835,
+      "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+      "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T19:17:46Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Framing the tattoo is a jagged white line.",
+        "Those are the teeth marks of the bull shark that bit Pearson while he was surfing 15 years ago - an attack that changed the trajectory of his life.",
+        "Australia is no stranger to shark attacks."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c7d08c484d3a5e86f04df14cf4dca4684fe773067eea570aad2754c2e28231e0",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.099
+      }
+    },
     {
       "id": 817,
       "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
@@ -107,6 +661,83 @@
         "convergence": 0.0,
         "velocity": 0.6,
         "recency": 0.119
+      }
+    },
+    {
+      "id": 812,
+      "title": "Germany Faces Daily Attacks on Its Grids",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:30:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Germany"
+      ],
+      "summary_bullets": [
+        "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Financial Times, amid growing threats to the power and financial systems in many European countries.",
+        "“Nowadays we are in a hybrid situation — it’s both cyber and physical,” TenneT Germany’s CEO Tim Meyerjürgens told FT in an interview published on Wednesday.",
+        "European firms, including energy companies, have started hiring defence experts to help combat sabotage and cyber attacks, FT reported last month."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Germany Faces Daily Attacks on Its Grids",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "83dcd14bdcbab282858516d7f83904e76f3c094a3ea8bd84fa82ac90e9b8ea1e",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
       }
     },
     {
@@ -339,6 +970,84 @@
       }
     },
     {
+      "id": 805,
+      "title": "美斡旋俄烏最大規模換俘　莫斯科宣布再各交換350人",
+      "url": "https://www.cna.com.tw/news/aopl/202612300314.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:11:47Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美斡旋俄烏最大規模換俘 莫斯科宣布再各交換350人",
+        "（中央社莫斯科30日綜合外電報導）俄羅斯國防部宣布，與烏克蘭今天再各交換350名戰俘。",
+        "這是美國斡旋下俄烏最大規模換俘行動的最新一輪；本月稍早，兩國已交換共計約2000名戰俘。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300314.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美斡旋俄烏最大規模換俘　莫斯科宣布再各交換350人",
+          "url": "https://www.cna.com.tw/news/aopl/202612300314.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "42347092c84bcca4c0ba119058f8ca09f4df49d88f8c069f83d23ab3adc6d023",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.072
+      }
+    },
+    {
       "id": 804,
       "title": "馬航2027年行動電源新規定　每人限帶2個禁機上使用",
       "url": "https://www.cna.com.tw/news/aopl/202612300316.aspx",
@@ -411,6 +1120,263 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.119
+      }
+    },
+    {
+      "id": 803,
+      "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
+      "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:29:58Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "古巴總統駁川普空襲理由 稱無人機不構成美國威脅",
+        "（中央社哈瓦那30日綜合外電報導）古巴總統狄亞士－卡奈今天表示，華府為合理化空襲哈瓦那所展示的照片中出現的無人機，從未對美國構成威脅。",
+        "狄亞士－卡奈向反抗之聲電台（Radio Rebelde）表示：「這再次證明，這個政府不斷訴諸謊言、誹謗與操弄。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "古巴總統駁川普空襲理由　稱無人機不構成美國威脅",
+          "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "06295b54853642c8d2538381d373eee6353ff79257c3d99333ef4ac492258fbb",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 800,
+      "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+      "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:22:23Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "川普稱普丁希望結束戰爭 俄烏互控發動新一波攻擊",
+        "（中央社佛州西棕櫚灘30日綜合外電報導）美國總統川普今天表示，他相信俄羅斯總統普丁希望結束烏克蘭戰爭。",
+        "不過，在預定於格林威治標準時間30日21時1分生效、為期48小時的停火開始前，烏克蘭總統澤倫斯基（Volodymyr Zelenskyy）表示，俄羅斯夜間朝烏克蘭關鍵基礎設施發射逾50枚飛彈，並出動約350架無人機進行攻擊。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
+          "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b9873795c1bb8d284dac1d4e22def6ec0a69c3805aa6a5ee93912a897cf99735",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 799,
+      "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+      "url": "https://www.cna.com.tw/news/aopl/202612310004.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:01:26Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "佛羅里達國際大學",
+        "Florida International University"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓30日綜合外電報導）美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。",
+        "美國總統川普（Donald Trump）28日在佛州海湖俱樂部（Mar-a-Lago）為美軍攻擊古巴一事辯護時，盧比歐（Marco Rubio）陪同在側，副總統范斯（JD Vance）則未出席。",
+        "若美國在古巴和委內瑞拉失利，盧比歐的外交政策資歷可能反而成為政治包袱，也會讓范斯長期以來對海外軍事介入的懷疑態度更具說服力。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+          "url": "https://www.cna.com.tw/news/aopl/202612310004.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "00d907119659b7aa0463fb6af57d775d4b56530efd8b6760bd4a1621ca02beed",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴局勢成契機　美媒：共和黨金主勸進盧比歐問鼎白宮",
+          "summary_bullets": [
+            "（中央社華盛頓30日綜合外電報導）美國共和黨3名金主告訴財經媒體CNBC，若美方在古巴取得突破性進展，可能有助國務卿盧比歐在2028年的選情，其中2名超級金主私下勸進他角逐總統大位。",
+            "美國總統川普（Donald Trump）28日在佛州海湖俱樂部（Mar-a-Lago）為美軍攻擊古巴一事辯護時，盧比歐（Marco Rubio）陪同在側，副總統範斯（JD Vance）則未出席。",
+            "若美國在古巴和委內瑞拉失利，盧比歐的外交政策資歷可能反而成為政治包袱，也會讓範斯長期以來對海外軍事介入的懷疑態度更具說服力。"
+          ],
+          "source_hash": "00d907119659b7aa0463fb6af57d775d4b56530efd8b6760bd4a1621ca02beed",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The situation in Cuba is an opportunity for the American media: Republican gold lords have convinced the White House to enter the country of Lubiou.",
+          "summary_bullets": [
+            "Three Republicans in the United States told the financial media, CNBC, that if the United States made breakthroughs in Cuba, it might help Secretary of State Lubiou's 2028 election, two of which were privately persuaded by the super-golders to contest the presidency.",
+            "When President Donald Trump defended the attack on Cuba by United States forces at the Mar-a-Lago Club in Florida, Marco Rubio was accompanied and Vice-President JD Vance was not present.",
+            "If the United States loses in Cuba and Venezuela, Lubiño ' s foreign policy credentials may instead become a political burden, and they will also give Vance a more persuasive sense of suspicion about military involvement abroad over a long period of time."
+          ],
+          "source_hash": "00d907119659b7aa0463fb6af57d775d4b56530efd8b6760bd4a1621ca02beed",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
       }
     },
     {
@@ -1566,6 +2532,84 @@
       }
     },
     {
+      "id": 764,
+      "title": "美空襲古巴牽動共和黨接班布局　盧比歐、范斯立場差異受矚",
+      "url": "https://www.cna.com.tw/news/aopl/202612300173.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:25:37Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "法新社報導，美軍戰機昨天空襲古巴首都哈瓦那一處軍事設施和海軍造船廠，川普在佛州海湖俱樂部（Mar-a-Lago）為這場軍事行動辯護時，盧比歐（Marco Rubio）站在他身邊，而范斯（JD Vance）人在俄亥俄州。",
+        "盧比歐和范斯目前都未宣布角逐2028年總統大選，盧比歐過去曾表示，不會與范斯競爭。",
+        "古巴移民之子盧比歐一直呼籲終結哈瓦那的共產主義統治，這次軍事行動讓他有機會展現自己對美國外交政策的影響力。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美空襲古巴牽動共和黨接班布局　盧比歐、范斯立場差異受矚",
+          "url": "https://www.cna.com.tw/news/aopl/202612300173.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4e2a1918f0d488a85e3e1d143ec60c1c71ae54a5bcfe701f8cf70157891fe7a3",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.047
+      }
+    },
+    {
       "id": 763,
       "title": "日本動物咖啡廳遭調查　水獺、貓頭鷹成焦點",
       "url": "https://www.cna.com.tw/news/aopl/202612300176.aspx",
@@ -1665,6 +2709,85 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.154
+      }
+    },
+    {
+      "id": 760,
+      "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
+      "url": "https://www.cna.com.tw/news/aopl/202612300225.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:12:30Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "伊朗",
+        "美國"
+      ],
+      "summary_bullets": [
+        "川普讚美古會談順利 稱古巴武器技術可能來自伊朗",
+        "（中央社棕櫚灘/哈瓦那29日綜合外電報導）美軍對由共產黨統治的古巴發動空襲後，美國總統川普今天盛讚，國務卿盧比歐已與古巴方面進行「極為順利的會談」，並稱古巴製造武器所使用的技術可能來自伊朗。",
+        "川普重申，古巴正在造船廠生產「非常強大」的武器，他並指出：「其中有些採用了新技術，我們正在調查這些技術的來源，有可能來自伊朗。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300225.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普讚美古會談順利　稱古巴武器技術可能來自伊朗",
+          "url": "https://www.cna.com.tw/news/aopl/202612300225.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e3397908aca2c40d5ff29342f4ceec84804fc7ca9010649532bbbf3a92047aef",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.047
       }
     },
     {
@@ -2357,6 +3480,409 @@
       }
     },
     {
+      "id": 742,
+      "title": "韓股今年最後交易日低收逾1%　全年累升近23%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T06:57:42Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "韓國股市在今年最後一個交易日下跌。",
+        "首爾綜合指數收市報5177點，跌60點，跌幅1.16%。",
+        "指數本月跌逾0.8%，第4季跌逾24%，連跌兩季度，全年仍上升近23%，連續兩年上升。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "韓股今年最後交易日低收逾1%　全年累升近23%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883388-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "45edc400cdf6622bc2b4a3c133105bc940a2625d8516ccd9a2eab41ff68baf01",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
+      "id": 741,
+      "title": "滬深股市收市變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:09:37Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "滬深股市收市個別發展，但升跌幅度不大，創業板指數表現較遜色。",
+        "電機、消費電子等相關股份下跌；電池、保險和港口航運等股份上升。",
+        "上證綜合指數收市報3583點，升21點，升幅0.59%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "滬深股市收市變動不大",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883391-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2b7efb8b388777043b76a1e94ff30be99932c2cbe4890775afc43fb613f19ecc",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
+      "id": 740,
+      "title": "港股於期指結算日高收227點　汽車、消費及中資電訊股造好",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:45:02Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "HK Stocks",
+      "sub_tags": [
+        "港股",
+        "恒指科指"
+      ],
+      "entities": [
+        "比亞迪"
+      ],
+      "summary_bullets": [
+        "港股期指結算日低開高走，恒生指數低開70點後，最多升逾300點，收報22723點，升227點，升幅1.01%。",
+        "禁售期屆滿的迅策大跌逾43%，是表現最差科指成份股。",
+        "兩隻新股首日掛牌，曦華科技收報81.5元，較招股價高近1.1倍。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利好",
+      "related_tickers": [
+        "1211.HK"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "港股於期指結算日高收227點　汽車、消費及中資電訊股造好",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883403-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "62e0339c6cc36e2f181738a30fb08cb735f44188d3b623078ffeb35afb661e08",
+      "translations": {
+        "zh-Hant": {
+          "title": "港股於期指結算日高收227點　汽車、消費及中資電訊股造好",
+          "summary_bullets": [
+            "港股期指結算日低開高走，恒生指數低開70點後，最多升逾300點，收報22723點，升227點，升幅1.01%。",
+            "禁售期屆滿的迅策大跌逾43%，是表現最差科指成份股。",
+            "兩隻新股首日掛牌，曦華科技收報81.5元，較招股價高近1.1倍。"
+          ],
+          "source_hash": "62e0339c6cc36e2f181738a30fb08cb735f44188d3b623078ffeb35afb661e08",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Hong Kong's stock is at 227 points on the day of settlement.",
+          "summary_bullets": [
+            "The Hong Kong stock period indicates a low rate of high and low movement on the closing day, with the henant index rising by up to 300 points after 70 points, and reporting by 22723 points, 227 points and an increase of 1.01 per cent.",
+            "The rapid drop of more than 43 per cent over the period of the ban was the worst-performing S.I.U.",
+            "Two new shares were registered on the first day, and Sichuan Tech received $81.5, nearly 1.1 times higher than the price of the offer."
+          ],
+          "source_hash": "62e0339c6cc36e2f181738a30fb08cb735f44188d3b623078ffeb35afb661e08",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
+      "id": 739,
+      "title": "金管局：銀行掃描網絡接入端點發現越來越多攻擊嘗試直接入侵系統",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:21:20Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "銀行信貸"
+      ],
+      "entities": [
+        "金管局"
+      ],
+      "summary_bullets": [
+        "金管局副總裁阮國恒表示，本月中旬要求所有本地銀行全面掃描可經互聯網接觸的端點（Internet-accessible endpoints），初步發現越來越多攻擊者嘗試直接入侵銀行系統，亦有黑客企圖竊取銀行數據。",
+        "阮國恒在《匯思》發文表示，掃描工作展開以來，合計收到10多宗網絡安全事故通報，當中約80%個案針對銀行系統攻擊，有別於過去2年，網絡安全事件主要源於第三方服務供應商被入侵。",
+        "阮國恒說，「網絡風險資訊共享平台」今季錄得的情報數量按年增加近50%；金管局自6月起提升銀行對網絡風險的警覺級別後，發出超過15份通告、指引及威脅情報。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金管局：銀行掃描網絡接入端點發現越來越多攻擊嘗試直接入侵系統",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883411-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d966b78d1f0c6a35657bce076cd20487d76337df6446646a65fde881f5fdf4d6",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
+      "id": 738,
+      "title": "在岸人民幣高收96點子　創逾3星期新高",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883415-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:35:18Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "央行政策"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "在岸人民幣收市創逾3星期新高，報6.6626兌1美元，較上日升96點子。",
+        "中間價報6.6998兌1美元，是近4年半以來首次升穿6.7關口。",
+        "市場人士指，中間價升穿關鍵位置，反映監管當局有意擺脫外部美元強勢的影響，帶動人民幣穩中有升，估計人民幣和美元同步走強的趨勢將延續一段時間。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883415-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "在岸人民幣高收96點子　創逾3星期新高",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883415-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8856a0c67335a4ac47bef77105409e8315a12c989659d195599d324137b3517b",
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.047
+      }
+    },
+    {
       "id": 737,
       "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
       "url": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
@@ -2475,6 +4001,409 @@
       }
     },
     {
+      "id": 735,
+      "title": "兩架F-16土桑機場滑行相撞　美FAA調查",
+      "url": "https://www.cna.com.tw/news/aopl/202612300021.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:31:04Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社記者游凱翔台北30日電）空軍司令部今天上午發布新聞稿表示，空軍派駐美國莫里斯基地2架F-16 BLK20型戰機（單、雙座各1架），在美國當地時間29日中午12時55分，於例行訓練地面滑行時發生碰撞，機體受損、人員均安。",
+        "空軍指出，相關肇因現由美方專案調查中。",
+        "（中央社華盛頓29日綜合外電報導）美國聯邦航空總署（FAA）發言人表示，亞利桑那州土桑國際機場（Tucson International Airport）當地時間今天中午12時55分左右發生2架F-16戰機滑行相撞事件。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "兩架F-16土桑機場滑行相撞　美FAA調查",
+          "url": "https://www.cna.com.tw/news/aopl/202612300021.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "abde09cbc5775f3df8991a5e50367654e9b0e3ca79e1d382a94d34b13b38d357",
+      "translations": {
+        "zh-Hant": {
+          "title": "兩架F-16土桑機場滑行相撞　美FAA調查",
+          "summary_bullets": [
+            "（中央社記者遊凱翔臺北30日電）空軍司令部今天上午發布新聞稿表示，空軍派駐美國莫里斯基地2架F-16 BLK20型戰機（單、雙座各1架），在美國當地時間29日中午12時55分，於例行訓練地面滑行時發生碰撞，機體受損、人員均安。",
+            "空軍指出，相關肇因現由美方專案調查中。",
+            "（中央社華盛頓29日綜合外電報導）美國聯邦航空總署（FAA）發言人表示，亞利桑那州土桑國際機場（Tucson International Airport）當地時間今天中午12時55分左右發生2架F-16戰機滑行相撞事件。"
+          ],
+          "source_hash": "abde09cbc5775f3df8991a5e50367654e9b0e3ca79e1d382a94d34b13b38d357",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Two F-16 Tucsons slid into each other. United States FAA investigation.",
+          "summary_bullets": [
+            "Air Force Command issued a press release this morning indicating that two F-16 BLK20 (one and two each) aircraft were stationed at the United States Maurice Base, and that a collision occurred at 1255 hours United States local time on 29 October, during routine ground-sliding training, causing damage to their bodies and people.",
+            "The Air Force stated that the cause of the incident was now under investigation by the United States.",
+            "According to a spokesperson for the United States Federal Aviation Administration (FAA), two F-16s collided today at about 12.55 p.m. local time at Tucson International Airport, Arizona."
+          ],
+          "source_hash": "abde09cbc5775f3df8991a5e50367654e9b0e3ca79e1d382a94d34b13b38d357",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.031
+      }
+    },
+    {
+      "id": 734,
+      "title": "越南加密貨幣揮別灰色地帶  發首張交易所牌照引外資",
+      "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:31:06Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "印度",
+        "美國",
+        "日本"
+      ],
+      "summary_bullets": [
+        "（中央社記者曾婷瑄河內29日專電）越南財政部24日頒發首張加密資產交易平台牌照予SCEX，宣告這座年交易額突破千億美元的東南亞第二大加密市場，正式揮別灰色地帶邁向合規監管，不僅納管近兩成持幣人口，更為傳統銀行及國際巨頭鋪平進場之路。",
+        "根據越通社29日消息，越南財政部24日正式向Sacom加密資產交易所（SCEX）頒發首張加密資產交易平台牌照，成為越南第一個獲得許可的加密貨幣交易所。",
+        "越南加密資產交易主要由民間點對點和跨境匯款推動。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "越南加密貨幣揮別灰色地帶  發首張交易所牌照引外資",
+          "url": "https://www.cna.com.tw/news/aopl/202612300022.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d6c1296badf36dd89a82f87e76a44cdcdd854314657d9e364ef9cccc083d10bd",
+      "translations": {
+        "zh-Hant": {
+          "title": "越南加密貨幣揮別灰色地帶  發首張交易所牌照引外資",
+          "summary_bullets": [
+            "（中央社記者曾婷瑄河內29日專電）越南財政部24日頒發首張加密資產交易平臺牌照予SCEX，宣告這座年交易額突破千億美元的東南亞第二大加密市場，正式揮別灰色地帶邁向合規監管，不僅納管近兩成持幣人口，更為傳統銀行及國際巨頭鋪平進場之路。",
+            "根據越通社29日訊息，越南財政部24日正式向Sacom加密資產交易所（SCEX）頒發首張加密資產交易平臺牌照，成為越南第一個獲得許可的加密貨幣交易所。",
+            "越南加密資產交易主要由民間點對點和跨境匯款推動。"
+          ],
+          "source_hash": "d6c1296badf36dd89a82f87e76a44cdcdd854314657d9e364ef9cccc083d10bd",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Viet Nam's encrypted currency waved out of the grey area and issued its first exchange license plate to attract foreign investment.",
+          "summary_bullets": [
+            "Viet Nam ' s Ministry of Finance issued its first encrypted asset trading platform license plate to SCEX on 24th, declaring the year ' s trade to be in the second largest encrypted market in South-East Asia, surpassing hundreds of billions of dollars, officially flaunting the grey zone towards compliance, not only to keep close to 20% of the population in currency, but also to pave the way for more traditional banks and international giants.",
+            "According to information from the Viet Nam News Agency, the Ministry of Finance of Viet Nam officially issued Sacom Encrypted Assets Exchange (SCEX) its first secure asset trading platform licence on 24 December, making it the first encrypted currency exchange to be licensed in Viet Nam.",
+            "Trade in encrypted assets in Viet Nam is largely driven by private points of view and cross-border remittances."
+          ],
+          "source_hash": "d6c1296badf36dd89a82f87e76a44cdcdd854314657d9e364ef9cccc083d10bd",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.031
+      }
+    },
+    {
+      "id": 733,
+      "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+      "url": "https://www.cna.com.tw/news/aopl/202612300033.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:29:31Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓29日綜合外電報導）美國國務卿盧比歐（Marco Rubio）在美軍打擊古巴後，據傳昨天與卡斯楚孫「小勞爾」通話，強調美國仍盼與古巴達成協議，推動哈瓦那走向民主，軍事行動係出於國安考量。",
+        "美國有線電視新聞網（CNN）報導，知情人士透露，盧比歐昨天與古巴領導人勞爾．卡斯楚（Raul Castro）的孫子通話，顯示川普政府仍希望與古巴達成協議，推動哈瓦那走向民主。",
+        "盧比歐昨天與美國總統川普一同發表談話時表示，美軍對古巴的打擊出於國安考量，有其必要，但也試圖區隔軍事行動正當性與對古巴民主的期望。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300033.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+          "url": "https://www.cna.com.tw/news/aopl/202612300033.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ffe1548f6c73fb105850462f0d8a0ce499a823496d6b60c68f696909f60856c0",
+      "translations": {
+        "zh-Hant": {
+          "title": "盧比歐傳與卡斯楚孫「小勞爾」通話　美方仍盼與古巴協議",
+          "summary_bullets": [
+            "（中央社華盛頓29日綜合外電報導）美國國務卿盧比歐（Marco Rubio）在美軍打擊古巴後，據傳昨天與卡斯楚孫「小勞爾」通話，強調美國仍盼與古巴達成協議，推動哈瓦那走向民主，軍事行動係出於國安考量。",
+            "美國有線電視新聞網（CNN）報導，知情人士透露，盧比歐昨天與古巴領導人勞爾．卡斯楚（Raul Castro）的孫子通話，顯示川普政府仍希望與古巴達成協議，推動哈瓦那走向民主。",
+            "盧比歐昨天與美國總統川普一同發表談話時表示，美軍對古巴的打擊出於國安考量，有其必要，但也試圖區隔軍事行動正當性與對古巴民主的期望。"
+          ],
+          "source_hash": "ffe1548f6c73fb105850462f0d8a0ce499a823496d6b60c68f696909f60856c0",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Lubi O'Hara calls Castro, Little Raul, and the United States still wants a deal with Cuba.",
+          "summary_bullets": [
+            "Following the attack on Cuba by United States troops, the United States Secretary of State, Marco Rubio, reportedly spoke yesterday with the “Lauer Jr.” of Castro, stressing that the United States still looked forward to reaching an agreement with Cuba to move Havana towards democracy and that military action was based on national security considerations.",
+            "The United States CNN reported that informed sources had revealed that Lubiño had spoken to the grandson of Cuban leader Raul Castro yesterday, demonstrating that the Trump Government still wished to reach an agreement with Cuba to move Havana towards democracy.",
+            "In a statement made yesterday with United States President Trump, Lubiño stated that the strike against Cuba by the United States forces was justified by national security considerations, but also sought to isolate military action from expectations of democracy in Cuba."
+          ],
+          "source_hash": "ffe1548f6c73fb105850462f0d8a0ce499a823496d6b60c68f696909f60856c0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.031
+      }
+    },
+    {
+      "id": 732,
+      "title": "美車市迎歷史性轉折　日韓3大廠美國銷量預料首超底特律3巨頭",
+      "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:34:33Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據"
+      ],
+      "entities": [
+        "美國",
+        "日本"
+      ],
+      "summary_bullets": [
+        "華盛頓郵報今天引述美國汽車市場研究機構預測指出，日本豐田、本田及韓國現代汽車集團今年在美國的新車銷量總和，預料將首度超越底特律3大車廠通用、福特及斯特蘭蒂斯。",
+        "美國汽車市場研究機構考克斯汽車（Cox Automotive）近日公布的年度銷售預測指出，通膨居高不下及借貸成本上升，對消費者購車能力造成壓力，美國今年整體新車銷量預估約1610萬輛，較去年減少1.6%，將是2022年來首度出現年度銷量下滑。",
+        "華盛頓郵報引述考克斯汽車分析師吉亭（Erin Keating）看法指出，豐田及本田積極發展油電混合動力車，同時持續推出售價低於3萬美元（約新台幣99萬元）的平價車款。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美車市迎歷史性轉折　日韓3大廠美國銷量預料首超底特律3巨頭",
+          "url": "https://www.cna.com.tw/news/aopl/202612300034.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "98669b0846e76a1bf2fb8041559321a7c8a9fedfa63a84044492e2bdc8e7f7f6",
+      "translations": {
+        "zh-Hant": {
+          "title": "美車市迎歷史性轉折　日韓3大廠美國銷量預料首超底特律3巨頭",
+          "summary_bullets": [
+            "華盛頓郵報今天引述美國汽車市場研究機構預測指出，日本豐田、本田及韓國現代汽車集團今年在美國的新車銷量總和，預料將首度超越底特律3大車廠通用、福特及斯特蘭蒂斯。",
+            "美國汽車市場研究機構考克斯汽車（Cox Automotive）近日公佈的年度銷售預測指出，通膨居高不下及借貸成本上升，對消費者購車能力造成壓力，美國今年整體新車銷量預估約1610萬輛，較去年減少1.6%，將是2022年來首度出現年度銷量下滑。",
+            "華盛頓郵報引述考克斯汽車分析師吉亭（Erin Keating）看法指出，豐田及本田積極發展油電混合動力車，同時持續推出售價低於3萬美元（約新臺幣99萬元）的平價車款。"
+          ],
+          "source_hash": "98669b0846e76a1bf2fb8041559321a7c8a9fedfa63a84044492e2bdc8e7f7f6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The U.S. Car City is on a historic turn, and the U.S. sales at Japan and Korea 3 are projected to be the top 3 giants in Detroit.",
+          "summary_bullets": [
+            "The Washington Post today quoted forecasts from the American Automotive Market Research Institute that Toyota, Honda and the Modern Motors Group of Korea combined sales of new cars in the United States this year, and that it is expected that for the first time, they will go beyond Detroit’s Three Grand Motors, Ford and Stratis.",
+            "The annual sales forecast published recently by the United States Automarket Research Institute, Cox Automotive, indicates that high inflation and rising borrowing costs have put pressure on consumer purchasing capacity, and that the United States’ overall new car sales estimate this year is approximately 16.1 million, a 1.6 per cent decrease from last year, which is the first annual decline in sales since 2022.",
+            "The Washington Post cited the observation of Erin Keating, a Cox car analyst, that Toyota and Honda were actively developing oil and electricity hybrid vehicles, while continuing to push the sale of flat-priced vehicles for less than $30,000 (approximately US$ 990,000)."
+          ],
+          "source_hash": "98669b0846e76a1bf2fb8041559321a7c8a9fedfa63a84044492e2bdc8e7f7f6",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.031
+      }
+    },
+    {
       "id": 731,
       "title": "美空襲古巴引發國際譴責　英法罕見與華府立場分歧",
       "url": "https://www.cna.com.tw/news/aopl/202612300037.aspx",
@@ -2585,6 +4514,311 @@
       }
     },
     {
+      "id": 730,
+      "title": "川普社群貼文付費搶先看　法官裁定恐侵犯媒體憲法權利",
+      "url": "https://www.cna.com.tw/news/aopl/202612300038.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T01:47:42Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社威明頓29日綜合外電報導）美國聯邦法官裁決，川普透過自家社群平台「真實社群」向付費用戶提供總統貼文搶先瀏覽服務，可能侵犯媒體的憲法權利。",
+        "這項每月最高收費10萬美元服務，涉及政府資訊公平取得及言論自由等爭議。",
+        "他指出，這項服務之所以能運作，是因為被告配合限制政府資訊的發布管道，接著再藉由將這些資訊獨家提供給川普媒體公司，為總統創造個人收益。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300038.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普社群貼文付費搶先看　法官裁定恐侵犯媒體憲法權利",
+          "url": "https://www.cna.com.tw/news/aopl/202612300038.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "eb22197eb3dbac13c4b5e6292155c0c38deec97a5b21779c27e5875082a868fe",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普社群貼文付費搶先看　法官裁定恐侵犯媒體憲法權利",
+          "summary_bullets": [
+            "（中央社威明頓29日綜合外電報導）美國聯邦法官裁決，川普透過自家社群平臺「真實社群」向付費使用者提供總統貼文搶先瀏覽服務，可能侵犯媒體的憲法權利。",
+            "這項每月最高收費10萬美元服務，涉及政府資訊公平取得及言論自由等爭議。",
+            "他指出，這項服務之所以能運作，是因為被告配合限制政府資訊的發布管道，接著再藉由將這些資訊獨家提供給川普媒體公司，為總統創造個人收益。"
+          ],
+          "source_hash": "eb22197eb3dbac13c4b5e6292155c0c38deec97a5b21779c27e5875082a868fe",
+          "is_machine": true
+        },
+        "en": {
+          "title": "The Trump Community Post paid for it first, and the judge ruled that the media's constitutional rights were being violated.",
+          "summary_bullets": [
+            "The US federal judge ruled that Trump, through its own community platform, the \"real community\", provides paid users with a first-hand presidential post and browsing service, which may violate the constitutional rights of the media.",
+            "This service, at a maximum cost of $100,000 per month, involves disputes over the Government ' s fair access to information and freedom of expression.",
+            "He noted that the service had been made possible by the defendant ' s cooperation in restricting the distribution of government information, which was then made available exclusively to the Trump Media Corporation to generate personal gains for the President."
+          ],
+          "source_hash": "eb22197eb3dbac13c4b5e6292155c0c38deec97a5b21779c27e5875082a868fe",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.031
+      }
+    },
+    {
+      "id": 729,
+      "title": "路透：川普曾獲以色列情報　指古巴無人機恐攻擊美國",
+      "url": "https://www.cna.com.tw/news/aopl/202612300042.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:14:50Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "以色列",
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓29日綜合外電報導）3名知情人士向路透社透露，美國總統川普去年曾獲以色列情報，指伊朗已將無人機運交古巴，古巴可能用來攻擊美國；不過美國情報單位過去一年的報告，並未證實這項說法。",
+        "川普和幕僚為昨天空襲古巴軍事設施辯護時主張，古巴的無人機計畫對美國構成危險，尤其是佛羅里達州；佛州與古巴最近處僅相距約145公里。",
+        "不過，熟悉美國情報的專家和國會議員質疑這項所謂的國安威脅，指出古巴的無人機技術看來相當簡陋且過時。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300042.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "路透：川普曾獲以色列情報　指古巴無人機恐攻擊美國",
+          "url": "https://www.cna.com.tw/news/aopl/202612300042.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5a99fa5bf10430965d9a696157ed96a0e312334aa16d6da7e1c69562971a49ed",
+      "translations": {
+        "zh-Hant": {
+          "title": "路透：川普曾獲以色列情報　指古巴無人機恐攻擊美國",
+          "summary_bullets": [
+            "（中央社華盛頓29日綜合外電報導）3名知情人士向路透社透露，美國總統川普去年曾獲以色列情報，指伊朗已將無人機運交古巴，古巴可能用來攻擊美國；不過美國情報單位過去一年的報告，並未證實這項說法。",
+            "川普和幕僚為昨天空襲古巴軍事設施辯護時主張，古巴的無人機計畫對美國構成危險，尤其是佛羅裡達州；佛州與古巴最近處僅相距約145公里。",
+            "不過，熟悉美國情報的專家和國會議員質疑這項所謂的國安威脅，指出古巴的無人機技術看來相當簡陋且過時。"
+          ],
+          "source_hash": "5a99fa5bf10430965d9a696157ed96a0e312334aa16d6da7e1c69562971a49ed",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Reuter: Trump received Israeli information that Cuban drones were threatening to attack the United States.",
+          "summary_bullets": [
+            "Three informed sources revealed to Reuters that United States President Trump received Israeli information last year that Iran had delivered drones to Cuba, which could be used to attack the United States; However, the reports of the United States intelligence services over the past year do not confirm this assertion.",
+            "In defending yesterday ' s attack on Cuban military installations, Trump and his staff argued that Cuba ' s drone programme posed a danger to the United States, particularly in Florida; The state of Florida is only about 145 kilometres from Cuba.",
+            "However, experts and members of Congress familiar with United States intelligence have questioned this so-called security threat, pointing out that Cuban drone technology appears to be rather modest and outdated."
+          ],
+          "source_hash": "5a99fa5bf10430965d9a696157ed96a0e312334aa16d6da7e1c69562971a49ed",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.031
+      }
+    },
+    {
+      "id": 728,
+      "title": "美民主黨議員將提案阻川普再攻古巴　眾院擬下週表決",
+      "url": "https://www.cna.com.tw/news/aopl/202612300045.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:27:57Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "美國",
+        "伊朗"
+      ],
+      "summary_bullets": [
+        "（中央社記者侯姿瑩華盛頓29日專電）美國總統川普下令美軍對古巴發動攻擊，以摧毀據稱存在的無人機與飛彈庫存，此舉引發民主黨國會議員抨擊。",
+        "美媒「國會山莊報」（The Hill）報導，民主黨籍聯邦眾議員米克斯（Gregory Meeks）今天接受MS NOW訪問表示，他正和即將接任聯邦參議院外交委員會主席的民主黨籍聯邦參議員昆斯（Chris Coons）合作，推動一項聯合決議案。",
+        "美國民眾不滿川普對伊朗發動戰爭被視為共和黨在11月3日期中選舉慘敗，失去國會多數黨優勢的主要原因之一。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美民主黨議員將提案阻川普再攻古巴　眾院擬下週表決",
+          "url": "https://www.cna.com.tw/news/aopl/202612300045.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f963d561b94f02dd9651f989db4c0c7828e0fe2720cdc161796f943e144b93dd",
+      "translations": {
+        "zh-Hant": {
+          "title": "美民主黨議員將提案阻川普再攻古巴　眾院擬下週表決",
+          "summary_bullets": [
+            "（中央社記者侯姿瑩華盛頓29日專電）美國總統川普下令美軍對古巴發動攻擊，以摧毀據稱存在的無人機與飛彈庫存，此舉引發民主黨國會議員抨擊。",
+            "美媒「國會山莊報」（The Hill）報導，民主黨籍聯邦眾議員米克斯（Gregory Meeks）今天接受MS NOW訪問表示，他正和即將接任聯邦參議院外交委員會主席的民主黨籍聯邦參議員昆斯（Chris Coons）合作，推動一項聯合決議案。",
+            "美國民眾不滿川普對伊朗發動戰爭被視為共和黨在11月3日期中選舉慘敗，失去國會多數黨優勢的主要原因之一。"
+          ],
+          "source_hash": "f963d561b94f02dd9651f989db4c0c7828e0fe2720cdc161796f943e144b93dd",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Congress of the Democrats will block Trump from attacking Cuba again, and the House will vote next week.",
+          "summary_bullets": [
+            "The United States President Trump ordered the United States military to launch an attack against Cuba to destroy the alleged stocks of drones and missiles, which provoked criticism by Democratic Congress members.",
+            "According to The Hills, the media has received a visit today from MS NOW from Democratic Federal Representative Gregory Meeks, who is working with the Democratic Senator Chris Coons, who will take over as President of the Foreign Affairs Committee of the Federal Senate, to promote a joint resolution.",
+            "The United States public's dissatisfaction with the war waged by Trump against Iran was seen as one of the main reasons why the Republicans had failed in their elections on 3 November and lost the majority party in Congress."
+          ],
+          "source_hash": "f963d561b94f02dd9651f989db4c0c7828e0fe2720cdc161796f943e144b93dd",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.7,
+        "recency": 0.031
+      }
+    },
+    {
       "id": 727,
       "title": "日本青森地震規模4.9　最大震度4級",
       "url": "https://www.cna.com.tw/news/aopl/202612300046.aspx",
@@ -2682,6 +4916,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.05
+      }
+    },
+    {
+      "id": 726,
+      "title": "美國加州迎一週極端天氣　山區恐降3.7公尺大雪",
+      "url": "https://www.cna.com.tw/news/aopl/202612300053.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T02:48:14Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社洛杉磯29日綜合外電報導）一連串強烈風暴今天直撲美國加州，當地正嚴陣以待，準備迎接為期一週的極端天氣。",
+        "綜合法新社和美聯社報導，美國國家氣象局（National Weather Service）形容這波強勁風暴系統「接連不斷」，表示加州大部分地區應為今、明兩天最猛烈的衝擊做好準備，影響可能持續至新年假期。",
+        "大氣長河是在海洋上空形成的狹長帶狀水氣，將大量水氣輸送至陸地，往往帶來豪雨及強風。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300053.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美國加州迎一週極端天氣　山區恐降3.7公尺大雪",
+          "url": "https://www.cna.com.tw/news/aopl/202612300053.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "92f636b5d802274b3318edbc98774020ef3b8d58f5b1117b602de3a1409a1cb0",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國加州迎一週極端天氣　山區恐降3.7公尺大雪",
+          "summary_bullets": [
+            "（中央社洛杉磯29日綜合外電報導）一連串強烈風暴今天直撲美國加州，當地正嚴陣以待，準備迎接為期一週的極端天氣。",
+            "綜合法新社和美聯社報導，美國國家氣象局（National Weather Service）形容這波強勁風暴系統「接連不斷」，表示加州大部分地區應為今、明兩天最猛烈的衝擊做好準備，影響可能持續至新年假期。",
+            "大氣長河是在海洋上空形成的狹長帶狀水氣，將大量水氣輸送至陸地，往往帶來豪雨及強風。"
+          ],
+          "source_hash": "92f636b5d802274b3318edbc98774020ef3b8d58f5b1117b602de3a1409a1cb0",
+          "is_machine": false
+        },
+        "en": {
+          "title": "In California, California, a week of extreme weather, the mountains are about 3.7 meters of snow.",
+          "summary_bullets": [
+            "A series of intense storms are today heading straight for California, where they are waiting for extreme weather for a week.",
+            "The National Weather Service (NMS) has described the wave as \"continuous\" and suggested that most of California should be prepared for the worst shocks in the next two days, with the impact likely to continue into the New Year's holiday.",
+            "The atmospheric long river is a narrow strip of water formed over the sea, which transports large amounts of water to land, often with heavy rains and strong winds."
+          ],
+          "source_hash": "92f636b5d802274b3318edbc98774020ef3b8d58f5b1117b602de3a1409a1cb0",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.031
       }
     },
     {
@@ -5000,6 +7333,108 @@
       }
     },
     {
+      "id": 697,
+      "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-29T20:39:00Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突",
+        "航運咽喉"
+      ],
+      "entities": [
+        "Red Sea",
+        "Saudi Arabia"
+      ],
+      "summary_bullets": [
+        "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening.",
+        "A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha.",
+        "Since then, forces affiliated with the internationally recognized government of Yemen, which is backed by Saudi Arabia, have launched operations in an effort to drive the Houthis out and reclaim the territory along the country’s Red Sea coast."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "81072469338eb5ba8f9cd617d3db547fd013ba4886266280691e81efc0903fb4",
+      "translations": {
+        "zh-Hant": {
+          "title": "胡塞斯:沙特空襲在紅海口市至少35人陣亡.",
+          "summary_bullets": [
+            "葉門呼和浩特宣佈,沙特聯軍星期一晚間對紅海一關鍵港口進行大規模傷亡襲擊.",
+            "一名胡塞發言人說,空襲襲擊了莫查,至少35人被炸死,另有12人受傷。",
+            "此後,與得到沙烏地阿拉伯支援的國際承認的葉門政府有關聯的部隊發動了行動,以將胡塞人趕出並收復該國紅海沿岸的領土."
+          ],
+          "source_hash": "81072469338eb5ba8f9cd617d3db547fd013ba4886266280691e81efc0903fb4",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
+          "summary_bullets": [
+            "Yemen's Houthis announced Tuesday that Saudi coalition forces carried out a mass casualty strike on a key Red Sea port Monday evening.",
+            "A Houthi spokesman said at least 35 people were killed, and another 12 wounded, when an airstrike hit Mocha.",
+            "Since then, forces affiliated with the internationally recognized government of Yemen, which is backed by Saudi Arabia, have launched operations in an effort to drive the Houthis out and reclaim the territory along the country’s Red Sea coast."
+          ],
+          "source_hash": "81072469338eb5ba8f9cd617d3db547fd013ba4886266280691e81efc0903fb4",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.9,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.024
+      }
+    },
+    {
       "id": 696,
       "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
       "url": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
@@ -5563,6 +7998,107 @@
         "convergence": 0.0,
         "velocity": 12.0,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 690,
+      "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+      "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-29T19:08:27Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "美國",
+        "Google",
+        "Meta"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓29日綜合外電報導）馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。",
+        "民主黨在11月期中選舉期間主張大幅緊縮AI監管，隨後拿下參眾兩院多數席次，為加強審查迄今在聯邦層級較少受到監管的AI產業鋪路。",
+        "帕隆表示：「美國人民希望國會為AI建立規則，我們已準備好制定一套強大且具執行力的安全護欄。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+          "url": "https://www.cna.com.tw/news/aopl/202612300007.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "637d24f312efbf502abedea841b3154092045ccde1ba766a95667a1d8ba3ba4b",
+      "translations": {
+        "zh-Hant": {
+          "title": "民主黨擬加強AI審查　馬斯克等科技大咖明年2/9赴眾院作證",
+          "summary_bullets": [
+            "（中央社華盛頓29日綜合外電報導）馬斯克（Elon Musk）在內5位美國主要人工智慧（AI）公司執行長，預計明年2月9日赴眾議院作證。",
+            "民主黨在11月期中選舉期間主張大幅緊縮AI監管，隨後拿下參眾兩院多數席次，為加強審查迄今在聯邦層級較少受到監管的AI產業鋪路。",
+            "帕隆表示：「美國人民希望國會為AI建立規則，我們已準備好制定一套強大且具執行力的安全護欄。"
+          ],
+          "source_hash": "637d24f312efbf502abedea841b3154092045ccde1ba766a95667a1d8ba3ba4b",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The Democrats are going to step up the A.I.C., and the technocrats like Mask are going to testify in the House next year.",
+          "summary_bullets": [
+            "Five executives of the leading United States AIS company, Elon Musk, are expected to testify before the House of Representatives on 9 February next year.",
+            "The Democrats advocated for a substantial tightening of AI during the mid-November elections, followed by a majority of seats in both Houses of Assembly, paving the way for enhanced scrutiny of the industries of AI that have so far been less regulated at the federal level.",
+            "“The American people want Congress to set the rules for AI, and we are ready to put in place a strong and effective security fence."
+          ],
+          "source_hash": "637d24f312efbf502abedea841b3154092045ccde1ba766a95667a1d8ba3ba4b",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.024
       }
     },
     {
@@ -6706,6 +9242,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.078
+      }
+    },
+    {
+      "id": 676,
+      "title": "美元上升　美國10年期債息創近1個月高位",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883323-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-29T22:14:32Z",
+      "fetched_at": "2026-12-29T22:52:24.528221Z",
+      "updated_at": "2026-12-29T22:52:24.528221Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "美元上升，兌歐元升至22個月高位，美國10年期國債孳息率創近1個月新高，市場繼續關注利率前景。",
+        "美元指數高見106.83，在紐約尾市報106.79，升幅近0.4%。",
+        "美國財政部拍賣440億美元7年期國債，7年期債息隨即上升，反映需求疲弱。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883323-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美元上升　美國10年期債息創近1個月高位",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883323-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-29T22:52:24.528221Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2026-12-31T19:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T00:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5fea0fa7b5d335c7c77b2a9fabe73f73bf70dab4ac326d04fa5d34dc850d7130",
+      "translations": {
+        "zh-Hant": {
+          "title": "美元上升　美國10年期債息創近1個月高位",
+          "summary_bullets": [
+            "美元上升，兌歐元升至22個月高位，美國10年期國債孳息率創近1個月新高，市場繼續關注利率前景。",
+            "美元指數高見106.83，在紐約尾市報106.79，升幅近0.4%。",
+            "美國財政部拍賣440億美元7年期國債，7年期債息隨即上升，反映需求疲弱。"
+          ],
+          "source_hash": "5fea0fa7b5d335c7c77b2a9fabe73f73bf70dab4ac326d04fa5d34dc850d7130",
+          "is_machine": false
+        },
+        "en": {
+          "title": "The US dollar has risen.",
+          "summary_bullets": [
+            "The United States dollar rose to 22 months against the euro, the United States reached a new high of nearly a month in its 10-year national debt, and the market continued to focus on interest rate prospects.",
+            "The United States dollar index is 106.83, and the New York End City newspaper 106.79, which represents an increase of nearly 0.4 per cent.",
+            "The United States Treasury Department auctioned $44 billion of seven-year national debt, which rose as a result, reflecting weak demand."
+          ],
+          "source_hash": "5fea0fa7b5d335c7c77b2a9fabe73f73bf70dab4ac326d04fa5d34dc850d7130",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.024
       }
     },
     {
