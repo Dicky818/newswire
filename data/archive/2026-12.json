@@ -1,7 +1,110 @@
 {
   "month": "2026-12",
-  "total": 832,
+  "total": 856,
   "items": [
+    {
+      "id": 919,
+      "title": "從旺角街頭到柏林　黃台仰流亡德國夢回飛鵝山【專訪】",
+      "url": "https://www.cna.com.tw/news/aopl/202612310191.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T07:51:17Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "德國",
+        "香港",
+        "中國"
+      ],
+      "summary_bullets": [
+        "流亡德國近10年的香港本土派前領袖黃台仰說，每次被問到這個問題，腦海裡浮現的都是飛鵝山。",
+        "他想念坐在山上俯瞰香港，耳邊只有風吹過草木的聲音。",
+        "香港「魚蛋革命」已過10年。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310191.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "從旺角街頭到柏林　黃台仰流亡德國夢回飛鵝山【專訪】",
+          "url": "https://www.cna.com.tw/news/aopl/202612310191.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "08fccc7769f5bb2f85d512720be53c405c829d3e2d77cea0eac9abf385e5e433",
+      "translations": {
+        "zh-Hant": {
+          "title": "從旺角街頭到柏林　黃臺仰流亡德國夢回飛鵝山【專訪】",
+          "summary_bullets": [
+            "流亡德國近10年的香港本土派前領袖黃臺仰說，每次被問到這個問題，腦海裡浮現的都是飛鵝山。",
+            "他想念坐在山上俯瞰香港，耳邊只有風吹過草木的聲音。",
+            "香港「魚蛋革命」已過10年。"
+          ],
+          "source_hash": "08fccc7769f5bb2f85d512720be53c405c829d3e2d77cea0eac9abf385e5e433",
+          "is_machine": true
+        },
+        "en": {
+          "title": "From the streets of Mongkok to Berlin, Huang Tai is exiled to the German dream of returning to Goose Mountain.",
+          "summary_bullets": [
+            "The former leader of Hong Kong mainland in exile for nearly 10 years said that every time asked about this issue, the question came out of the head of the Goose Mountain.",
+            "He missed sitting on the hill and looking over Hong Kong, with only the sound of the wind blowing through the grass.",
+            "In Hong Kong, after 10 years of the \"fish and eggs revolution,\""
+          ],
+          "source_hash": "08fccc7769f5bb2f85d512720be53c405c829d3e2d77cea0eac9abf385e5e433",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 2.3,
+        "recency": 0.048
+      }
+    },
     {
       "id": 917,
       "title": "歲末大雪擾北海道航班　日本恐現警報級大雪",
@@ -153,6 +256,83 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 913,
+      "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+      "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T09:50:37Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Nearly 90 people a week died or went missing during dangerous sea crossings this year, data released by the United Nations refugee agency showed.",
+        "In November, the UN’s top court ruled that Myanmar’s military government committed genocide against the Muslim minority Rohingya population in a brutal 2017 military crackdown that drove more than 730,000 Rohingya to flee to neighbouring Bangladesh.",
+        "UNHCR’s Director of International Protection Elizabeth Tan said in a statement: “No one fleeing persecution or conflict should have to choose between the dangers they are fleeing at home and ‌the dangers ‌of the journey towards safety.”"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 4,400 died or missing at sea in 2026, UN Refugee Agency says",
+          "url": "https://www.aljazeera.com/news/2026/12/31/at-least-4400-died-or-missing-at-sea-in-2026-un-refugee-agency-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "531250ead2d056ca6725ef9c8e1f43ad299f8529737c8fd57c78ca02a160b4c9",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.048
       }
     },
     {
@@ -915,6 +1095,305 @@
       }
     },
     {
+      "id": 883,
+      "title": "川普頻行使否決權　原住民土地權益與科州水利工程受衝擊",
+      "url": "https://www.cna.com.tw/news/aopl/202612310026.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T01:11:23Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "技術進展"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "（中央社華盛頓30日綜合外電報導）美國總統川普近來罕見頻繁動用總統否決權，本月行使否決權的次數已超過過去22個月總和。",
+        "川普今天再度否決3項法案，其中包括原住民土地權益及科羅拉多州水利建設相關法案。",
+        "川普今天再度否決3項法案，包括一項旨在將加州一處目前由聯邦土地管理局（Bureau of Land Management）管理的土地，移交聯邦政府以信託方式持有，以供佩昌加印第安部落（Pechanga Band of Indians）使用的法案，以及一項針對許可制度改革法案提出的修正案，這項修正案目的在於強化對原住民族的保障及農民的土地所有權益，另一項則是有關推動科羅拉多州水利基礎設施計畫興建工程的法案。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普頻行使否決權　原住民土地權益與科州水利工程受衝擊",
+          "url": "https://www.cna.com.tw/news/aopl/202612310026.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "908408dcc92192a33056cbd69bc85aa7f121b629ae430af73646c0f27d5bb3eb",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普頻行使否決權　原住民土地權益與科州水利工程受衝擊",
+          "summary_bullets": [
+            "（中央社華盛頓30日綜合外電報導）美國總統川普近來罕見頻繁動用總統否決權，本月行使否決權的次數已超過過去22個月總和。",
+            "川普今天再度否決3項法案，其中包括原住民土地權益及科羅拉多州水利建設相關法案。",
+            "川普今天再度否決3項法案，包括一項旨在將加州一處目前由聯邦土地管理局（Bureau of Land Management）管理的土地，移交聯邦政府以信託方式持有，以供佩昌加印第安部落（Pechanga Band of Indians）使用的法案，以及一項針對許可制度改革法案提出的修正案，這項修正案目的在於強化對原住民族的保障及農民的土地所有權益，另一項則是有關推動科羅拉多州水利基礎設施計畫興建工程的法案。"
+          ],
+          "source_hash": "908408dcc92192a33056cbd69bc85aa7f121b629ae430af73646c0f27d5bb3eb",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Trump's power of veto. Native land rights and water projects in Coco are under attack.",
+          "summary_bullets": [
+            "United States President Trump has recently made rare and frequent use of the President ' s veto power, which has exceeded the sum of the past 22 months.",
+            "Trump again vetoed three bills today, including the Native Land Rights and Colorado Water Construction Bill.",
+            "Trump again vetoed three bills today, including a bill to transfer a California land currently managed by the Federal Land Administration (Bureau of Land Management) to the federal government for use in trust by the Pechanga Band of Indias, and an amendment to the licensing reform bill, which aims to enhance security for First Nations and land tenure benefits for farmers, as well as a bill to promote the construction of the Colorado Water Infrastructure Project."
+          ],
+          "source_hash": "908408dcc92192a33056cbd69bc85aa7f121b629ae430af73646c0f27d5bb3eb",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.03
+      }
+    },
+    {
+      "id": 879,
+      "title": "普丁稱俄飛彈侵入芬蘭為誤闖　愛沙尼亞國防專家籲勿輕信",
+      "url": "https://www.cna.com.tw/news/aopl/202612310033.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:12:39Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "NATO",
+        "美國"
+      ],
+      "summary_bullets": [
+        "普丁稱俄飛彈侵入芬蘭為誤闖 愛沙尼亞國防專家籲勿輕信",
+        "（中央社記者游堯茹維爾紐斯31日專電）芬蘭空軍上週擊落一枚侵犯芬蘭領空的俄羅斯巡弋飛彈，俄羅斯總統普丁事後稱事件是技術故障所致。",
+        "愛沙尼亞國防智庫「國際防禦及安全中心」主任萊克表示，普丁說法不值得信任，並呼籲北約（NATO）採取非對稱反制措施回應。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310033.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "普丁稱俄飛彈侵入芬蘭為誤闖　愛沙尼亞國防專家籲勿輕信",
+          "url": "https://www.cna.com.tw/news/aopl/202612310033.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d42074bf079f86e6f00eb2f7be748515590874103356f9c5efcf2f9c42cc6488",
+      "translations": {
+        "zh-Hant": {
+          "title": "普丁稱俄飛彈侵入芬蘭為誤闖　愛沙尼亞國防專家籲勿輕信",
+          "summary_bullets": [
+            "普丁稱俄飛彈侵入芬蘭為誤闖 愛沙尼亞國防專家籲勿輕信",
+            "（中央社記者遊堯茹維爾紐斯31日專電）芬蘭空軍上週擊落一枚侵犯芬蘭領空的俄羅斯巡弋飛彈，俄羅斯總統普丁事後稱事件是技術故障所致。",
+            "愛沙尼亞國防智庫「國際防禦及安全中心」主任萊克表示，普丁說法不值得信任，並呼籲北約（NATO）採取非對稱反制措施回應。"
+          ],
+          "source_hash": "d42074bf079f86e6f00eb2f7be748515590874103356f9c5efcf2f9c42cc6488",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Putin called the Russian missile an error in Finland.",
+          "summary_bullets": [
+            "Putin called the Russian missile an error in Finland.",
+            "The Finnish Air Force shot down a Russian patrol missile last week that violated Finnish airspace, and Russian President Putin later claimed that the incident was the result of a technical malfunction.",
+            "The director of the Estonian defence think tank, the International Defence and Security Centre, Lek, stated that Putin’s statement was not credible and called on NATO to respond with asymmetric countermeasures."
+          ],
+          "source_hash": "d42074bf079f86e6f00eb2f7be748515590874103356f9c5efcf2f9c42cc6488",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.7,
+        "recency": 0.03
+      }
+    },
+    {
+      "id": 878,
+      "title": "川普正式知會國會　稱對古巴軍事行動有限審慎減平民傷亡",
+      "url": "https://www.cna.com.tw/news/aopl/202612310036.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:18:45Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "川普正式知會國會 稱對古巴軍事行動有限審慎減平民傷亡",
+        "（中央社邁阿密30日綜合外電報導）美國總統川普已就對古巴軍事行動正式知會國會，稱空襲古巴首都哈瓦那一處海軍造船廠「符合我保護美國人民及美國國內外利益的職責，並有助於維護美國國家安全」。",
+        "根據美聯社取得的信函，川普在信中寫道：「美國武裝部隊維持戒備，若古巴政府升高情勢，他們將捍衛關達那摩灣（Guantanamo Bay）美國海軍基地及美國大使館。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310036.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "川普正式知會國會　稱對古巴軍事行動有限審慎減平民傷亡",
+          "url": "https://www.cna.com.tw/news/aopl/202612310036.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "56330744482cb84a35816e1dc0ad32abd17b0b8fff54363b3e9fa877cc75450f",
+      "translations": {
+        "zh-Hant": {
+          "title": "川普正式知會國會　稱對古巴軍事行動有限審慎減平民傷亡",
+          "summary_bullets": [
+            "川普正式知會國會 稱對古巴軍事行動有限審慎減平民傷亡",
+            "（中央社邁阿密30日綜合外電報導）美國總統川普已就對古巴軍事行動正式知會國會，稱空襲古巴首都哈瓦那一處海軍造船廠「符合我保護美國人民及美國國內外利益的職責，並有助於維護美國國家安全」。",
+            "根據美聯社取得的信函，川普在信中寫道：「美國武裝部隊維持戒備，若古巴政府升高情勢，他們將捍衛關達那摩灣（Guantanamo Bay）美國海軍基地及美國大使館。"
+          ],
+          "source_hash": "56330744482cb84a35816e1dc0ad32abd17b0b8fff54363b3e9fa877cc75450f",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Trump officially informed Congress that the military operations against Cuba have been limited in their care to reduce civilian casualties.",
+          "summary_bullets": [
+            "Trump officially informed Congress that the military operations against Cuba have been limited in their care to reduce civilian casualties.",
+            "United States President Trump has officially informed Congress about the military operations against Cuba, stating that the air strikes on a naval shipyard in Havana, Cuba, \" are in line with my duty to protect the American people and the interests of the United States, both inside and outside the country, and contribute to the national security of the United States\".",
+            "According to a letter obtained by the Associated Press, Trump wrote: “The United States armed forces are on alert and, should the Cuban Government escalate, they will defend the United States naval base and the United States embassy at Guananama Bay."
+          ],
+          "source_hash": "56330744482cb84a35816e1dc0ad32abd17b0b8fff54363b3e9fa877cc75450f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.03
+      }
+    },
+    {
       "id": 876,
       "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
       "url": "https://www.cna.com.tw/news/acn/202612310050.aspx",
@@ -1191,6 +1670,184 @@
       }
     },
     {
+      "id": 870,
+      "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+      "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T01:25:51Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "Human rights watchdogs have called for updates about the conditions of dissidents in Cuba who were allegedly detained after the United States’ attack on the Port of Havana.",
+        "On Wednesday, the Council for the Democratic Transition in Cuba (CTDC), a political advocacy initiative, said that the United Nations Committee on Enforced Disappearances (CED) had “approved urgent action” to determine the whereabouts of opposition leader Manuel Cuesta Morua.",
+        "Diversent believes the recent display of military force is a way for the government to ward off any further protest."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ca3c2dfeed3b6f7980050e1cde07870562cdb63a0c038b0ff6e996c2088aff79",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合國呼籲針對古巴反對派領導人的拘留採取 \" 緊急行動 \" 。",
+          "summary_bullets": [
+            "人權監督員要求瞭解據稱在美國襲擊哈瓦那港後被拘留的古巴持不同政見者的情況。",
+            "古巴民主過渡理事會是一個政治宣傳倡議,星期三說,聯合國強迫失蹤問題委員會“批准緊急行動”,以確定反對派領導人曼努埃爾·奎斯塔·莫魯阿的下落。",
+            "Diversent認為,最近軍事力量的展示是政府避免任何進一步抗議的一種方式."
+          ],
+          "source_hash": "ca3c2dfeed3b6f7980050e1cde07870562cdb63a0c038b0ff6e996c2088aff79",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
+          "summary_bullets": [
+            "Human rights watchdogs have called for updates about the conditions of dissidents in Cuba who were allegedly detained after the United States’ attack on the Port of Havana.",
+            "On Wednesday, the Council for the Democratic Transition in Cuba (CTDC), a political advocacy initiative, said that the United Nations Committee on Enforced Disappearances (CED) had “approved urgent action” to determine the whereabouts of opposition leader Manuel Cuesta Morua.",
+            "Diversent believes the recent display of military force is a way for the government to ward off any further protest."
+          ],
+          "source_hash": "ca3c2dfeed3b6f7980050e1cde07870562cdb63a0c038b0ff6e996c2088aff79",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.03
+      }
+    },
+    {
+      "id": 869,
+      "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+      "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:26:07Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "United States",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "A newly released state report has denounced the “institutional failures” that allowed convicted sex offender Jeffrey Epstein to carry out crimes in the southwestern United States.",
+        "Since US President Donald Trump returned to office, there has been renewed scrutiny of the Epstein case, in part because of the Republican leader’s own connections with Epstein.",
+        "In November 2025, the US Congress also passed the Epstein Files Transparency Act, compelling the Department of Justice to release millions of pages of files related to his crimes."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "New report sheds light on Epstein abuses at Zorro Ranch in New Mexico",
+          "url": "https://www.aljazeera.com/news/2026/12/31/new-report-sheds-new-light-on-epstein-abuses-at-zorro-ranch-in-new-mexico?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6bae202247a4f550deb5bc4cb6e7d347989da6fb3ebdbbec8189b7977bbf9db5",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 8.6,
+        "recency": 0.03
+      }
+    },
+    {
       "id": 868,
       "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
       "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
@@ -1422,6 +2079,206 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.088
+      }
+    },
+    {
+      "id": 858,
+      "title": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
+      "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:00:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "China",
+        "France"
+      ],
+      "summary_bullets": [
+        "There have been no loadings so far this week, although two tankers are due to arrive at the plant on New Year’s Day, the data show.",
+        "1, traders are closely watching Yamal cargo loadings, routes and destinations as they gauge how successful the project will be in finding alternative customers.",
+        "Representatives for Novatek and the Yamal LNG venture didn’t immediately respond to requests for comment."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
+          "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f458a66e5e9a76b28f4a97245bfd8f0252205bb4d3ee20b83d1b521a55d451e3",
+      "translations": {
+        "zh-Hant": {
+          "title": "Yamal LNG 出口似乎在進口禁令前緩步",
+          "summary_bullets": [
+            "雖然兩艘油輪將於元旦抵達工廠,",
+            "1,貿易商正在密切注視亞馬爾貨物裝載,路線和目的地,以衡量該專案在尋找其他客戶方面會取得多大的成功.",
+            "Novatek和Yamal LNG企業的代表沒有立即回應徵求意見的請求。"
+          ],
+          "source_hash": "f458a66e5e9a76b28f4a97245bfd8f0252205bb4d3ee20b83d1b521a55d451e3",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
+          "summary_bullets": [
+            "There have been no loadings so far this week, although two tankers are due to arrive at the plant on New Year’s Day, the data show.",
+            "1, traders are closely watching Yamal cargo loadings, routes and destinations as they gauge how successful the project will be in finding alternative customers.",
+            "Representatives for Novatek and the Yamal LNG venture didn’t immediately respond to requests for comment."
+          ],
+          "source_hash": "f458a66e5e9a76b28f4a97245bfd8f0252205bb4d3ee20b83d1b521a55d451e3",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 854,
+      "title": "China’s Diesel Exports Set for 40% Jump in January",
+      "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:00:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "China"
+      ],
+      "summary_bullets": [
+        "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have told Reuters.",
+        "Supportive export margins for diesel are set to hike China’s exports of the fuel.",
+        "China’s domestic market with rising stocks and a seasonal dip in diesel demand will also be supportive of higher diesel exports at the beginning of 2027, all the more so that China has recently issued its first batch of fuel export quotas for 2027."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China’s Diesel Exports Set for 40% Jump in January",
+          "url": "https://oilprice.com/Energy/Energy-General/Chinas-Diesel-Exports-Set-for-40-Jump-in-January.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4f5009c2418e744f8a3ec54c836c4a49c8c92bbb8380541666efc43af0f94216",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國柴油出口套裝1月跳躍40%",
+          "summary_bullets": [
+            "中國預計從12月起1月將至少將柴油出口提升40%,因為出口利潤仍然強勁,國內柴油庫存在最近幾周開始積累,貿易商和行業分析家已經告訴路透社。",
+            "柴油的支援性出口利潤將用來提高中國的燃料出口。",
+            "中國國內市場庫存增加,柴油需求季節性下降,這也有利於2027年初柴油出口增加,更有利於中國最近釋出了2027年第一批燃料出口配額。"
+          ],
+          "source_hash": "4f5009c2418e744f8a3ec54c836c4a49c8c92bbb8380541666efc43af0f94216",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China’s Diesel Exports Set for 40% Jump in January",
+          "summary_bullets": [
+            "China is expected to boost its diesel exports by at least 40% in January from December as export margins remain robust and domestic diesel stocks have started to build in recent weeks, traders and industry analysts have told Reuters.",
+            "Supportive export margins for diesel are set to hike China’s exports of the fuel.",
+            "China’s domestic market with rising stocks and a seasonal dip in diesel demand will also be supportive of higher diesel exports at the beginning of 2027, all the more so that China has recently issued its first batch of fuel export quotas for 2027."
+          ],
+          "source_hash": "4f5009c2418e744f8a3ec54c836c4a49c8c92bbb8380541666efc43af0f94216",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.023
       }
     },
     {
@@ -2016,6 +2873,113 @@
       }
     },
     {
+      "id": 845,
+      "title": "New Ukraine peace talks possible in January, Kremlin says",
+      "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:26:15Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "United States",
+        "Vladimir Putin",
+        "Donald Trump",
+        "Russia",
+        "Volodymyr Zelenskyy"
+      ],
+      "summary_bullets": [
+        "A new round of United States-mediated peace talks between Kyiv and Moscow on ending the war in Ukraine could begin in January, the Kremlin has said.",
+        "US envoys Steve Witkoff and Jared Kushner are working towards “holding a new round of talks in Abu Dhabi as early as January”, Kremlin aide Yury Ushakov said on Wednesday, following a phone call between Russian President Vladimir Putin and US President Donald Trump.",
+        "Hundreds of thousands of soldiers and many civilians have been killed in the war, and the conflict continues to pose a risk to European stability."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "New Ukraine peace talks possible in January, Kremlin says",
+          "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7f84a3510bd260c2f1d3b416610c47d41977daf316f6fc4af8df2b2818adbc16",
+      "translations": {
+        "zh-Hant": {
+          "title": "克里姆林宮說,",
+          "summary_bullets": [
+            "克里姆林宮說,在基輔和莫斯科之間,關於結束烏克蘭戰爭的新一輪由美國調解的和平談判可以於1月份開始。",
+            "美國特使史蒂夫·維特科夫(Steve Witkoff)和賈裡德·庫什納(Jared Kushner)正致力於“早在1月在阿布扎比舉行新一輪會談”,克里姆林宮助手尤里·烏沙科夫星期三在俄羅斯總統普京和美國總統唐納德·特朗普通電話後表示.",
+            "數十萬士兵和許多平民在戰爭中喪生,衝突繼續對歐洲穩定構成威脅."
+          ],
+          "source_hash": "7f84a3510bd260c2f1d3b416610c47d41977daf316f6fc4af8df2b2818adbc16",
+          "is_machine": true
+        },
+        "en": {
+          "title": "New Ukraine peace talks possible in January, Kremlin says",
+          "summary_bullets": [
+            "A new round of United States-mediated peace talks between Kyiv and Moscow on ending the war in Ukraine could begin in January, the Kremlin has said.",
+            "US envoys Steve Witkoff and Jared Kushner are working towards “holding a new round of talks in Abu Dhabi as early as January”, Kremlin aide Yury Ushakov said on Wednesday, following a phone call between Russian President Vladimir Putin and US President Donald Trump.",
+            "Hundreds of thousands of soldiers and many civilians have been killed in the war, and the conflict continues to pose a risk to European stability."
+          ],
+          "source_hash": "7f84a3510bd260c2f1d3b416610c47d41977daf316f6fc4af8df2b2818adbc16",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.9,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 844,
       "title": "Greece to enforce social media ban for under-15s from January 1",
       "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss",
@@ -2340,6 +3304,83 @@
       }
     },
     {
+      "id": 836,
+      "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T18:09:22Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Wake Forest University"
+      ],
+      "summary_bullets": [
+        "Much of southern California is under a flood-risk advisory as an atmospheric river system looks set to dump excessive rain and bring powerful winds to the region.",
+        "The US National Weather Service (NWS) has issued a stark warning about the storm, saying it will be prolonged \"with little to no breaks\" from the final days of 2026 into the early hours of next year.",
+        "The 136-year-old parade has been cancelled four times in its history - three times during World War Two and once during the Covid-19 pandemic in 2021."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "California reels from another winter storm as New Year's parade faces uncertainty",
+          "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "970bcd132b8b6aa4bf0366d3de8b477841f5a750b2ff2647d2d3aabd8f1c8df9",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 835,
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "url": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o",
@@ -2412,6 +3453,492 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.099
+      }
+    },
+    {
+      "id": 833,
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "media_name": "Federal Reserve",
+      "content_origin": "article",
+      "published_at": "2026-12-30T19:00:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026.",
+        "The minutes for each regularly scheduled meeting of the Committee are generally published three weeks after the day of the policy decision.",
+        "The descriptions of economic and financial conditions contained in these minutes are based solely on the information that was available to the Committee at the time of the meeting."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+          "media_name": "Federal Reserve",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef582d657462e2a69df3b5cf0d50a9fcd8fed83c3d4c07e826f43caeb65972d9",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯邦開放市場委員會會議記錄,2026年12月8日至9日",
+          "summary_bullets": [
+            "美聯儲星期三釋出了2026年12月8日至9日舉行的聯邦開放市場委員會會議紀要.",
+            "委員會每一次定期排定的會議的記錄一般在政策決定之日後三週公佈。",
+            "這些會議記錄所載經濟和財政條件的說明完全基於會議舉行時委員會掌握的資料。"
+          ],
+          "source_hash": "ef582d657462e2a69df3b5cf0d50a9fcd8fed83c3d4c07e826f43caeb65972d9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+          "summary_bullets": [
+            "The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026.",
+            "The minutes for each regularly scheduled meeting of the Committee are generally published three weeks after the day of the policy decision.",
+            "The descriptions of economic and financial conditions contained in these minutes are based solely on the information that was available to the Committee at the time of the meeting."
+          ],
+          "source_hash": "ef582d657462e2a69df3b5cf0d50a9fcd8fed83c3d4c07e826f43caeb65972d9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 832,
+      "title": "Wall Street slumps as AI uncertainty flares",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883463-20261231.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:27:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動",
+        "科技股"
+      ],
+      "entities": [
+        "Federal Reserve",
+        "Elon Musk",
+        "Tesla",
+        "Alphabet",
+        "Google"
+      ],
+      "summary_bullets": [
+        "US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the AI trade grew after a report that SpaceX engineers covertly used Anthropic's AI models, while investors digested the minutes from the US Federal Reserve's latest meeting.",
+        "The Dow Jones Industrial Average fell 493.43 points, or 1 percent, to 49,962.51, the S&P 500 lost 61.96 points, or 0.8 percent, to 7,331.44 and the Nasdaq Composite shed 206.51 points, or 0.8 percent, to 24,729.82.",
+        "The S&P 500 recorded its third straight daily decline, cooling the prospects of a \"Santa Claus rally,\" a period when the benchmark S&P index typically gains during the final five trading sessions of the year and the first two of the next, according to the Stock Trader's Almanac."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [
+        "TSLA",
+        "GOOGL"
+      ],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883463-20261231.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Wall Street slumps as AI uncertainty flares",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883463-20261231.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ab168570b4910c404e3d1f51d89d4f63bd209bf2949d534990fe819ea60a8faa",
+      "translations": {
+        "zh-Hant": {
+          "title": "華爾街的低迷 象AI的不確定性耀斑",
+          "summary_bullets": [
+            "美國的股票在星期三暴跌,因為關於AI貿易永續性的不確定性在SpaceX工程師暗中使用Anthropic的AI模型的報告之後逐漸增加,而投資者則消化了美聯儲最近一次會議的記錄.",
+            "道瓊斯工業平均比降493.43分,即1%,降至49962.51分,S&P500損失61.96分,即0.8%,降至7,331.44分,納斯達克複合型雨棚降206.51分,即0.8%,降至24,729.82分.",
+            "S&P 500記錄了它的第三次日直下降,冷卻了\"聖誕老人集會\"的前景,根據股票交易商的Almanac,基準S&P指數一般在當年最後5次交易會和下一年的前2次交易會中增益."
+          ],
+          "source_hash": "ab168570b4910c404e3d1f51d89d4f63bd209bf2949d534990fe819ea60a8faa",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wall Street slumps as AI uncertainty flares",
+          "summary_bullets": [
+            "US stocks tumbled on Wednesday, as uncertainty surrounding the durability of the AI trade grew after a report that SpaceX engineers covertly used Anthropic's AI models, while investors digested the minutes from the US Federal Reserve's latest meeting.",
+            "The Dow Jones Industrial Average fell 493.43 points, or 1 percent, to 49,962.51, the S&P 500 lost 61.96 points, or 0.8 percent, to 7,331.44 and the Nasdaq Composite shed 206.51 points, or 0.8 percent, to 24,729.82.",
+            "The S&P 500 recorded its third straight daily decline, cooling the prospects of a \"Santa Claus rally,\" a period when the benchmark S&P index typically gains during the final five trading sessions of the year and the first two of the next, according to the Stock Trader's Almanac."
+          ],
+          "source_hash": "ab168570b4910c404e3d1f51d89d4f63bd209bf2949d534990fe819ea60a8faa",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 831,
+      "title": "Fed minutes show strong lean to more rate hikes",
+      "url": "https://news.rthk.hk/rthk/en/component/k2/1883464-20261231.htm",
+      "media_name": "RTHK News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:35:37Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "通膨數據"
+      ],
+      "entities": [
+        "Federal Reserve"
+      ],
+      "summary_bullets": [
+        "Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session.",
+        "The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25 percent range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months.",
+        "The meeting also included broader discussions about the underlying economy, with \"several\" participants seeing it likely that the economy is shifting to a faster pace of growth that may on average require higher interest rates to keep inflation under control."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883464-20261231.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Fed minutes show strong lean to more rate hikes",
+          "url": "https://news.rthk.hk/rthk/en/component/k2/1883464-20261231.htm",
+          "media_name": "RTHK News",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "daeb402bf18075e45b3c6d5ef8c228eb44b65cd1ab000a34b3500c2741006862",
+      "translations": {
+        "zh-Hant": {
+          "title": "美聯儲的分鐘顯示, 強烈傾向於提高利率",
+          "summary_bullets": [
+            "幾乎所有美國聯邦儲備局官員在央行12月8日至9日的會議上都看到,2027年需要進一步提高利率,根據兩天會議的記錄,通貨膨脹一直停留在高水平,預計經濟會增長,貨幣政策還不足以承受需求。",
+            "美聯儲在當年的最後一次會議上一致批准將季度政策利率提高到4.00-4.25%,新的經濟預測顯示,在未來幾個月中,官員們可能要分兩三個類似的利率增長。",
+            "會議還對基本經濟進行了更廣泛的討論,“幾位”與會者看到,經濟可能正在轉向更快的增長速度,這平均需要更高的利率來控制通貨膨脹。"
+          ],
+          "source_hash": "daeb402bf18075e45b3c6d5ef8c228eb44b65cd1ab000a34b3500c2741006862",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Fed minutes show strong lean to more rate hikes",
+          "summary_bullets": [
+            "Nearly all US Federal Reserve officials at the central bank's December 8-9 meeting saw the need for further rate hikes in 2027, with inflation stuck at an elevated level, the economy expected to grow, and monetary policy not yet tight enough to weigh on demand, according to minutes of the two-day session.",
+            "The Fed unanimously approved a quarter-point policy rate increase to a 4.00-4.25 percent range at its last meeting of the year, with new economic projections showing officials split between the likely need for two or three more similar rate increases in coming months.",
+            "The meeting also included broader discussions about the underlying economy, with \"several\" participants seeing it likely that the economy is shifting to a faster pace of growth that may on average require higher interest rates to keep inflation under control."
+          ],
+          "source_hash": "daeb402bf18075e45b3c6d5ef8c228eb44b65cd1ab000a34b3500c2741006862",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 828,
+      "title": "道指低收493點　聯儲局會議紀錄釋放鷹派立場",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T21:55:51Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策"
+      ],
+      "entities": [
+        "英特爾",
+        "美光",
+        "Nvidia",
+        "Meta",
+        "Alphabet",
+        "Tesla",
+        "微軟"
+      ],
+      "summary_bullets": [
+        "美股3大指數連跌3日，低收近1%，聯儲局上次議息會議紀錄發放強烈鷹派信號。",
+        "道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。",
+        "納斯達克指數報24729點，跌206點，跌幅0.8%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "道指低收493點　聯儲局會議紀錄釋放鷹派立場",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "128cf097ade569c6421a6c4669684fe9bc4f3df4819b212e37178e0366f8808c",
+      "translations": {
+        "zh-Hant": {
+          "title": "道指低收493點　聯儲局會議紀錄釋放鷹派立場",
+          "summary_bullets": [
+            "美股3大指數連跌3日，低收近1%，聯儲局上次議息會議紀錄發放強烈鷹派訊號。",
+            "道瓊斯指數最多曾跌約600點，收市報49962點，跌493點，跌幅近1%。",
+            "納斯達克指數報24729點，跌206點，跌幅0.8%。"
+          ],
+          "source_hash": "128cf097ade569c6421a6c4669684fe9bc4f3df4819b212e37178e0366f8808c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "By the way, at 493 points, the Federal Reserve Board meeting recorded the release of the Eagles' position.",
+          "summary_bullets": [
+            "The three major indices of the United States share fell three days in a row, with a low yield of nearly 1 per cent, and the record of the Federal Reserve's last session sent a strong Eagle signal.",
+            "The Dow Jones index has dropped by a maximum of 600 points, reporting 49962 points and 493 points, or nearly 1 per cent.",
+            "The NASDAQ index reported 24729 points, down 206 points, down 0.8 per cent."
+          ],
+          "source_hash": "128cf097ade569c6421a6c4669684fe9bc4f3df4819b212e37178e0366f8808c",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
+      "id": 825,
+      "title": "金價在5周低位附近　因美元上升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:50:37Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "能源原物料"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "金價下跌，在5星期低位附近，受美元上升拖累。",
+        "現貨金在每盎司3500美元以上徘徊，較早時報3521.59美元，跌幅近0.6%。",
+        "紐約2月期金收市報每盎司3533.6美元，跌幅近0.9%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金價在5周低位附近　因美元上升",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883466-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e0e7a5dee2e8adfba1dfc9f9cd3e9b4d2bc72f2c5a8d059568f975bc8d63529d",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
       }
     },
     {
@@ -2566,6 +4093,109 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.026
+      }
+    },
+    {
+      "id": 821,
+      "title": "Tamboran Expands Executive Team, Names Sheffield Chair",
+      "url": "https://www.rigzone.com/news/tamboran_expands_executive_team_names_sheffield_chair-30-dec-2026-185433-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T13:13:28Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Sheffield Chair\nTamboran Resources Corp",
+        "United States",
+        "Exxon",
+        "Exxon Mobil Corp",
+        "ExxonMobil"
+      ],
+      "summary_bullets": [
+        "Tamboran Resources Corp said it is expanding its executive management with the appointment of former senior U.S. shale official Dale Kokoski to succeed Faron Thibodeaux as chief operating officer (COO), with Thibodeaux becoming executive vice president for special projects.",
+        "Kokoski, who was Marathon Oil Co vice president for the Eagle Ford, and Thibodeaux, Tamboran COO since August 2021, will assume their new roles January 4, 2027.",
+        "Kokoski has a bachelor's degree in petroleum engineering from the University of Tulsa, and is a former board member of the Texas Oil & Gas Association, Tamboran noted."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/tamboran_expands_executive_team_names_sheffield_chair-30-dec-2026-185433-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Tamboran Expands Executive Team, Names Sheffield Chair",
+          "url": "https://www.rigzone.com/news/tamboran_expands_executive_team_names_sheffield_chair-30-dec-2026-185433-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c5e18e063d40ab579f43d823ccebb0ced2aff5c6e58228bd8cb09cb10325c466",
+      "translations": {
+        "zh-Hant": {
+          "title": "坦博蘭擴充套件執行小組,名稱謝菲爾德主席",
+          "summary_bullets": [
+            "Tamboran Resources Corp說,隨著美國前頁岩高官Dale Kokoski的任命,它正在擴大其行政管理,接替法隆·蒂博德奧出任營運長(COO),蒂博德奧出任特別專案的執行副總裁.",
+            "科克斯基自2021年8月起出任鷹福特的馬拉松石油公司副總裁,而Thibodeaux,Tamboran COO將出任2027年1月4日的新角色.",
+            "科科斯基從圖爾薩大學獲得石油工程學士學位,並曾是德克薩斯州石油天然氣協會的理事,坦博蘭指出."
+          ],
+          "source_hash": "c5e18e063d40ab579f43d823ccebb0ced2aff5c6e58228bd8cb09cb10325c466",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Tamboran Expands Executive Team, Names Sheffield Chair",
+          "summary_bullets": [
+            "Tamboran Resources Corp said it is expanding its executive management with the appointment of former senior U.S. shale official Dale Kokoski to succeed Faron Thibodeaux as chief operating officer (COO), with Thibodeaux becoming executive vice president for special projects.",
+            "Kokoski, who was Marathon Oil Co vice president for the Eagle Ford, and Thibodeaux, Tamboran COO since August 2021, will assume their new roles January 4, 2027.",
+            "Kokoski has a bachelor's degree in petroleum engineering from the University of Tulsa, and is a former board member of the Texas Oil & Gas Association, Tamboran noted."
+          ],
+          "source_hash": "c5e18e063d40ab579f43d823ccebb0ced2aff5c6e58228bd8cb09cb10325c466",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.017
       }
     },
     {
@@ -2826,6 +4456,113 @@
       }
     },
     {
+      "id": 815,
+      "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+      "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:00:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "基礎設施"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelenskyy",
+        "United States",
+        "Donald Trump",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.",
+        "Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30.",
+        "\"Russia's targets remain unchanged: life as we know it, energy facilities, bridges, and critical infrastructure in our cities,\" he said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+          "url": "https://oilprice.com/Energy/Energy-General/Russia-Pounds-Ukraines-Power-Grid-Hours-Before-New-Year-Cease-Fire.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4a230bf175b1cf51519958a182826360ea3186e1732eadb18d1a09ce1777e012",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯在新年前的烏克蘭電網時數",
+          "summary_bullets": [
+            "俄羅斯在一夜之間向烏克蘭發動了攻擊,包括以基輔為目標的彈道導彈,就在商定的停火第二階段即將開始和兩國之間計劃進行另一次戰俘交換的幾個小時前。",
+            "根據基輔當局12月30日的初步報告,在對首都的持續襲擊中,有5人受傷,其中包括一名14歲女孩,這次襲擊還破壞了民用基礎設施。",
+            "“俄羅斯的目標沒有改變:我們所知道的生活、能源設施、橋樑和我們城市的關鍵基礎設施。”"
+          ],
+          "source_hash": "4a230bf175b1cf51519958a182826360ea3186e1732eadb18d1a09ce1777e012",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia Pounds Ukraine’s Power Grid Hours Before New Year Cease-Fire",
+          "summary_bullets": [
+            "Russia launched attacks on Ukraine overnight, including ballistic missiles targeting Kyiv, just hours before the second phase of an agreed cease-fire was due to begin and another prisoner-of-war (POW) exchange between the two countries was scheduled to take place.",
+            "Five people, including a 14-year-old girl, were injured in the ongoing attack on the capital, which also damaged civilian infrastructure, according to preliminary reports from the Kyiv authorities on December 30.",
+            "\"Russia's targets remain unchanged: life as we know it, energy facilities, bridges, and critical infrastructure in our cities,\" he said."
+          ],
+          "source_hash": "4a230bf175b1cf51519958a182826360ea3186e1732eadb18d1a09ce1777e012",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 6.9,
+        "recency": 0.017
+      }
+    },
+    {
       "id": 814,
       "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
@@ -2900,6 +4637,105 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.026
+      }
+    },
+    {
+      "id": 813,
+      "title": "US Petroleum Inventories See Major Growth As Year Ends",
+      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:56:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United States"
+      ],
+      "summary_bullets": [
+        "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday.",
+        "The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inventories had risen by 8.5 million barrels in the period.",
+        "Brent futures were trading at $87.27 per barrel—down $2.30 (-2.35%) on the day but down roughly $3 per barrel from this time last week."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "US Petroleum Inventories See Major Growth As Year Ends",
+          "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b1fa5399da5accb02d2a987da893127731d4c21138498edff4bcba12b933eb5d",
+      "translations": {
+        "zh-Hant": {
+          "title": "美國石油清單見主要增長作為年終",
+          "summary_bullets": [
+            "根據美國的新資料,美國原油庫存在12月25日終了的一週內增加了500萬桶.能源資訊管理局(EIA)星期三釋出.",
+            "環境影響評估的資料釋出遵循了一天前公佈的API的數字,該數字報告說,原油庫存在此期間增加了850萬桶。",
+            "布倫特期貨交易額為每桶87.27美元——日降2.30美元(2.35%),但從上星期的這個時候起,每桶約3美元。"
+          ],
+          "source_hash": "b1fa5399da5accb02d2a987da893127731d4c21138498edff4bcba12b933eb5d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "US Petroleum Inventories See Major Growth As Year Ends",
+          "summary_bullets": [
+            "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday.",
+            "The EIA’s data release follows API’s figures that were released a day earlier, which reported that crude oil inventories had risen by 8.5 million barrels in the period.",
+            "Brent futures were trading at $87.27 per barrel—down $2.30 (-2.35%) on the day but down roughly $3 per barrel from this time last week."
+          ],
+          "source_hash": "b1fa5399da5accb02d2a987da893127731d4c21138498edff4bcba12b933eb5d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.017
       }
     },
     {
@@ -3691,6 +5527,115 @@
       }
     },
     {
+      "id": 801,
+      "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
+      "url": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:06:11Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "出口管制"
+      ],
+      "entities": [
+        "新加坡",
+        "美國",
+        "中國",
+        "阿里巴巴",
+        "輝達",
+        "台灣",
+        "上海"
+      ],
+      "summary_bullets": [
+        "（中央社紐約29日綜合外電報導）黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。",
+        "紐時披露，過去兩年半來，兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。",
+        "聚會結束一週後，Megaspeed便向中國網路巨擘阿里巴巴提出方案，擬提供1500台搭載輝達晶片的伺服器，供阿里巴巴在新加坡的雲端業務使用。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
+          "url": "https://www.cna.com.tw/news/aopl/202612300324.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW",
+        "SG"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7aecc37b3c24a58aa428f82eae38104ecd6ca24d52f7bd1a472b8a9d6706b631",
+      "translations": {
+        "zh-Hant": {
+          "title": "黃樂搭上黃仁勳拓展AI晶片輸中管道　紐時披露2年半交易內幕",
+          "summary_bullets": [
+            "（中央社紐約29日綜合外電報導）黃仁勳陷國安爭議，新加坡企業Megaspeed創辦人黃樂是關鍵人物。",
+            "紐時披露，過去兩年半來，兩人會面後，往往就有晶片交易，讓Megaspeed逐漸成為美國AI晶片被指流向中國的管道。",
+            "聚會結束一週後，Megaspeed便向中國網路巨擘阿里巴巴提出方案，擬提供1500臺搭載輝達晶片的伺服器，供阿里巴巴在新加坡的雲端業務使用。"
+          ],
+          "source_hash": "7aecc37b3c24a58aa428f82eae38104ecd6ca24d52f7bd1a472b8a9d6706b631",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Wong Lok joined Wong In-hoon to expand the ACCP pipeline and released the inside of a two-and-a-half year deal.",
+          "summary_bullets": [
+            "Hoang In-hoon is in a national dispute, and Wong Lok, founder of the Singapore company Megasseed, is a key player.",
+            "New York has revealed that, in the last two and a half years, there has often been a chip deal after the meeting between the two people, which has made Megaspeed a channel for American AI chips to be pointed to China.",
+            "One week after the party, Megaspeed presented a proposal to the Chinese Internet giant Ali Baba to provide 1,500 servers carrying the Hinta chip for his cloudy business in Singapore."
+          ],
+          "source_hash": "7aecc37b3c24a58aa428f82eae38104ecd6ca24d52f7bd1a472b8a9d6706b631",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 16.0,
+        "recency": 0.017
+      }
+    },
+    {
       "id": 800,
       "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
       "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
@@ -4409,6 +6354,110 @@
         "convergence": 0.0,
         "velocity": 9.1,
         "recency": 0.026
+      }
+    },
+    {
+      "id": 792,
+      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+      "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:57:55Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Miguel Diaz-Canel",
+        "United States",
+        "Donald Trump",
+        "United Nations",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Cuban President Miguel Diaz-Canel has said claims by the United States that the drones targeted in Cuba were intended to attack the US are “ridiculous”.",
+        "“I think this is, first and foremost, an expression of geopolitical domination, this desire for hegemony on the part of the US government.”",
+        "US President Donald Trump has justified air strikes launched on a naval shipyard and military facility in Havana’s port on Monday by claiming they were aimed at destroying drones and missiles that posed a threat to the US."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+          "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ced97acfa0a57f39b15e85014d083d5fd449232743692b302a1ba112cf9bc565",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴總統說, 美國宣稱無人機威脅“完全荒謬”",
+          "summary_bullets": [
+            "古巴總統米格爾·迪亞斯-卡內爾曾說,美國聲稱,在古巴襲擊的無人機旨在攻擊美國,這是“荒謬的”。",
+            "“我認為,這首先是地緣政治統治的表現,是美國政府對霸權的渴望。”",
+            "美國總統唐納德·特朗普(Donald Trump)星期一對哈瓦那港的一家海軍造船廠和軍事設施發動了空襲,聲稱空襲的目的是摧毀對美國構成威脅的無人機和導彈。"
+          ],
+          "source_hash": "ced97acfa0a57f39b15e85014d083d5fd449232743692b302a1ba112cf9bc565",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
+          "summary_bullets": [
+            "Cuban President Miguel Diaz-Canel has said claims by the United States that the drones targeted in Cuba were intended to attack the US are “ridiculous”.",
+            "“I think this is, first and foremost, an expression of geopolitical domination, this desire for hegemony on the part of the US government.”",
+            "US President Donald Trump has justified air strikes launched on a naval shipyard and military facility in Havana’s port on Monday by claiming they were aimed at destroying drones and missiles that posed a threat to the US."
+          ],
+          "source_hash": "ced97acfa0a57f39b15e85014d083d5fd449232743692b302a1ba112cf9bc565",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
       }
     },
     {
@@ -5200,6 +7249,114 @@
       }
     },
     {
+      "id": 780,
+      "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:12:12Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Donald Trump",
+        "Russia",
+        "China",
+        "Germany",
+        "United States",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana.",
+        "The defiant interview was broadcast on state-run Radio Rebelde just hours after President Donald Trump said that the US was holding \"extremely good talks\" with Cuban figures.",
+        "\"Based on the information presented so far, the German government does not conclude that the United States' military strike was carried out in accordance with international law,\" a spokesperson said at a news conference in Berlin."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "EU",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4f498d64d99089cd3fce8788240731f2b4294e72fd95bbf5da594fcea693aad6",
+      "translations": {
+        "zh-Hant": {
+          "title": "古巴不會跪在帝國面前 迪亞斯 -卡內爾總統說",
+          "summary_bullets": [
+            "古巴總統米格爾·迪亞斯-卡內爾在美軍對古巴首都哈瓦那的一家造船廠發動襲擊兩天後表示他的國家\"不會跪在帝國面前\".",
+            "總統唐納德·特朗普表示美國正在與古巴人士舉行\"極好的會談\"後數小時,國營的\"反叛\"電臺就播出了這次叛逆的採訪.",
+            "\"根據至今所提供的資訊,德國政府並沒有得出結論,認為美國的軍事打擊是根據國際法進行的\",一位發言人在柏林的一次新聞釋出會上說."
+          ],
+          "source_hash": "4f498d64d99089cd3fce8788240731f2b4294e72fd95bbf5da594fcea693aad6",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "summary_bullets": [
+            "Cuban President Miguel Díaz-Canel has said his country \"will not kneel before the empire\" two days after the US military carried out an attack on a shipyard in the Cuban capital, Havana.",
+            "The defiant interview was broadcast on state-run Radio Rebelde just hours after President Donald Trump said that the US was holding \"extremely good talks\" with Cuban figures.",
+            "\"Based on the information presented so far, the German government does not conclude that the United States' military strike was carried out in accordance with international law,\" a spokesperson said at a news conference in Berlin."
+          ],
+          "source_hash": "4f498d64d99089cd3fce8788240731f2b4294e72fd95bbf5da594fcea693aad6",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
+      }
+    },
+    {
       "id": 779,
       "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
       "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
@@ -5451,6 +7608,106 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.039
+      }
+    },
+    {
+      "id": 776,
+      "title": "日韓股市今年大幅波動　分析關注數據中心建設對明年AI行業影響",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883428-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T11:32:55Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "基礎設施"
+      ],
+      "entities": [
+        "美國"
+      ],
+      "summary_bullets": [
+        "日韓股市今年最後一個交易日，表現個別發展，日經指數收市升0.5%，首爾綜合指數跌逾1%。",
+        "今年初全球人工智能與半導體需求爆發，圍繞AI算力基建、記憶體與電子材料領域的股份受到追捧，推動日經指數顯著上升，年中時衝上72831點紀錄高位，較年初升約45%。",
+        "亨達財富管理董事總經理姚浩然說，值得留意美國民主黨領導的國會會否採取措施拖慢數據中心建設，影響AI產業明年發展。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883428-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日韓股市今年大幅波動　分析關注數據中心建設對明年AI行業影響",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883428-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e364dcf6882b09a0ef07764f8e603afdb2887831ebf1b3a434d2784db0942d63",
+      "translations": {
+        "zh-Hant": {
+          "title": "日韓股市今年大幅波動　分析關注資料中心建設對明年AI行業影響",
+          "summary_bullets": [
+            "日韓股市今年最後一個交易日，表現個別發展，日經指數收市升0.5%，首爾綜合指數跌逾1%。",
+            "今年初全球人工智慧與半導體需求爆發，圍繞AI算力基建、記憶體與電子材料領域的股份受到追捧，推動日經指數顯著上升，年中時衝上72831點紀錄高位，較年初升約45%。",
+            "亨達財富管理董事總經理姚浩然說，值得留意美國民主黨領導的國會會否採取措施拖慢資料中心建設，影響AI產業明年發展。"
+          ],
+          "source_hash": "e364dcf6882b09a0ef07764f8e603afdb2887831ebf1b3a434d2784db0942d63",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Japan and Korea stock market has fluctuated this year, and analyses are focused on the impact of data centre construction on next year's AI industry.",
+          "summary_bullets": [
+            "The Japanese-Korean stock market showed individual developments on its last trading day of this year, with the Japanese-Chinese index rising by 0.5 per cent and the Seoul-based composite index falling by more than 1 per cent.",
+            "The global demand for artificial intelligence and semiconductors erupted at the beginning of this year, with shares in the areas of AI-calculable infrastructure, memory and electronic materials being followed, driving a significant increase in the mantra index, with 72,831 points of record at mid-year, about 45 per cent higher than at the beginning of the year.",
+            "Henda’s Managing Director General Yao Ho said it was worth noting whether the Congress of the Democratic Party of America would take steps to slow down the construction of a data centre, affecting the development of the AI industry next year."
+          ],
+          "source_hash": "e364dcf6882b09a0ef07764f8e603afdb2887831ebf1b3a434d2784db0942d63",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 10.3,
+        "recency": 0.017
       }
     },
     {
@@ -7612,6 +9869,112 @@
         "convergence": 0.0,
         "velocity": 5.1,
         "recency": 0.077
+      }
+    },
+    {
+      "id": 752,
+      "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:10:03Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Ukraine",
+        "Russia",
+        "Volodymyr Zelenskyy",
+        "United States",
+        "Intel"
+      ],
+      "summary_bullets": [
+        "Russia has launched a wave of attacks across Ukraine hours before a New Year ceasefire, causing power outages in Kyiv and nine other regions, killing at least one person and leaving hundreds of miners trapped underground.",
+        "Several explosions rang out over the Ukrainian capital early on Wednesday, hours after Ukrainian President Volodymyr Zelenskyy warned that Russia was planning a massive bombardment before a planned New Year truce.",
+        "The strike set the facility on fire and also damaged three residential buildings, the head of Kyiv’s military administration, Tymur Tkachenko, wrote on Telegram."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+          "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "173b2e342c990581d01d1caf2d67b9d2fa995ad8b61fda3271c79c6d611faa07",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄國對烏克蘭的攻擊至少殺死了一名地下陷阱礦工",
+          "summary_bullets": [
+            "俄羅斯在新年停火前數小時向烏克蘭各地發動了一波襲擊,導致基輔等9個地區的停電,造成至少一人死亡並有數百名礦工被困在地上.",
+            "星期三早些時候,烏克蘭總統沃洛德米爾·澤連斯基警告說,俄羅斯計劃在計劃的新年停戰之前進行大規模轟炸。",
+            "基輔軍政府首長Tymur Tkachenko在Telegram上寫道:"
+          ],
+          "source_hash": "173b2e342c990581d01d1caf2d67b9d2fa995ad8b61fda3271c79c6d611faa07",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russian attacks on Ukraine kill at least one, trap miners underground",
+          "summary_bullets": [
+            "Russia has launched a wave of attacks across Ukraine hours before a New Year ceasefire, causing power outages in Kyiv and nine other regions, killing at least one person and leaving hundreds of miners trapped underground.",
+            "Several explosions rang out over the Ukrainian capital early on Wednesday, hours after Ukrainian President Volodymyr Zelenskyy warned that Russia was planning a massive bombardment before a planned New Year truce.",
+            "The strike set the facility on fire and also damaged three residential buildings, the head of Kyiv’s military administration, Tymur Tkachenko, wrote on Telegram."
+          ],
+          "source_hash": "173b2e342c990581d01d1caf2d67b9d2fa995ad8b61fda3271c79c6d611faa07",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.011
       }
     },
     {
