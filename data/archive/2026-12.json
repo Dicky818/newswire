@@ -1,7 +1,332 @@
 {
   "month": "2026-12",
-  "total": 856,
+  "total": 873,
   "items": [
+    {
+      "id": 950,
+      "title": "The best cars Ars Technica drove in 2026",
+      "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-31T12:00:03Z",
+      "fetched_at": "2026-12-31T19:00:17.303239Z",
+      "updated_at": "2026-12-31T19:00:17.303239Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "I don’t know if I’d describe 2026 as a banner year for the automobile, at least not here in the US.",
+        "And the various measures taken by the Trump administration to hobble electric vehicle adoption have largely worked, with EV market share yet to return to where it was at the start of 2024.",
+        "That said, we drove quite a few new EVs this year, and plenty are on the affordable end of the spectrum."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-31T19:00:17.303239Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "The best cars Ars Technica drove in 2026",
+          "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-31T19:00:17.303239Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6a0c648061dd89e1925001f6761fd1093868dbee8e070ae56f4c277b2235443e",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 949,
+      "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+      "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-31T13:00:55Z",
+      "fetched_at": "2026-12-31T19:00:17.303239Z",
+      "updated_at": "2026-12-31T19:00:17.303239Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Amazon",
+        "National Institute"
+      ],
+      "summary_bullets": [
+        "They are dark on the outside, pale inside, and soft when they first come out of the ground.",
+        "For decades, though, scientists thought they were something else entirely: the growth of an underground fungus.",
+        "Now, it turns out the locals were right."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-31T19:00:17.303239Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+          "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-31T19:00:17.303239Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "593125379fe7020a101ecfeefeab249feb2ae27adda863e717c225123cec39a2",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 936,
+      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+      "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T17:09:13Z",
+      "fetched_at": "2026-12-31T19:00:17.303239Z",
+      "updated_at": "2026-12-31T19:00:17.303239Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "An actor has sued the makers of Grand Theft Auto 6, claiming images of one of the game's characters bear a substantial resemblance to him.",
+        "George Anthony Richardson says he took part in motion capture scanning and recording for the game, and that certain imagery of Boobie Ike \"depicts identifiable facial, physical, and performance characteristics substantially corresponding to his own\".",
+        "Boobie Ike, described by Rockstar Games as \"a local Vice City legend\", is credited as being played by a different actor."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T19:00:17.303239Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
+          "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T19:00:17.303239Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ea5c6229c13902608a9efc1ff005005106b9a3f0143592e6795e88822d0b71c6",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.056
+      }
+    },
+    {
+      "id": 932,
+      "title": "政府就優化香港企業財資中心稅務優惠制度發表諮詢總結",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883564-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-31T11:45:52Z",
+      "fetched_at": "2026-12-31T19:00:17.303239Z",
+      "updated_at": "2026-12-31T19:00:17.303239Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "公眾諮詢已於9月初完成，合共收到22份意見書，大部分明確支持為企業財資中心稅務優惠引入更具競爭力的分級制度，亦普遍支持優化現行寬減措施及增設預審機制的整體方向。",
+        "擬議的第一級制度將完善並擴展現行制度，稅務局已就現行企業財資中心稅務優惠制度下的個別定義作出行政上的釐清。",
+        "政府將適當採納回應者的優化建議，並相應調整批准條件，包括將預審門檻由每年須為最少6間相聯法團進行企業財資活動，下調至4間；優化「防止稅款套利規則」細節，可就支付予獲預先批准的合資格企業財資中心的開支申索全數稅務扣除；以及放寬帳目及審計安排等。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883564-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T19:00:17.303239Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "政府就優化香港企業財資中心稅務優惠制度發表諮詢總結",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883564-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T19:00:17.303239Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f25b0cc6ec73a2e8f6df5399f486198e33c9942f889f3256ba1e0c19a419d4a1",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.056
+      }
+    },
     {
       "id": 919,
       "title": "從旺角街頭到柏林　黃台仰流亡德國夢回飛鵝山【專訪】",
@@ -1670,6 +1995,89 @@
       }
     },
     {
+      "id": 871,
+      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T00:45:45Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Israel"
+      ],
+      "summary_bullets": [
+        "An Israeli drone struck a Syrian passenger bus in Tripoli, northern Lebanon.",
+        "Israel claims the bus was carrying weapons destined for Hezbollah, which the group denies.",
+        "The Lebanese army found no munitions and detained two Syrian men."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9eb7c456a2a35e47fb76d950ef6d7c66573a9cc77175fbd644aa5b80c5a7bc64",
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 6.3,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 870,
       "title": "UN calls for ‘urgent action’ over Cuba opposition leader’s detention",
       "url": "https://www.aljazeera.com/news/2026/12/31/un-calls-for-urgent-action-over-cuba-opposition-leaders-detention?traffic_source=rss",
@@ -1927,6 +2335,92 @@
       }
     },
     {
+      "id": 866,
+      "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+      "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T03:03:33Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United Nations",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "United Nations Secretary-General Antonio Guterres has praised the work of the United Nations Interim Force in Lebanon (UNIFIL), saying the peacekeeping mission had “saved countless lives” as its mandate expires on Thursday.",
+        "The mission’s mandate, 48 years later, is ending under strikingly similar circumstances, with Israeli forces once again occupying parts of southern Lebanon following an invasion in March, as the US-backed Lebanese government seeks to disarm the armed group Hezbollah.",
+        "UNIFIL was originally tasked with confirming the withdrawal of Israeli forces from southern Lebanon, restoring international peace and security and helping the Lebanese government reassert its authority in the area."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends",
+          "url": "https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "3e8119d242683e0abd9b43cd14385b40bcce95c2c5c29c88e9736c74accb2435",
+      "score_breakdown": {
+        "total": 0.3,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.6,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 865,
       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o",
@@ -2082,6 +2576,112 @@
       }
     },
     {
+      "id": 859,
+      "title": "China's factory activity contracts for a third straight month",
+      "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+      "media_name": "CNBC",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:42:53Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "通膨數據",
+        "景氣就業"
+      ],
+      "entities": [
+        "China",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "China's factory activity contracted for a third straight month in December, the latest reading on the health of the world's second largest economy.",
+        "The PMI for large manufacturers came in at 50.8, indicating expansion, but this was offset by medium and small enterprises being in contraction territory.",
+        "\"One big change this year is the Chinese economy reflated, and once you have higher level of inflation, it's going to impact government fiscal revenue growth as well as industrial profit growth,\" he said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China's factory activity contracts for a third straight month",
+          "url": "https://www.cnbc.com/2026/12/31/chinas-factory-activity-contracts-for-a-third-straight-month.html",
+          "media_name": "CNBC",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "144c8c0e875b9902a815ba940ccda9e92f403f6ca8b22122ba31f4ec617a95b8",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國工廠活動合同 第三個正月",
+          "summary_bullets": [
+            "中國的工廠活動在12月收縮了第三個正月,這是關於世界第二大經濟體健康的最新讀物.",
+            "大型製造商的PMI為50.8級,表明其擴張,但中小企業處於收縮狀態,抵消了這一增長。",
+            "\"今年的一次大變化是中國經濟的復甦,一旦通貨膨脹水平提高,就會影響政府財政收入增長和工業利潤增長\"."
+          ],
+          "source_hash": "144c8c0e875b9902a815ba940ccda9e92f403f6ca8b22122ba31f4ec617a95b8",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China's factory activity contracts for a third straight month",
+          "summary_bullets": [
+            "China's factory activity contracted for a third straight month in December, the latest reading on the health of the world's second largest economy.",
+            "The PMI for large manufacturers came in at 50.8, indicating expansion, but this was offset by medium and small enterprises being in contraction territory.",
+            "\"One big change this year is the Chinese economy reflated, and once you have higher level of inflation, it's going to impact government fiscal revenue growth as well as industrial profit growth,\" he said."
+          ],
+          "source_hash": "144c8c0e875b9902a815ba940ccda9e92f403f6ca8b22122ba31f4ec617a95b8",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.023
+      }
+    },
+    {
       "id": 858,
       "title": "Yamal LNG Exports Appear to Slow Ahead of Import Ban",
       "url": "https://www.rigzone.com/news/wire/yamal_lng_exports_appear_to_slow_ahead_of_import_ban-30-dec-2026-185438-article/?rss=true",
@@ -2180,6 +2780,233 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.023
+      }
+    },
+    {
+      "id": 856,
+      "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T18:00:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Russia",
+        "China",
+        "Donald Trump"
+      ],
+      "summary_bullets": [
+        "Yamal LNG loaded four cargoes in the week to December 27, down from six in the same week last year, and none had been recorded since, German campaign group Urgewald said on Wednesday.",
+        "Those imports have to stop on Friday, when the ban on Russian LNG is extended to long-term contracts.",
+        "Dynagas LNG Partners, which has two other tankers on charter to Yamal, said in November that it had not yet found replacement cover for them."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+          "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "EU",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "73ef59c1b26b9085ae40d69eaf7ab3230f40b9fbc9524b64c40ae1a718b230a0",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯最大的北極 LNG 植物在歐盟禁令前的慢化",
+          "summary_bullets": [
+            "Yamal LNG在一週至12月27日裝載了四批貨物,比去年同一週的六批少,此後再無記錄,德國競選團體Urgeward星期三說.",
+            "這些進口必須在星期五停止,屆時對俄羅斯LNG的禁令將擴大到長期合同。",
+            "Dynagas LNG Partners在租船到Yamal的另外兩艘油輪,11月說,它尚未找到這些油輪的替代物。"
+          ],
+          "source_hash": "73ef59c1b26b9085ae40d69eaf7ab3230f40b9fbc9524b64c40ae1a718b230a0",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+          "summary_bullets": [
+            "Yamal LNG loaded four cargoes in the week to December 27, down from six in the same week last year, and none had been recorded since, German campaign group Urgewald said on Wednesday.",
+            "Those imports have to stop on Friday, when the ban on Russian LNG is extended to long-term contracts.",
+            "Dynagas LNG Partners, which has two other tankers on charter to Yamal, said in November that it had not yet found replacement cover for them."
+          ],
+          "source_hash": "73ef59c1b26b9085ae40d69eaf7ab3230f40b9fbc9524b64c40ae1a718b230a0",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.7,
+        "recency": 0.018
+      }
+    },
+    {
+      "id": 855,
+      "title": "China Challenges U.S. AI Dominance With New Global Organization",
+      "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T19:00:00Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "China",
+        "Beijing",
+        "Shanghai",
+        "Russia",
+        "Iran",
+        "European Union",
+        "India",
+        "South Korea",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development.",
+        "The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its first plenary meeting on December 19 in Shanghai, bringing together over 300 representatives from 38 nations, including Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, that have already signed on to the Beijing-led project.",
+        "In an address during the plenary, Chinese Foreign Minister Wang Yi affirmed that the organization would strive to advance China’s priorities for AI development, in particular the Chinese Communist Party’s (CCP) desire to maintain strict oversight over machine learning."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "China Challenges U.S. AI Dominance With New Global Organization",
+          "url": "https://oilprice.com/Geopolitics/Asia/China-Challenges-US-AI-Dominance-With-New-Global-Organization.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "JP",
+        "KR",
+        "EU",
+        "RU",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "82bf43543a6417770e4bc99b5956a7e9736963fd4ef4946e22e0afa304f31799",
+      "translations": {
+        "zh-Hant": {
+          "title": "中國挑戰美國.AI 新的全球組織",
+          "summary_bullets": [
+            "中國透過建立一個旨在幫助北京在AI開發中取得全球領先地位的組織,關閉了2026年.",
+            "今年7月,世界人工情報合作組織(WAICO)在上海舉行了第一次全體會議,來自哈薩克、吉爾吉斯斯坦、塔吉克和烏茲別克等38個國家的300多名代表參加了北京牽頭的專案。",
+            "中國外長王毅在全會上的講話中申明,該組織將努力推進中國AI發展的優先事項,特別是中共希望對機器學習保持嚴格的監督."
+          ],
+          "source_hash": "82bf43543a6417770e4bc99b5956a7e9736963fd4ef4946e22e0afa304f31799",
+          "is_machine": true
+        },
+        "en": {
+          "title": "China Challenges U.S. AI Dominance With New Global Organization",
+          "summary_bullets": [
+            "China has closed out 2026 by building up an organization designed to help Beijing attain global leadership in AI development.",
+            "The World Artificial Intelligence Cooperation Organization (WAICO), officially minted this past July, held its first plenary meeting on December 19 in Shanghai, bringing together over 300 representatives from 38 nations, including Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan, that have already signed on to the Beijing-led project.",
+            "In an address during the plenary, Chinese Foreign Minister Wang Yi affirmed that the organization would strive to advance China’s priorities for AI development, in particular the Chinese Communist Party’s (CCP) desire to maintain strict oversight over machine learning."
+          ],
+          "source_hash": "82bf43543a6417770e4bc99b5956a7e9736963fd4ef4946e22e0afa304f31799",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 5.1,
+        "recency": 0.018
       }
     },
     {
@@ -2873,6 +3700,113 @@
       }
     },
     {
+      "id": 846,
+      "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
+      "url": "https://www.cna.com.tw/news/aopl/202612310018.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:17:01Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "法國",
+        "英國",
+        "德國"
+      ],
+      "summary_bullets": [
+        "（中央社倫敦30日綜合外電報導）民調機構易普索（Ipsos）報告指出，受內亂、政治不確定性以及毀滅性的熱浪與野火影響，高達95%法國受訪者認為2026年是糟糕的一年，使得法國成為2026年全球最悲觀的國家。",
+        "法國將於2027年舉行關鍵總統大選，但展望明年，情況似乎也沒有變得更樂觀。",
+        "報告補充：「AI引發人們對工作、投資與人類主導權的全新憂慮；氣候變遷不僅讓人擔憂環境惡化，也加深對政府抗暖化決心的質疑；而核風險則讓爆發災難性衝突的陰影，再次浮上大眾心頭。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310018.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
+          "url": "https://www.cna.com.tw/news/aopl/202612310018.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "82d7206a913fa7571be11885c9f462f7771953e64abe6662a92839e6c79645d3",
+      "translations": {
+        "zh-Hant": {
+          "title": "法國蟬聯全球最悲觀國家　95%民眾嘆今年不好過",
+          "summary_bullets": [
+            "（中央社倫敦30日綜合外電報導）民調機構易普索（Ipsos）報告指出，受內亂、政治不確定性以及毀滅性的熱浪與野火影響，高達95%法國受訪者認為2026年是糟糕的一年，使得法國成為2026年全球最悲觀的國家。",
+            "法國將於2027年舉行關鍵總統大選，但展望明年，情況似乎也沒有變得更樂觀。",
+            "報告補充：「AI引發人們對工作、投資與人類主導權的全新憂慮；氣候變遷不僅讓人擔憂環境惡化，也加深對政府抗暖化決心的質疑；而核風險則讓爆發災難性衝突的陰影，再次浮上大眾心頭。"
+          ],
+          "source_hash": "82d7206a913fa7571be11885c9f462f7771953e64abe6662a92839e6c79645d3",
+          "is_machine": false
+        },
+        "en": {
+          "title": "In France, 95% of the world's worst pessimistic nations are in a bad mood.",
+          "summary_bullets": [
+            "According to the report of the polling agency Ipsos (Central Agency ' s 30th London Consolidated Extraterrestrial News), as many as 95 per cent of French respondents, affected by civil strife, political uncertainty and devastating heat waves and wildfires, considered 2026 to be a bad year, making France the world ' s most pessimistic country in 2026.",
+            "France will hold key presidential elections in 2027, but looking ahead to next year, the situation does not seem to be more optimistic.",
+            "The report adds: \"AI raises new concerns about work, investment and human ownership. Climate change not only raises concerns about environmental degradation, but also deepens doubts about the Government ' s determination to combat warming; The nuclear risk, on the other hand, has brought to the fore the shadow of catastrophic conflict."
+          ],
+          "source_hash": "82d7206a913fa7571be11885c9f462f7771953e64abe6662a92839e6c79645d3",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.018
+      }
+    },
+    {
       "id": 845,
       "title": "New Ukraine peace talks possible in January, Kremlin says",
       "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
@@ -3061,6 +3995,93 @@
       }
     },
     {
+      "id": 841,
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T20:55:39Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Israel",
+        "United States",
+        "Chris Van",
+        "Adam Schiff",
+        "West Bank"
+      ],
+      "summary_bullets": [
+        "Democratic lawmakers in the United States have called on Israel to release Hatem Mohtaseb, a Palestinian with US citizenship who was detained after visiting family in Jerusalem for the holidays.",
+        "In a social media post on Tuesday, Senator Chris Van Hollen of Maryland linked the detention of Mohtaseb to a string of sometimes lethal attacks on Palestinians with US citizenship by Israeli settlers and security forces that have passed without accountability.",
+        "“Hatem Mohtaseb, an American citizen, was abducted 2 days ago by the Israeli [government], while visiting family in Jerusalem,” Van Hollen wrote."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+          "url": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f46a98ed308eb8ea51c71cc65257747f91131ef3865ceb02aa8eccbe1405bdcb",
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.018
+      }
+    },
+    {
       "id": 840,
       "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
       "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
@@ -3140,6 +4161,100 @@
         "convergence": 0.0,
         "velocity": 4.0,
         "recency": 0.053
+      }
+    },
+    {
+      "id": 839,
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T21:02:50Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Israel",
+        "United States",
+        "John Fetterman",
+        "Gaza",
+        "Arab American Institute",
+        "James Zogby",
+        "Iran",
+        "Donald Trump",
+        "White House",
+        "Chris Coons"
+      ],
+      "summary_bullets": [
+        "United States Senator John Fetterman, one of the Democratic Party’s most outspoken supporters of Israel, has been appointed to the powerful Senate Foreign Relations Committee, a decision that could further expose divisions within the party over US support for the Israeli government.",
+        "Fetterman has repeatedly broken with his party over its approach to Israel, maintaining strong support for the Israeli government and its recently ousted prime minister, Benjamin Netanyahu.",
+        "He has similarly broken with Democrats over US military action against Iran, voting against efforts to constrain President Donald Trump’s use of military force."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+          "url": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef128df0ab3dbba085cf68553c450d0c97eedec89fd2c19e16ef205c57efb734",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.018
       }
     },
     {
@@ -3762,6 +4877,113 @@
       }
     },
     {
+      "id": 830,
+      "title": "歐股收市上升",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883458-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T21:10:36Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [
+        "德國",
+        "法國",
+        "英國"
+      ],
+      "summary_bullets": [
+        "歐洲主要股市收市上升。",
+        "德國DAX指數報26585點，升91點，升幅逾0.3%。",
+        "法國CAC指數報8405點，升8點，升幅0.1%。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883458-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "歐股收市上升",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883458-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "UK",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e9483998307cc4d9bbf0a9ed60356420eb6b21403431c8444619fbbe78b912d3",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐股收市上升",
+          "summary_bullets": [
+            "歐洲主要股市收市上升。",
+            "德國DAX指數報26585點，升91點，升幅逾0.3%。",
+            "法國CAC指數報8405點，升8點，升幅0.1%。"
+          ],
+          "source_hash": "e9483998307cc4d9bbf0a9ed60356420eb6b21403431c8444619fbbe78b912d3",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Europe's stock market is rising.",
+          "summary_bullets": [
+            "Major stock markets in Europe have increased.",
+            "The German DAX index reported 26585 points, rising 91 points, or more than 0.3 per cent.",
+            "The French CAC index reported 8405 points, up 8 points, or 0.1 per cent."
+          ],
+          "source_hash": "e9483998307cc4d9bbf0a9ed60356420eb6b21403431c8444619fbbe78b912d3",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.018
+      }
+    },
+    {
       "id": 828,
       "title": "道指低收493點　聯儲局會議紀錄釋放鷹派立場",
       "url": "https://news.rthk.hk/rthk/ch/component/k2/1883460-20261231.htm",
@@ -4274,6 +5496,112 @@
       }
     },
     {
+      "id": 819,
+      "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+      "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:31:39Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Europe’s jet fuel market is flashing signs of ample availability, a sharp reversal from the supply concerns sparked by the Iran war earlier in the year.",
+        "The fuel’s premium to crude oil — a key trader metric known as a crack spread — is now about $33 a barrel, below levels seen just before tensions in the Middle East erupted, figures from General Index show.",
+        "While jet fuel’s premium to crude is normalizing, the diesel crack — which makes up a larger chunk of oil refiners’ margins — is still well above pre-war levels."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+          "url": "https://www.rigzone.com/news/wire/europe_jet_fuel_crack_spread_back_to_prewar_levels-30-dec-2026-185437-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "EU",
+        "IR",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2cee4df053c412b5a0b173f035f885b4f5b4190a79726f8fcd8d3adc904726cf",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲噴氣機燃料裂縫向戰前擴散",
+          "summary_bullets": [
+            "歐洲的噴氣式燃料市場正在出現大量供應的閃光跡象,這與今年早些時候伊朗戰爭引發的供應問題大相徑庭。",
+            "燃料對原油的溢價是被稱為裂縫擴散的關鍵貿易量標準,現在每桶大約為33美元,低於中東緊張局勢爆發前的水平,數字來自通用指數。",
+            "雖然噴氣式燃料對原油的溢價正在正常化,但柴油裂口——它構成更大的煉油廠邊際——仍然遠高於戰前的水平。"
+          ],
+          "source_hash": "2cee4df053c412b5a0b173f035f885b4f5b4190a79726f8fcd8d3adc904726cf",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Europe Jet Fuel Crack Spread Back to Pre-War Levels",
+          "summary_bullets": [
+            "Europe’s jet fuel market is flashing signs of ample availability, a sharp reversal from the supply concerns sparked by the Iran war earlier in the year.",
+            "The fuel’s premium to crude oil — a key trader metric known as a crack spread — is now about $33 a barrel, below levels seen just before tensions in the Middle East erupted, figures from General Index show.",
+            "While jet fuel’s premium to crude is normalizing, the diesel crack — which makes up a larger chunk of oil refiners’ margins — is still well above pre-war levels."
+          ],
+          "source_hash": "2cee4df053c412b5a0b173f035f885b4f5b4190a79726f8fcd8d3adc904726cf",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.013
+      }
+    },
+    {
       "id": 818,
       "title": "EIA Raises USA Demand Forecast for 2026, 2027",
       "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
@@ -4453,6 +5781,121 @@
         "convergence": 0.0,
         "velocity": 0.6,
         "recency": 0.119
+      }
+    },
+    {
+      "id": 816,
+      "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T13:30:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Germany",
+        "Iran",
+        "Saudi Arabia",
+        "Red Sea",
+        "United Kingdom",
+        "American Petroleum Institute"
+      ],
+      "summary_bullets": [
+        "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns.",
+        "Somewhat counter-intuitively, Europe’s gas price has dropped in December as record U.S. LNG imports and milder weather compared to November’s cold snaps have slowed the drawdown of European natural gas stocks in storage sites.",
+        "Despite the escalating risk of Houthi attacks on Saudi energy assets, oil prices slipped early on Wednesday as the latest weekly inventory estimate by the American Petroleum Institute (API) showed on Tuesday a sizable build of 8.5 million barrels."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Prices-Sink-to-Their-Lowest-Level-Since-August.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK",
+        "EU",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ddf77ae949a03f3cc81450ce5e3bff323d2b28e9e0ac4b729a41a32020b22554",
+      "translations": {
+        "zh-Hant": {
+          "title": "歐洲天然氣價格沉入自8月以來的最低水平",
+          "summary_bullets": [
+            "歐洲基準天然氣價格星期三跌至自8月中旬以來的最低水平,LNG 流入歐洲終端 以緩解供應問題.",
+            "歐洲天然氣價格在12月下跌,與11月的冷鋒相比,LNG進口和較溫和的天氣減緩了歐洲天然氣儲存地的縮減。",
+            "儘管胡塞襲擊沙特能源資產的風險不斷上升,但石油價格在星期三早些時候下跌,因為美國石油學會(API)最新的每週庫存估計顯示,星期二建造了850萬桶。"
+          ],
+          "source_hash": "ddf77ae949a03f3cc81450ce5e3bff323d2b28e9e0ac4b729a41a32020b22554",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Europe's Gas Prices Sink to Their Lowest Level Since August",
+          "summary_bullets": [
+            "Europe’s benchmark natural gas prices on Wednesday fell to the lowest level since mid-August as forecasts of warmer weather with only a brief cold spell in the coming days combine with strong U.S. LNG inflows into European terminals to ease supply concerns.",
+            "Somewhat counter-intuitively, Europe’s gas price has dropped in December as record U.S. LNG imports and milder weather compared to November’s cold snaps have slowed the drawdown of European natural gas stocks in storage sites.",
+            "Despite the escalating risk of Houthi attacks on Saudi energy assets, oil prices slipped early on Wednesday as the latest weekly inventory estimate by the American Petroleum Institute (API) showed on Tuesday a sizable build of 8.5 million barrels."
+          ],
+          "source_hash": "ddf77ae949a03f3cc81450ce5e3bff323d2b28e9e0ac4b729a41a32020b22554",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.013
       }
     },
     {
@@ -4913,6 +6356,115 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.026
+      }
+    },
+    {
+      "id": 810,
+      "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:30:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Strait of Hormuz",
+        "Iran",
+        "United States",
+        "European Union"
+      ],
+      "summary_bullets": [
+        "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records.",
+        "Mero, the country's third-largest field after Búzios and Tupi, reached 804,600 barrels a day on Monday, the state oil company said, exceeding its design capacity of 770,000.",
+        "Brazil is on course to add more oil this year than any other producer, and refiners that buy its crude avoid the war-risk premium on Gulf cargoes and the cost of delays outside the Strait of Hormuz."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Brazils-Pre-Salt-Mero-Oilfield-Tops-800000-Barrels-a-Day.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2263853c27d02ee9964aa0c2d5ecddc02be2b4bd0d2509738a30cc12b7dc445b",
+      "translations": {
+        "zh-Hant": {
+          "title": "巴西的\"鹽前地\"油田地上 一天80萬桶",
+          "summary_bullets": [
+            "Petrobras將巴西鹽前Mero油田的產量提高到每天80萬桶以上,在預定停產兩個月後,結束了為期四個月的國家生產記錄。",
+            "梅羅是該國僅次於布齊奧斯和圖皮的第三大油田,在星期一達到每天804,600桶,州石油公司說,超過了其77萬的設計能力.",
+            "巴西今年將比任何其他生產國增加更多的石油,而購買原油的精煉廠則避免了海灣貨物戰爭風險溢價和霍爾木茲海峽外延誤的費用。"
+          ],
+          "source_hash": "2263853c27d02ee9964aa0c2d5ecddc02be2b4bd0d2509738a30cc12b7dc445b",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
+          "summary_bullets": [
+            "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records.",
+            "Mero, the country's third-largest field after Búzios and Tupi, reached 804,600 barrels a day on Monday, the state oil company said, exceeding its design capacity of 770,000.",
+            "Brazil is on course to add more oil this year than any other producer, and refiners that buy its crude avoid the war-risk premium on Gulf cargoes and the cost of delays outside the Strait of Hormuz."
+          ],
+          "source_hash": "2263853c27d02ee9964aa0c2d5ecddc02be2b4bd0d2509738a30cc12b7dc445b",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.013
       }
     },
     {
@@ -7141,6 +8693,118 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.236
+      }
+    },
+    {
+      "id": 782,
+      "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+      "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:46:28Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Russia",
+        "Ukraine",
+        "Volodymyr Zelensky",
+        "Vladimir Putin",
+        "Donald Trump",
+        "Kyiv International Institute"
+      ],
+      "summary_bullets": [
+        "Russia and Ukraine have traded deadly strikes on each other, hours before a two-day ceasefire is due to come into force to mark the new year.",
+        "\"This attack – reminiscent of the one that preceded the first ceasefire phase – is aimed at Ukraine, at life itself, and at the very intention of the global community to end this war through diplomacy,\" Zelensky wrote on social media.",
+        "In the hours preceding the ceasefire, Russian President Vladimir Putin and US President Donald Trump held a phone call - the eighth this year - and discussed holding a new round of negotiations in Abu Dhabi in January on ending the war in Ukraine."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UA",
+        "RU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T16:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T20:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c3c683054b391459da0ab8842430207d7633cce7ed676f77fcfb71e5accd6543",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄羅斯和烏克蘭在新年停火前進行致命襲擊",
+          "summary_bullets": [
+            "俄羅斯和烏克蘭在兩天的停火即將生效以紀念新的一年之前的數小時,彼此交換了致命的打擊。",
+            "“這次攻擊——令人想起第一個停火階段之前的攻擊——是針對烏克蘭的,針對生活本身的,也是針對全球社會透過外交結束這場戰爭的本意的,”澤連斯基在社交媒體上寫道:",
+            "俄羅斯總統普京和美國總統唐納德·特朗普在停火前幾小時曾打電話,是今年的第八通電話,並討論於一月份在阿布扎比舉行新一輪關於結束烏克蘭戰爭的談判."
+          ],
+          "source_hash": "c3c683054b391459da0ab8842430207d7633cce7ed676f77fcfb71e5accd6543",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "summary_bullets": [
+            "Russia and Ukraine have traded deadly strikes on each other, hours before a two-day ceasefire is due to come into force to mark the new year.",
+            "\"This attack – reminiscent of the one that preceded the first ceasefire phase – is aimed at Ukraine, at life itself, and at the very intention of the global community to end this war through diplomacy,\" Zelensky wrote on social media.",
+            "In the hours preceding the ceasefire, Russian President Vladimir Putin and US President Donald Trump held a phone call - the eighth this year - and discussed holding a new round of negotiations in Abu Dhabi in January on ending the war in Ukraine."
+          ],
+          "source_hash": "c3c683054b391459da0ab8842430207d7633cce7ed676f77fcfb71e5accd6543",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.013
       }
     },
     {

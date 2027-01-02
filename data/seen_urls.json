@@ -1106,13 +1106,30 @@
     "https://www.cna.com.tw/news/aopl/202701020188.aspx": "2027-01-02T16:21:17.859544Z",
     "https://oilprice.com/Energy/Energy-General/Europe-Is-Buying-EVs-While-America-Slams-the-Brakes.html": "2027-01-02T16:21:17.859544Z",
     "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Triggers-Widespread-Disruptions-Across-Gulf-Energy-Ports.html": "2027-01-02T16:21:17.859544Z",
-    "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html": "2027-01-02T16:21:17.859544Z"
+    "https://oilprice.com/Latest-Energy-News/World-News/Deadly-Airstrikes-Sweep-Iraq-as-US-Embassy-Comes-Under-Attack.html": "2027-01-02T16:21:17.859544Z",
+    "https://www.bbc.co.uk/news/articles/c9j33j4ejjv5o": "2027-01-02T20:55:34.652575Z",
+    "https://www.aljazeera.com/news/2027/1/2/iran-hit-with-new-strikes-as-israel-pm-says-wants-better-regime-in-tehran?traffic_source=rss": "2027-01-02T20:55:34.652575Z",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/2-1-sv-why-iran-is-targeting-gulf-countries?traffic_source=rss": "2027-01-02T20:55:34.652575Z",
+    "https://www.aljazeera.com/news/2027/1/2/mojtaba-khamenei-irans-supreme-leader-trump-claims-killed-by-us-israel?traffic_source=rss": "2027-01-02T20:55:34.652575Z",
+    "https://www.aljazeera.com/news/2027/1/2/trump-claims-irans-supreme-leader-mojtaba-khamenei-killed-in-strikes?traffic_source=rss": "2027-01-02T20:55:34.652575Z",
+    "https://www.aljazeera.com/opinions/2027/1/2/trumps-strategy-for-the-third-phase-of-the-iran-war?traffic_source=rss": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030009.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030008.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030007.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030006.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030005.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030004.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030003.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701030002.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://www.cna.com.tw/news/aopl/202701020210.aspx": "2027-01-02T20:55:34.652575Z",
+    "https://oilprice.com/Latest-Energy-News/World-News/Iran-Strikes-Six-Major-Saudi-Energy-Facilities-as-War-Escalates.html": "2027-01-02T20:55:34.652575Z",
+    "https://oilprice.com/Energy/Energy-General/Irans-Winter-Energy-Crisis-Is-Forcing-Factories-to-Shut-Down.html": "2027-01-02T20:55:34.652575Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2ddf-iiM0rzpci5jOMEHsTJBii1GbluY\""
+      "etag": "W/\"2e23-Zyku+1R3YO96mCGXRuBnU/doinU\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -1122,83 +1139,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "etag": "\"5721-664187f65cc2c\"",
-      "last_modified": "Sat, 02 Jan 2027 16:10:39 GMT"
+      "etag": "\"5721-6641c20ed7220\"",
+      "last_modified": "Sat, 02 Jan 2027 20:30:34 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
       "etag": "\"f834f939098dd1:0\"",
       "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-8be6aa43\""
+      "etag": "\"myra-8c0920b9\""
     },
     "bbc-world": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "etag": "W/\"51a2da2bbcb887888e7445d0aadfab34\"",
-      "last_modified": "Sat, 02 Jan 2027 15:58:45 GMT"
+      "etag": "W/\"3949ed3b6559ecdca5d3d30066bcf3cf\"",
+      "last_modified": "Sat, 02 Jan 2027 20:43:23 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "last_modified": "Sat, 2 Jan 2027 16:09:15 GMT"
+      "last_modified": "Sat, 2 Jan 2027 20:55:26 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
       "etag": "\"cf3f7eee8202cc89bf057fa80d6a71b5\"",
       "last_modified": "Sat, 02 Jan 2027 12:17:43 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
       "last_modified": "Sat, 02 Jan 2027 15:46:47 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0,
-      "etag": "\"dba0-664187fdc1975\"",
-      "last_modified": "Sat, 02 Jan 2027 16:10:47 GMT"
+      "etag": "\"dba0-6641c6859a028\"",
+      "last_modified": "Sat, 02 Jan 2027 20:50:32 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2027-01-02T16:21:17.859544Z",
+      "last_fetched_at": "2027-01-02T20:55:34.652575Z",
       "consecutive_failures": 0
     }
   }
