@@ -1059,13 +1059,36 @@
     "https://www.cna.com.tw/news/aopl/202701020022.aspx": "2027-01-02T02:16:08.339603Z",
     "https://www.cna.com.tw/news/aopl/202701020019.aspx": "2027-01-02T02:16:08.339603Z",
     "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html": "2027-01-02T02:16:08.339603Z",
-    "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html": "2027-01-02T02:16:08.339603Z"
+    "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html": "2027-01-02T02:16:08.339603Z",
+    "https://www.bbc.co.uk/news/articles/ck9ddqxx042do": "2027-01-02T09:16:10.296759Z",
+    "https://www.bbc.co.uk/news/articles/cmkggry0lkxgo": "2027-01-02T09:16:10.296759Z",
+    "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o": "2027-01-02T09:16:10.296759Z",
+    "https://www.bbc.co.uk/news/articles/ck9ddqyqg8gwo": "2027-01-02T09:16:10.296759Z",
+    "https://www.bbc.co.uk/news/articles/cr8661pglw9go": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/sports/2027/1/2/january-transfer-window-football-player-target-signing-dates?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/news/2027/1/2/iraq-and-lebanon-is-irans-regional-influence-at-a-turning-point?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/sports/2027/1/2/sabalenka-brisbane-international-federer-former-coach?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/news/2027/1/2/who-was-saeed-jalili-top-iranian-official-confirmed-dead-in-strikes?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.aljazeera.com/video/newsfeed/2027/1/2/children-among-the-dead-as-us-israeli-strikes-hit-iranian-homes?traffic_source=rss": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020121.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020116.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020114.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020104.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020102.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020094.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020093.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020091.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020084.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://www.cna.com.tw/news/aopl/202701020078.aspx": "2027-01-02T09:16:10.296759Z",
+    "https://oilprice.com/Latest-Energy-News/World-News/US-and-Israel-Reignite-Iran-War-With-Massive-Wave-of-Strikes.html": "2027-01-02T09:16:10.296759Z",
+    "https://www.rigzone.com/news/wire/israel_reviews_domestic_gas_needs_before_setting_export_policy-02-jan-2027-185441-article/?rss=true": "2027-01-02T09:16:10.296759Z"
   },
   "feeds": {
     "ft-markets": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2ec3-IOs2qFyJctm+vzEEq4SeLDzEd4w\""
+      "etag": "W/\"2ddf-Ezv5h3/5zZJANc71V4zMhoNJy9g\""
     },
     "yahoo-finance-top": {
       "consecutive_failures": 1
@@ -1075,83 +1098,83 @@
       "consecutive_failures": 0
     },
     "rthk-finance-zh": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "etag": "\"5721-6640ca2db10d5\"",
-      "last_modified": "Sat, 02 Jan 2027 02:01:34 GMT"
+      "etag": "\"5721-66412a0b50e22\"",
+      "last_modified": "Sat, 02 Jan 2027 09:10:28 GMT"
     },
     "gnews-hk-stocks-zh": {
       "last_fetched_at": "2026-12-24T17:45:34.892791Z",
       "consecutive_failures": 0
     },
     "bbc-business": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "fed-press-releases": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
       "etag": "\"f834f939098dd1:0\"",
       "last_modified": "Wed, 30 Dec 2026 19:00:20 GMT"
     },
     "ecb-press": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "etag": "\"myra-89ebdebf\""
+      "etag": "\"myra-8a1f7282\""
     },
     "bbc-world": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "bbc-politics": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "aljazeera-all": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "etag": "W/\"2a9b7189d75fb80746cb0c4947158d4d\"",
-      "last_modified": "Sat, 02 Jan 2027 02:09:34 GMT"
+      "etag": "W/\"93577fafcdf4c59b0691a1efa7948f86\"",
+      "last_modified": "Sat, 02 Jan 2027 09:00:49 GMT"
     },
     "cna-international-zh": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "last_modified": "Sat, 2 Jan 2027 02:07:27 GMT"
+      "last_modified": "Sat, 2 Jan 2027 08:39:21 GMT"
     },
     "ars-technica": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
       "etag": "\"ee7749b7b97322446b1d2d2ea37b68bf\"",
       "last_modified": "Fri, 01 Jan 2027 19:01:50 GMT"
     },
     "sciencedaily-computers": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
       "last_modified": "Sat, 02 Jan 2027 01:10:34 GMT"
     },
     "oilprice-news": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "mining-com": {
       "consecutive_failures": 1
     },
     "cnbc-earnings": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "cnbc-markets": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     },
     "rthk-finance-en": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0,
-      "etag": "\"dba0-6640ca1320f9a\"",
-      "last_modified": "Sat, 02 Jan 2027 02:01:07 GMT"
+      "etag": "\"dba0-664129fd5c9a4\"",
+      "last_modified": "Sat, 02 Jan 2027 09:10:14 GMT"
     },
     "rigzone-news": {
-      "last_fetched_at": "2027-01-02T02:16:08.339603Z",
+      "last_fetched_at": "2027-01-02T09:16:10.296759Z",
       "consecutive_failures": 0
     }
   }

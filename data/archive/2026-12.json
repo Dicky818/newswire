@@ -1,7 +1,919 @@
 {
   "month": "2026-12",
-  "total": 809,
+  "total": 832,
   "items": [
+    {
+      "id": 917,
+      "title": "歲末大雪擾北海道航班　日本恐現警報級大雪",
+      "url": "https://www.cna.com.tw/news/aopl/202612310212.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T08:38:02Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "Japan"
+      ],
+      "summary_bullets": [
+        "（中央社東京31日綜合外電報導）受到跨年期間的大雪影響，日本航空與全日空已經紛紛取消在北海道等地起降的航班。",
+        "日本官方今天召開緊急記者會警告，日本大範圍地區接下來一週恐會持續降下警報級大雪。",
+        "日本TBS電視台報導，日航（Japan Airlines）表示，在北海道新千歲機場起降，連結東京羽田機場及大阪伊丹機場的航班，今天傍晚之後共18個航班取消。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310212.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "歲末大雪擾北海道航班　日本恐現警報級大雪",
+          "url": "https://www.cna.com.tw/news/aopl/202612310212.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7601706e2b4a2516955c8559da074aba93bf373060a1b66194dbc08e596c9a26",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 915,
+      "title": "土耳其東部發生巴士墜谷事故　至少23死25傷",
+      "url": "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T09:38:19Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "土耳其東部發生巴士墜谷事故 至少23死25傷",
+        "（中央社安卡拉31日綜合外電報導）土耳其東部的艾斯倫省省長貝拉斯今天表示，一輛觀光巴士行經結冰路面時偏離道路並墜落一處深谷，造成至少23人喪命、另有25人受傷。",
+        "路透社報導，貝拉斯（Aydin Barus）告訴記者，事故發生在艾斯倫省（Erzurum）當地一條道路上，研判是司機沒有依據路況和天候進行適當駕駛。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "土耳其東部發生巴士墜谷事故　至少23死25傷",
+          "url": "https://www.cna.com.tw/news/aopl/202612310247.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "412af3db97098a727cf1b88281cdcf20b6e2b9cb1fc823b78adacbbd9c2d5dcb",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 911,
+      "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T09:56:24Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Handala rises over Istanbul ahead of New Year's Day Palestine march",
+        "An 18-metre-tall balloon depicting Handala, the Palestinian cartoon character created by Naji al-Ali, has been erected in Istanbul ahead of a Palestine solidarity march.",
+        "Shown with his back turned, Handala has become a symbol of Palestinian displacement and national identity."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Handala rises over Istanbul ahead of New Year’s Day Palestine march",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/handala-rises-over-istanbul-ahead-of-new-years-day-palestine-march?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "eded0f5f92504ed01ba1eab9f6dd2d0372872dde664df78b5818585d9c1ed8e1",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 909,
+      "title": "Photos: New Year 2027 celebrations around the world",
+      "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T10:38:07Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Hong Kong"
+      ],
+      "summary_bullets": [
+        "People across the globe are welcoming 2027 with brilliant bursts of colour in the night sky, dazzling light shows and lively street celebrations.",
+        "From Sydney’s harbour and Hong Kong’s skyline to New York’s Times Square, Istanbul’s waterfront and Rio de Janeiro’s Copacabana Beach, crowds have gathered to watch fireworks light up the sky and count down to the new year.",
+        "In a number of cities, huge public displays line rivers and beaches; elsewhere, people are marking the moment with smaller neighbourhood gatherings and long-held local traditions."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Photos: New Year 2027 celebrations around the world",
+          "url": "https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "HK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7f5b24f8f122c2803ed0eae31a2e862ddef86a08abbc10ca13474605cc41a413",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 908,
+      "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+      "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T11:18:21Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "制裁關稅"
+      ],
+      "entities": [
+        "Barack Obama"
+      ],
+      "summary_bullets": [
+        "Since Cuba’s late revolutionary leader Fidel Castro stepped down as president in 2008, the leadership structure within the halls of power on the Caribbean island has become increasingly unclear.",
+        "He is a former national security adviser and was involved in the resetting of US-Cuban diplomatic relations under US President Barack Obama.",
+        "Cruz, 63, an architectural engineer by training, has been prime minister of Cuba since 2019, having day-to-day responsibility for running the government."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "From the Castros to President Diaz-Canel: Who holds power in Cuba?",
+          "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5235110c0d5ade542899be5f9af843c1e6b22c843c9a4487b855df3255b66c54",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 907,
+      "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T08:54:54Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Reform UK has set out proposals to abolish the licence fee and sell Channel 4 to help pay for a stripped back BBC.",
+        "Reform said its plans, if elected, would also include possible legislation to recover employer-funded pension benefits from individuals such as disgraced former BBC newsreader Huw Edwards.",
+        "Nigel Farage's party has put forward its ideas after the government announced plans to charge every household an annual £150 for the BBC, replacing the £180 TV licence, from 2028."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Reform says it would sell Channel 4 to help fund stripped back BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm788e8ppjjxo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7daead55fa34b5279998d6f06cd5449fcf5e51f36d18ba3c1a6104b7bf0339f4",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 906,
+      "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+      "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T10:26:02Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "Nigerian singer Seyi Vibez has surrendered to the police after he failed to show up at his concert in Lagos, leading frustrated fans to go on the rampage, leaving three people dead.",
+        "According to the police, officers and other security personnel had been deployed to the event, but they were unable to contain the violence.",
+        "On 27 December, at least 21 people were reportedly killed in a crowd crush at the Bauchi State Government House in northern Nigeria, where thousands had gathered to collect food and Christmas gifts."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nigerian singer surrenders to police after concert no-show sparks deadly rampage",
+          "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5e906cc4dd0fac4653f2d0e4f3c5bb7c73a6cad2d2f4799022037501b2c52edb",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 905,
+      "title": "Former Liberia vice-president ordered back to prison over drug charges",
+      "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T06:48:52Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Jewel Howard-Taylor",
+        "Charles Taylor"
+      ],
+      "summary_bullets": [
+        "A court in Liberia has ordered former Vice-President Jewel Howard-Taylor to return to prison after prosecutors said her health had improved.",
+        "Taylor, who was previously married to former President Charles Taylor, pleaded not guilty last week.",
+        "Sierra Leone's government has denied that the drugs were loaded there."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Former Liberia vice-president ordered back to prison over drug charges",
+          "url": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "8bb3fa29a9654410280e47d0aa8a823953818a1347f50c7aa78f7b981a453b1e",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 902,
+      "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+      "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T10:11:44Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "A woman was allegedly trafficked from the UK by paedophile financier Jeffrey Epstein to his notorious New Mexico property known as Zorro Ranch, according a major investigation by US lawmakers.",
+        "A final report by the New Mexico Survivors Truth Commission, released on Wednesday, contained testimony from a woman that her daughter recognised the ranch as a location where she was abused.",
+        "The commission is the first state-level legislative inquiry of its kind, and was scathing of past failures by law enforcement related to Epstein."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UK woman trafficked to Epstein ranch, New Mexico investigation alleges",
+          "url": "https://www.bbc.co.uk/news/articles/c39ww88kpjpro",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0b91ea97f6fe65ccbc692f451ec8c84116aae73c75ed7c034c421a5736a4a395",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 900,
+      "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-31T11:19:18Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "At least 28 people have died and 60 more are missing after a massive avalanche struck a remote village in Indian-administered Kashmir, officials say.",
+        "Prime Minister Narendra Modi has expressed his condolences and announced financial assistance for victims' families.",
+        "Omar Abdullah, the region's chief minister, said the full scale of the disaster was yet to be established, but early indications suggested the death toll could reach around 60."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "At least 28 dead and dozens missing after avalanche buries Kashmir village",
+          "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a819a52cb0463bcca7d001ac81be776e36c0198d7c12c278b85080855434e52d",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 889,
+      "title": "政府本財年首8個月錄得盈餘82億元",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-31T09:19:02Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "政府公布，截至11月底，本財政年度首8個月錄得盈餘82億港元。",
+        "期內，開支和收入分別為5040億元及4224億元；發行政府債券所得1419億元，償還政府債券本金521億元。",
+        "政府發言人表示，薪俸稅及利得稅等主要收入，大多在財政年度的後期收取。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "政府本財年首8個月錄得盈餘82億元",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883544-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "b1e5b27c1672ed9e06867d9db9d3d4886b211d739caf06dfef46e674a5f4c775",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
+    {
+      "id": 888,
+      "title": "本港二手樓價按周跌近0.2%　今年以來累計升9.5%",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883548-20261231.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-31T09:31:45Z",
+      "fetched_at": "2026-12-31T11:39:48.318235Z",
+      "updated_at": "2026-12-31T11:39:48.318235Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "- 中原城市領先指數（CCL）最新報157.81，按周跌0.16%。",
+        "今年以來累計升9.51%。",
+        "反映本港二手樓價走勢的中原城市領先指數（CCL）最新報157.81，按周跌0.16%，結束2星期升勢。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883548-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T11:39:48.318235Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "本港二手樓價按周跌近0.2%　今年以來累計升9.5%",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883548-20261231.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-31T11:39:48.318235Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "529facc0914e678dec7550787d1fa927dfd60dc56f11bd6d526c078ac66db953",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.072
+      }
+    },
     {
       "id": 876,
       "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
@@ -100,6 +1012,107 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.068
+      }
+    },
+    {
+      "id": 874,
+      "title": "日本提防風雪亂新年交通　新潟1天降雪恐達1公尺",
+      "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T03:31:23Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "日本",
+        "中國"
+      ],
+      "summary_bullets": [
+        "（中央社東京31日綜合外電報導）日本氣象廳預測，大範圍地區在元旦起估計會遭遇惡劣天氣，日本海一側為主的地區有望下大雪。",
+        "日本放送協會（NHK）報導，氣象廳也呼籲民眾注意大雪及暴風雪恐使車輛受困，還有電線及樹木積雪結冰可能導致停電，以及雪崩等災害。",
+        "氣象廳指出，受到位於四國南方海域附近、伴隨鋒面的低氣壓影響，12月31日降雨範圍將從近畿地區、中國地區、四國地區、九州北部地方、山口縣、九州南部逐漸擴大，部分山區則可能降雪。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "日本提防風雪亂新年交通　新潟1天降雪恐達1公尺",
+          "url": "https://www.cna.com.tw/news/aopl/202612310082.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN",
+        "JP"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "2bf48e05fc0076577e81f83dc035c3f5c50799e0cf7d23b1619efe16eb888e3f",
+      "translations": {
+        "zh-Hant": {
+          "title": "日本提防風雪亂新年交通　新潟1天降雪恐達1公尺",
+          "summary_bullets": [
+            "（中央社東京31日綜合外電報導）日本氣象廳預測，大範圍地區在元旦起估計會遭遇惡劣天氣，日本海一側為主的地區有望下大雪。",
+            "日本放送協會（NHK）報導，氣象廳也呼籲民眾注意大雪及暴風雪恐使車輛受困，還有電線及樹木積雪結冰可能導致停電，以及雪崩等災害。",
+            "氣象廳指出，受到位於四國南方海域附近、伴隨鋒面的低氣壓影響，12月31日降雨範圍將從近畿地區、中國地區、四國地區、九州北部地方、山口縣、九州南部逐漸擴大，部分山區則可能降雪。"
+          ],
+          "source_hash": "2bf48e05fc0076577e81f83dc035c3f5c50799e0cf7d23b1619efe16eb888e3f",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Japan's New Year's Traffic Control in the New Year's Sun is a mile cold in a new day.",
+          "summary_bullets": [
+            "The Japan Meteorological Agency predicts that a large area is expected to experience severe weather conditions starting on New Year's Day and that snow is expected in the predominantly Japanese sea-side.",
+            "The Japan Senders Association (NHK) reported that the Meteosat Department had also called attention to the threat of heavy snow and snowstorms that could trap vehicles, as well as to the possibility that electrical wires and snowfall from trees could lead to power outages, as well as to avalanches.",
+            "According to the Department of Meteorological Affairs, affected by the low-air pressure near the southern sea of the four countries, which is on the front, rainfall will gradually expand on 31 December from the near Zhong region, the China region, the four-country region, the northern part of Kyushu region, Shanbong county, and the southern part of Kyushu region, with the possibility of snowing in some of the mountainous regions."
+          ],
+          "source_hash": "2bf48e05fc0076577e81f83dc035c3f5c50799e0cf7d23b1619efe16eb888e3f",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 1.1,
+        "recency": 0.045
       }
     },
     {
@@ -1402,6 +2415,310 @@
       }
     },
     {
+      "id": 823,
+      "title": "WoodMac Compares Domestic, Imported Oil Effects on UK",
+      "url": "https://www.rigzone.com/news/woodmac_compares_domestic_imported_oil_effects_on_uk-30-dec-2026-185432-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T10:13:52Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "An analysis posted on Wood Mackenzie’s (WoodMac) website earlier this month, which was authored by Malcolm Forbes-Cable, Vice President, Upstream and Carbon Management Consulting at WoodMac, compared the benefits of domestic and imported oil on the UK.",
+        "“Jobs, taxes, and economic impact are all material wins for domestic oil and gas production.",
+        "This could unlock around 60 million barrels of oil and support hundreds of jobs,” it continued."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/woodmac_compares_domestic_imported_oil_effects_on_uk-30-dec-2026-185432-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "WoodMac Compares Domestic, Imported Oil Effects on UK",
+          "url": "https://www.rigzone.com/news/woodmac_compares_domestic_imported_oil_effects_on_uk-30-dec-2026-185432-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "0faec51199d129ec48c7eb3c37f90fb81b27279cd559c51cb94ac743c8fe6729",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 822,
+      "title": "Executives Predict Future Henry Hub NatGas Prices",
+      "url": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T12:45:59Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣",
+        "貴金屬"
+      ],
+      "entities": [
+        "Saxo Bank"
+      ],
+      "summary_bullets": [
+        "Executives from oil and gas firms revealed where they expect the Henry Hub natural gas price to be at various points in the future in the fourth quarter Dallas Fed Energy Survey, which was published recently.",
+        "“According to the latest Commitment of Traders (COT) updates from the U.S. Commodity Futures Trading Commission (CFTC) and ICE Futures Europe, the combined managed money net long across 25 major commodity futures has fallen to its lowest since October 2024, with outright net short positions held in natural gas, silver, platinum, palladium, soybean oil, corn, wheat, cocoa and lean hogs,” Hansen said in the report.",
+        "“The nine-day RSI for the Bloomberg Commodity Spot Index has fallen to the conventional oversold threshold of 30, with aluminum and U.S. natural gas already below that level,” he said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Executives Predict Future Henry Hub NatGas Prices",
+          "url": "https://www.rigzone.com/news/executives_predict_future_henry_hub_natgas_prices-30-dec-2026-185434-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "d9d544a983aa143f69a79feb3cf3236b1349b5138a3307ee53964f03dcc861ff",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 820,
+      "title": "NGL Energy Partners Sells Crude Logistics Business",
+      "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:09:42Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "NGL Energy Partners Sells Crude Logistics Business",
+        "NGL Energy Partners LP said Tuesday it had divested substantially all its crude oil logistics assets in four transactions that generated around $500 million in combined proceeds, including its 34.09 percent stake in the Grand Mesa Pipeline.",
+        "The Grand Mesa transaction included the Cushing terminal, which has about 3.63 million barrels of storage capacity and three 24-inch bi-directional pipelines each capable of moving 360,000 barrels per day."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "NGL Energy Partners Sells Crude Logistics Business",
+          "url": "https://www.rigzone.com/news/ngl_energy_partners_sells_crude_logistics_business-30-dec-2026-185435-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1e1b7a2c0b9e46585e11d19496b0b26bf87fc0d31f87f406394e94f24d3fc651",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
+      "id": 818,
+      "title": "EIA Raises USA Demand Forecast for 2026, 2027",
+      "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:42:36Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "EIA Raises USA Demand Forecast for 2026, 2027",
+        "In its latest short term energy outlook (STEO), which was released earlier this month, the U.S. Energy Information Administration (EIA) raised its U.S. total energy consumption projection for 2026 and 2027, compared to its previous STEO.",
+        "The EIA reduced its U.S. renewables consumption forecast for both this year and next year in its latest STEO, compared to its previous one."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "EIA Raises USA Demand Forecast for 2026, 2027",
+          "url": "https://www.rigzone.com/news/eia_raises_usa_demand_forecast_for_2026_2027-30-dec-2026-185439-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "a07c3c086da5faadaf0925cf30211360a8e1e65c174e32578377038130aa1237",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
       "id": 817,
       "title": "Houthis Claim Attacks on Saudi Energy Facilities as Tanker Is Hit",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Claim-Attacks-on-Saudi-Energy-Facilities-as-Tanker-Is-Hit.html",
@@ -1509,6 +2826,83 @@
       }
     },
     {
+      "id": 814,
+      "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:30:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "OPEC"
+      ],
+      "summary_bullets": [
+        "Nigeria’s crude oil and condensate production has increased by 1% over the past year, averaging 1.66 million barrels per day (bpd) year to date, the Nigerian Upstream Petroleum Regulatory Commission (NUPRC) said in its one-year performance overview.",
+        "While production growth has not been rapid, output has stabilized to the point that Nigeria pumped to its OPEC and OPEC+ quota for seven straight months as of November 2026, the commission said.",
+        "This compares with only three months in 2025 in which Nigeria had managed to produce to its crude oil production quota."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Nigeria Boosts Oil Production as It Targets 2 Million Bpd Next Year",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Nigeria-Boosts-Oil-Production-as-It-Targets-2-Million-Bpd-Next-Year.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cb946ddf2e8c735a3909508354ae53b13c20b244474527559062892be46418ea",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
+      }
+    },
+    {
       "id": 812,
       "title": "Germany Faces Daily Attacks on Its Grids",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
@@ -1583,6 +2977,106 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 811,
+      "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+      "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:00:00Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "International Monetary Fund",
+        "IMF"
+      ],
+      "summary_bullets": [
+        "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned.",
+        "Speaking to the BBC’s Today Programme on Tuesday, chief executive and chairman of Reed, James Reed, said the rapid development of AI in 2026 is leading to job losses “across a much wider range of occupations than anticipated”.",
+        "“There are significant swathes of the labour market where jobs are just being devoured, literally by artificial intelligence,” Reed said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+          "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "92cceaeda62e439b225894b90b0936bdff23852c6a749d1c0a401046e9bec21d",
+      "translations": {
+        "zh-Hant": {
+          "title": "招聘巨型警告AI是\"開拓\"英國工作",
+          "summary_bullets": [
+            "聯合王國的工作正受到人工智慧的\"敬仰\",因為受到影響的部門比原先預期的要多,這是該國最大的招聘公司老闆警告的。",
+            "Reed的執行長兼主席James Reed星期二在英國廣播公司的 \" 今天 \" 節目上發言時說,2026年AI的迅速發展導致 \" 工作範圍比預期的要廣泛得多 \" 。",
+            "Reed說,“勞動力市場上存在著大量就業機會被人工智慧吞噬的現象”。"
+          ],
+          "source_hash": "92cceaeda62e439b225894b90b0936bdff23852c6a749d1c0a401046e9bec21d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Recruitment Giant Warns AI Is ‘Devouring’ British Jobs",
+          "summary_bullets": [
+            "UK jobs are being “devoured” by artificial intelligence as more sectors are being affected than previously expected, the boss of the country’s biggest recruitment firm has warned.",
+            "Speaking to the BBC’s Today Programme on Tuesday, chief executive and chairman of Reed, James Reed, said the rapid development of AI in 2026 is leading to job losses “across a much wider range of occupations than anticipated”.",
+            "“There are significant swathes of the labour market where jobs are just being devoured, literally by artificial intelligence,” Reed said."
+          ],
+          "source_hash": "92cceaeda62e439b225894b90b0936bdff23852c6a749d1c0a401046e9bec21d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.026
       }
     },
     {
@@ -2809,6 +4303,112 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.174
+      }
+    },
+    {
+      "id": 793,
+      "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+      "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T16:51:37Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "United States",
+        "Barack Obama",
+        "Emmanuel Macron",
+        "China",
+        "Claudia Sheinbaum"
+      ],
+      "summary_bullets": [
+        "Switzerland has said it is ready to help mediate between the United States and Cuba if requested, after the US launched air strikes on Cuban military facilities in Havana on Monday.",
+        "The statement comes after French President Emmanuel Macron called the attack a violation of international law and British Prime Minister Andy Burnham said Britain could not support the US military action in Cuba, seeing no evidence that would justify it.",
+        "In a post on X, Cuba’s Foreign Minister Bruno Rodriguez said the “illegal and unjustified” attack had prompted a debate on social media about “what right the US government has to attack our country”, as he accused the US of waging a “psychological war” against Cuba after this week’s strikes."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+          "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "UK"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c557a0bf1615c17ca5170a2c978d37196d1fda32fbd10ab2244f39c3b562992d",
+      "translations": {
+        "zh-Hant": {
+          "title": "瑞士提出,隨著歐洲批評的加劇,談判美國-古巴危機",
+          "summary_bullets": [
+            "瑞士說,如果美國星期一向哈瓦那的古巴軍事設施發動空襲,瑞士願意應要求協助在美國和古巴之間進行調解。",
+            "英國首相安迪·伯納姆(Andy Burnham)表示英國無法支援美國在古巴的軍事行動,",
+            "古巴外交部長布魯諾·羅德里格斯(Bruno Rodriguez)在一篇關於X的文章中說, \" 非法和無理的 \" 攻擊引發了社會媒體關於 \" 美國政府對我國有何攻擊的權利 \" 的辯論,因為他指責美國在本週的罷工後對古巴發動了 \" 心理戰爭 \" 。"
+          ],
+          "source_hash": "c557a0bf1615c17ca5170a2c978d37196d1fda32fbd10ab2244f39c3b562992d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Switzerland offers to negotiate US-Cuba crisis as European criticism grows",
+          "summary_bullets": [
+            "Switzerland has said it is ready to help mediate between the United States and Cuba if requested, after the US launched air strikes on Cuban military facilities in Havana on Monday.",
+            "The statement comes after French President Emmanuel Macron called the attack a violation of international law and British Prime Minister Andy Burnham said Britain could not support the US military action in Cuba, seeing no evidence that would justify it.",
+            "In a post on X, Cuba’s Foreign Minister Bruno Rodriguez said the “illegal and unjustified” attack had prompted a debate on social media about “what right the US government has to attack our country”, as he accused the US of waging a “psychological war” against Cuba after this week’s strikes."
+          ],
+          "source_hash": "c557a0bf1615c17ca5170a2c978d37196d1fda32fbd10ab2244f39c3b562992d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.4,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 9.1,
+        "recency": 0.026
       }
     },
     {
@@ -4102,6 +5702,322 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.033
+      }
+    },
+    {
+      "id": 772,
+      "title": "Russia Weighs Cuts to Refinery Payouts",
+      "url": "https://www.rigzone.com/news/wire/russia_weighs_cuts_to_refinery_payouts-30-dec-2026-185429-article/?rss=true",
+      "media_name": "Rigzone",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:30:54Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "Russia",
+        "Strait of Hormuz",
+        "Iran",
+        "Ukraine"
+      ],
+      "summary_bullets": [
+        "Russia Weighs Cuts to Refinery Payouts",
+        "In a move to rebuild the depleted reserves, the government already lowered the oil-price threshold for channeling extra oil revenue into the fund to $50 a barrel from $59, starting next year.",
+        "One of them said the Finance Ministry proposed changing the formula to calculate subsidies by adding a cutoff based on the export crack spread, which is the difference between crude and petroleum products prices on foreign markets, the news service said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.rigzone.com/news/wire/russia_weighs_cuts_to_refinery_payouts-30-dec-2026-185429-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Russia Weighs Cuts to Refinery Payouts",
+          "url": "https://www.rigzone.com/news/wire/russia_weighs_cuts_to_refinery_payouts-30-dec-2026-185429-article/?rss=true",
+          "media_name": "Rigzone",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "UA",
+        "RU",
+        "IR"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "7733de2c82c95af06077a81f4b7ab092a82aa09bfde84ae8d71ea90afb642c92",
+      "translations": {
+        "zh-Hant": {
+          "title": "俄國維吾斯割取煉油",
+          "summary_bullets": [
+            "俄國維吾斯割取煉油",
+            "在重建耗盡的儲備的舉動中,政府已經把將額外石油收入輸送到基金的油價門檻從明年起從每桶59美元降低到每桶50美元.",
+            "其中一位說,財政部提議改變計算補貼的公式,根據出口裂縫的裂縫增加一個截斷,這是外國市場原油和石油產品價格的差別,新聞服務社說。"
+          ],
+          "source_hash": "7733de2c82c95af06077a81f4b7ab092a82aa09bfde84ae8d71ea90afb642c92",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Russia Weighs Cuts to Refinery Payouts",
+          "summary_bullets": [
+            "Russia Weighs Cuts to Refinery Payouts",
+            "In a move to rebuild the depleted reserves, the government already lowered the oil-price threshold for channeling extra oil revenue into the fund to $50 a barrel from $59, starting next year.",
+            "One of them said the Finance Ministry proposed changing the formula to calculate subsidies by adding a cutoff based on the export crack spread, which is the difference between crude and petroleum products prices on foreign markets, the news service said."
+          ],
+          "source_hash": "7733de2c82c95af06077a81f4b7ab092a82aa09bfde84ae8d71ea90afb642c92",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
+      }
+    },
+    {
+      "id": 771,
+      "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T06:00:00Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "American Petroleum Institute",
+        "Red Sea",
+        "Israel",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf.",
+        "At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis reported more attacks on Saudi energy infrastructure.",
+        "The latest attacks targeted sites in Jazan and Najran, plus a pumping station close to the port of Yanbu on the Red Sea, which has become a major outlet for Saudi crude since the start of the war between the U.S. and Israel, and Iran."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Slip-as-Massive-US-Crude-Build-Overshadows-Houthi-Attacks.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "IL",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "4566a916ce2a38d38d4ff0ec4619462feb81dd1967cf14459190ed4666ab845c",
+      "translations": {
+        "zh-Hant": {
+          "title": "油價滑入為大規模美國.粗地建造遮蔽式呼和浩特式攻擊",
+          "summary_bullets": [
+            "今天原油價格下降,此前美國石油研究所每週最新庫存估計顯示,星期二建造了850萬桶大桶,從而戰勝了波斯灣油輪的持續襲擊。",
+            "在編寫本報告時,布倫特原油的交易額為每桶88.50美元,而西德克薩斯州中級公司為每桶78.11美元,即使在葉門呼和浩特人報告沙特能源基礎設施遭到更多襲擊後也是如此.",
+            "最新的攻擊目標為賈贊和納伊蘭等地,外加紅海上延布港附近的泵站,自美以戰爭開始後,該泵站已是沙特原油和伊朗的主要出入口."
+          ],
+          "source_hash": "4566a916ce2a38d38d4ff0ec4619462feb81dd1967cf14459190ed4666ab845c",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Oil Prices Slip as Massive U.S. Crude Build Overshadows Houthi Attacks",
+          "summary_bullets": [
+            "Crude oil prices ticked lower today, following the latest weekly inventory estimate by the American Petroleum Institute, which showed on Tuesday a sizable build of 8.5 million barrels, trumping continued attacks on tankers in the Persian Gulf.",
+            "At the time of writing, Brent crude was trading at $88.50 per barrel, with West Texas Intermediate at $78.11 per barrel, even after the Yemeni Houthis reported more attacks on Saudi energy infrastructure.",
+            "The latest attacks targeted sites in Jazan and Najran, plus a pumping station close to the port of Yanbu on the Red Sea, which has become a major outlet for Saudi crude since the start of the war between the U.S. and Israel, and Iran."
+          ],
+          "source_hash": "4566a916ce2a38d38d4ff0ec4619462feb81dd1967cf14459190ed4666ab845c",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
+      }
+    },
+    {
+      "id": 770,
+      "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T07:15:00Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "貨幣政策",
+        "銀行信貸"
+      ],
+      "entities": [
+        "India",
+        "Israel",
+        "Iran"
+      ],
+      "summary_bullets": [
+        "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter.",
+        "The move, according to the report, aims to reduce dollar draws from the central bank’s reserves, but it will spur more demand for the U.S. currency on the open market, challenging a recent recovery in the Indian rupee.",
+        "This is still significantly higher than pre-war prices, driving higher demand for U.S. dollars, which is the currency that most oil is still traded in internationally, despite attempts by BRICS, of which India is a member, to diversify into other currencies, notably the Chinese yuan."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Oil-Refiners-Could-Derail-the-Rupees-Recovery.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "IL",
+        "IR",
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T09:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "58d88a8d306bc39692f7823340f75f98af3486f8a88bd512ad0469f4f82022ed",
+      "translations": {
+        "zh-Hant": {
+          "title": "印度的煉油廠可以讓盧比的復甦變得脆弱",
+          "summary_bullets": [
+            "印度中央銀行允許州石油精煉商進入開放的外匯市場,滿足了他們大部分的美元需要,\"路透社\"今天報道,引用了熟悉此事的不明來源.",
+            "根據報告,這一舉動旨在從央行的儲備中減少美元,但將刺激對美國貨幣在公開市場上的更多需求,挑戰印度盧比最近的復甦。",
+            "這仍然比戰前的價格高得多,驅動了對美元更高的需求,美國美元是大多數石油仍然在國際上交易的貨幣,儘管印度是其中的金磚國家試圖向其他貨幣多樣化,主要是中國人民幣."
+          ],
+          "source_hash": "58d88a8d306bc39692f7823340f75f98af3486f8a88bd512ad0469f4f82022ed",
+          "is_machine": true
+        },
+        "en": {
+          "title": "India’s Oil Refiners Could Derail the Rupee’s Recovery",
+          "summary_bullets": [
+            "The Indian central bank has granted state oil refiners greater access to the open foreign exchange market, covering most of their U.S. dollar needs, Reuters reported today, citing unnamed sources familiar with the matter.",
+            "The move, according to the report, aims to reduce dollar draws from the central bank’s reserves, but it will spur more demand for the U.S. currency on the open market, challenging a recent recovery in the Indian rupee.",
+            "This is still significantly higher than pre-war prices, driving higher demand for U.S. dollars, which is the currency that most oil is still traded in internationally, despite attempts by BRICS, of which India is a member, to diversify into other currencies, notably the Chinese yuan."
+          ],
+          "source_hash": "58d88a8d306bc39692f7823340f75f98af3486f8a88bd512ad0469f4f82022ed",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.7,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 20.0,
+        "recency": 0.017
       }
     },
     {
