@@ -16,3 +16,7 @@ workers/node_modules/
 workers/dist/
 workers/.test-dist/
 workers/.wrangler/
+
+# On-demand Graphify local AST graph outputs
+graphify-out/
+.graphify/
