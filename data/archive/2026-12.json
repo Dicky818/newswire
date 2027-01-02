@@ -1,7 +1,261 @@
 {
   "month": "2026-12",
-  "total": 791,
+  "total": 809,
   "items": [
+    {
+      "id": 876,
+      "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
+      "url": "https://www.cna.com.tw/news/acn/202612310050.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:44:15Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "外交談判",
+        "軍事衝突"
+      ],
+      "entities": [
+        "中國"
+      ],
+      "summary_bullets": [
+        "金正恩：2027年要更重視對中關係 是北韓對外首要戰略任務",
+        "其中在提到北韓的外交政策時，作上述表示。",
+        "金正恩強調，順應新時代的要求，把對中關係加強和發展為「最特殊、最真誠、最鞏固」的戰略關係及「最強烈、最密切、嚮往未來」的社會主義國家間關係，是朝鮮勞動黨和北韓政府「堅定不移的選擇」，也是「我們國家對外政策的第一項戰略任務」。"
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/acn/202612310050.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
+          "url": "https://www.cna.com.tw/news/acn/202612310050.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "eac9ea497351d81cade350cedcd39f7565490197fb26e82540778f76f5576614",
+      "translations": {
+        "zh-Hant": {
+          "title": "金正恩：2027年要更重視對中關係  是北韓對外首要戰略任務",
+          "summary_bullets": [
+            "金正恩：2027年要更重視對中關係 是北韓對外首要戰略任務",
+            "其中在提到北韓的外交政策時，作上述表示。",
+            "金正恩強調，順應新時代的要求，把對中關係加強和發展為「最特殊、最真誠、最鞏固」的戰略關係及「最強烈、最密切、嚮往未來」的社會主義國家間關係，是朝鮮勞動黨和北韓政府「堅定不移的選擇」，也是「我們國家對外政策的第一項戰略任務」。"
+          ],
+          "source_hash": "eac9ea497351d81cade350cedcd39f7565490197fb26e82540778f76f5576614",
+          "is_machine": false
+        },
+        "en": {
+          "title": "Kim Jong-un: Greater emphasis on Chinese relations in 2027 is a North Korean foreign strategic priority.",
+          "summary_bullets": [
+            "Kim Jong-un: Greater emphasis on Chinese relations in 2027 is a North Korean foreign strategic priority.",
+            "This statement was made in reference to the foreign policy of North Korea.",
+            "Kim Jong-un stressed that the strengthening and development of relations between China and China as \"the most special, sincere and consolidated\" strategic relations and \"the strongest, the closest and the most future-oriented\" relations between socialist countries, in line with the demands of the new era, are \"the unswerving choice\" of the Korean Labour Party and the North Korean Government and \"the first strategic task of our country's foreign policy\"."
+          ],
+          "source_hash": "eac9ea497351d81cade350cedcd39f7565490197fb26e82540778f76f5576614",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 873,
+      "title": "California hit with record breaking storm, impacting millions",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T00:30:02Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "California hit with record breaking storm, impacting millions",
+        "A powerful winter storm is battering California, bringing blizzards and flash floods.",
+        "More than 80cm (2.6 feet) of snow fell in just 12 hours at one ski resort, while rising floodwaters forced evacuations elsewhere."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "California hit with record breaking storm, impacting millions",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/california-hit-with-record-breaking-storm-impacting-millions?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "659244217d44d08320956ce26b056f3a76cf774ba256e6b2573619e588cef27d",
+      "score_breakdown": {
+        "total": 0.5,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.068
+      }
+    },
+    {
+      "id": 868,
+      "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+      "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-31T02:27:02Z",
+      "fetched_at": "2026-12-31T03:46:02.868724Z",
+      "updated_at": "2026-12-31T03:46:02.868724Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治"
+      ],
+      "entities": [
+        "Jair Bolsonaro",
+        "Donald Trump",
+        "Flavio Bolsonaro"
+      ],
+      "summary_bullets": [
+        "A Brazilian Supreme Court justice has denied a request from former President Jair Bolsonaro to have his 27-year prison sentence reduced.",
+        "The former far-right president is currently serving his 27-year sentence under house arrest after a Supreme Court panel found him guilty in September 2025 of attempting to stay in power after his 2022 election loss.",
+        "Lula, meanwhile, won a historic fourth nonconsecutive term as president in Brazil’s most recent elections, which proceeded to a run-off on October 25."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Brazil Supreme Court justice rejects Bolsonaro’s sentence reduction request",
+          "url": "https://www.aljazeera.com/news/2026/12/31/brazil-supreme-court-justice-rejects-bolsonaros-sentence-reduction-request?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-31T03:46:02.868724Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "fe3f24f6663fc1eb216413e9dda19be33ce6bf64b839f1067d10e4ea916aeea9",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 0.6,
+        "recency": 0.068
+      }
+    },
     {
       "id": 865,
       "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
@@ -830,6 +1084,174 @@
       }
     },
     {
+      "id": 840,
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T21:00:10Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [
+        "China",
+        "Taiwan",
+        "Donald Trump",
+        "Beijing"
+      ],
+      "summary_bullets": [
+        "US President Donald Trump was referring to advanced chips.",
+        "He made that comment just before the US carried out a military strike against Cuba.",
+        "If so, it would mark the end of decades of US strategic ambiguity over this long-running conflict."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US",
+        "CN",
+        "TW"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "9b94e93d7c69ce62fe215de70b15df35c9f5e1a03855fb68de904d107b1187b3",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 4.0,
+        "recency": 0.053
+      }
+    },
+    {
+      "id": 838,
+      "title": "How are Cubans reacting to the US attack on Havana?",
+      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T22:42:02Z",
+      "fetched_at": "2026-12-30T23:22:56.132042Z",
+      "updated_at": "2026-12-30T23:22:56.132042Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "制裁關稅",
+        "軍事衝突"
+      ],
+      "entities": [
+        "Miguel Diaz-Canel",
+        "Donald Trump",
+        "White House",
+        "Raul Castro",
+        "Barack Obama",
+        "Delcy Rodriguez",
+        "Nicolas Maduro",
+        "American University",
+        "United Nations"
+      ],
+      "summary_bullets": [
+        "The US attacks have jolted the Cuban leadership into a seemingly unified response, while on the streets of Havana anger has been palpable.",
+        "A host of senior Cuban officials, including the president, prime minister and foreign minister, took part in a rally at Anti-Imperialist Square in the capital city against what Diaz-Canel described as a US attempt to “exterminate” Cuba.",
+        "Castro’s grandson does not hold an official position, but he is among a few figures considered, along with top officials such as the president and the prime minister, to wield influence in Cuba."
+      ],
+      "importance_level": "P3",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "How are Cubans reacting to the US attack on Havana?",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T23:22:56.132042Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "5b3731c1140088c20aac21fb75956e5dd09f6ad9afe48ee02a621d6a8fef9a9a",
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 8.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.053
+      }
+    },
+    {
       "id": 837,
       "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
       "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss",
@@ -1161,6 +1583,81 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 809,
+      "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+      "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+      "media_name": "Ars Technica",
+      "content_origin": "article",
+      "published_at": "2026-12-30T12:00:04Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "2026 was a year in which gambling on prediction markets boomed across the US, even as operators of prediction markets tried and failed to convince judges that they don’t offer gambling at all.",
+        "Kalshi advertisements insist that “we operate under US law,” and its lawyers argue that it doesn’t have to follow state laws.",
+        "But Kalshi sports bets are no longer available nationwide because of court rulings that forced the company to halt trading in certain states."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.",
+          "url": "https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/",
+          "media_name": "Ars Technica",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ab3527cec1545b08762a4fd9283fb282f8cfd959c95a8bc0c461266eff22863f",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
       }
     },
     {
@@ -1623,6 +2120,83 @@
       }
     },
     {
+      "id": 802,
+      "title": "開雲執行長據報嘲諷客戶　稱花大錢買精品「有毛病」",
+      "url": "https://www.cna.com.tw/news/aopl/202612300321.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:50:03Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "股價波動"
+      ],
+      "entities": [
+        "法國"
+      ],
+      "summary_bullets": [
+        "開雲執行長據報嘲諷客戶 稱花大錢買精品「有毛病」",
+        "（中央社巴黎30日綜合外電報導）法國精品業者開雲集團（Kering）執行長德梅奧（Luca de Meo）據報近日曾說，花大錢的頂級客戶「肯定有些什麼毛病」，這番言論曝光後，集團股價今天重跌。",
+        "在巴黎股市早盤交易，開雲集團股價一度下挫大約3%，報145.46歐元。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "利空",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612300321.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "開雲執行長據報嘲諷客戶　稱花大錢買精品「有毛病」",
+          "url": "https://www.cna.com.tw/news/aopl/202612300321.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "EU"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c6ef2cc7ca05a2a125497906e51f19b7a4ce56ad03cc255827569a5b5c97a71a",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
       "id": 800,
       "title": "川普稱普丁希望結束戰爭　俄烏互控發動新一波攻擊",
       "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx",
@@ -1800,6 +2374,185 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.072
+      }
+    },
+    {
+      "id": 798,
+      "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
+      "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
+      "media_name": "中央社 CNA",
+      "content_origin": "article",
+      "published_at": "2026-12-30T17:32:29Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型",
+        "研發突破"
+      ],
+      "entities": [
+        "特斯拉",
+        "Tesla"
+      ],
+      "summary_bullets": [
+        "（中央社舊金山30日綜合外電報導）紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。",
+        "紐約時報（The New York Times）引述現任及前任員工說法指出，SpaceX工程師採用「蒸餾」技術，利用一種人工智慧（AI）模型的回答訓練另一種模型。",
+        "據報導，在Anthropic高層主管提出抗議後，SpaceX和特斯拉（Tesla）員工接獲通知，相關使用權限「立即停用」；有數百名員工參與、利用Anthropic AI訓練Grok的專案也已中止。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
+          "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx",
+          "media_name": "中央社 CNA",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "c85c38f891d4fbad024e5ee0f0fafc117d34d8599ac7250d7d9630c7b97de6d1",
+      "translations": {
+        "zh-Hant": {
+          "title": ":空間 AI +Grok",
+          "summary_bullets": [
+            "（中央社舊金山30日綜合外電報導）紐約時報今天報導，太空探索科技公司（SpaceX）工程師暗中使用Anthropic的AI模型訓練聊天機器人Grok。",
+            "紐約時報（The New York Times）引述現任及前任員工說法指出，SpaceX工程師採用「蒸餾」技術，利用一種人工智慧（AI）模型的回答訓練另一種模型。",
+            "據報導，在Anthropic高層主管提出抗議後，SpaceX和特斯拉（Tesla）員工接獲通知，相關使用許可權「立即停用」；有數百名員工參與、利用Anthropic AI訓練Grok的專案也已中止。"
+          ],
+          "source_hash": "c85c38f891d4fbad024e5ee0f0fafc117d34d8599ac7250d7d9630c7b97de6d1",
+          "is_machine": true
+        },
+        "en": {
+          "title": "紐時：SpaceX暗中用Anthropic AI訓練Grok",
+          "summary_bullets": [
+            "The New York Times today reported that SpaceX engineers were using the Anthropic AI model to train chat robot Grok.",
+            "The New York Times quoted current and former employees as saying that SpaceX engineers use \"still\" technology to train another model using an artificial intelligence (AI) model.",
+            "Following protests by the senior executive of Anthropic, it has been reported that SpaceX and Tesla employees were notified that the relevant access rights were “immediately suspended”; The project involving hundreds of employees and using Anthropic AI to train Grok has also been discontinued."
+          ],
+          "source_hash": "c85c38f891d4fbad024e5ee0f0fafc117d34d8599ac7250d7d9630c7b97de6d1",
+          "is_machine": true
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
+      "id": 797,
+      "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+      "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:08:04Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報",
+        "股價波動"
+      ],
+      "entities": [
+        "India"
+      ],
+      "summary_bullets": [
+        "Indian airline SpiceJet has extended the suspension of flights until late January as it grapples with a deepening financial crisis.",
+        "The airline “has decided to extend the temporary suspension of its scheduled flight operations until January 21, 2027”, SpiceJet said in a statement issued late Tuesday.",
+        "Efforts to raise capital were complicated by the Bombay Stock Exchange’s decision in early December to suspend trading in the airline’s shares, which it took over delays in filing financial results."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Indian airline SpiceJet extends flight suspensions as financial woes deepen",
+          "url": "https://www.aljazeera.com/news/2026/12/30/indian-airline-spicejet-extends-flight-suspensions-as-financial-woes-deepen?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1682ce5c6dfd1ae0ed7bbaa14bf3315ab3dd410d2745f11d37ddd908915c2b78",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
       }
     },
     {
@@ -2438,6 +3191,156 @@
       }
     },
     {
+      "id": 786,
+      "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+      "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T10:28:38Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "軍事衝突"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "The sole survivor of a plane crash in south-eastern Nigeria has died in hospital, bringing the death toll to five, the country's aviation minister has announced.",
+        "Aviation Minister Festus Keyamo told Nigeria's Channels Television that Ndoms had died in the early hours of Wednesday after suffering extensive burns.",
+        "I thought there was a war,\" Antonia Oriaku said."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Co-pilot who survived Nigeria plane crash dies in hospital",
+          "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "cdfdfa2884f474b7416c8f9091a7371c6aafbb0628468406b77efcaba91a19b7",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
+      "id": 785,
+      "title": "Resident investigated after eight killed in German building collapse",
+      "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T11:30:30Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "German police are investigating whether a resident caused an explosion that led to the collapse of a building in the western city of Leverkusen, killing eight people including a seven-year-old girl.",
+        "A 56-year-old man is suspected of causing the blast and was among four people rescued alive from the rubble.",
+        "He remains in hospital with serious injuries."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Resident investigated after eight killed in German building collapse",
+          "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f43fca4f8552a0803752e201da80420f843c81d5087830f9dc80ad1cd24eb959",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
       "id": 784,
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo",
@@ -2697,6 +3600,105 @@
       }
     },
     {
+      "id": 779,
+      "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+      "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+      "media_name": "BBC News",
+      "content_origin": "article",
+      "published_at": "2026-12-30T15:32:19Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Semiconductors & AI",
+      "sub_tags": [
+        "半導體AI",
+        "AI模型"
+      ],
+      "entities": [
+        "Meta"
+      ],
+      "summary_bullets": [
+        "Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event.",
+        "Wang also suggested AI could outperform humans in business, changing how wealth is distributed.",
+        "In a statement sent to the BBC by Meta, Wang said he had been asked to \"explore provocative scenarios\" about AI's future and excerpts were \"clearly taken out of context\"."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo",
+          "media_name": "BBC News",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "1c2f8a7eabe372804a4fddc793aede1b68f67ab099bfea7833d00f5e4f8aa170",
+      "translations": {
+        "zh-Hant": {
+          "title": "Meta AI 上司為在被洩露的音訊中使用汙穢並稱人類為\"白痴\"而道歉",
+          "summary_bullets": [
+            "Meta的AI首席軍官Alexandra Wang在洩露了音訊後,在一次私人活動中用攻擊性的汙衊性地說出人類的智慧,把他稱為\"愚蠢\"後道歉了.",
+            "王還提出AI在商業上可以超越人類,改變財富的分配方式.",
+            "在Meta發給BBC的宣告中,王說,他被要求\"闡述挑釁性情景\",講述AI的未來,節選被\"明顯地脫離了上下文\"."
+          ],
+          "source_hash": "1c2f8a7eabe372804a4fddc793aede1b68f67ab099bfea7833d00f5e4f8aa170",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "summary_bullets": [
+            "Meta's chief AI officer Alexandr Wang has apologised after leaked audio captured him calling humans \"stupid\" and using an offensive slur about human intelligence at a private event.",
+            "Wang also suggested AI could outperform humans in business, changing how wealth is distributed.",
+            "In a statement sent to the BBC by Meta, Wang said he had been asked to \"explore provocative scenarios\" about AI's future and excerpts were \"clearly taken out of context\"."
+          ],
+          "source_hash": "1c2f8a7eabe372804a4fddc793aede1b68f67ab099bfea7833d00f5e4f8aa170",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
       "id": 778,
       "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
       "url": "https://www.bbc.co.uk/news/articles/c68jj04n48meo",
@@ -2771,6 +3773,234 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.174
+      }
+    },
+    {
+      "id": 777,
+      "title": "內地調整「兩新」政策補貼範圍　分析料將為消費帶來邊際改善",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883427-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T11:25:56Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "Central Banks & Macro",
+      "sub_tags": [
+        "宏觀經濟",
+        "景氣就業"
+      ],
+      "entities": [
+        "香港"
+      ],
+      "summary_bullets": [
+        "星展香港高級經濟師周洪禮認為，補貼範圍調整將為消費數據帶來邊際改善，但補貼始終屬於提前消費，後續對整體零售市場的影響，仍要視乎經濟環境及勞動市場的改善步伐。",
+        "國家發改委表示，已下達明年首批400億元人民幣超長期特別國債支持消費品以舊換新資金，以及490億元設備更新項目資金，均低於今年首批的625億元和936億元。",
+        "周洪禮認為，有關安排涉及財政考量，因資金絕大部分來自超長期國債而非地方政府，反映中央仍有能力提振，但力度不會過量；他估計上述金額屬首階段目標，短期內未必會增量。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883427-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地調整「兩新」政策補貼範圍　分析料將為消費帶來邊際改善",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883427-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "HK",
+        "CN"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "6c15aa7bfcb29a708638bf8a1a41d532e1739e8875698bd57aea6cca3687717c",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
+      "id": 775,
+      "title": "內地發布外賣平台補貼行為規範　不得長期大額補貼限制競爭",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "article",
+      "published_at": "2026-12-30T14:59:51Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "企業財報"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "國家市場監督管理總局發布外賣平台補貼行為規範十條，要求外賣平台不得通過長期、大額補貼排除、限制市場競爭，擾亂市場競爭秩序；不得利用資本優勢實施壟斷、不正當競爭等行為。",
+        "公告規定，外賣平台開展補貼活動，不得導致平台內經營者以低於成本的價格銷售商品，擾亂正常價格秩序；補貼活動的資金應當利用平台的經營收入、自有資金等合法合規資金。",
+        "此外，平台不得利用規則、流量、算法、技術等，通過懲罰性、激勵性等措施，強制或者變相強制平台內經營者參加補貼活動；不得要求或者變相要求經營者、外賣騎手承擔補貼成本。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "內地發布外賣平台補貼行為規範　不得長期大額補貼限制競爭",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883440-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "GLOBAL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f4d727a2ee9ee29bad3ea92a8295a7556309f66108361d01aefd213985d8441f",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
+      }
+    },
+    {
+      "id": 774,
+      "title": "美股初段變動不大",
+      "url": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm",
+      "media_name": "RTHK 香港電台",
+      "content_origin": "rss",
+      "published_at": "2026-12-30T15:00:32Z",
+      "fetched_at": "2026-12-30T17:58:49.726843Z",
+      "updated_at": "2026-12-30T17:58:49.726843Z",
+      "status": "processed",
+      "primary_category": "US Stocks",
+      "sub_tags": [
+        "美股",
+        "美股市場"
+      ],
+      "entities": [],
+      "summary_bullets": [
+        "道瓊斯指數較早時報50388點，跌67點，跌幅0.13%。",
+        "納斯達克指數報24968點，升32點，升幅0.13%。",
+        "標準普爾500指數報7393點，跌不足1點。"
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": [],
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "美股初段變動不大",
+          "url": "https://news.rthk.hk/rthk/ch/component/k2/1883441-20261230.htm",
+          "media_name": "RTHK 香港電台",
+          "discovered_at": "2026-12-30T17:58:49.726843Z",
+          "lang": "zh-Hant"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "ef86fadbb710deb8292c2b744a5c89a8e670bdacdfa2b2197a9f38c04ee649dd",
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 0.0,
+        "recency": 0.039
       }
     },
     {
@@ -2872,6 +4102,107 @@
         "convergence": 0.0,
         "velocity": 0.0,
         "recency": 0.033
+      }
+    },
+    {
+      "id": 769,
+      "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T08:15:00Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Commodities",
+      "sub_tags": [
+        "大宗商品",
+        "原油天然氣"
+      ],
+      "entities": [
+        "United States",
+        "White House",
+        "Columbia University"
+      ],
+      "summary_bullets": [
+        "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic.",
+        "Analysts have questioned the motive for the strikes, but the change of direction of the two LNG tankers suggests there may now be concern about the security of maritime traffic near Cuba.",
+        "Still, even as those two tankers changed direction, another six LNG carriers were still transiting the Florida Straits, MarineTraffic also reported."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": "中性",
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+          "url": "https://oilprice.com/Latest-Energy-News/World-News/LNG-Tankers-Change-Course-After-Trumps-Strikes-on-Cuba.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "US"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "e4091c2d830dd05ce773a6f81dbc83fb577756bbbcb5b64955ffaaa28376842d",
+      "translations": {
+        "zh-Hant": {
+          "title": "在特朗普對古巴的打擊後,LNG油輪改變路線",
+          "summary_bullets": [
+            "根據MarineTraffic引用的克普勒資料,兩艘液化天然氣運輸船本週早些時候改變了航道,現在正在前往尤卡坦海峽。",
+            "分析人員對襲擊動機提出質疑,但兩艘LNG油輪方向的改變表明,現在可能有人擔心古巴附近海上交通的安全.",
+            "然而,儘管這兩艘油輪改變方向,另外六艘LNG航母仍在佛羅里達海峽過境,MarineTraffic也報告說。"
+          ],
+          "source_hash": "e4091c2d830dd05ce773a6f81dbc83fb577756bbbcb5b64955ffaaa28376842d",
+          "is_machine": true
+        },
+        "en": {
+          "title": "LNG Tankers Change Course After Trump’s Strikes on Cuba",
+          "summary_bullets": [
+            "Two liquefied natural gas carriers sailing to the Florida Straits changed course earlier this week, now en route to the Yucatan Channel, according to Kpler data cited by MarineTraffic.",
+            "Analysts have questioned the motive for the strikes, but the change of direction of the two LNG tankers suggests there may now be concern about the security of maritime traffic near Cuba.",
+            "Still, even as those two tankers changed direction, another six LNG carriers were still transiting the Florida Straits, MarineTraffic also reported."
+          ],
+          "source_hash": "e4091c2d830dd05ce773a6f81dbc83fb577756bbbcb5b64955ffaaa28376842d",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 13.1,
+        "recency": 0.025
       }
     },
     {
@@ -4368,6 +5699,107 @@
       }
     },
     {
+      "id": 751,
+      "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+      "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+      "media_name": "Al Jazeera",
+      "content_origin": "article",
+      "published_at": "2026-12-30T09:16:55Z",
+      "fetched_at": "2026-12-30T10:36:01.520397Z",
+      "updated_at": "2026-12-30T10:36:01.520397Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "國際局勢"
+      ],
+      "entities": [
+        "Gaza",
+        "United Nations",
+        "Israel"
+      ],
+      "summary_bullets": [
+        "Displaced Palestinians in Gaza are facing flooded tents, shortages of basic supplies and continuing Israeli attacks, as the United Nations warns that heavy rain is worsening already dire conditions.",
+        "“Israeli escalation is continuing despite the weather,” Al Jazeera’s Shady Shamiya reported from Gaza City on Wednesday.",
+        "Gaza’s Civil Defence warned that more than 4,000 buildings damaged by Israeli bombardment were at risk of collapse."
+      ],
+      "importance_level": "P2",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+          "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
+          "media_name": "Al Jazeera",
+          "discovered_at": "2026-12-30T10:36:01.520397Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "IL"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "f8b387c5c2b61c703f997a617cb9fc49e8af6cf992a8d8c828363dc171d9c53a",
+      "translations": {
+        "zh-Hant": {
+          "title": "聯合國警告大雨加劇加沙危機,",
+          "summary_bullets": [
+            "加沙流離失所的巴勒斯坦人正面臨被淹帳篷、基本物資短缺和以色列持續的襲擊,聯合國警告說,大雨正在惡化,條件已經十分惡劣。",
+            "“儘管天氣如此,以色列仍在繼續升級。 ”半島電視臺星期三從加沙城報道。",
+            "加沙的民防部門警告說,被以色列轟炸破壞的4 000多所建築物有倒塌的危險。"
+          ],
+          "source_hash": "f8b387c5c2b61c703f997a617cb9fc49e8af6cf992a8d8c828363dc171d9c53a",
+          "is_machine": true
+        },
+        "en": {
+          "title": "UN warns heavy rain worsening Gaza crisis as tents flood for second day",
+          "summary_bullets": [
+            "Displaced Palestinians in Gaza are facing flooded tents, shortages of basic supplies and continuing Israeli attacks, as the United Nations warns that heavy rain is worsening already dire conditions.",
+            "“Israeli escalation is continuing despite the weather,” Al Jazeera’s Shady Shamiya reported from Gaza City on Wednesday.",
+            "Gaza’s Civil Defence warned that more than 4,000 buildings damaged by Israeli bombardment were at risk of collapse."
+          ],
+          "source_hash": "f8b387c5c2b61c703f997a617cb9fc49e8af6cf992a8d8c828363dc171d9c53a",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.6,
+        "severity": 20.0,
+        "convergence": 0.0,
+        "velocity": 3.4,
+        "recency": 0.025
+      }
+    },
+    {
       "id": 750,
       "title": "Newly released government files show concerns over George Best's funeral funding",
       "url": "https://www.bbc.co.uk/news/articles/cry88nx8y7nqo",
@@ -5621,6 +7053,114 @@
         "convergence": 0.0,
         "velocity": 2.3,
         "recency": 0.05
+      }
+    },
+    {
+      "id": 736,
+      "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+      "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+      "media_name": "OilPrice.com",
+      "content_origin": "article",
+      "published_at": "2026-12-30T00:00:00Z",
+      "fetched_at": "2026-12-30T03:06:30.923146Z",
+      "updated_at": "2026-12-30T03:06:30.923146Z",
+      "status": "processed",
+      "primary_category": "Geopolitics",
+      "sub_tags": [
+        "地緣政治",
+        "選舉政治",
+        "外交談判"
+      ],
+      "entities": [
+        "Saudi Arabia",
+        "Red Sea",
+        "Iran",
+        "Beijing",
+        "China",
+        "World Bank"
+      ],
+      "summary_bullets": [
+        "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027.",
+        "With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the survival of the Yemeni government, Riyadh needs its Yemeni allies to reverse some of those territorial gains, and it will have to do so largely without the offensive military assistance it had hoped to secure from its international partners.",
+        "Saudi-led coalition spokesman Turki al-Maliki told Reuters in November that Riyadh would maintain military pressure on the Houthis until they agreed to negotiate with the Yemeni government under a UN-backed peace plan."
+      ],
+      "importance_level": "P1",
+      "market_sentiment": null,
+      "related_tickers": null,
+      "processed_by": "local_rules",
+      "related_sources": [
+        {
+          "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T03:06:30.923146Z"
+        }
+      ],
+      "cluster_sources": [
+        {
+          "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+          "url": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+          "media_name": "OilPrice.com",
+          "discovered_at": "2026-12-30T03:06:30.923146Z",
+          "lang": "en"
+        }
+      ],
+      "regions": [
+        "CN",
+        "IR",
+        "SA",
+        "ME"
+      ],
+      "heat_history": [
+        {
+          "t": "2027-01-01T06:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T15:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-01T21:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        },
+        {
+          "t": "2027-01-02T02:00:00Z",
+          "outlets": 1,
+          "mentions": 1
+        }
+      ],
+      "source_hash": "84c672ec13c841ca41d4638a24cb98d1592dfe60476442683ec56b21a7f97bb9",
+      "translations": {
+        "zh-Hant": {
+          "title": "沙烏地阿拉伯能否在2027年實現休戰?",
+          "summary_bullets": [
+            "沙烏地阿拉伯在談判停戰之前,需要收回它失去給胡塞人的一些籌碼,它正準備在2027年結束對葉門的戰爭。",
+            "隨著胡塞人現在控制著葉門的紅海海岸線,威脅到沙特的石油出口和葉門政府的生存,利雅得需要其葉門盟國扭轉其中一部分領土收益,而且它將不得不在大部分情況下,沒有它希望從國際夥伴那裡獲得的進攻性軍事援助。",
+            "11月,沙特領導的聯盟發言人圖爾基·馬利基告訴路透社,利雅得將保持對胡塞人的軍事壓力,直到他們同意根據聯合國支援的和平計劃與葉門政府談判為止."
+          ],
+          "source_hash": "84c672ec13c841ca41d4638a24cb98d1592dfe60476442683ec56b21a7f97bb9",
+          "is_machine": true
+        },
+        "en": {
+          "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+          "summary_bullets": [
+            "Saudi Arabia needs to recover some of the leverage it has lost to the Houthis before it negotiates a truce, and it is preparing for its war in Yemen to last well into 2027.",
+            "With the Houthis now in control of Yemen's Red Sea coastline, threatening both Saudi oil exports and the survival of the Yemeni government, Riyadh needs its Yemeni allies to reverse some of those territorial gains, and it will have to do so largely without the offensive military assistance it had hoped to secure from its international partners.",
+            "Saudi-led coalition spokesman Turki al-Maliki told Reuters in November that Riyadh would maintain military pressure on the Houthis until they agreed to negotiate with the Yemeni government under a UN-backed peace plan."
+          ],
+          "source_hash": "84c672ec13c841ca41d4638a24cb98d1592dfe60476442683ec56b21a7f97bb9",
+          "is_machine": false
+        }
+      },
+      "score_breakdown": {
+        "total": 0.8,
+        "severity": 38.0,
+        "convergence": 0.0,
+        "velocity": 12.6,
+        "recency": 0.016
       }
     },
     {
